@@ -1,0 +1,802 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-11-20",
+ "weekday": "금",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-11-19 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "인도네시아 하원은 18년 만에 자산몰수법을 의결했다. 법원의 심사·제3자 이의신청을 규율할 최종 법문은 확인이 남아 있다. 같은 주 중국과 교환한 718억 달러 규모 협력 양해각서는 스마트시티 등 미래 투자 약속이며, 실제 지출이나 금융종결을 뜻하지 않는다. [S002·S003·S019]",
+  "필리핀과 미국은 남중국해 대응에 4억 달러의 군사금융을 활용하겠다고 발표하고 20억 달러 초과 차관 패키지 추진에 합의했다. 3,700만 달러 규모 국방 기술 계약과 6,300만 달러 클라우드 현대화 계획은 진도가 서로 다르다. [S022·S023]",
+  "인도네시아에서는 구글의 3분기 유튜브 채널 1만9,372개 삭제 공지에 정부가 공식 설명을 요구했다. 해당 수치는 구글의 조사·삭제 통계이며, 계정 운영 주체를 정부로 특정한 자료는 아니다. 말레이시아의 미국 AI 칩 수출규칙 준수 준비와도 구분한다. [S020·S021·S007]",
+  "태국은 미얀마 광산에서 유입되는 것으로 지목된 비소 오염에 대응해 양국 공동 실무회의를 11월 25~26일로 앞당겼다. 수질 현장검사치가 기준을 웃돌아 후속 실험실 분석과 상류 공동조사가 예정돼 있다. [S026]"
+ ],
+ "monitor": [
+  {
+   "issue_id": null,
+   "issue": "인도네시아 자산몰수법",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "DPR 의결 · 공포 전",
+   "delta": "DPR 의결 · 공포 전",
+   "next_trigger": "법문·법원 심사·시행령",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": null,
+   "issue": "인도네시아–중국 718억 달러",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "4개 협력 양해각서 교환",
+   "delta": "4개 협력 양해각서 교환",
+   "next_trigger": "개별 계약·재원·착공",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": null,
+   "issue": "인도네시아 온라인 영향작전",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "구글 삭제 발표 · 정부 질의",
+   "delta": "구글 삭제 발표 · 정부 질의",
+   "next_trigger": "구글 답변·운영자 귀속 증거",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": null,
+   "issue": "필리핀–미국 안보·기술",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "금융지원 발표 · 일부 계약",
+   "delta": "금융지원 발표 · 일부 계약",
+   "next_trigger": "20억 달러 차관 문서·핵협의",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": null,
+   "issue": "태국–미얀마 수질오염",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "공동회의 일정 확정",
+   "delta": "공동회의 일정 확정",
+   "next_trigger": "11월 25~26일 회의록·수질측정",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": null,
+   "issue": "미국 AI 칩 규칙",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "4개국 사업별 준수 준비",
+   "delta": "4개국 사업별 준수 준비",
+   "next_trigger": "허가 세칙·117개 사업 통보",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": null,
+   "issue": "말레이시아 주 정치",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "왕실 결정 전 · PAS 사라왁 불출마",
+   "delta": "왕실 결정 전 · PAS 사라왁 불출마",
+   "next_trigger": "20일 왕실 발표·28일 후보등록",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": null,
+   "issue": "ASEAN 디지털경제협정",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "11월 14일 서명 · 발효 전",
+   "delta": "11월 14일 서명 · 발효 전",
+   "next_trigger": "2027년 발효 요건·국내 이행",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "lede": "인도네시아에서는 의회 통과, 외국과의 투자약속, 플랫폼 조치에 대한 정부 대응이 같은 날 확인됐다. 법률의 효력, 투자 실행, 온라인 영향작전의 운영 주체는 각각 다른 증거를 필요로 한다.",
+   "paragraphs": [
+    {
+     "label": "자산몰수법 의결",
+     "text": "하원은 19일 18년간 논의된 자산몰수법을 통과시켰다. 특정 범죄 관련 자산의 유죄판결 없는 몰수 가능성, 자산동결, 관리기구 설치 등이 보도됐지만 법원 심사와 선의의 제3자 보호를 포함한 공포 법문을 확인해야 적용범위를 확정할 수 있다. [S002·S003]"
+    },
+    {
+     "label": "중국과 718억 달러 협력",
+     "text": "프라보워 대통령은 18일 선전에서 인도네시아와 중국의 협력 양해각서 네 건의 교환을 지켜봤다. 정부 발표 총액은 약 718억 달러이며, Danantara 관련 컨소시엄이 추진할 초기 스마트시티 10곳 계획에 약 500억 달러가 포함된다. 이는 협력·투자 약속의 명목금액이다. 사업별 자금조달 약정이나 토지확보, 공사계약 발효는 별도로 확인되지 않았다. [S019]"
+    },
+    {
+     "label": "APEC 투자 발표",
+     "text": "대통령이 언급한 868억 달러는 기존 718억 달러에 20일 예정된 다른 행사에서의 최대 150억 달러 규모 추가 협력 가능액을 합산한 수치다. 19일 관찰 마감 시점에 추가 150억 달러가 체결됐다고 기록하지 않는다. [S030]"
+    },
+    {
+     "label": "유튜브 채널 삭제와 정부 질의",
+     "text": "구글의 3분기 보안 공지에는 인도네시아 관련 영향작전 조사로 7월 6,888개, 8월 10,134개, 9월 2,350개 등 총 1만9,372개 채널을 삭제했다는 기록이 있다. 통신디지털부는 19일 위반 유형과 인도네시아 관련성에 관한 검증 가능한 설명을 요구하겠다고 밝혔다. 친정부 콘텐츠의 삭제 사실과 정부가 운영했다는 주장은 구별해야 한다. [S020·S021]"
+    },
+    {
+     "label": "부통령 승계와 EU 협정",
+     "text": "대통령의 11월 25일 후보 두 명 제출과 12월 9일 MPR 표결 일정은 유지된다. EU 이사회는 무역협정과 투자보호협정 서명·잠정적용을 승인했지만 실제 서명, 양측 통보 및 유럽의회의 동의 절차는 남아 있다. [S004·S005]"
+    },
+    {
+     "label": "광물·AI",
+     "text": "광물수익 70% 국내유보 지시의 구체적 산식은 여전히 미확인이다. 미국 AI 칩 수출통제에 대해서는 정부가 투자 및 운영 영향을 검토 중이라고 밝혔다. 이 검토 자체가 허가 발급이나 사업 중단은 아니다. [S006]"
+    }
+   ],
+   "table": {
+    "title": "확인 일정·지표",
+    "columns": [
+     "사안",
+     "현재 단계",
+     "확인할 실물 자료"
+    ],
+    "rows": [
+     [
+      "자산몰수법",
+      "DPR 의결",
+      "공포 법문·사법심사 조항"
+     ],
+     [
+      "스마트시티 10곳",
+      "500억 달러 양해각서",
+      "사업 위치·자기자본·대출·착공"
+     ],
+     [
+      "구글 채널 19,372개",
+      "구글 삭제·정부 질의",
+      "답변·운영자 귀속 근거"
+     ],
+     [
+      "부통령 후보",
+      "제출·검증 전",
+      "11월 25일 공식 서한"
+     ],
+     [
+      "EU CEPA·IPA",
+      "서명 승인",
+      "서명·잠정적용 통보"
+     ]
+    ]
+   },
+   "point": "718억 달러 전체를 투자유입으로 계산하면 Danantara의 위험부담과 국가별 자금조달 관계를 과대평가한다. 스마트시티의 토지확보 주체와 금융 구조가 공개될 때 비교가 가능해진다.",
+   "next_check": "자산몰수법 공포문과 시행령, 스마트시티 사업별 SPC·대출·토지 승인, 구글 답변, 11월 25일 부통령 후보 명단, 광물 70% 세칙."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [],
+   "lede": "느그리슴빌란의 주총리직은 왕실 결정 전까지 유지된다. 사라왁 선거와 데이터센터 준수 지침은 다른 일정에 따라 움직인다.",
+   "paragraphs": [
+    {
+     "label": "느그리슴빌란 정치",
+     "text": "이스마일 라심 주총리는 20일 양디퍼투안 베사르를 알현한 뒤 정치적 진전이 있을 수 있다고 밝혔다. 19일 23:59 KST 현재 왕실이 사퇴를 수락했다는 문서는 확인되지 않았다. 교체 요구와 후임 거론을 임명 사실로 쓰지 않는다. [S008]"
+    },
+    {
+     "label": "데이터센터 117개 사업",
+     "text": "말레이시아 투자통상산업부는 미국 측 세부 요건을 받은 뒤 승인된 데이터센터 117개 사업에 준수 의무를 안내하겠다고 말했다. 사업자 모두가 미국 허가를 신청했거나 수출이 보류된 것은 아니다. 고객국가, 최종사용자 및 칩 소유권에 따른 개별 심사가 남는다. [S007]"
+    },
+    {
+     "label": "사라왁과 다른 주정치",
+     "text": "PAS가 12월 12일 사라왁 주의회 선거에 후보를 내지 않겠다고 공식 발표했다. 후보등록일은 11월 28일. 셀랑고르의 지역구 조정 논란과 멜라카 집행위원 인선 관측은 사라왁의 실제 후보 배치와 별개다. [S009·S010·S001]"
+    },
+    {
+     "label": "최저임금",
+     "text": "월 RM2,000의 2027년 6월 시행 방침은 유지된다. 적용 대상·중소기업 유예·벌칙을 담은 최저임금 명령문은 19일 관찰 마감까지 확보되지 않았다. [S011]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "20일 왕실 공식 발표, 117개 사업자별 통보 여부, 최저임금 관보, 28일 선거관리위원회 최종 후보 명단."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "lede": "미국 정상 방문의 안보·기술 발표는 자금 지원 계획, 계약, 향후 협상으로 나뉜다.",
+   "paragraphs": [
+    {
+     "label": "군사금융과 남중국해",
+     "text": "백악관은 필리핀군의 장거리 타격, 지휘통제, 다영역 드론 등을 위해 대외군사금융(FMF) 4억 달러를 활용하겠다고 밝혔다. 별도로 양국은 미국산 방위능력 조달을 위한 20억 달러 초과 FMF 차관 패키지를 추진하기로 했다. 두 금액을 이미 집행된 무상원조나 동일한 재원으로 합산하지 않는다. [S022·S023]"
+    },
+    {
+     "label": "국방 클라우드와 AI",
+     "text": "필리핀 국방부는 미국 기업과 3,700만 달러 규모의 AI 기반 임무지원 계약을 발표했다. 국방 클라우드 현대화에 관한 6,300만 달러 사업은 신뢰할 수 있는 미국 공급업체와 추진하겠다는 약속이다. 후자는 계약 이행으로 확정된 단계가 아니다. [S022]"
+    },
+    {
+     "label": "원자력 협력",
+     "text": "양국은 민간 원자력 분야의 정부 간 협정 가능성을 검토하기로 했다. 원전 수주, 자금조달 또는 건설 승인에 합의한 것으로 기록할 근거는 아직 없다. [S022]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "FMF 차관 조건 및 의회 승인, 4억 달러 배정·집행문서, 3,700만 달러 계약 이행일정, 6,300만 달러 사업 조달 공고, 민간원자력 협정 협상 개시."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [],
+   "lede": "무역협정 법문 정리와 북부 하천 수질오염 대응을 각각 추적한다.",
+   "paragraphs": [
+    {
+     "label": "대미 상호무역협정",
+     "text": "태국은 약 두 달에 걸쳐 협정문을 법률 검토한 뒤 내각·의회 절차를 밟을 계획이라고 발표했다. 정식 서명이나 발효는 아니다. 미국 강제노동 관련 관세를 12.5%에서 10%로 내리려는 요청에도 미국의 시행문서가 필요하다. [S012]"
+    },
+    {
+     "label": "비소 오염 공동조사",
+     "text": "총리는 치앙라이주의 콕강과 사이강에 유입된 비소 오염원을 미얀마와 공동 조사하라고 지시했다. 양국 실무회의를 11월 25~26일 방콕에서 열기로 하고 미얀마 쪽 수질측정 지점, 자료 공유 및 현장방문을 협의한다. [S026]"
+    },
+    {
+     "label": "측정치와 생활대응",
+     "text": "11월 사이강의 현장 간이검사치는 약 0.017mg/L로 앞선 0.284mg/L보다 낮지만 지표수 기준 0.010mg/L를 웃돌았다. 실험실 재확인 전 수치이며, 정부는 식수관로·지하수 복구를 포함한 4개 사업을 준비하고 있다. [S026]"
+    },
+    {
+     "label": "AI 칩",
+     "text": "태국 정부는 미국 허가 대상 칩의 물량이 전체 수입의 약 0.7%라고 추산했다. 수입비중과 데이터센터별 고객·소유권 노출은 별도로 계산해야 한다. [S012]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "11월 25~26일 태국–미얀마 회의 결과, 실험실 분석값과 측정 위치, 식수사업 예산, 대미 무역협정 조문·관세표."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [],
+   "lede": "호찌민시 사회주택 착공, Long Thanh 공항 이전 일정의 이견에 더해 하노이 철도 노선 공람과 도시 행정책임 배분이 후속 실무 문서로 나왔다.",
+   "paragraphs": [
+    {
+     "label": "1 지역·대외 환경",
+     "text": "ASEAN 정상회의에서 베트남의 새로운 대외경제 협정 발효가 확인되지는 않았다. 유럽 기업 투자유치 평가는 규제 장애에 대한 분석으로 남기고, 실제 투자 승인과 자금납입 여부는 구분한다. [S001]"
+    },
+    {
+     "label": "2 성장·내수와 주택",
+     "text": "호찌민시 바디엠에서 Vingroup 계열 Delta가 약 192헥타르, 사회주택 4만5,000호 사업을 19일 착공했다. 계획에는 분양 4만 호와 임대 5,000호가 포함되며 약 6만8,000명 수용을 목표로 한다. 준공 물량이나 실제 공급주택 수로 합산하지 않는다. [S013]"
+    },
+    {
+     "label": "3 금융·인프라·산업",
+     "text": "Long Thanh 공항은 12월 24일 상업운항을 목표로 하지만 해외 항공사 34곳이 노선 이전 시점을 늦춰 달라고 요청했다. 24개사는 2027년 겨울, 10개사는 2028년 여름 이후를 선호한다. 하노이는 1·2·8·10·14호선 약 294km의 역 위치·노선·토지경계를 공개해 22개 동·사 단위에서 주민 의견을 받고 있다. 세부계획 공람을 사업재원 승인으로 보지 않는다. [S014·S024]"
+    },
+    {
+     "label": "4 집행·행정 확인",
+     "text": "공항공사 ACV의 운항준비·공항이전(ORAT) 시험은 55개 시나리오의 결과와 안전 승인까지 확인해야 한다. 호찌민시는 새 임기 시장과 부시장 7명의 업무를 배정했고, 투자·예산·디지털 전환은 시장이 직접 총괄한다. 주택 공급과 공항 이전의 실제 책임기관별 일정에 연결해 점검한다. [S029·S025]"
+    }
+   ],
+   "table": {
+    "title": "확인 일정·지표",
+    "columns": [
+     "사안",
+     "19일 단계",
+     "다음 측정치"
+    ],
+    "rows": [
+     [
+      "바디엠 사회주택",
+      "착공·45,000호 계획",
+      "토지·공정률·분양가"
+     ],
+     [
+      "Long Thanh 공항",
+      "개항 목표·이전 이견",
+      "ORAT 55개 시나리오·안전 허가"
+     ],
+     [
+      "하노이 지하철 5개 노선",
+      "1:500 도면 주민 공람",
+      "의견 수렴·최종 노선·재원"
+     ],
+     [
+      "호찌민시 인사·책임",
+      "7명 부시장 업무 배정",
+      "투자 승인·부처 간 조정문서"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": "공항 운항범위와 34개사별 이전시점, 2027년 하노이 노선 재원·주민의견 반영, 사회주택 임대·분양 기준, 호찌민시 인허가 담당자별 처리 일정."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [],
+   "lede": "군정은 ASEAN의 정상급 대표 배제에 대한 불만을 공개했지만 회원국 탈퇴나 공동기구 불참을 정식 통보한 것은 아니다.",
+   "paragraphs": [
+    {
+     "label": "ASEAN 관계 재검토",
+     "text": "민 아웅 흘라잉은 18일 ASEAN의 대응을 비판하고 관계를 재검토하겠다고 말했다. 라오스·베트남·캄보디아·태국·말레이시아와의 개별 접촉은 이어가겠다는 입장도 밝혔다. 군정이 대화에 참여할 조건과 ASEAN의 초청 원칙은 바뀌지 않았다. [S015]"
+    },
+    {
+     "label": "접경 하천 오염",
+     "text": "미얀마 북동부의 광산활동이 태국 콕·사이강 수질에 미치는 영향에 대해 양국이 25~26일 수질관리 실무회의를 열 예정이다. 오염원 판별과 관리권한, 공동 현장방문은 아직 합의문을 확인해야 한다. [S026]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "미얀마 외교부의 공식 입장, 2027년 ASEAN 의장국 초청 기준, 태국과의 수질 공동조사 및 접경지역 접근 허가."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "싱가포르",
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "lede": "2027년 ASEAN 의장국 준비가 이어지는 가운데, 19일에는 역외 공동 온라인 사기 대응원칙 발표에 싱가포르가 참여했다.",
+   "paragraphs": [
+    {
+     "label": "디지털경제기본협정",
+     "text": "ASEAN 디지털경제기본협정(DEFA)은 11월 14일 서명됐다. 발효는 2027년 초로 예상되며, 실제 국경 간 데이터·전자거래 규칙의 적용은 발효 요건과 각국 이행규정에 따른다. 서명 후에도 ‘협상 중’으로 표시하지 않는다. [S027]"
+    },
+    {
+     "label": "온라인 사기 국제 협력",
+     "text": "싱가포르 외교부는 19일 아시아·태평양 지역 온라인 사기 대응 연락그룹의 공동원칙을 공개했다. 13개 정부가 참여한 다자 원칙 발표이며, 국경을 넘는 수사·자산동결의 자동집행을 뜻하지 않는다. 기존 ASEAN–미국 10개 민관협력 원칙과 참여자 구성이 다르다. [S028·S016]"
+    },
+    {
+     "label": "남중국해 행동준칙",
+     "text": "문안의 약 80%가 잠정 합의됐다는 평가는 유지된다. 적용 해역과 법적 구속력 등에 대한 합의 여부는 아직 공개되지 않았다. [S018]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "DEFA 발효 통보, 연락그룹의 실무 담당기관과 공동수사 사례, 싱가포르 의장국의 2027년 행동준칙 회의 일정."
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN과 대외관계",
+   "countries": [],
+   "issue_ids": [],
+   "lede": "정상회의 결과 가운데 디지털경제 규칙은 서명 단계를 마쳤다. 온라인 사기 협력은 참여기구가 늘어났지만 국가별 수사권과 금융정보 공유의 법적 근거가 남아 있다.",
+   "paragraphs": [
+    {
+     "label": "DEFA 서명",
+     "text": "11월 14일 ASEAN 디지털경제기본협정에 서명했다. ASEAN 사무국은 2027년 초 발효를 예상한다. 인적·기업 정보의 교환과 전자거래 규칙이 어느 시점부터 실제 적용되는지는 협정문 발효 조항과 각국 국내법을 확인해야 한다. [S027]"
+    },
+    {
+     "label": "온라인 사기 대응원칙",
+     "text": "ASEAN과 미국의 10개 민관협력 원칙은 17일 발표됐다. 19일에는 미국·한국·싱가포르·인도네시아·태국·말레이시아 등 13개국이 참여하는 별도 연락그룹의 공동원칙이 공개됐다. 기업의 자발적 협력과 수사기관의 법적 권한을 분리해 기록한다. [S016·S028]"
+    },
+    {
+     "label": "동티모르와 남중국해",
+     "text": "동티모르는 ASEAN 가입 뒤 의회 간 기구인 AIPA에도 11번째 회원으로 참여한다. 남중국해 행동준칙의 잠정 합의율 약 80%는 여전히 최종 법적 구속력이나 분쟁관리 수단을 확정하지 않는다. [S017·S018]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "DEFA 발효 문서·적용 일정, 사기 대응 연락그룹의 실무 채널, 동티모르 AIPA 위원회 참여, 2027년 남중국해 협상 일정."
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": "허가 규칙이 국내 사업심사로 들어간다",
+   "countries": [],
+   "issue_ids": [],
+   "lede": "첨단칩 수출 허가와 온라인 영향작전 플랫폼 조치는 서로 다른 규제영역이다. 19일에는 정부의 사업자 안내와 플랫폼의 삭제 근거를 둘러싼 공개 질의가 병행됐다.",
+   "paragraphs": [
+    {
+     "label": "반도체·컴퓨팅 사업",
+     "text": "미국 규칙은 싱가포르·말레이시아·태국·인도네시아의 첨단 칩 반입 및 특정 중국 고객 대상 대규모 연산 서비스에 허가 요건을 둔다. 말레이시아는 승인된 데이터센터 117개 사업에 준수 의무를 통보할 계획이고 인도네시아는 영향을 검토 중이다. 그 자체가 허가 취득이나 프로젝트 취소는 아니다. [S006·S007]"
+    },
+    {
+     "label": "플랫폼 영향작전",
+     "text": "구글의 2026년 3분기 인도네시아 관련 채널 삭제 1만9,372건은 월별 공지 합계다. 인도네시아 통신디지털부는 분류 근거와 귀속 방식에 관한 공식 설명을 요구할 예정이다. 익명 네트워크 운영자와 정부 당국 사이의 관계는 공지만으로 확정할 수 없다. [S020·S021]"
+    },
+    {
+     "label": "국방 AI 조달",
+     "text": "필리핀 국방부의 3,700만 달러 계약과 6,300만 달러 국방 클라우드 사업 추진은 신규 데이터센터 투자와 별도 기록한다. 공공 클라우드, 군사용 AI, 규제 대상 칩 구매의 연결은 실제 제품사양·조달 문서가 있어야 확인된다. [S022]"
+    }
+   ],
+   "table": {
+    "title": "확인 일정·지표",
+    "columns": [
+     "분야",
+     "확인 단계",
+     "다음 자료"
+    ],
+    "rows": [
+     [
+      "말레이시아 데이터센터",
+      "117개 승인사업 안내 예정",
+      "공문·허가신청·칩 인도"
+     ],
+     [
+      "인도네시아 구글 채널",
+      "19,372개 삭제 공지 · 정부 질의",
+      "구글 답변·귀속 기준"
+     ],
+     [
+      "필리핀 국방 클라우드",
+      "3,700만 달러 계약 · 6,300만 달러 추진",
+      "입찰·집행·제품사양"
+     ],
+     [
+      "싱가포르·ASEAN DEFA",
+      "서명 완료 · 발효 전",
+      "발효통보·이행 법령"
+     ]
+    ]
+   },
+   "point": "데이터센터 사업의 실제 위험은 칩 사용처와 고객계약에서, 온라인 영향작전의 책임 소재는 운영자·자금흐름의 검증에서 나온다. 같은 ‘디지털’ 항목으로 합산하지 않는다.",
+   "next_check": "미국 세부허가 지침과 4개국 사업자 통지, 구글의 해명, 필리핀 국방 클라우드 계약·예산, DEFA 발효 일정."
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-19",
+     "text": "자산몰수법 DPR 통과",
+     "note": "공포 법문·법원 심사"
+    },
+    {
+     "date": "2026-11-18",
+     "text": "중국 협력 718억 달러 양해각서",
+     "note": "10개 도시 자금조달·착공"
+    },
+    {
+     "date": "2026-11-19",
+     "text": "인도네시아 정부, 구글에 설명 요구",
+     "note": "공식 답변"
+    },
+    {
+     "date": "2026-11-18",
+     "text": "국방금융·AI 조달 발표",
+     "note": "계약·차관 문서"
+    },
+    {
+     "date": "2026-11-20",
+     "text": "느그리슴빌란 왕실 면담 예정",
+     "note": "공식 사퇴·임명 발표"
+    },
+    {
+     "date": "2026-11-25~26",
+     "text": "공동 실무회의 예정",
+     "note": "오염원 조사·시험치"
+    },
+    {
+     "date": "2026-11-25",
+     "text": "부통령 후보 두 명 제출 예정",
+     "note": "MPR 검증"
+    },
+    {
+     "date": "2026-11-28",
+     "text": "사라왁 후보등록 예정",
+     "note": "최종 후보명단"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "MPR 표결 예정",
+     "note": "선출 결과"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "사라왁 본투표",
+     "note": "82석 결과"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Long Thanh 목표 개항일",
+     "note": "ORAT·항공사 이전 동의"
+    },
+    {
+     "date": "2027년 초(예상)",
+     "text": "DEFA 발효 전망",
+     "note": "공식 발효통보"
+    },
+    {
+     "date": "미정",
+     "text": "CEPA·IPA 서명·잠정적용",
+     "note": "양측 서명 및 통보"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [
+  "몰수법의 공포 법문과 구글의 귀속 자료가 공개되면 인도네시아 두 사안의 실효와 책임 범위를 판단할 수 있다. 중국 협력 양해각서는 프로젝트별 금융계약, 필리핀 안보지원은 차관·계약 원문을 확인할 때 금액을 집행 실적으로 옮긴다. 25~26일 태국–미얀마 공동회의와 베트남 공항 시험 결과도 후속 관찰 대상이다."
+ ],
+ "watch_next": [
+  "인도네시아 자산몰수법 공포 법문, 제3자 보호·법원 통제 및 관리기구 설치 근거.",
+  "인도네시아–중국 스마트시티 10곳의 위치·재원약정·Danantara 위험분담 자료.",
+  "구글의 1만9,372개 채널 삭제 귀속 기준에 대한 공식 답변.",
+  "필리핀 FMF 4억 달러와 20억 달러 초과 차관의 서로 다른 약정·집행 문서.",
+  "11월 20일 느그리슴빌란 왕실 발표, 28일 사라왁 후보등록.",
+  "11월 25~26일 태국–미얀마 수질 실무회의 및 실험실 비소 농도 측정 결과.",
+  "베트남 Long Thanh ORAT 55개 시험 결과, 항공사 이전일정, 하노이 5개 철도노선 공람 결과.",
+  "DEFA의 2027년 발효 요건, 사기 대응 연락그룹의 후속 조치."
+ ],
+ "verification_notes": [
+  "2026-11-19 23:59 KST 마감",
+  "자산몰수법 DPR 통과와 법문 공포 단계 분리",
+  "DEFA 2026-11-14 서명, 2027 초 발효 전망",
+  "구글 채널 삭제 총합 19372: 6888+10134+2350"
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "title": "Daily News on Southeast Asia – 19 November 2026",
+   "date": "2026-11-19",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261119",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "ANTARA",
+   "title": "Indonesia Parliament passes long-awaited asset forfeiture bill",
+   "date": "2026-11-19",
+   "url": "https://en.antaranews.com/news/443759/indonesia-parliament-passes-long-awaited-asset-forfeiture-bill",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "InfoPublik",
+   "title": "DPR RI Sahkan RUU Perampasan Aset Menjadi Undang-Undang",
+   "date": "2026-11-19",
+   "url": "https://infopublik.id/index.php/kategori/nasional-politik-hukum/997991/dpr-ri-sahkan-ruu-perampasan-aset-menjadi-undang-undang",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "ANTARA",
+   "title": "Prabowo to submit vice presidential nominees on Nov 25",
+   "date": "2026-11-19",
+   "url": "https://en.antaranews.com/amp/news/443871/prabowo-to-submit-vice-presidential-nominees-on-nov-25-lawmaker",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "Council of the European Union",
+   "title": "EU Indonesia Council greenlights signature of landmark trade and investment agreements",
+   "date": "2026-11-18",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/18/eu-indonesia-council-greenlights-signature-of-landmark-trade-and-investment-agreements/",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "CNA",
+   "title": "US AI chip export curbs Indonesia reviews potential effects",
+   "date": "2026-11-19",
+   "url": "https://www.channelnewsasia.com/asia/us-ai-chip-restrictions-indonesia-investment-6562091",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "Reuters",
+   "title": "Malaysia says data centres must comply with US AI chip rules",
+   "date": "2026-11-18",
+   "url": "https://www.investing.com/news/economy-news/malaysia-says-data-centres-must-comply-with-us-ai-chip-rules-5035746",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "Bernama",
+   "title": "Negeri Sembilan crisis Ismail Lasim hints at development tomorrow",
+   "date": "2026-11-19",
+   "url": "https://bernama.com/en/region/news.php?id=2636674",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "Bernama",
+   "title": "PAS to sit out 2026 Sarawak state election",
+   "date": "2026-11-19",
+   "url": "https://web26.bernama.com/en/politics/news.php?id=2636524",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "Election Commission of Malaysia",
+   "title": "Sarawak State Election Key Dates",
+   "date": "2026-11-06",
+   "url": "https://www.spr.gov.my/wp-content/uploads/2026/11/KM-BIL-58_2026-MESYUARAT-KHAS-PRU-DUN-SARAWAK-KE-13.pdf",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "Bernama",
+   "title": "RM2000 Minimum Wage Set After Careful Evaluation",
+   "date": "2026-10-16",
+   "url": "https://web26.bernama.com/en/region/news.php?id=2621437",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "The Nation Thailand",
+   "title": "Thailand eyes US trade pact in two months and forced labour tariff cut to 10 percent",
+   "date": "2026-11-18",
+   "url": "https://www.nationthailand.com/business/trade/40073624",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "Ho Chi Minh City Government",
+   "title": "Groundbreaking of 45000 unit social housing project in Ba Diem",
+   "date": "2026-11-19",
+   "url": "https://tphcm.chinhphu.vn/khoi-cong-du-an-nha-o-xa-hoi-quy-mo-45000-can-tai-xa-ba-diem-101261119121407585.htm",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "DTiNews",
+   "title": "34 international airlines seek to delay switch to Long Thanh Airport",
+   "date": "2026-11-19",
+   "url": "https://dtinews.dantri.com.vn/lifestyle/34-international-airlines-seek-to-delay-switch-to-long-thanh-airport-20261119114620356.htm",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "Associated Press",
+   "title": "Myanmar leader accuses Southeast Asian bloc of unfair treatment",
+   "date": "2026-11-18",
+   "url": "https://apnews.com/article/97e863b842b3a3ad805635b11a7aea8c",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "ASEAN Secretariat",
+   "title": "ASEAN US Statement on 10 Public Private Partnership Principles for Tackling Online Scams",
+   "date": "2026-11-17",
+   "url": "https://asean.org/asean-u-s-statement-on-10-public-private-partnership-principles-for-tackling-online-scams/",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "Rappler",
+   "title": "Timor Leste becomes 11th member of ASEAN parliamentary assembly",
+   "date": "2026-11-18",
+   "url": "https://www.rappler.com/world/asia-pacific/timor-leste-becomes-member-asean-parliamentary-assembly/",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "CNA",
+   "title": "Why is a South China Sea Code of Conduct still unfinished",
+   "date": "2026-11-18",
+   "url": "https://www.channelnewsasia.com/asia/cna-explains-south-china-sea-talks-unfinished-asean-6558131",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "Indonesia Cabinet Secretariat",
+   "title": "Indonesia, China Sign US$71.8 Billion MoU on Strategic Cooperation",
+   "date": "2026-11-19",
+   "url": "https://setkab.go.id/en/indonesia-china-sign-us71-8-billion-mou-on-strategic-cooperation/",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "Google Threat Analysis Group",
+   "title": "Influence Operations Bulletin Q3 2026",
+   "date": null,
+   "url": "https://blog.google/security/influence-operations-bulletin-q3-2026/",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "Indonesia Ministry of Communication and Digital Affairs",
+   "title": "Komdigi Minta Google Transparan dan Akuntabel",
+   "date": "2026-11-19",
+   "url": "https://portal.komdigi.go.id/kanal-publik/berita-kini/10717",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "White House",
+   "title": "Fact Sheet on U.S. Asia Visit and Philippines Defence/Technology Commitments",
+   "date": "2026-11-18",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-secures-historic-economic-deals-for-american-workers-and-strengthens-americas-leadership-in-asia/",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "GMA News",
+   "title": "Philippines, US to pursue US$2 billion FMF loan package",
+   "date": "2026-11-19",
+   "url": "https://www.gmanetwork.com/news/money/economy/1010079/philippines-us-to-pursue-p2b-loan-package-for-ph-critical-defense-capabilities/story/",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "VietNamNet",
+   "title": "Hanoi unveils routes, station locations for five metro lines",
+   "date": "2026-11-18",
+   "url": "https://vietnamnet.vn/en/hanoi-unveils-routes-station-locations-for-five-metro-lines-2576376.html",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "VietNamNet",
+   "title": "Ho Chi Minh City assigns duties to chairman and seven vice chairmen",
+   "date": "2026-11-18",
+   "url": "https://vietnamnet.vn/en/ho-chi-minh-city-assigns-new-duties-to-chairman-and-seven-vice-chairmen-2576399.html",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "The Nation Thailand",
+   "title": "PM orders action with Myanmar on arsenic in two Chiang Rai rivers",
+   "date": "2026-11-19",
+   "url": "https://www.nationthailand.com/news/general/40073671",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "ASEAN Secretariat",
+   "title": "ASEAN Digital Economy Framework Agreement signing",
+   "date": "2026-11-14",
+   "url": "https://asean.org/secretary-general-of-asean-attends-the-signing-ceremony-of-the-asean-digital-economic-framework-agreement-defa/",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "Singapore MFA",
+   "title": "Contact Group statement on criminal online scams",
+   "date": "2026-11-19",
+   "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/statement-of-principles-of-the-contact-group-on-countering-criminal-online-scams-and-scam-centers-in-southeast-asia--east-asia--and-the-pacific--19-november-2026and/",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "VnExpress International",
+   "title": "Four unfinished projects could affect Long Thanh opening",
+   "date": "2026-11-19",
+   "url": "https://e.vnexpress.net/news/news/traffic/four-unfinished-projects-could-put-christmas-opening-of-vietnam-s-largest-airport-long-thanh-at-risk-5146761.html",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "ANTARA",
+   "title": "Prabowo says Indonesia secures US$86.8 billion in APEC deals",
+   "date": "2026-11-19",
+   "url": "https://en.antaranews.com/news/443875/prabowo-says-indonesia-secures-us868-billion-in-apec-deals",
+   "text": null
+  }
+ ]
+}

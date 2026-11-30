@@ -1,11 +1,10 @@
 {
- "schema": "sea-pulse-brief/v1",
  "date": "2026-11-13",
  "weekday": "금",
  "title": "동남아 데일리 브리프",
  "edition": "SERIES Daily 구독자판",
  "editor": "김형종",
- "observation_cutoff": "2026-11-12 23:59 KST",
+ "observation_cutoff": "2026-11-12T23:59:00+09:00",
  "headline": null,
  "pulse": [
   "인도네시아에서는 기브란 부통령의 사직서가 대통령과 국민협의회(MPR)에 전달됐고, MPR 의장이 11월 12일을 공석 발생일로 밝혔다. 13일 합동회의가 후임 선출 일정과 프라보워 대통령에게 보낼 후보 요청 문서를 논의한다. 조코위 전 대통령은 사임 발표 뒤에도 프라보워 정부를 지원하겠다고 공개적으로 말했다. [S002·S004·S025·S027]",
@@ -22,9 +21,7 @@
    "countries": [
     "ID"
    ],
-   "issue_ids": [
-    "indonesia-vp-succession"
-   ],
+   "issue_ids": [],
    "update": null,
    "paragraphs": [
     {
@@ -56,10 +53,7 @@
    "countries": [
     "MY"
    ],
-   "issue_ids": [
-    "malaysia-politics",
-    "my-state-elections-2026"
-   ],
+   "issue_ids": [],
    "update": null,
    "paragraphs": [
     {
@@ -82,26 +76,6 @@
    "table": null,
    "point": null,
    "next_check": "14일 멜라카 선거구별 결과, 나집 가택수감 명령문, 2027년 최저임금 관보, 말레이시아·대만 투자협의 재개 일정."
-  },
-  {
-   "type": "country",
-   "heading": null,
-   "title": "필리핀",
-   "lede": null,
-   "countries": [
-    "PH"
-   ],
-   "issue_ids": [],
-   "update": null,
-   "paragraphs": [
-    {
-     "label": null,
-     "text": "정상회의 주최국이자 공동 석유비축 추진 구상의 초기 수요국으로 언급됐다. 실제 구매권 계약은 미확인이다. [S012·S031]"
-    }
-   ],
-   "table": null,
-   "point": null,
-   "next_check": null
   },
   {
    "type": "country",
@@ -135,9 +109,7 @@
    "countries": [
     "MM"
    ],
-   "issue_ids": [
-    "myanmar-normalisation"
-   ],
+   "issue_ids": [],
    "update": null,
    "paragraphs": [
     {
@@ -194,66 +166,6 @@
    "next_check": "새 분류기준을 채택하는 은행별 신용·전환금융 심사표와 국외 데이터센터 사업의 실제 적용 사례."
   },
   {
-   "type": "country",
-   "heading": null,
-   "title": "라오스",
-   "lede": null,
-   "countries": [
-    "LA"
-   ],
-   "issue_ids": [],
-   "update": null,
-   "paragraphs": [
-    {
-     "label": null,
-     "text": "공동비축 참여 가능성이 외신에 거론됐지만 정부의 확정 가입 발표는 찾지 못했다. [S031]"
-    }
-   ],
-   "table": null,
-   "point": null,
-   "next_check": null
-  },
-  {
-   "type": "country",
-   "heading": null,
-   "title": "브루나이",
-   "lede": null,
-   "countries": [
-    "BN"
-   ],
-   "issue_ids": [],
-   "update": null,
-   "paragraphs": [
-    {
-     "label": null,
-     "text": "청년대표단의 마닐라 대화 참가와 15일 청년성명 제출 일정이 발표됐다. [S022]"
-    }
-   ],
-   "table": null,
-   "point": null,
-   "next_check": null
-  },
-  {
-   "type": "country",
-   "heading": null,
-   "title": "동티모르",
-   "lede": null,
-   "countries": [
-    "TL"
-   ],
-   "issue_ids": [],
-   "update": null,
-   "paragraphs": [
-    {
-     "label": null,
-     "text": "사회문화공동체 관련 6개 법적 수단 가입을 완료했다는 정부 발표를 유지한다. 정상회의 채택문에서 후속 통합 일정을 확인한다. [S021]"
-    }
-   ],
-   "table": null,
-   "point": null,
-   "next_check": null
-  },
-  {
    "type": "deep_dive",
    "heading": null,
    "title": "베트남 4단 Deep Dive — ASEAN 문서와 바비 개발사업",
@@ -291,9 +203,7 @@
    "title": "정상회의 전야와 석유비축 구상",
    "lede": null,
    "countries": [],
-   "issue_ids": [
-    "asean-agenda"
-   ],
+   "issue_ids": [],
    "update": null,
    "paragraphs": [
     {
@@ -311,8 +221,8 @@
   },
   {
    "type": "theme",
-   "heading": "금요일 초점 · 정치·외교·안보",
-   "title": "정치·외교·안보 단계표",
+   "heading": "금요일 초점 — 정치·외교·안보",
+   "title": null,
    "lede": null,
    "countries": [],
    "issue_ids": [],
@@ -367,10 +277,7 @@
    "heading": "디지털·AI 워치",
    "title": "공급업체 경영 변화와 규제의 실제 단계",
    "lede": null,
-   "countries": [
-    "SG",
-    "MY"
-   ],
+   "countries": [],
    "issue_ids": [],
    "update": null,
    "paragraphs": [
@@ -384,12 +291,46 @@
     },
     {
      "label": null,
-     "text": "GSMA의 2026년 ASEAN 소비자 사기 조사에서는 6개국 응답자의 8%가 지난 12개월 안에 사기를 경험했다고 답했다. 11월 보도는 기존 9월 보고서를 재인용한 것이므로 신규 제도 변화로 분류하지 않는다. [S039]"
+     "text": "GSMA의 2026년 ASEAN 소비자 사기 조사에서는 6개국 응답자의 8%가 지난 12개월 안에 사기를 경험했다고 답했다. [S039]"
     }
    ],
    "table": null,
    "point": null,
    "next_check": "엔비디아의 11월 17일 실적발표와 경영진 후속 공시, 미국의 구체적인 수출규정 변경, 싱가포르 금융기관의 분류기준 채택 사례."
+  },
+  {
+   "type": "theme",
+   "heading": null,
+   "title": "SEA Pulse Monitor",
+   "lede": null,
+   "countries": [],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": "동티모르",
+     "text": "사회문화공동체 관련 6개 법적 수단 가입을 완료했다는 정부 발표를 유지한다. 정상회의 채택문에서 후속 통합 일정을 확인한다. [S021]"
+    },
+    {
+     "label": "브루나이",
+     "text": "청년대표단의 마닐라 대화 참가와 15일 청년성명 제출 일정이 발표됐다. [S022]"
+    },
+    {
+     "label": "필리핀",
+     "text": "정상회의 주최국이자 공동 석유비축 추진 구상의 초기 수요국으로 언급됐다. 실제 구매권 계약은 미확인이다. [S012·S031]"
+    },
+    {
+     "label": "라오스",
+     "text": "공동비축 참여 가능성이 외신에 거론됐지만 정부의 확정 가입 발표는 찾지 못했다. [S031]"
+    },
+    {
+     "label": "미얀마",
+     "text": "군정 국방비 추가경정안은 승인·집행이 아닌 의회 제출 단계로 유지한다. [S020]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
   }
  ],
  "chronology": [
@@ -434,7 +375,7 @@
      "note": "채택문·디지털협정 서명 여부"
     },
     {
-     "date": "11.28 · 12.12",
+     "date": "11.28 / 12.12",
      "text": "사라왁 후보등록 / 본투표",
      "note": "후보 구성·선거구 결과"
     }
@@ -451,7 +392,6 @@
   "공동 석유비축 의향서가 서명되는지, ASEAN 디지털협정과 태국–중국 문서가 어떤 내용으로 확정되는지.",
   "싱가포르의 데이터센터 금융심사 변경과 엔비디아 CEO 교체가 지역 사업 계약·규제 공시로 이어지는지."
  ],
- "verification_notes": [],
  "sources": [
   {
    "id": "S002",
@@ -749,5 +689,7 @@
    "url": "https://www.gsma.com/about-us/regions/asia-pacific/gsma_resources/asean-consumer-scam-report-2026/",
    "text": null
   }
- ]
+ ],
+ "verification_notes": [],
+ "schema": "sea-pulse-brief/v1"
 }
