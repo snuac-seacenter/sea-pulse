@@ -17,11 +17,16 @@ from googleapiclient.discovery import build
 from googleapiclient.http import MediaIoBaseDownload
 import jsonschema
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from normalize_brief import normalize, missing_content
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BRIEFS = os.path.join(ROOT, 'briefs')
 SCHEMA = json.load(open(os.path.join(ROOT, 'schema', 'brief.schema.json'), encoding='utf-8'))
 # 대상 파일명: 2026-11-12.json, 2026-11-12_SERIES_Daily_Web.json, 2026-11-12 (1).json 등. _Run_Metadata.json 같은 다른 산출물은 무시
 NAME_RE = re.compile(r'.*?(\d{4}-\d{2}-\d{2})(?:_SERIES_Daily_Web|_Web)?(?:\s?\(\d+\))?\.json', re.IGNORECASE)
+# 위 규칙에 안 맞아도 날짜와 'Web'이 함께 들어 있으면 대상(예: ..._Daily_Web_rev2.json, ..._Web (2).json)
+NAME_RE2 = re.compile(r'.*?(\d{4}-\d{2}-\d{2}).*web.*\.json', re.IGNORECASE)
 PRIVATE = ('internal_notes', '_public_edits', 'new_terms', 'pdf')
 # 공개 필드에 있으면 게시를 멈추는 표현 (작업 메모가 섞였을 가능성)
 BLOCK = [r'Gemini', r'\bVERIFIED(-[A-Z])?\b', r'\bCLAIM\b', r'\bVERIFY\b', r'review[- ]pending', r'복구실행', r'canonical event',
@@ -78,13 +83,13 @@ def main():
     svc = drive()
     os.makedirs(BRIEFS, exist_ok=True)
     validator = jsonschema.Draft202012Validator(SCHEMA)
-    added, updated, problems = [], [], []
+    added, updated, problems, fixed = [], [], [], []
     files = list_files(svc, folder)
     print(f'드라이브 폴더 파일 {len(files)}개')
     # 같은 날짜 파일이 여러 개면(다시 올린 경우) 가장 최근에 수정된 파일만 사용
     latest = {}
     for f in files:
-        m = NAME_RE.fullmatch(f['name'])
+        m = NAME_RE.fullmatch(f['name']) or NAME_RE2.fullmatch(f['name'])
         if m and (m.group(1) not in latest or f['modifiedTime'] > latest[m.group(1)]['modifiedTime']):
             latest[m.group(1)] = f
     for date, f in sorted(latest.items()):
@@ -95,8 +100,19 @@ def main():
             continue
         errs = [f"{'/'.join(map(str, e.path)) or '(최상위)'}: {e.message}" for e in validator.iter_errors(b)]
         if errs:
-            problems.append((f, f"{f['name']}: 형식 오류 {len(errs)}건 — " + ' | '.join(errs[:5])))
-            continue
+            # 형식이 어긋난 파일은 자동 정리를 한 번 시도한다(맞는 파일은 손대지 않음)
+            try:
+                b2, notes = normalize(b, date)
+            except Exception as e:
+                b2, notes = None, [f'자동 정리 실패 ({e})']
+            lack = b2 and missing_content(b2)
+            errs2 = [f"{'/'.join(map(str, e.path)) or '(최상위)'}: {e.message}" for e in validator.iter_errors(b2)] if b2 else errs
+            if lack or errs2:
+                why = f'내용이 빠져 있음({lack})' if lack else f"형식 오류 {len(errs2)}건 — " + ' | '.join(errs2[:5])
+                problems.append((f, f"{f['name']}: {why} · 원래 형식 오류 {len(errs)}건"))
+                continue
+            b = b2
+            fixed.append((f['name'], notes))
         if b['date'] != date:
             problems.append((f, f"{f['name']}: 파일명 날짜({date})와 date 필드({b['date']})가 다름"))
             continue
@@ -125,6 +141,12 @@ def main():
     print('새로 추가:', ', '.join(added) or '없음')
     print('내용 갱신:', ', '.join(updated) or '없음')
     lines = ['## 브리프 동기화', f'- 새로 추가: {", ".join(added) or "없음"}', f'- 내용 갱신: {", ".join(updated) or "없음"}']
+    if fixed:
+        print('\n자동 정리 후 검사한 파일:')
+        lines.append('\n### 자동 정리 후 검사한 파일')
+        for name, notes in fixed:
+            print(' -', name, '·', '; '.join(notes))
+            lines.append(f'- {name}: ' + '; '.join(notes))
     if problems:
         print('\n게시하지 않은 파일:')
         lines.append('\n### 게시하지 않은 파일')
