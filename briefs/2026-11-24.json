@@ -1,0 +1,1130 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-11-24",
+ "weekday": "화",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-11-23 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "미얀마의 로힝야 집단학살 책임을 인정한 국제사법재판소(ICJ)의 11월 19일 판결이 인도적 지원 논의를 넘어 국가의 배상·재발방지 의무를 제기했다. 판결은 최종적이고 구속력이 있지만, 군정이 이를 수용하거나 귀환 여건을 마련했다는 뜻은 아니다. [S022·S023]",
+  "필리핀은 11월 12일 행정명령 131호로 국가 인공지능위원회를 설치했다. 연말까지 추진되는 미국 주도 Pax Silica 거점 협정과 맞물리지만, 위원회의 조정기능과 법률상 강제규제는 구별해야 한다. 사업부지·전력·용수·주민협의 조건은 여전히 공개 확인 대상이다. [S024·S025]",
+  "인도네시아의 부통령 승계는 예상단계에서 공식 검증으로 넘어갔다. 프라보워 대통령이 안디 암란 술라이만과 수기오노를 제출했고 MPR은 당일 밤 서류를 확인하기 시작했다. 본회의는 12월 11일로 이틀 미뤄졌다. [S002·S003]",
+  "말레이시아 사라왁 선거는 명부가 열리고 후보군이 좁혀졌다. 유권자는 2,058,781명이며 DAP는 현재까지 9명을 발표했다. GPS 전원명단과 최종 대진표는 각각 25일과 28일에 확인된다. 최저임금은 2027년 6월 시행·400만 명 이상·MSME 예외라는 적용선이 공개됐다. [S007·S008·S009]",
+  "태국은 국경하천 오염을 국내 여과시설의 문제에서 중국·미얀마와의 자료협의로 옮기고 있다. 하루 143kg 비소 유입 추정과 광종별 화학 지문은 협상자료지만, 광산 운영주체를 특정한 증거는 아니다. [S010·S012]",
+  "인도네시아와 베트남은 2026~2030 행동계획 이행을 재확인했다. 국방·국경·에너지·투자 의제에 CPTPP 가입 지지 요청과 APEC 2027 협력이 얹혔다. 신규 협정이 아니라 기존 계획의 집행속도를 점검할 회동이다. [S004·S017]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "id-succession",
+   "issue": "인도네시아 부통령",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "후보 제출·검증 중",
+   "delta": "후보 제출·검증 중",
+   "next_trigger": "검증보고서·12월11일 표결",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "mon-1",
+   "issue": "인도네시아 자산몰수",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "의결·공포 전",
+   "delta": "의결·공포 전",
+   "next_trigger": "법문·시행령·기관설치",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-eu-cepa",
+   "issue": "인도네시아–EU",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "서명·이행조정",
+   "delta": "서명·이행조정",
+   "next_trigger": "비준·잠정적용 통보",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-state-elections-2026",
+   "issue": "사라왁 선거",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "명부·DAP 9명",
+   "delta": "명부·DAP 9명",
+   "next_trigger": "25일 GPS·28일 등록",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-minwage",
+   "issue": "말레이시아 RM2,000",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "대상·집행기관 공개",
+   "delta": "대상·집행기관 공개",
+   "next_trigger": "관보·MSME 적용표",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-myanmar-river-pollution",
+   "issue": "태국 비소 대응",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "오염원 지문·조사 중",
+   "delta": "오염원 지문·조사 중",
+   "next_trigger": "24일 협의·실험실 결과",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-vn-action-plan",
+   "issue": "인니–베트남 행동계획",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "이행 재확인",
+   "delta": "이행 재확인",
+   "next_trigger": "정례검토·분야별 승인",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-long-thanh",
+   "issue": "Long Thanh",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "12월24일 목표",
+   "delta": "12월24일 목표",
+   "next_trigger": "안전승인·항공사 이전",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-power-grid",
+   "issue": "ASEAN Power Grid",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "강화 MOU·정책연설",
+   "delta": "강화 MOU·정책연설",
+   "next_trigger": "사업목록·규제·금융",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "myanmar-icj",
+   "issue": "미얀마 ICJ 판결",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "11월19일 국가책임 인정",
+   "delta": "11월19일 국가책임 인정",
+   "next_trigger": "배상방안·접근 허용·정부 반응",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "ph-ai-council",
+   "issue": "필리핀 국가 AI위원회",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "EO 131 서명·기구 신설",
+   "delta": "EO 131 서명·기구 신설",
+   "next_trigger": "구성·첫 분기보고·입법",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-three-airport-rail",
+   "issue": "태국 3공항 철도",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "CP 계약종료 주장·SRT 이견",
+   "delta": "CP 계약종료 주장·SRT 이견",
+   "next_trigger": "11월28일 협상시한",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-bac-ai",
+   "issue": "베트남 박아이 양수발전",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "터널공사 진행",
+   "delta": "터널공사 진행",
+   "next_trigger": "2029년 1호기·공사율",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "cop31",
+   "issue": "COP31",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "포괄결정문 불발·분야합의",
+   "delta": "포괄결정문 불발·분야합의",
+   "next_trigger": "분야별 채택문·후속 재원",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "digital-ai",
+   "issue": "AI 서버 출하",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "일부 공급사 중단 보도",
+   "delta": "일부 공급사 중단 보도",
+   "next_trigger": "수출허가·업체별 선적 재개",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-succession",
+    "id-eu-cepa",
+    "id-vn-action-plan",
+    "mon-1"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "EU 협정의 관세범위",
+     "text": "21일 서명 보도에서 EU는 자국 대인도네시아 수출품의 98% 이상 관세철폐를, 인도네시아는 대EU 수출품 약 90%의 무관세화를 설명했다. 적용 시점은 비준과 잠정적용 결정에 달렸다. 시장개방 효과 추정치도 실제 수출 실적과는 별도로 관리한다. [S031]"
+    },
+    {
+     "label": "후보 제출이 끝나고 검증이 시작됐다",
+     "text": "프라보워 대통령은 23일 농업장관 안디 암란 술라이만과 외교장관 수기오노를 부통령 후보로 MPR에 제출했다. 검증팀은 같은 날 밤 건강·법률·학력 요건을 확인하기 시작했다. 지난 판의 ‘25일까지 제출 예정’은 더 이상 유효하지 않다. [S002]"
+    },
+    {
+     "label": "표결은 12월 11일",
+     "text": "MPR 지도부·원내교섭단체·DPD 대표단은 본회의를 9일에서 11일로 옮겼다. 헌법상 14일을 달력일이 아닌 근무일로 계산하는 쪽을 택해 절차상 다툼을 줄이려는 결정이다. 후보 검증결과, 표결방식과 공개발언 기회가 다음 자료다. [S003]"
+    },
+    {
+     "label": "자산몰수법은 공포문을 기다린다",
+     "text": "하원 의결 뒤 알려진 구조에는 유죄판결 없는 몰수의 법원 심사, 선의의 제3자 보호, 추적·차단·압류·집행의 권한배분이 포함된다. 대통령 산하 관리·감독기구의 임명과 예산은 공포 법문과 시행령에서 확인한다. [S006]"
+    },
+    {
+     "label": "EU 협정은 이행조정 단계",
+     "text": "21일 IEU-CEPA·투자보호협정 서명 뒤 경제조정부와 EU 집행위가 발효 준비를 협의했다. 관세철폐가 시작됐다는 뜻은 아니다. 인도네시아 비준 수단, EU의 잠정적용 여부와 공식 통보가 남아 있다. [S005]"
+    },
+    {
+     "label": "베트남과의 외교 의제는 집행표로 이동",
+     "text": "양국 외교장관은 2026~2030 행동계획을 국방·국경·투자·에너지·교육에서 구체화하기로 했다. 인도네시아는 CPTPP 가입 지지를 요청했고 베트남의 2027년 APEC 의장국을 지지했다. 새 협정 서명보다 기존 행동계획의 점검체계를 작동시키는 회동이었다. [S004·S017]"
+    }
+   ],
+   "table": {
+    "title": null,
+    "columns": [
+     "사안",
+     "23일 단계",
+     "확인할 문서"
+    ],
+    "rows": [
+     [
+      "부통령",
+      "후보 제출·검증",
+      "검증보고서·표결규칙"
+     ],
+     [
+      "자산몰수법",
+      "DPR 의결",
+      "공포 법문·시행령"
+     ],
+     [
+      "IEU-CEPA",
+      "서명·이행조정",
+      "비준·잠정적용 통보"
+     ],
+     [
+      "베트남 행동계획",
+      "재확인",
+      "점검일·분야별 승인"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": "MPR 자격보고서와 12월 11일 표결방식, 자산몰수법 공포문, CEPA 비준수단.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-state-elections-2026",
+    "my-minwage",
+    "negeri-sembilan-succession"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "사라왁 선거 특집 | 명부는 확정, 후보는 진행 중",
+     "text": "선관위가 23일부터 유권자 2,058,781명의 명부를 열람·판매했다. 일반 유권자 2,034,373명, 군 관련 13,575명, 경찰 관련 10,833명이다. 후보등록은 28일, 조기투표 12월 8일, 본투표 12일이다. [S007]"
+    },
+    {
+     "label": "DAP는 현재까지 9명",
+     "text": "DAP가 7명을 추가 발표해 앞서 공개한 2명을 합쳐 9명이 됐다. 2021년 GPS가 82석 중 76석, DAP가 2석을 얻은 만큼 DAP의 공개 목표는 정권교체보다 야당 견제력 확대에 가깝다. GPS의 25일 전원명단과 28일 등록이 실제 대진표를 확정한다. [S008]"
+    },
+    {
+     "label": "최저임금 집중 | 적용선이 구체화됐다",
+     "text": "경제부는 월 RM2,000 최저임금을 2027년 6월부터 적용해 400만 명 이상이 영향을 받을 것으로 설명했다. 매출 RM5,000만 미만 중소·영세기업은 예외 대상이며 노동부 산하 기관이 2011년 국가임금협의법에 따라 집행한다. 예외의 기간·업종, 관보 명령과 벌칙표는 아직 확인해야 한다. [S009]"
+    },
+    {
+     "label": "느그리슴빌란은 의회 확인이 남았다",
+     "text": "주총리 사임 논란은 왕실 판단만으로 끝나지 않는다. 집행위원 구성과 주의회 다수 지지가 실제 권력관계를 보여줄 자료다. 당내 분석기사는 신호로만 두고 공식 의사록을 우선한다. [S001]"
+    }
+   ],
+   "table": {
+    "title": null,
+    "columns": [
+     "선거 지표",
+     "확인값",
+     "다음 날짜"
+    ],
+    "rows": [
+     [
+      "유권자",
+      "2,058,781명",
+      "명부 열람 중"
+     ],
+     [
+      "DAP",
+      "9명 발표",
+      "추가 지역 발표"
+     ],
+     [
+      "GPS",
+      "82석 전원 예고",
+      "11월25일"
+     ],
+     [
+      "후보등록",
+      "최종 대진표",
+      "11월28일"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": "GPS 전원명단·최종 등록, RM2,000 관보와 MSME 예외표.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "th-myanmar-river-pollution",
+    "th-three-airport-rail",
+    "vn-high-speed-rail"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "3공항 고속철은 11월 28일 협상시한",
+     "text": "CP그룹 주도 컨소시엄이 2019년 계약의 종료를 주장하는 반면 태국국영철도(SRT)는 공사착수를 요구한다. 토지인도 방식, 공사착수 통지, 투자승인과 정부지원금 지급 시점이 얽혔다. 2,245억4천만 바트 규모 사업의 착공이 지연 중이며, 28일까지 합의가 없으면 법적 절차로 넘어갈 수 있다. 종료가 확정된 것은 아니다. [S026]"
+    },
+    {
+     "label": "메사이 주민은 미얀마와의 공동보 건설에 반대",
+     "text": "사이강 오염으로 식수·농업용수 피해를 우려하는 주민들은 미얀마와 함께 퇴적물 포집보를 짓기보다 태국 쪽 취수·정수시설부터 보완하자고 요구했다. 정부가 추진하는 국경협의와 지역사회가 원하는 즉각 조치는 아직 일치하지 않는다. [S027]"
+    },
+    {
+     "label": "오염원 지문을 외교자료로 가져간다",
+     "text": "태국 연구진은 사이강의 비소 유입량을 하루 약 143kg으로 추정하고 희토류 광산이 콕강, 금광이 사이강 오염에 더 크게 기여한다는 화학적 지문을 제시했다. 그러나 분석만으로 광산 소유자나 운영주체를 특정하지는 못했다. 24일 중국·미얀마 협의에서는 시료·좌표·채굴 화학물질 자료의 상호검증이 쟁점이다. [S010]"
+    },
+    {
+     "label": "333지점 조사와 스마트 보는 서로 다른 단계",
+     "text": "23~25일 채취한 물·토양·농축수산물 시료는 27일까지 실험실로 보내고 결과는 1~2주 뒤 예상된다. 스마트 보는 모의시험에서 최대 94.6% 저감됐다는 설계값이며 현장 성과가 아니다. 우기 유량과 포집 퇴적물 처리가 남아 있다. [S011·S012]"
+    },
+    {
+     "label": "25~26일 미얀마 실무회의",
+     "text": "양국이 수질관리 공동실무그룹을 조속히 열기로 한 뒤 처음 맞는 구체 일정이다. 측정지점 공유, 상류 접근과 공동입회 채취가 합의문에 들어가는지 본다. [S013]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-long-thanh",
+    "vn-bac-ai",
+    "digital-ai"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "2 성장·투자 보강",
+     "text": "해외투자 유치에서 고용·공장 규모보다 연구개발과 기술이전의 비중을 높이려는 움직임이 보도됐다. 다만 개별기업의 연구개발 투자·인력양성 약속을 평가하려면 승인조건과 실제 지출액이 필요하다. [S034]"
+    },
+    {
+     "label": "3 인프라·산업 보강",
+     "text": "카인호아성 박아이(Bác Ái) 양수발전소는 1,200MW(300MW 4기) 규모로 조성 중이다. 17km의 지하 터널 가운데 약 7.6km가 굴착됐다는 현장 보도가 나왔다. 첫 300MW 발전기는 2029년 12월 가동 목표로, 완공이나 계통기여가 이미 시작된 것은 아니다. [S028]"
+    },
+    {
+     "label": "1 지역·대외 환경",
+     "text": "인도네시아와의 2026~2030 행동계획이 국방·국경·에너지·교육 의제로 재확인됐다. 베트남의 APEC 2027 준비와 인도네시아의 CPTPP 가입 요청이 한 회동에 놓였지만, 상호 지지와 가입 완료는 구분한다. [S004·S017]"
+    },
+    {
+     "label": "2 성장·투자",
+     "text": "양국은 2028년 교역 180억 달러 목표를 유지하고 할랄 산업·재생에너지·반도체·전기차 투자를 협의했다. 목표액은 계약액이 아니다. 공동경제과학기술위원회 일정, 기업별 투자승인과 자금납입이 다음 실적자료다. [S004·S017]"
+    },
+    {
+     "label": "3 인프라·산업",
+     "text": "Long Thanh 공항은 12월 24일 첫 상업편, 2027년 3월까지 최대 주 226편이라는 목표를 유지한다. 해외 항공사의 이전 동의, 접근교통과 화물시설이 완비됐다는 확인은 아직 없다. [S016]"
+    },
+    {
+     "label": "4 집행·행정 확인",
+     "text": "인도네시아 행동계획은 정례 점검기구와 분야별 담당부처를, Long Thanh은 운항준비시험·항공안전·출입국·수하물 승인을 따로 확인한다. 서명식과 개항식보다 회의록·허가서·실제 운항편을 집행지표로 둔다."
+    }
+   ],
+   "table": {
+    "title": null,
+    "columns": [
+     "축",
+     "현재 단계",
+     "다음 측정치"
+    ],
+    "rows": [
+     [
+      "대외",
+      "인니 행동계획 재확인",
+      "점검일·공동문서"
+     ],
+     [
+      "성장·투자",
+      "180억달러 목표",
+      "승인·자금납입"
+     ],
+     [
+      "인프라",
+      "Long Thanh 12월24일 목표",
+      "안전승인·실제 편수"
+     ],
+     [
+      "집행",
+      "부처별 후속 필요",
+      "회의록·허가서"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "ph-ai-council",
+    "digital-ai"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "국가 AI위원회가 출범했다",
+     "text": "마르코스 대통령이 12일 서명한 행정명령 131호는 국가 AI 거버넌스 틀을 채택하고 부처 간 조정기구를 설치했다. 위원장은 대통령비서실장이 맡는다. 부처별 분기 보고와 기반시설 투자 유도는 정해졌지만, AI 피해 책임·제재 규칙이 법률로 신설된 것은 아니다. [S024·S025]"
+    },
+    {
+     "label": "미국 연계 거점과 국내 통제",
+     "text": "RSIS는 AI위원회의 구성 및 전력·용수 계획이 Pax Silica 사업 유치와 맞물린다고 분석했다. 필리핀의 미국 주도 구상 참여와 뉴클라크시티 사업의 최종 협정 서명은 별개의 단계다. 원주민·농민의 토지 문제, 용수 조달과 기술이전 약속을 협정문에서 확인할 필요가 있다. [S025]"
+    },
+    {
+     "label": "2027년 예산의 2,410억 페소 논쟁",
+     "text": "판필로 락손 상원의원은 현금지원과 다목적 건물 관련 항목 약 2,410억 페소를 정치적 배분 지출로 비판했다. 상원안 단계의 주장으로, 확정 예산이나 부정사용이 입증된 금액으로 적을 수는 없다. 상원 본회의 수정안과 항목별 예산 명세가 후속자료다. [S029]"
+    },
+    {
+     "label": "Pax Silica 거점 협정은 아직 미서명",
+     "text": "필리핀은 미국 주도 이니셔티브에 참여했지만 뉴클라크시티 사업의 최종 협정문은 공개되지 않았다. 마르코스 대통령의 데이터센터 부지 관련 발언과 정책연구에서 언급된 개발면적은 구분한다. 용수·전력 공급 계획, 주민협의와 확정 투자자를 확인해야 한다. [S018·S025]"
+    },
+    {
+     "label": "예산과 대미 안보지원",
+     "text": "2027년 예산의 재량지출 논쟁과 대미 금융·차관은 별개의 추적선이다. 법안 의결, 의회승인, 차관조건, 조달집행을 각각 확인한다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "싱가포르",
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "digital-ai"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "첨단칩 접근은 기업별 허가 문제",
+     "text": "미국 규칙은 최종사용자·소유구조·원격접속 고객에 따라 달라진다. 미국계 최종 모회사 예외에도 보고요건이 붙는다. 정부 협의 발표를 개별 데이터센터 승인으로 읽지 않는다. [S019]"
+    },
+    {
+     "label": "ASEAN 전력망",
+     "text": "해저케이블은 재생에너지와 국경 간 전력거래의 물리적 기반이지만, 요금·망사용료·손실배분과 투자위험 보증이 먼저 정리돼야 한다. 싱가포르의 수입계약과 ASEAN 전체 계통 운영규칙은 같은 단계가 아니다. [S014·S015]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-icj",
+    "th-myanmar-river-pollution"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "ICJ, 로힝야 집단학살에 대한 미얀마의 국가책임 인정",
+     "text": "재판소는 11월 19일 2017년 라카인주 군사작전에서 로힝야 집단에 대한 집단학살이 발생했다고 판시했다. 제노사이드협약상 예방·처벌 의무 위반과 증거보전 문제도 인정했다. 9대 6으로 갈린 국가책임 판단과 배상 명령의 법적 구속력을 구별해 기록한다. [S022·S023]"
+    },
+    {
+     "label": "판결 이후의 과제는 이행",
+     "text": "미얀마는 위법행위 중단, 재발방지, 조사·기소·처벌, 안전하고 자발적인 귀환 및 피해 회복을 위한 조치를 해야 한다. 재판소는 배상 관련 보고를 2년 안에 제출하도록 했다. 이 판결이 군정의 정치적 승인이나 ASEAN 대표권 복귀를 뜻하지 않는다. 라카인 현지 통제세력과 방글라데시 난민의 의사가 별도의 조건으로 남는다. [S022·S023]"
+    },
+    {
+     "label": "ASEAN 대표 제한은 유지",
+     "text": "정상급 정치 대표를 초청하지 않는 원칙은 바뀌지 않았다. 인도지원과 휴전 논의의 제한적 진전이 있었지만 폭력감소·포괄대화가 초청 변경 조건으로 남아 있다. [S020]"
+    },
+    {
+     "label": "수질 외교가 새 실무선",
+     "text": "태국과의 25~26일 회의는 하천 접근권·공동 시료채취·오염원 자료를 문서화할 기회다. 온라인 사기·국경안보 협의와 묶여 환경자료가 뒤로 밀리는지도 확인한다. [S013]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN과 대외관계",
+   "countries": [],
+   "issue_ids": [
+    "asean-power-grid",
+    "cop31",
+    "asean-disaster-management"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "남중국해 행동준칙의 남은 쟁점",
+     "text": "11월 23일 공개된 분석은 잠정 합의 80% 뒤에 적용 해역, 구속력, 위반 검증·처리, 역외국과의 군사협력 문제가 남아 있다고 지적했다. 협상 진도는 정부 발표에 따르되, 분석가의 평가를 합의문 자체와 혼동하지 않는다. [S030]"
+    },
+    {
+     "label": "COP31 폐막, 포괄결정문은 불발",
+     "text": "튀르키예 안탈리아 회의에서 포괄적 최종결정문은 채택되지 않았다. 다만 유엔기후변화협약 사무국은 정의로운 전환, 적응과 기후재원 분야에서 별도 결정이 있었다고 밝혔다. ASEAN 회원국의 후속 정책은 채택된 의제별 결정문과 국내 보고·재원 신청을 기준으로 확인한다. [S032]"
+    },
+    {
+     "label": "전력망은 협정에서 사업개발로",
+     "text": "회원국들은 강화된 ASEAN Power Grid 양해각서에 서명했고, 사무총장은 23일 예측 가능한 협력·규제·금융·회복력 있는 핵심시설을 강조했다. 신규 케이블 용량이나 재원조달이 확정된 것은 아니다. [S014·S015]"
+    },
+    {
+     "label": "재난관리 장관회의",
+     "text": "25~26일 자카르타 회의에는 중국·일본·한국과의 연계회의가 포함된다. 공동성명, 재원과 조기경보·인도지원 운영결정이 나올 때 집행단계로 올린다. [S021]"
+    },
+    {
+     "label": "남중국해 행동준칙",
+     "text": "23일 논평과 분석이 늘었지만 최종문안은 없다. 적용해역·법적 구속력·위반대응·외부 군사활동 조항이 공개되기 전에는 ‘80% 잠정합의’ 이상으로 쓰지 않는다. [S001]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 투자·예산·산업정책",
+   "title": "디지털 AI 포커스",
+   "countries": [
+    "ID",
+    "MY",
+    "TH",
+    "VN",
+    "PH",
+    "SG"
+   ],
+   "issue_ids": [
+    "id-vn-action-plan",
+    "asean-power-grid",
+    "ph-ai-council",
+    "digital-ai"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "필리핀 AI위원회와 책임 규칙",
+     "text": "행정명령 131호는 기술투자·행정조정을 가로지르는 위원회를 만들었다. 분기별 진척 보고가 처음 제출되는 시점, 국가 AI전략과의 중복 조정, 개인정보·노동·안전사고 책임을 규율할 입법안의 진전이 다음 판단선이다. [S024·S025]"
+    },
+    {
+     "label": "서버 출하 중단 보도는 업체별로 확인",
+     "text": "Nikkei Asia는 엔비디아 서버 공급사 최소 두 곳이 미국 규정 검토를 이유로 동남아 고객 출하를 보류했다고 보도했다. 지역 전체의 칩 수입금지로 확대할 근거는 없다. 공급사 명단·대상 장비·허가신청·출하 재개 기록이 확인될 때까지 ‘보도 단계’로 유지한다. [S033]"
+    },
+    {
+     "label": "첨단칩 규칙",
+     "text": "싱가포르·말레이시아·인도네시아·태국에서 같은 칩이라도 최종사용자와 원격접속 구조에 따라 허가가 달라진다. 기업별 승인·인도·보고를 추적한다. [S019]"
+    },
+    {
+     "label": "Pax Silica",
+     "text": "이니셔티브 참여와 거점사업 최종 협정은 다르다. 뉴클라크시티 부지·환경·사회영향평가와 투자조건을 확인하고, 행정명령 131호에 따른 AI위원회의 사업조정 역할을 따로 추적한다. [S018·S024·S025]"
+    },
+    {
+     "label": "베트남–인도네시아 디지털 협력",
+     "text": "7월 행동계획은 첨단기술·혁신·국경 간 결제를 포함한다. 23일 회동은 이행 의지를 재확인했을 뿐 신규 플랫폼이나 예산을 확정하지 않았다. [S004·S017]"
+    },
+    {
+     "label": "ASEAN Power Grid의 디지털 층",
+     "text": "전력거래에는 계량·정산·사이버보안·망운영 데이터의 공통규칙이 필요하다. 해저케이블 건설과 상호운용 규칙을 따로 점검한다. [S014·S015]"
+    }
+   ],
+   "table": {
+    "title": null,
+    "columns": [
+     "분야",
+     "확인 단계",
+     "다음 자료"
+    ],
+    "rows": [
+     [
+      "첨단칩",
+      "허가규칙 시행",
+      "기업별 승인·인도·보고"
+     ],
+     [
+      "Pax Silica",
+      "구상 참여·거점 협정 미서명",
+      "협정문·EIA·재원"
+     ],
+     [
+      "인니–베트남",
+      "행동계획 재확인",
+      "사업·예산·점검표"
+     ],
+     [
+      "APG",
+      "MOU·정책연설",
+      "계통규칙·사업금융"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "11개국 상태판",
+   "title": "11개국 상태판",
+   "countries": [],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [],
+   "table": {
+    "title": null,
+    "columns": [
+     "국가",
+     "23일 관찰 마감 상태"
+    ],
+    "rows": [
+     [
+      "브루나이",
+      "신규 세입·예산 집행문서 미확인. 세입 다변화는 세제·사업승인 대기."
+     ],
+     [
+      "캄보디아",
+      "건기 대응과 국경협의의 신규 공동문서 미확인."
+     ],
+     [
+      "라오스",
+      "철도·AI·e-CNY 협력의 신규 계약·거래통계 미확인."
+     ],
+     [
+      "동티모르",
+      "ASEAN 가입 후 국내법 정합성·분담금·위원회 배정자료 대기."
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": "myanmar-icj",
+   "issue": "미얀마 ICJ 판결",
+   "status": "11월19일 국가책임 인정",
+   "events": [
+    {
+     "date": "2026-11-19",
+     "text": "ICJ·미얀마: 집단학살 국가책임 판결",
+     "note": "배상·증거보전·접근허용"
+    }
+   ]
+  },
+  {
+   "issue_id": "ph-ai-council",
+   "issue": "필리핀 국가 AI위원회",
+   "status": "EO 131 서명·기구 신설",
+   "events": [
+    {
+     "date": "2026-11-12",
+     "text": "필리핀 AI: EO 131 서명·위원회 설치",
+     "note": "구성·분기보고·입법"
+    }
+   ]
+  },
+  {
+   "issue_id": "id-succession",
+   "issue": "인도네시아 부통령",
+   "status": "후보 제출·검증 중",
+   "events": [
+    {
+     "date": "2026-11-23",
+     "text": "인도네시아 승계: 후보 2명 제출·검증 착수",
+     "note": "자격보고서·공개절차"
+    }
+   ]
+  },
+  {
+   "issue_id": "my-state-elections-2026",
+   "issue": "사라왁 선거",
+   "status": "명부·DAP 9명",
+   "events": [
+    {
+     "date": "2026-11-23",
+     "text": "사라왁 선거: 205만8781명 명부 열람",
+     "note": "11-28 최종 후보"
+    }
+   ]
+  },
+  {
+   "issue_id": "id-vn-action-plan",
+   "issue": "인니–베트남 행동계획",
+   "status": "이행 재확인",
+   "events": [
+    {
+     "date": "2026-11-23",
+     "text": "인니–베트남: 행동계획 이행 재확인",
+     "note": "분야별 일정·투자승인"
+    }
+   ]
+  },
+  {
+   "issue_id": "th-myanmar-river-pollution",
+   "issue": "태국 비소 대응",
+   "status": "오염원 지문·조사 중",
+   "events": [
+    {
+     "date": "2026-11-23~25",
+     "text": "태국 수질: 333지점 시료채취",
+     "note": "11-27 송부·1~2주 결과"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "태국–중국·미얀마",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-24",
+     "text": "태국–중국·미얀마: 오염원 지문 협의",
+     "note": "자료검증·화학물질 통제"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": null,
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-25",
+     "text": "사라왁 선거: GPS 82명 발표 예정",
+     "note": "등록명단과 차이"
+    },
+    {
+     "date": "2026-11-25~26",
+     "text": "태국–미얀마: 수질 공동실무회의",
+     "note": "상류접근·공동채취"
+    },
+    {
+     "date": "2026-11-25~26",
+     "text": "ASEAN: 재난관리장관회의",
+     "note": "공동성명·재원·조기경보"
+    },
+    {
+     "date": "2026-11-28",
+     "text": "사라왁 선거: 후보등록",
+     "note": "실제 다자구도"
+    },
+    {
+     "date": "2026-11-28",
+     "text": "태국 3공항 철도: 계약 분쟁 조정기한",
+     "note": "합의·소송 여부"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "인도네시아 승계: MPR 부통령 표결",
+     "note": "선출·취임·절차 선례"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "사라왁 선거: 82석 본투표",
+     "note": "GPS 의석·도시권 경쟁"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "베트남 항공: Long Thanh 첫 상업편 목표",
+     "note": "안전승인·실제 이전"
+    },
+    {
+     "date": "2027-06",
+     "text": "말레이시아 임금: RM2,000 시행 방침",
+     "note": "관보·예외·벌칙"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "ICJ 판결 이후 미얀마 정부의 공식 대응, 배상·조사·귀환 이행계획 및 유엔 접근 허용. [S022] / 필리핀 AI위원회 최초 구성·보고 일정과 EO 131 후속 입법·Pax Silica 합의문 공개. [S024·S025]",
+  "11월 28일 태국 3공항 철도 PPP 협상 종료 여부, 소송 또는 수정계약안. [S026] / COP31 채택 결정문과 ASEAN 적응·기후재원 관련 부처별 후속조치. [S032]",
+  "인도네시아 MPR 검증보고서, 후보 공개검증 방식과 12월 11일 표결규칙. / 11월 25일 GPS 82명 발표와 28일 후보등록; DAP 9명 이후 추가 공천.",
+  "RM2,000 최저임금 관보 명령, 매출 RM5,000만 미만 기업의 예외 기간·업종·벌칙. / 11월 24일 태국–중국·미얀마 협의의 시료·좌표·채굴화학물질 상호검증.",
+  "태국 333지점 실험실 결과와 25~26일 공동실무회의의 상류 접근 합의. / 인도네시아–베트남 행동계획의 정례 점검일, CPTPP 지지의 공식문서와 기업별 투자승인.",
+  "ASEAN Power Grid 사업목록, 규제·망사용료·금융보증과 신규 해저케이블 용량. / Long Thanh 안전승인과 실제 이전 항공사·운항편, 필리핀 Pax Silica 협상문서."
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "title": "Daily News on Southeast Asia – 23 November 2026",
+   "date": "2026-11-23",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261123",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "MPR RI",
+   "title": "MPR Terima Dua Nama Cawapres, Tim Verifikasi Langsung Periksa Berkas",
+   "date": "2026-11-23",
+   "url": "https://www.mpr.go.id/berita/mpr-terima-dua-nama-cawapres-tim-verifikasi-periksa-berkas",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "MPR RI",
+   "title": "Sidang Paripurna Pengisian Jabatan Wapres Digelar 11 Desember",
+   "date": "2026-11-23",
+   "url": "https://mpr.go.id/berita/ahmad-muzani-perubahan-sidang-paripurna-11-desember",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "ANTARA",
+   "title": "Indonesia–Vietnam perkuat kemitraan strategis komprehensif",
+   "date": "2026-11-23",
+   "url": "https://kl.antaranews.com/berita/48527/indonesia-vietnam-perkuat-kemitraan-strategis-komprehensif",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "Coordinating Ministry for Economic Affairs of Indonesia",
+   "title": "IEU-CEPA implementation coordination",
+   "date": "2026-11-23",
+   "url": "https://www.ekon.go.id/publikasi/detail/7242/menko-airlangga-bertemu-komisioner-perdagangan-komisi-eropa-matangkan-penandatanganan-dan-implementasi-ieu-cepa",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "DPR RI",
+   "title": "Commission III and Government Agree to Take Asset Forfeiture Bill to Plenary",
+   "date": "2026-11-19",
+   "url": "https://emedia.dpr.go.id/en/news/2026/11/19/komisi-iii-dan-pemerintah-sepakat-bawa-ruu-perampasan-aset-ke-paripurna",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "Election Commission of Malaysia",
+   "title": "Sarawak State Election Key Dates and Electoral Roll",
+   "date": "2026-11-06",
+   "url": "https://spr.gov.my/wp-content/uploads/2026/11/KM-BIL-58_2026-MESYUARAT-KHAS-PRU-DUN-SARAWAK-KE-13.pdf",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "Bernama",
+   "title": "Sarawak Polls: DAP Announces Seven More Candidates",
+   "date": "2026-11-23",
+   "url": "https://web26.bernama.com/en/region/news.php?id=2637923",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "Ministry of Economy Malaysia",
+   "title": "Oral Reply on RM2,000 Minimum Wage",
+   "date": "2026-11-23",
+   "url": "https://ekonomi.gov.my/en/node/8799",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "The Nation Thailand",
+   "title": "Thailand to present chemical fingerprints at talks with China and Myanmar",
+   "date": "2026-11-23",
+   "url": "https://www.nationthailand.com/news/40073812",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "Royal Thai Government",
+   "title": "Smart weir pilot for arsenic in Kok and Sai rivers",
+   "date": "2026-11-22",
+   "url": "https://www.thaigov.go.th/th/news/171534",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "Royal Thai Government",
+   "title": "Sampling plan for toxic substances at 333 sites",
+   "date": "2026-11-19",
+   "url": "https://www.thaigov.go.th/th/news/171365",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "Thai Government PRD",
+   "title": "Thailand and Myanmar Agree on Concrete Next Steps",
+   "date": "2026-11-13",
+   "url": "https://qa.thailand.go.th/issue-focus-detail/from-safer-borders-to-cleaner-rvers-thailand-and-myanmar-agree-on-concrete-next-steps",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "ASEAN Secretariat",
+   "title": "Advancing ASEAN Energy Connectivity: Submarine Power Cables and the ASEAN Power Grid",
+   "date": "2026-11-23",
+   "url": "https://asean.org/secretary-general-of-asean-delivers-keynote-address-at-the-asean-outlook-on-the-indo-pacific-aoip-seminar-on-advancing-asean-energy-connectivity-submarine-power-cables-and-the-asean-power/",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "ASEAN Secretariat",
+   "title": "Enhanced ASEAN Power Grid Memorandum of Understanding",
+   "date": "2026-11-15",
+   "url": "https://asean.org/joint-statement-of-the-43rd-asean-ministers-on-energy-meeting-on-the-enhanced-asean-power-grid-memorandum-of-understanding/",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "Government News of Viet Nam",
+   "title": "Long Thanh international airport comes close to opening",
+   "date": "2026-11-20",
+   "url": "https://en.baochinhphu.vn/long-thanh-intl-airport-comes-close-to-opening-111261120104700998.htm",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "Ministry of Foreign Affairs of Viet Nam",
+   "title": "Vietnam, Indonesia chart new strategic cooperation agenda",
+   "date": "2026-07-14",
+   "url": "https://vnmission-geneva.mofa.gov.vn/web/ministry-of-foreign-affairs/detail/chi-tiet/vietnam-indonesia-chart-new-strategic-cooperation-agenda-60876-1074.html",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "Philippine News Agency",
+   "title": "Marcos: No data centers in planned Pax Silica development site",
+   "date": "2026-11-20",
+   "url": "https://www.pna.gov.ph/article/marcos-no-data-centers-in-planned-pax-silica-devt-site",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "Singapore MDDI and MTI",
+   "title": "Joint Media Statement on US Rule on Advanced Semiconductors",
+   "date": "2026-11-16",
+   "url": "https://www.mddi.gov.sg/newsroom/mddi-meti-joint-media-statement-on-us-interim-final-rule-on-addressing-remote-access-to-advanced-semiconductors/",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "ASEAN Secretariat",
+   "title": "Review and Decision on the Implementation of the Five-Point Consensus",
+   "date": "2026-11-15",
+   "url": "https://asean.org/wp-content/uploads/2026/11/FINAL-ASEAN-Leaders-Review-and-Decision-on-the-Implementation-of-the-Five-Point-Consensus-15-November-2026.pdf",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "ASEAN Secretariat",
+   "title": "14th ASEAN Ministerial Meeting on Disaster Management",
+   "date": "2026-11-22",
+   "url": "https://asean.org/news/",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "United Nations Secretary-General",
+   "title": "Statement on the ICJ Judgment in The Gambia v. Myanmar",
+   "date": "2026-11-19",
+   "url": "https://myanmar.un.org/en/326406-statement-secretary-general-international-court-justice-judgment-%E2%80%9C-gambia-v-myanmar%E2%80%9D",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "Independent Investigative Mechanism for Myanmar",
+   "title": "ICJ – The Gambia v. Myanmar",
+   "date": "2026-11-19",
+   "url": "https://iimm.un.org/en/icj-gambia-v-myanmar",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "Official Gazette of the Philippines",
+   "title": "Executive Order No. 131, s. 2026: AI Governance and National AI Council",
+   "date": "2026-11-12",
+   "url": "https://officialgazette.gov.ph/section/executive-orders/",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "S. Rajaratnam School of International Studies",
+   "title": "A New Philippine AI Council: Governing AI for Filipinos or Paving the Way for Pax Silica?",
+   "date": "2026-11-20",
+   "url": "https://rsis.edu.sg/rsis-publication/idss/ip26126-a-new-philippine-ai-council-governing-ai-for-filipinos-or-paving-the-way-for-pax-silica/",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "The Nation Thailand",
+   "title": "Three-airport rail dispute deepens as CP seeks contract exit",
+   "date": "2026-11-22",
+   "url": "https://www.nationthailand.com/business/economy/40073785",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "The Nation Thailand",
+   "title": "Mae Sai residents oppose joint weir with Myanmar over river pollution",
+   "date": "2026-11-22",
+   "url": "https://www.nationthailand.com/news/40073798",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "VietNamNet",
+   "title": "Vietnam builds $800 million giant battery deep inside mountains",
+   "date": "2026-11-22",
+   "url": "https://vietnamnet.vn/en/vietnam-builds-800-million-giant-battery-deep-inside-mountains-2577523.html",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "Philippine Star",
+   "title": "Ping flags P241 billion patronage spending in 2027 national budget",
+   "date": "2026-11-23",
+   "url": "https://qa.philstar.com/headlines/2026/11/23/2571951/ping-flags-p241-billion-patronage-spending-2027-national-budget",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "CNA",
+   "title": "Commentary: A weak South China Sea code of conduct will be worse than no agreement at all",
+   "date": "2026-11-23",
+   "url": "https://www.channelnewsasia.com/commentary/south-china-sea-code-conduct-asean-singapore-6571406",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "publisher": "CNA / AFP",
+   "title": "EU and Indonesia officially sign ambitious trade deal",
+   "date": "2026-11-21",
+   "url": "https://www.channelnewsasia.com/world/eu-indonesia-trade-deal-sign-ambitious-6571696",
+   "text": null
+  },
+  {
+   "id": "S032",
+   "publisher": "UNFCCC",
+   "title": "COP31 delivers progress but stalls on key issues",
+   "date": "2026-11-23",
+   "url": "https://unfccc.int/news/cop31-delivers-progress-that-advances-implementation-of-the-paris-agreement-but-stalls-on-range-of",
+   "text": null
+  },
+  {
+   "id": "S033",
+   "publisher": "Nikkei Asia (ISEAS listing)",
+   "title": "Nvidia server suppliers halt Southeast Asia shipments over US curbs",
+   "date": "2026-11-20",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-server-suppliers-halt-southeast-asia-shipments-over-us-curbs",
+   "text": null
+  },
+  {
+   "id": "S034",
+   "publisher": "Nikkei Asia (ISEAS listing only)",
+   "title": "Vietnam shifts FDI focus from jobs and factories to technology",
+   "date": "2026-11-20",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261123",
+   "text": null
+  }
+ ]
+}

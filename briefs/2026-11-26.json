@@ -1,0 +1,1022 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-11-26",
+ "weekday": "목",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-11-25 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "인도네시아의 부통령 승계는 후보 공개를 넘어 검증 단계로 들어갔다. MPR은 25~26일 두 후보의 행정·사실 확인을 진행하며 12월 11일 본회의에서 선출할 예정이다. 공개 토론은 예정돼 있지 않아, 앞으로의 정보는 검증 결과와 원내 표 계산에 집중될 가능성이 크다. [S002·S003·S004]",
+  "사라왁 선거에서는 GPS가 82석 전 후보를 확정했고, 이 가운데 11명을 새 인물로 교체했다. PKR·BN·Amanah의 불출마는 연방 연립정부의 협력관계를 주 선거에 적용한 선택이다. 경쟁의 무게는 GPS와 야권의 정면대결보다 GPS 내부 이탈과 도시권 DAP 방어로 이동했다. [S009·S010]",
+  "말레이시아 최저임금은 새 기준 발표보다 집행 통계가 중요해졌다. 노동부는 2026년 8월 말까지 2만8,259개 사업장을 점검해 204곳에 시정통지를 냈고 46건을 기소했다. 2027년 6월 RM2,000 적용 계획은 예외 범위와 시행문서가 아직 남아 있다. [S011·S012·S013]",
+  "베트남 개정 토지법은 11월 21일 통과됐고 2027년 7월 1일 시행된다. 토지가격표는 2028년 1월부터 적용된다. 제도 전환보다 먼저 드러난 병목은 토지 데이터다. 전체 1억530만 필지 가운데 동기화된 자료는 7,460만 필지이며, 5개 성은 연말 목표 달성 위험권에 있다. [S016·S017·S018]",
+  "ASEAN 재난장관회의는 2026~2030년 중국·일본·한국·유엔과의 업무계획을 포함해 10개 결과문서를 채택했다. 문서 수보다 중요한 것은 2027년 라오스 의장국 아래에서 모의훈련과 조기경보 체계가 실제 일정·예산으로 전환되는지다. [S029·S030·S031]",
+  "미국의 개발지원 축소는 동남아의 보건·시민사회·재난대응 사업에 이미 비용을 남기고 있다. Lowy Institute는 2025년 미국의 역내 지원 감소율을 76%로 추정하고, 중단 사업을 약 9억7,800만 달러로 집계했다. 정부 간 협정 전환이 사업별 공백을 메우는지는 아직 알 수 없다. [S038]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "id-succession",
+   "issue": "인도네시아 · 부통령 후보 검증 25~26일",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "부통령 후보 검증 25~26일",
+   "delta": "부통령 후보 검증 25~26일 [S002·S003]",
+   "next_trigger": "MPR 선출은 12월 11일",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-state-elections-2026",
+   "issue": "말레이시아 · GPS 82명 후보 확정",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "GPS 82명 후보 확정",
+   "delta": "GPS 82명 후보 확정 [S009]",
+   "next_trigger": "11명 교체, 11월 28일 후보등록",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-minwage",
+   "issue": "말레이시아 · 최저임금 집행 공개",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "최저임금 집행 공개",
+   "delta": "최저임금 집행 공개 [S011·S012]",
+   "next_trigger": "기소 46건, 2027년 기준 후속문서 대기",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-land-law",
+   "issue": "베트남 · 개정 토지법 통과",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "개정 토지법 통과",
+   "delta": "개정 토지법 통과 [S016]",
+   "next_trigger": "법 2027년 7월, 가격표 2028년 1월",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-land-data",
+   "issue": "베트남 · 토지 데이터 보완 지시",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "토지 데이터 보완 지시",
+   "delta": "토지 데이터 보완 지시 [S017]",
+   "next_trigger": "11월 30일까지 80% 기준",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-myanmar-river-pollution",
+   "issue": "태국 · 중국에 미얀마 광산 협조 요청",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "중국에 미얀마 광산 협조 요청",
+   "delta": "중국에 미얀마 광산 협조 요청 [S020·S021]",
+   "next_trigger": "중국은 기술지원·공동조사 제시",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "la-ldc-graduation",
+   "issue": "라오스 · 최빈개도국 지위 졸업",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "최빈개도국 지위 졸업",
+   "delta": "최빈개도국 지위 졸업 [S023·S024]",
+   "next_trigger": "전환전략 이행이 다음 단계",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-disaster-management",
+   "issue": "ASEAN · 재난대응 결과문서 10건",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "재난대응 결과문서 10건",
+   "delta": "재난대응 결과문서 10건 [S029·S030·S031]",
+   "next_trigger": "2027년 라오스 의장국 이행 확인",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-development-aid",
+   "issue": "ASEAN 개발원조",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "Lowy: 미국 지원 2025년 76% 축소 추정",
+   "delta": "Lowy: 미국 지원 2025년 76% 축소 추정 [S038]",
+   "next_trigger": "국가별 대체사업·공여계약",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "climate-haze",
+   "issue": "ASEAN 연무대응",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "양자 태스크포스의 역내 확대 제안",
+   "delta": "양자 태스크포스의 역내 확대 제안 [S039]",
+   "next_trigger": "참여국·기업 소유정보·조사권",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "myanmar-icj",
+   "issue": "미얀마 ICJ",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "11월 19일 국가책임 최종판결",
+   "delta": "11월 19일 국가책임 최종판결 [S040]",
+   "next_trigger": "입법·수사·피해회복 조치",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-succession"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "부통령 승계 절차가 검증 국면으로",
+     "text": "프라보워 대통령이 제시한 두 후보는 농업장관 안디 암란 술라이만과 조정장관 수기오노다. MPR은 36명 검증팀을 세 작업반으로 나눠 25~26일 관계기관 확인을 진행한다. 12월 11일 본회의에서 의원들이 한 명을 선택하며 공개 토론은 없다. 후보 지명과 검증은 진행 중이지만 선출 결과는 아직 정해지지 않았다. [S002·S003·S004]"
+    },
+    {
+     "label": "광업 이익 70% 귀속안은 정책 설계 전 단계",
+     "text": "에너지광물자원부는 기존 사업에는 국가 수입 비중을 높이고 신규 사업에는 70% 지분 또는 70% 수입 배분을 검토한다고 밝혔다. 바흘릴 장관은 방안이 확정되지 않았고 기존 계약을 존중한다고 선을 그었다. 세율·로열티·지분 중 어느 수단을 쓰는지에 따라 투자계약과 재정수입의 영향이 달라진다. [S005]"
+    },
+    {
+     "label": "BYD 공장 갈등은 고용 약속의 확인 문제",
+     "text": "서자바 주정부는 수방 공장 주변 주민과 BYD의 면담을 중재하겠다고 했다. 지역단체는 현지 채용과 환경 관리를 요구하고, 회사는 반복 시위로 조업 안정성이 흔들린다고 호소한다. 10억 달러 공장 투자가 실제 숙련고용으로 이어지는지와 지역 채용의 자격 기준이 공개되는지가 분쟁의 분기점이다. [S007·S008]"
+    },
+    {
+     "label": "ADIPEC 상류협력 후속 관찰",
+     "text": "11월 초 발표된 상류 석유·가스 협력은 본계약·작업계획·투자승인으로 넘어갔다는 새 공식자료가 25일까지 확인되지 않았다. 별도 추적선은 유지하되, 이번 판에서는 발표를 집행으로 올리지 않았다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "검증팀의 공식 결과 공개 여부, 6개 결의안의 문안, 정당별 표결 지침을 확인한다. / 시행령 초안, 적용 대상 광종, 기존 계약 예외, 국영기업 참여방식을 추적한다. / 주정부 중재회의 결과와 BYD의 현지채용 인원·직무·훈련계획 공개 여부를 본다. / SKK Migas 또는 ESDM의 계약명, 광구, 투자액, 최종투자결정 문서가 나오는지 확인한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-state-elections-2026",
+    "my-minwage",
+    "digital-ai",
+    "asean-data-centre-power"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "사라왁 선거 후보구도 확정",
+     "text": "GPS는 82개 전 선거구 후보를 발표했고 새 인물 11명을 포함했다. 2021년 GPS가 76석을 얻었던 만큼 이번 선거의 비교 기준은 단순 과반이 아니라 도시권 방어, PDP 이탈 인사의 영향, 새 후보의 승계 안정성이다. PKR·BN·Amanah는 GPS와의 연방 협력관계를 이유로 불출마했다. [S009·S010]"
+    },
+    {
+     "label": "최저임금 집중 관찰",
+     "text": "RM1,700 기준은 2025년 8월부터 모든 민간 고용주에 적용돼 왔다. 2026년 8월 말까지 점검 2만8,259건 가운데 미준수 204곳, 수사서류 128건, 기소 46건이 보고됐다. 노동사건 477건에는 RM894,646.73의 지급명령이 내려졌다. 비준수 사업장 비중만으로 집행 강도를 판단하기보다, 시정통지 이후 체불 회수와 반복위반 처분을 함께 봐야 한다. [S011·S012·S013]"
+    },
+    {
+     "label": "미국 반도체 규제와 데이터센터",
+     "text": "미국은 말레이시아를 포함한 5개국의 첨단 반도체 반입에 허가요건을 추가했다. 말레이시아 정부는 미국과 협의하면서 규정 준수와 통제를 강화하겠다고 밝혔다. 2026년 1~9월 승인투자 RM3504억 가운데 데이터센터·클라우드가 RM1235억을 차지해, 허가 지연은 건설 일정과 전력수요 전망에 곧바로 닿는다. [S014·S015]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "11월 28일 후보등록에서 무소속·이탈 후보가 실제로 어느 선거구에 들어오는지 확인한다. / 2027년 6월 RM2,000 전환의 관보, 매출 RM5,000만 미만 중소기업 예외 정의, 주별 단속자료를 확인한다. / 미 상무부 허가 처리기간, 기존 프로젝트의 면제 범위, 말레이시아의 최종사용자 통제 지침을 본다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-land-law"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "1단계 법률 확정",
+     "text": "국회는 11월 21일 개정 토지법을 466대 13의 찬성으로 통과시켰다. 법은 13장 112조이며 2027년 7월 1일 시행된다. 토지가격표와 조정계수는 2028년 1월부터 적용되므로 법률 통과와 가격 산정 전환 사이에 6개월의 간격이 있다. [S016·S018]"
+    },
+    {
+     "label": "2단계 보상·권리 구조",
+     "text": "무허가 장기사용 토지의 증서 발급 가능성을 넓히고, 수용 보상은 동일 용도의 토지 제공을 우선한다. 그 토지가 없으면 다른 용도의 토지나 주택, 조건이 충족되지 않으면 현금 보상이 가능하다. 선택지가 늘었지만 실제 보상액은 성·시가 정하는 단가와 토지기금에 좌우된다. [S016]"
+    },
+    {
+     "label": "3단계 데이터 기반",
+     "text": "11월 23일 기준 1억530만 필지 중 7,460만 필지가 동기화됐고, 이 가운데 6,280만 필지만 ‘정확·완전·청결·활성’ 기준을 충족했다. 정부는 13개 지역에 보완을 지시하고 11월 30일까지 기존 자료의 최소 80%를 정비하도록 했다. [S017]"
+    },
+    {
+     "label": "4단계 사회적 마찰과 집행",
+     "text": "공식 설명은 보상 선택권을 강조하지만 독립매체는 국가가격과 임시주거를 둘러싼 주민 반발을 전한다. 법률 문언만으로 수용 갈등이 줄었다고 판단하기 어렵다. 가격표가 적용되기 전 시행령, 지방 단가, 이의신청 절차가 실제 권리구제의 범위를 정한다. [S019]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "공포 법률 원문과 시행령 초안의 공개 시점을 확인한다. / 성·시별 보상단가 산식과 재정착 주택 공급계획을 비교한다. / 12월 3일 중앙정부 보고에서 5개 위험지역의 달성률이 얼마나 개선됐는지 본다. / 2027년 7월 시행 전 공청회, 행정소송 통계, 지방 가격표 초안을 추적한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "th-myanmar-river-pollution"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "국경하천 오염이 중국과의 실무외교로",
+     "text": "태국은 미얀마 샨주 광산의 일시 중단을 중국에 요청한 것으로 보도됐다. 중국 외교부는 태국·미얀마 공동작업반의 현장조사에 전문가와 기술지원을 보내겠다고 답했지만 광산 중단에는 동의하지 않았다. 외교적 접점은 생겼으나 오염원과 사업자 책임은 아직 특정되지 않았다. [S020·S021]"
+    },
+    {
+     "label": "AI 인력수요와 숙련 불일치",
+     "text": "태국 언론은 2027년을 앞두고 AI 도입이 빠른 업종과 재교육 속도의 격차를 지적했다. 오늘 확인된 근거는 정책 분석 수준이며 신규 예산이나 의무훈련 조치는 아니다. [S022]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "공동조사 일정, 시료채취 지점, 코크·사이강의 비소 수치와 광산별 가동상태를 확인한다. / 노동부·고등교육부의 직종별 수요 전망과 2027년 훈련예산을 확인한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "라오스",
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [
+    "la-ldc-graduation"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "최빈개도국 지위 졸업",
+     "text": "라오스는 11월 24일 유엔 최빈개도국 범주에서 공식 졸업했다. 2018년 두 기준, 2021년 세 기준을 모두 충족한 뒤 유예기간을 거친 결과다. 지위 변경 자체는 확정됐지만 무역특혜와 개발금융의 전환은 품목·공여기관별 일정이 다르다. [S023·S024]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "EU 등 주요 시장의 특혜 종료 유예, 2026~2030 원활한 전환전략의 예산과 부채지표를 본다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "브루나이와 싱가포르",
+   "countries": [
+    "SG",
+    "BN"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "브루나이 국왕의 러시아 국빈방문",
+     "text": "하사날 볼키아 국왕은 24~25일 모스크바를 방문했다. 양국 수교 35주년에 맞춘 일정으로 무역·국방·교육 협력이 의제다. 회담 개최는 확인됐지만 새 협정의 범위와 이행 일정은 별도 문서가 나와야 판단할 수 있다. [S025]"
+    },
+    {
+     "label": "싱가포르–호주 국경간 탄소저장 협정",
+     "text": "양국은 24일 싱가포르에서 포집한 이산화탄소를 호주 해저에 저장하기 위한 협정을 체결했다. 배출 회계 책임은 인계지점 전후로 나뉘며, 양국 국내절차 완료를 마지막으로 통보한 뒤 30일 후 발효된다. 서명은 사업 허가나 운송망 확정과 같지 않다. [S026·S027·S028]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "공동성명, 서명 문서, 국방·에너지 협력의 구체 사업을 확인한다. / 발효 통보, 저장부지 허가, 측정·보고·검증 기준과 첫 상업계약을 본다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마와 필리핀",
+   "countries": [
+    "PH",
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-icj"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "미얀마",
+     "text": "ICJ 판결 이후의 대외선전, 국경무역 단속, 민족무장조직의 행정 확대가 동시에 관찰됐다. 확인된 보도만으로 중앙 통제의 회복을 말하기 어렵다. 말레이시아의 추가 송환 계획은 귀환자의 안전과 비자·구금 절차를 따로 확인해야 한다. [S001·S033]"
+    },
+    {
+     "label": null,
+     "text": "11월 19일 국제사법재판소(ICJ)는 2017년 로힝야에 대한 집단학살에 미얀마의 국가책임이 있다고 9대6으로 판결했다. 판결은 최종적이며 구속력이 있지만 개인을 형사처벌하는 절차는 아니다. 수사·처벌, 재발방지, 피해회복과 안전한 귀환을 요구하는 국제법적 판단과 군정의 실제 조치를 구분해야 한다. [S040]"
+    },
+    {
+     "label": "필리핀",
+     "text": "BARMM 신의회 출범은 제도 일정의 진전이지만 무장 해제와 지역 치안은 별도 선이다. 오늘 자료는 분석기사 중심이므로 정책 시행을 확정하지 않았다. [S034]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "국경검문소별 통관량, 송환 인원과 UNHCR 접근 여부를 확인한다. / 의회 첫 입법 의제, 정상화위원회 무기반납 수치, 2027년 예산 배분을 본다.",
+   "update": null
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN과 지역협력",
+   "countries": [],
+   "issue_ids": [
+    "asean-oil-reserve",
+    "asean-disaster-management",
+    "climate-haze"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "재난관리 장관회의",
+     "text": "14차 재난관리 장관회의와 15차 AADMER 당사국회의가 자카르타에서 열렸다. 중국·일본·한국·유엔과의 2026~2030 업무계획을 포함한 10개 결과문서가 채택됐다. [S029·S030]"
+    },
+    {
+     "label": "에너지 비축과 재원",
+     "text": "인도네시아는 ASEAN 공동 석유비축의 저장·배분 거점 유치를 제안했다. 바흘릴 장관에 따르면 회원국 간 합의에는 한두 차례 추가 협의가 필요하다. 국가별 비축 물량, 비상시 인출권, 저장비용 분담과 시설 위치는 정해지지 않았다. [S035·S041]"
+    },
+    {
+     "label": null,
+     "text": "지역 에너지수요 대응에 연간 4,050억 달러가 필요하다는 전망은 사업별 금융약정과 구분한다. [S036]"
+    },
+    {
+     "label": "미국 원조 감축의 사업별 공백",
+     "text": "Lowy Institute의 2026년 동남아 원조지도 분석에 따르면 2025년 미국의 역내 원조는 76% 줄었다. 종료된 사업은 약 9억7,800만 달러로 추정되며, 미얀마 2억3,200만 달러와 필리핀 1억7,600만 달러의 보조금 공백이 집계됐다. 2024년 미국의 역내 전체 무상원조 비중은 23%였다. 연도·분모가 다른 수치를 직접 합산하지 않는다. [S038]"
+    },
+    {
+     "label": null,
+     "text": "건강·기본영양·생식보건뿐 아니라 시민사회, 인권, 선거감시 사업도 영향을 받는다. 캄보디아와 베트남이 미국의 새로운 보건협력 양해각서를 체결한 사실은 확인되지만, 종료 사업의 기존 예산과 대상자가 그대로 복원됐다는 뜻은 아니다. 각국 예산서와 공여기관의 후속 계약을 대조할 필요가 있다. [S038]"
+    },
+    {
+     "label": "연무 대응은 정보 공유에서 현장 조사로",
+     "text": "싱가포르 총리는 기존 싱가포르·인도네시아 연무 협력체계를 아세안 차원의 태스크포스로 넓히자고 제안했다. 아세안 사무총장도 전 회원국의 동의를 기다리기보다 참여국부터 조사협력을 추진할 필요가 있다고 말했다. 위성으로 화재를 확인하는 기술보다 기업 소유관계, 현장 조사기록, 관할 당국 간 증거 교환의 부재가 반복되는 병목이다. 아직 공식 출범이나 의무적 수사권 부여가 확인되지는 않았다. [S039]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "국가별 지원 종료·대체계약 목록과 피해 분야의 예산 변동을 확인한다. / 확대 제안의 참여국과 정보제공 동의, 기업 실소유자 기록 공유, 첫 합동 현장조사 여부를 확인한다.",
+   "update": null
+  },
+  {
+   "type": "special",
+   "heading": null,
+   "title": "특별 분석  재난대응 문서 10건이 남긴 이행 질문",
+   "countries": [
+    "ID",
+    "LA"
+   ],
+   "issue_ids": [
+    "asean-disaster-management"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "자카르타에서 열린 제14차 ASEAN 재난관리 장관회의와 제15차 AADMER 당사국회의는 2026~2030년 업무계획을 묶어 채택했다. 중국·일본·한국과의 양자 업무계획, 유엔과의 공동행동계획을 포함해 결과문서는 10건이다. [S029·S030]"
+    },
+    {
+     "label": null,
+     "text": "이번 합의는 대응조직을 새로 만든 것보다 기존 AADMER 체계에 파트너별 지원을 연결했다는 데 의미가 있다. 인도네시아는 지속가능한 회복력 전략을 의장국 성과로 남겼고, 라오스는 2027년 의장국으로 ASEAN 재난관리 비전 2045, 제2차 재난회복력 포럼, ARDEX-27을 준비한다. [S030·S031]"
+    },
+    {
+     "label": null,
+     "text": "아직 확인되지 않은 부분도 많다. 10개 문서의 세부 예산, 국가별 분담, 조기경보 데이터 교환주기, 인도지원 접근 절차는 공개 요약만으로 평가할 수 없다. ASPECT 틀은 복합재난과 선제대응을 강조하지만, 국경을 넘는 재난에서 지원 요청과 현장 접근이 얼마나 빨라지는지는 모의훈련과 실제 출동 기록으로 검증해야 한다. [S032]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 무역·공급망·에너지",
+   "title": "디지털과 AI",
+   "countries": [
+    "ID",
+    "MY",
+    "TH",
+    "SG"
+   ],
+   "issue_ids": [
+    "digital-ai"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "미국의 새 규정은 말레이시아·싱가포르·인도네시아·태국 등으로 들어가는 첨단 반도체에 허가요건을 두고, 해외 데이터센터가 우려국 기업에 대규모 연산을 제공하는지 최종사용자 확인을 강화한다. 말레이시아 정부는 투자 급감이 확정된 것은 아니라면서도 미국과 협의하고 통제를 보완하겠다고 밝혔다. [S014·S015]"
+    },
+    {
+     "label": null,
+     "text": "말레이시아의 2026년 1~9월 승인투자 RM3504억 가운데 데이터센터·클라우드가 RM1235억이다. 규제 영향은 서버 반입이 실제로 지연되는지, 미국계 최종 모기업 예외가 어디까지 적용되는지, 전력·용수 투자가 예정대로 진행되는지로 판단해야 한다. [S014]"
+    },
+    {
+     "label": null,
+     "text": "태국의 AI 숙련 격차 보도는 고용정책의 경고 신호다. 다만 신규 의무나 예산은 발표되지 않았다. 동남아의 AI 정책은 투자유치 발표보다 반도체 허가, 전력망, 데이터센터 물 사용, 중간숙련 재교육의 네 자료를 함께 볼 필요가 있다. [S022]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "11개국 상태판",
+   "title": "11개국 상태판",
+   "countries": [],
+   "issue_ids": [
+    "id-succession",
+    "my-state-elections-2026",
+    "my-minwage",
+    "vn-land-law",
+    "la-ldc-graduation"
+   ],
+   "lede": null,
+   "paragraphs": [],
+   "table": {
+    "title": null,
+    "columns": [
+     "국가",
+     "상태",
+     "확인된 변화",
+     "다음 문서"
+    ],
+    "rows": [
+     [
+      "브루나이",
+      "UP",
+      "러시아 국빈방문",
+      "공동성명·서명문서"
+     ],
+     [
+      "캄보디아",
+      "CONT",
+      "불어권 정상회의 후속",
+      "합의 이행문서"
+     ],
+     [
+      "인도네시아",
+      "UP",
+      "부통령 검증·광업 70%안",
+      "MPR 검증결과·시행안"
+     ],
+     [
+      "라오스",
+      "UP",
+      "LDC 졸업",
+      "특혜 전환 일정"
+     ],
+     [
+      "말레이시아",
+      "UP",
+      "사라왁 후보 확정·최저임금 집행",
+      "11월 28일 후보등록"
+     ],
+     [
+      "미얀마",
+      "CONT",
+      "국경무역·송환 압력",
+      "통관량·귀환자 보호"
+     ],
+     [
+      "필리핀",
+      "CONT",
+      "BARMM 제도 전환",
+      "무장해제 수치"
+     ],
+     [
+      "싱가포르",
+      "UP",
+      "호주와 탄소저장 협정 서명",
+      "발효 통보·첫 허가"
+     ],
+     [
+      "태국",
+      "SIGNAL",
+      "미얀마 광산 오염 외교",
+      "공동조사 일정"
+     ],
+     [
+      "동티모르",
+      "QUIET",
+      "중대 신규자료 없음",
+      "공식 발표"
+     ],
+     [
+      "베트남",
+      "UP",
+      "개정 토지법·데이터 보완",
+      "11월 30일 80% 기준"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": "인도네시아",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-18",
+     "text": "인도네시아: BI 기준금리 6.00%",
+     "note": "결정"
+    }
+   ]
+  },
+  {
+   "issue_id": "digital-ai",
+   "issue": "미국",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-19",
+     "text": "미국: 동남아 첨단반도체 허가규정 게재",
+     "note": "규정"
+    }
+   ]
+  },
+  {
+   "issue_id": "vn-land-law",
+   "issue": "베트남 · 개정 토지법 통과",
+   "status": "개정 토지법 통과",
+   "events": [
+    {
+     "date": "2026-11-21",
+     "text": "베트남: 개정 토지법 통과",
+     "note": "입법"
+    }
+   ]
+  },
+  {
+   "issue_id": "id-succession",
+   "issue": "인도네시아 · 부통령 후보 검증 25~26일",
+   "status": "부통령 후보 검증 25~26일",
+   "events": [
+    {
+     "date": "2026-11-23",
+     "text": "인도네시아: 부통령 후보 2명 제출",
+     "note": "지명"
+    }
+   ]
+  },
+  {
+   "issue_id": "my-minwage",
+   "issue": "말레이시아 · 최저임금 집행 공개",
+   "status": "최저임금 집행 공개",
+   "events": [
+    {
+     "date": "2026-11-23",
+     "text": "말레이시아: 최저임금 집행통계 국회 공개",
+     "note": "검증"
+    }
+   ]
+  },
+  {
+   "issue_id": "la-ldc-graduation",
+   "issue": "라오스 · 최빈개도국 지위 졸업",
+   "status": "최빈개도국 지위 졸업",
+   "events": [
+    {
+     "date": "2026-11-24",
+     "text": "라오스: LDC 공식 졸업",
+     "note": "발효"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "싱가포르·호주",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-24",
+     "text": "싱가포르·호주: 국경간 탄소저장 협정 서명",
+     "note": "서명"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "말레이시아",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-25",
+     "text": "말레이시아: GPS 82명 후보 발표",
+     "note": "발표"
+    }
+   ]
+  },
+  {
+   "issue_id": "asean-disaster-management",
+   "issue": "ASEAN · 재난대응 결과문서 10건",
+   "status": "재난대응 결과문서 10건",
+   "events": [
+    {
+     "date": "2026-11-25",
+     "text": "ASEAN: 재난대응 결과문서 10건 채택",
+     "note": "채택"
+    }
+   ]
+  },
+  {
+   "issue_id": "vn-land-data",
+   "issue": "베트남 · 토지 데이터 보완 지시",
+   "status": "토지 데이터 보완 지시",
+   "events": [
+    {
+     "date": "2026-11-25",
+     "text": "베트남: 13개 지역 토지데이터 보완 지시",
+     "note": "집행"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "11월 26일: 인도네시아 MPR 부통령 후보 사실검증 종료 및 결과 공개 여부.",
+  "11월 26일: ASEAN 재난관리 관련회의 최종 공동문서와 파트너별 예산·일정. / 11월 28일: 사라왁 후보등록에서 무소속·이탈 후보와 실제 다자대결 구도.",
+  "11월 30일: 베트남 토지 데이터 기존 자료 80% 정비 목표 달성률. / 12월 3일: 베트남 13개 지방의 토지 데이터 중앙정부 보고.",
+  "12월 11일: 인도네시아 MPR 부통령 선출·취임 본회의.",
+  "미국 반도체 허가: 말레이시아 기존 데이터센터 프로젝트의 승인 지연 여부. / 연무 협력체계 확대안의 참여국·위임범위·기업소유정보 공유 조항과 첫 공동조사 기록.",
+  "미국 지원 종료사업의 국가·분야별 대체재원, 말레이시아·미얀마·필리핀의 취약 분야 지원계약. / 11월 19일 ICJ 판결 관련 미얀마 법률개정·수사·피해회복 조치와 귀환자 접근 허가."
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "ISEAS Library",
+   "title": "Daily News on Southeast Asia – 25 November 2026",
+   "date": "2026-11-25",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261125",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "MPR RI",
+   "title": "Vice-presidential candidate verification scheduled for 25–26 November",
+   "date": "2026-11-24",
+   "url": "https://mpr.go.id/berita/ahmad-basarah-verifikasi-bakal-calon-wapres-25-26-november-2026",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "ANTARA",
+   "title": "MPR set to adopt six resolutions on vice presidential succession",
+   "date": "2026-11-25",
+   "url": "https://en.antaranews.com/news/445371/mpr-set-to-adopt-six-resolutions-on-vice-presidential-succession",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "MPR RI",
+   "title": "MPR receives two vice-presidential nominees",
+   "date": "2026-11-23",
+   "url": "https://mpr.go.id/",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "Indonesia Ministry of Energy and Mineral Resources",
+   "title": "Government formulates 70 percent state-benefit scheme for mining",
+   "date": "2026-11-23",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/hasil-tambang-untuk-sekolah-hingga-air-bersih-pemerintah-rumuskan-skema-70-persen-bagi-negara",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "Bank Indonesia",
+   "title": "BI-Rate raised 25 bps to 6.00 percent",
+   "date": "2026-11-18",
+   "url": "https://www.bi.go.id/en/iru/highlight-news/Pages/BI-Rate-Raised-25-bps-to-6.00-percent-Strengthening-Stability%2C-Supporting-Economic-Growth.aspx",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "West Java Government",
+   "title": "Governor to facilitate meeting between BYD and surrounding community",
+   "date": "2026-11-20",
+   "url": "https://jabarprov.go.id/en/berita/ciptakan-situasi-kondusif-kdm-bakal-jembatani-pertemuan-pihak-byd-dan-masyarakat-sekitar-26893",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "SCMP",
+   "title": "BYD factory protests expose tensions between local jobs and foreign capital",
+   "date": "2026-11-24",
+   "url": "https://www.scmp.com/week-asia/economics/article/3375633/byd-factory-protests-indonesia-expose-tensions-between-local-jobs-and-foreign-capital",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "Bernama",
+   "title": "GPS to field 82 candidates including 11 new faces",
+   "date": "2026-11-25",
+   "url": "https://www.bernama.com/en/general/news.php?id=2639216",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "Bernama",
+   "title": "Sarawak PKR not contesting due to political consensus with GPS",
+   "date": "2026-11-24",
+   "url": "https://election.bernama.com/prn/sarawak/2026/news/2639020/sarawak-pkr-not-contesting-in-sarawak-state-election-due-to-political-concensus-with-gps/",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "Parliament of Malaysia Hansard",
+   "title": "Minimum-wage compliance and enforcement statistics",
+   "date": "2026-11-23",
+   "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23?search=undefined",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "Bernama",
+   "title": "Labour Department opens 128 investigation papers over minimum-wage non-compliance",
+   "date": "2026-11-23",
+   "url": "https://web26.bernama.com/en/general/news.php?id=2638122",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "Malaysia Ministry of Human Resources",
+   "title": "RM1,700 minimum wage fully effective from 1 August 2025",
+   "date": "2025-07-22",
+   "url": "https://www.mohr.gov.my/images/pdf/2025/KeratanAkhbar/22%20julai%20JLD4%20%2875%29.pdf",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "Straits Times",
+   "title": "Malaysia talks with US on AI chip curbs and tightens controls",
+   "date": "2026-11-25",
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysia-talks-with-us-on-ai-chip-curbs-tightens-controls",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "US Federal Register",
+   "title": "New restrictions for advanced semiconductor exports to overseas data centres",
+   "date": "2026-11-19",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "Vietnam Government News",
+   "title": "National Assembly passes revised Land Law",
+   "date": "2026-11-21",
+   "url": "https://baochinhphu.vn/mo-rong-phuong-an-cap-so-do-da-dang-hinh-thuc-boi-thuong-khi-thu-hoi-dat-102261121093616661.htm",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "Vietnam Government News",
+   "title": "Thirteen localities told to accelerate land-data completion",
+   "date": "2026-11-25",
+   "url": "https://baochinhphu.vn/de-nghi-13-tinh-thanh-pho-day-nhanh-tien-do-hoan-thien-du-lieu-dat-dai-102261125152759771.htm",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "Vietnam Government News",
+   "title": "List of laws passed at the National Assembly session",
+   "date": "2026-11-22",
+   "url": "https://en.baochinhphu.vn/list-of-laws-passed-by-16th-national-assembly-at-its-second-session-111261122155030072.htm",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "The Vietnamese Magazine",
+   "title": "Residents oppose state-priced land and resettlement",
+   "date": "2026-11-25",
+   "url": "https://thevietnamese.org/2026/11/viet-nams-residents-say-no-to-state-priced-land-and-resettlement/",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "China MFA",
+   "title": "China offers technical support on Thailand–Myanmar river pollution",
+   "date": "2026-11-25",
+   "url": "https://bd.china-embassy.gov.cn/eng/fyrth/202611/t20261125_12067121.htm",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "Straits Times",
+   "title": "Thailand asks China to help halt Myanmar mines over toxic rivers",
+   "date": "2026-11-25",
+   "url": "https://www.straitstimes.com/asia/se-asia/thailand-asks-china-to-help-halt-myanmar-mines-over-toxic-rivers",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "The Nation Thailand",
+   "title": "Thailand skills mismatch deepens as AI reshapes job market",
+   "date": "2026-11-25",
+   "url": "https://www.nationthailand.com/news/general/40073900",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "United Nations LDC Portal",
+   "title": "Lao PDR graduated from LDC status on 24 November 2026",
+   "date": "2026-11-24",
+   "url": "https://www.un.org/ldcportal/en/content/lao-pdr-graduation-status",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "UN-OHRLLS",
+   "title": "A new chapter for Lao PDR as it graduates from the LDC category",
+   "date": "2026-11-24",
+   "url": "https://www.un.org/ohrlls/news/new-chapter-lao-pdr-it-graduates-ldc-category",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "Brunei Prime Minister's Office",
+   "title": "Sultan arrives in Moscow for a state visit",
+   "date": "2026-11-25",
+   "url": "https://www.pmo.gov.bn/his-majesty-arrives-in-moscow-russian-federation-for-a-state-visit/",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "Singapore Ministry of Trade and Industry",
+   "title": "Singapore–Australia transboundary carbon-storage agreement",
+   "date": "2026-11-24",
+   "url": "https://www.meti.gov.sg/newsroom/singapore-australia-agreement-on-transboundary-movement-of-carbon-dioxide-streams-for-the-purposes-of-offshore-geological-sequestration-to-enable-cross-border-carbon-capture-and-storage/",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "Australian DFAT",
+   "title": "Text of Singapore–Australia transboundary CCS agreement",
+   "date": "2026-11-24",
+   "url": "https://www.dfat.gov.au/geo/singapore/singapore-australia-green-economy-agreement/australia-singapore-transboundary-ccs-agreement",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "Prime Minister of Australia",
+   "title": "Australia–Singapore Annual Leaders' Meeting joint statement",
+   "date": "2026-11-24",
+   "url": "https://www.pm.gov.au/media/australia-singapore-annual-leaders-meeting-2026",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "ASEAN",
+   "title": "Secretary-General participates in the 14th AMMDM and 15th COP to AADMER",
+   "date": "2026-11-25",
+   "url": "https://asean.org/secretary-general-of-asean-participates-in-the-14th-ammdm-and-the-15th-cop-to-aadmer/",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "ASEAN",
+   "title": "Ten disaster-management outcome documents adopted under Indonesia's chairmanship",
+   "date": "2026-11-25",
+   "url": "https://asean.org/secretary-general-of-asean-meets-with-head-of-national-disaster-management-authority-bnpb-of-republic-of-indonesia/",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "publisher": "ASEAN",
+   "title": "Lao PDR preparations for 2027 disaster-management chairmanship",
+   "date": "2026-11-25",
+   "url": "https://asean.org/secretary-general-of-asean-meets-with-minister-of-labour-and-social-welfare-deputy-chairperson-and-standing-person-of-central-disaster-management-committee-of-lao-pdr/",
+   "text": null
+  },
+  {
+   "id": "S032",
+   "publisher": "ASEAN",
+   "title": "ASPECT framework for regional disaster response",
+   "date": "2026-11-25",
+   "url": "https://asean.org/asean-leaders-statement-on-the-asean-convergence-on-disaster-response-the-asean-strategic-protocol-for-emergency-and-comprehensive-transformation-aspect-framework-2/",
+   "text": null
+  },
+  {
+   "id": "S033",
+   "publisher": "CNA",
+   "title": "Malaysia to repatriate thousands more Myanmar migrants",
+   "date": "2026-11-24",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-repatriate-myanmar-migrants-2026",
+   "text": null
+  },
+  {
+   "id": "S034",
+   "publisher": "Rappler",
+   "title": "BARMM has a new parliament, but the guns remain",
+   "date": "2026-11-24",
+   "url": "https://www.rappler.com/voices/thought-leaders/barmm-new-parliament-guns-remain/",
+   "text": null
+  },
+  {
+   "id": "S035",
+   "publisher": "Jakarta Globe",
+   "title": "Indonesia offers to be ASEAN oil stockpiling hub",
+   "date": "2026-11-24",
+   "url": "https://jakartaglobe.id/news/indonesia-offers-to-be-asean-oil-stockpiling-hub",
+   "text": null
+  },
+  {
+   "id": "S036",
+   "publisher": "Jakarta Globe",
+   "title": "ASEAN needs USD 405 billion a year to meet rising energy demand",
+   "date": "2026-11-24",
+   "url": "https://jakartaglobe.id/business/asean-needs-405-billion-a-year-to-meet-rising-energy-demand",
+   "text": null
+  },
+  {
+   "id": "S037",
+   "publisher": "The Star",
+   "title": "ASEAN news headlines at 10pm on 25 November",
+   "date": "2026-11-25",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/25/asean-news-headlines-at-10pm-on-wednesday-nov-25-2026",
+   "text": null
+  },
+  {
+   "id": "S038",
+   "publisher": "Lowy Institute",
+   "title": "US aid cuts are hitting Southeast Asia especially hard",
+   "date": "2026-11-25",
+   "url": "https://www.lowyinstitute.org/the-interpreter/us-aid-cuts-are-hitting-southeast-asia-especially-hard",
+   "text": null
+  },
+  {
+   "id": "S039",
+   "publisher": "The Straits Times",
+   "title": "Why ASEAN has struggled to tackle haze, and what a new task force could change",
+   "date": "2026-11-24",
+   "url": "https://www.straitstimes.com/asia/se-asia/why-asean-has-struggled-to-tackle-haze-and-what-a-new-task-force-could-change",
+   "text": null
+  },
+  {
+   "id": "S040",
+   "publisher": "United Nations General Assembly",
+   "title": "Statement on ICJ judgment in The Gambia v. Myanmar",
+   "date": "2026-11-20",
+   "url": "https://www.un.org/pga/81/documents/speeches/icj-judgment-gambia-v-myanmar-20-november-2026/",
+   "text": null
+  },
+  {
+   "id": "S041",
+   "publisher": "Bisnis Indonesia",
+   "title": "Indonesia Ajukan Diri Jadi Hub Cadangan Minyak Asean",
+   "date": "2026-11-24",
+   "url": "https://ekonomi.bisnis.com/read/20261124/44/2023911/indonesia-ajukan-diri-jadi-hub-cadangan-minyak-asean",
+   "text": null
+  }
+ ]
+}

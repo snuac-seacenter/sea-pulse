@@ -1,0 +1,880 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-11-27",
+ "weekday": "금",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-11-26 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "미국 무역대표부는 14개 경제권의 제조업 구조적 과잉생산 관행을 301조상 조치 대상으로 판단하고 관세안을 내놨다. 베트남은 최대 35%, 싱가포르는 20%, 인도네시아·말레이시아·태국·캄보디아는 18%다. 모두 기존 301조 관세를 뺀 상한 제안이며 예외품목과 다른 관세의 처리도 남았다. 1월 5일 의견마감 전에는 시행세율로 읽을 수 없다. [S002·S003]",
+  "베트남 정부는 35%가 즉시 발효되는 세율이 아니라고 확인하고, 2,121개 HS 8단위 품목의 면제 제안과 20% 조정 가능성을 공개했다. 무역흑자 관리와 원산지·우회수출 단속 계획을 대응 카드로 제시했지만, 기업 이전이나 신규 FDI 보류가 확인된 단계는 아니다. [S004·S005]",
+  "국제사법재판소는 11월 19일 미얀마가 2017년 로힝야 대상 작전에서 집단학살협약을 위반했다고 판결했다. 민 아웅 흘라잉 정부는 26일 ‘부적절하다고 보는 요구’에는 따르지 않겠다고 했다. 국가책임을 판단한 ICJ 사건이며, 개인의 형사책임을 다루는 ICC 절차와는 다르다. [S006·S007·S008·S009]",
+  "인도네시아 MPR은 부통령 후보 두 명의 건강검진을 포함한 사실확인을 마쳤고, 12월 1일 지도부·교섭단체 합동회의에 결과를 보고할 예정이다. 승계 절차를 담은 6개 결의안은 11월 30일부터 세부 논의해 12월 10일 의결, 11일 선출·취임을 목표로 한다. [S010·S011·S012]",
+  "말레이시아 총리는 GE16이 2028년 2월 전, 2027년 국경일 전후가 될 수 있다고 말했다. 확정 선거일은 아니다. 사라왁에서는 불출마와 무투표 가능성이 겹쳐 후보등록일인 11월 28일이 실제 경쟁구도를 가르는 첫 검증점이 됐다. [S013·S014·S015]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "us-trade",
+   "issue": "지역경제 · 미 301조 관세안 공개",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "미 301조 관세안 공개",
+   "delta": "미 301조 관세안 공개 [S002·S003]",
+   "next_trigger": "1/5 의견마감·1/25 청문",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-us-trade",
+   "issue": "베트남 · 35% 상한에 공식 대응",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "35% 상한에 공식 대응",
+   "delta": "35% 상한에 공식 대응 [S004·S005]",
+   "next_trigger": "면제목록·20% 조정 협상",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "myanmar-icj",
+   "issue": "미얀마 · ICJ 본안판결 뒤 부분 불이행 시사",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "ICJ 본안판결 뒤 부분 불이행 시사",
+   "delta": "ICJ 본안판결 뒤 부분 불이행 시사 [S006·S009]",
+   "next_trigger": "구제명령별 이행계획",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-succession",
+   "issue": "인도네시아 · 부통령 후보 건강·사실검증",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "부통령 후보 건강·사실검증",
+   "delta": "부통령 후보 건강·사실검증 [S010·S012]",
+   "next_trigger": "12/1 합동회의 보고",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "말레이시아 · GE16 2027년 국경일 전후 언급",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "GE16 2027년 국경일 전후 언급",
+   "delta": "GE16 2027년 국경일 전후 언급 [S013·S014]",
+   "next_trigger": "공식 해산·선거위 일정",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-minwage",
+   "issue": "말레이시아 · 최저임금 새 집행수치 없음",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "최저임금 새 집행수치 없음",
+   "delta": "최저임금 새 집행수치 없음 [S016]",
+   "next_trigger": "RM2,000 관보·예외 정의",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-myanmar-river-pollution",
+   "issue": "태국 · 미얀마와 하천·광산 공동점검 합의",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "미얀마와 하천·광산 공동점검 합의",
+   "delta": "미얀마와 하천·광산 공동점검 합의 [S022·S023]",
+   "next_trigger": "8개 지점 시료·광산 접근",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-platform-governance",
+   "issue": "디지털 · MCMC가 구글에 RM6억 청구",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "MCMC가 구글에 RM6억 청구",
+   "delta": "MCMC가 구글에 RM6억 청구 [S017]",
+   "next_trigger": "법원 답변·플랫폼 조치",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-data-centre-power",
+   "issue": "에너지 · 데이터센터 전력수요 급증 전망",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "데이터센터 전력수요 급증 전망",
+   "delta": "데이터센터 전력수요 급증 전망 [S018]",
+   "next_trigger": "계통접속·조달계약",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-succession",
+    "digital-ai"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "부통령 승계는 결과보고를 기다리는 단계",
+     "text": "MPR 검증팀은 25~26일 경찰·재무부·부패방지위원회 자료와 두 후보의 건강 상태를 확인했다. 수기오노와 안디 암란 술라이만 가운데 누가 적격인지에 대한 결론은 아직 공개되지 않았다. 12월 1일 합동회의가 적격 여부를 판단하고, 선출 방식은 6개 결의안 논의에서 합의 또는 표결로 정한다. [S010·S011·S012]"
+    },
+    {
+     "label": "트랜스칼리만탄 철도는 기본합의",
+     "text": "교통부가 지켜보는 가운데 중국철도공정집단과 PT Nusa Investama Utama가 칼리만탄 철도망 기본합의를 체결했다. 정부는 이를 자바 밖 연결망의 출발점으로 설명했지만 노선·사업비·금융조달·환경허가는 아직 확정되지 않았다. [S019]"
+    },
+    {
+     "label": "AI 투자 발표와 허가 리스크",
+     "text": "정부는 바탐의 엔비디아 연계 데이터센터 공사가 진행 중이라고 밝혔다. 중국계 컨소시엄과의 10개 스마트시티 협력도 500억 달러의 지시적 가치를 담은 양해각서다. 두 사업 모두 미국의 고성능 칩 허가와 전력·용수 연결, 개별 투자계약을 통과해야 한다. [S020·S021]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 1일 적격 판정, 10일 결의안 의결문, 11일 표결방식을 확인한다. / 타당성조사 발주, 162km 1단계 노선의 좌표, 자금조달 계약과 환경영향평가를 본다. / 서버 수출허가, 전력구매계약, 착공·투자승인 문서를 각각 확인한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-state-elections-2026",
+    "my-minwage",
+    "malaysia-politics",
+    "my-platform-governance"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "GE16 발언은 창을 좁혔지만 날짜를 정하지 않았다",
+     "text": "안와르 총리는 총선이 2028년 2월 전에 열려야 하며 2027년 국경일 전후가 될 수 있다고 말했다. 이는 법적 기한과 정치적 선호를 함께 언급한 발언이다. 의회 해산이나 선거위원회 일정 공고가 없어 공식 선거일로 쓸 수 없다. [S013·S014]"
+    },
+    {
+     "label": "사라왁 선거 특집",
+     "text": "Bersatu는 출마하지 않기로 했고 연방 연립정부 일부 정당도 GPS와의 협력을 이유로 경쟁을 피했다. 시민단체가 최대 절반 선거구의 무투표 가능성을 경고했지만 이는 후보등록 전 추정이다. 11월 28일 등록표가 나온 뒤에야 실제 경쟁률을 계산할 수 있다. [S001·S015]"
+    },
+    {
+     "label": "최저임금 집중 추적",
+     "text": "26일 새 집행 통계나 RM2,000 시행문서는 확인되지 않았다. 전일 공개된 점검·기소 수치를 반복하지 않고, 현행 RM1,700의 체불 회수와 2027년 6월 전환 규정만 추적선에 남겼다. [S016]"
+    },
+    {
+     "label": "구글 소송은 플랫폼 규제의 법정 단계",
+     "text": "MCMC는 유튜브의 도박·사기 등 유해 콘텐츠 대응이 법정의무와 허가조건을 위반했다며 구글을 상대로 두 건의 민사소송을 냈다. 청구액은 합계 RM6억이다. 당국 주장과 손해액은 법원 판단 전이며, 올해 신고 7만4,703건 가운데 99.8%가 온라인 도박 관련이었다. [S017]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "총리의 해산 요청, 국왕 재가, 선거위원회의 영장·후보등록·투표일 공고를 순서대로 확인한다. / 무투표 당선 수, 무소속·정당 이탈 후보, 도시권 DAP 선거구의 다자대결을 기록한다. / 관보 문안, 중소기업 예외의 매출기준, 사바·사라왁을 포함한 주별 반복위반 처분을 확인한다. / 구글의 답변서, 법원의 관할·책임 판단, 삭제시간 개선 자료를 본다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "us-trade"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "1단계 미국 절차와 상한",
+     "text": "USTR은 베트남의 제조업 정책·토지계획·금융배분·노동집행·비시장경제권발 우회수출 등을 문제 삼아 최대 35% 추가관세를 제안했다. 기존 301조 관세를 차감하고 일부 품목은 면제하는 구조다. 결정은 ‘조치 가능’ 판단이고 세율안은 아직 시행되지 않았다. [S002·S003]"
+    },
+    {
+     "label": "2단계 품목과 기존 관세의 경계",
+     "text": "베트남 산업무역부는 면제 제안이 HS 8단위 2,121개 품목이라고 설명했다. 상호무역협정이 미국 우려에 대응하면 20%를 고려할 수 있으며, 232조·기존 301조 관세와의 중복 조정도 논의 대상이다. 기업별 부담은 최종 HS 목록과 기존 세율을 대조하기 전 계산할 수 없다. [S002·S004]"
+    },
+    {
+     "label": "3단계 정책과 FDI 반응",
+     "text": "하노이는 무역흑자 관리, 원산지 사기·불법 환적 방지, 강제노동 생산품 수입금지 집행을 담은 2026~2030 계획을 대응 근거로 내세웠다. 1~10월 대미 수출이 1,594억 달러라는 공식 집계는 노출 규모를 보여주지만, 생산 이전이나 신규 FDI 취소를 입증하지는 않는다. [S004]"
+    },
+    {
+     "label": "4단계 협상 시계",
+     "text": "산업무역부와 외교부는 미국 절차에 참여하고 직접 협의를 이어가겠다고 밝혔다. 베트남 정부는 최종결정 시점을 이르면 2027년 2월, 늦어도 3월 11일로 본다. 그 사이 35%와 20%는 시나리오 값이지 확정세율이 아니다. [S004·S005]"
+    },
+    {
+     "label": "별도 정책선  국가계획과 원전",
+     "text": "2030 국가종합계획 행동계획은 연평균 10% 성장과 제조업·디지털·에너지 인프라 확충을 제시했다. 일본·러시아·한국과의 원전 협력은 서로 다른 기술·시기를 다루지만, 금융조달·규제기관 역량·프로젝트 허가는 아직 연결되지 않았다. 301조 대응과 원전 협력을 하나의 인과관계로 묶지 않았다. [S028·S031]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "1월 5일 의견서와 면제목록 개정, 1월 25일 청문기록을 확인한다. / 주요 수출품의 HS 코드별 면제·중복 여부와 원산지 판정 기준을 확인한다. / 미국향 생산비중이 큰 업종의 주문·투자변경 공시와 베트남의 집행 세칙을 분리해 추적한다. / 의견마감, 청문, 상호무역협정 문안, 최종 관보를 차례대로 대조한다. / 국가계획의 부처별 예산, 원전 프로젝트의 사업허가·금융계약·안전규제 책임선을 확인한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-icj",
+    "duterte-icc"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "ICJ 판결과 집행의 간극",
+     "text": "ICJ는 국가인 미얀마가 집단학살협약을 위반했다고 판단하고 안전한 귀환, 배상, 차별 방지, 수사·기소 등 구제를 명령했다. 군부 정부는 판결이 일방적이라고 반박한 뒤 일부 요구를 따르지 않겠다고 밝혔다. 판결은 최종적이고 구속력이 있으나 법원이 직접 강제집행하지는 않는다. [S006·S007·S008·S009]"
+    },
+    {
+     "label": "ICJ와 ICC를 섞지 않기",
+     "text": "ICJ 사건은 감비아가 미얀마의 국가책임을 물은 국가 간 분쟁이다. ICC는 개인의 국제범죄 형사책임을 다루며 별도 관할·증거·영장 절차를 따른다. 26일 일부 보도의 ‘ICC 판결’ 표현은 원문 대조 결과 ICJ 판결로 수정했다. [S006·S009]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "미얀마가 제출하는 이행계획, 로힝야 귀환 조건, 국내 수사 착수 여부를 본다. / 후속 보도에서 재판소 명칭, 당사자, 명령 대상이 정확히 구분되는지 확인한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "캄보디아와 메콩 협력",
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [
+    "asean-delivery"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "골든드래곤 훈련과 하노이 정상회의",
+     "text": "중국과 캄보디아는 11월 25일부터 리암 해군기지 등에서 대테러·해적퇴치·인도적 지원 훈련을 시작했다. 약 3,000명이 참가하는 최대 규모로 보도됐지만 중국 국방부 발표는 병력 총수보다 훈련 기간과 임무를 확인한다. 훈련이 끝나기 전인 28일에는 하노이에서 CLMV·ACMECS 정상회의가 열린다. [S026·S027]"
+    },
+    {
+     "label": "온라인 사기 대응의 검증 기준",
+     "text": "캄보디아 사기단지의 이동·분산을 지적한 연구는 단속 건수만으로 피해 감소를 평가하기 어렵다고 경고한다. 오늘 목록의 분석은 정책 성과가 아니라 감시 가설로 사용했다. [S001]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "훈련 종료 결과, 장비·기지 이용범위, 정상회의 공동문서의 연결망·사기범죄 대응 조항을 본다. / 체포 뒤 기소·피해자 보호·단지 폐쇄와 다른 지역으로의 이전을 함께 추적한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국과 필리핀",
+   "countries": [
+    "TH",
+    "PH"
+   ],
+   "issue_ids": [
+    "th-myanmar-river-pollution"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "태국 국경하천 공동점검",
+     "text": "태국과 미얀마는 25~26일 회의에서 국경하천과 상류 광산을 공동 점검하기로 했다. 시료채취·오염원 조사·보건·주민참여 네 작업반이 양국 8개 지점을 다룬다. 광산 중단이나 책임 배분은 아직 합의되지 않았다. [S022·S023]"
+    },
+    {
+     "label": "필리핀의 치누크 요청",
+     "text": "국방부는 20억 달러 초과 미 해외군사금융 대출 구상에서 CH-47 치누크 6대를 조달해 달라고 요청했다. 훈련과 군수지원이 포함되지만 미국 정부 승인·계약·인도는 남아 있다. EDCA 시설의 법적 지위와 장비조달은 별도 사안이다. [S024·S025]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "점검일, 시료의 중금속 수치, 미얀마 내 광산 접근기록과 후속조치를 확인한다. / 미 의회 통보, 대출조건, 계약금액, 2029년 인도계획을 확인한다.",
+   "update": null
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN과 지역협력",
+   "countries": [],
+   "issue_ids": [
+    "asean-delivery"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "CLMV와 ACMECS",
+     "text": "하노이는 11월 28일 CLMV 정상회의와 ACMECS 정상회의를 개최한다. 베트남은 CLMV 의장국, 미얀마는 ACMECS 의장국이다. 공동문서는 아직 나오지 않았다. [S027]"
+    },
+    {
+     "label": "국방비와 성장",
+     "text": "Fulcrum 2026/284와 ADB 연구는 국방비 증가의 성장효과가 재정여력·조달구성·분쟁노출에 따라 달라진다고 본다. 신흥국 평균의 산출효과를 장기 생산성 효과로 단정할 수 없다. [S029·S030]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "special",
+   "heading": null,
+   "title": "특별 분석  301조 제안이 만든 정책 시계",
+   "countries": [
+    "ID",
+    "MY",
+    "TH",
+    "VN",
+    "SG",
+    "KH"
+   ],
+   "issue_ids": [
+    "us-trade",
+    "th-kh-border"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "이번 조치는 조사결정과 관세제안을 한 문서에 담았다. USTR이 14개 경제권의 관행을 조치 가능하다고 판단한 것은 확정됐지만, 동남아 6개국에 제시된 숫자는 상한이다. 예외품목, 기존 301·232조 관세, 상호무역협정의 약속을 반영해 낮아질 수 있다. [S002·S003]"
+    },
+    {
+     "label": null,
+     "text": "비교 가능한 값은 베트남 35%, 싱가포르 20%, 인도네시아·말레이시아·태국·캄보디아 18%다. 베트남에는 협정 성립 시 20%를 고려하는 별도 경로가 적시됐다. 동일한 18%라도 품목구성·미국시장 의존·기존 관세가 달라 국가별 충격을 같은 크기로 볼 수 없다. [S002]"
+    },
+    {
+     "label": null,
+     "text": "기업이 지금 확인할 자료는 헤드라인 세율보다 HS 8단위 면제목록, 원산지 판정, 기존 관세와의 합산 방식이다. 정부 대응은 1월 5일 의견서와 25일 청문기록에서 드러난다. 최종 관보가 나오기 전 생산 이전을 확정 반응으로 쓰지 않는다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 노동·사회정책·소비",
+   "title": "디지털과 AI",
+   "countries": [
+    "ID",
+    "MY"
+   ],
+   "issue_ids": [
+    "digital-ai",
+    "my-platform-governance",
+    "asean-data-centre-power"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ACE는 ASEAN 데이터센터 전력사용이 2023년 약 20TWh에서 2035년 171~258TWh로 늘 수 있다고 모델링했다. 2025~2030년 전력수요 증가분의 20.7%를 차지한다는 값도 시나리오 추정치다. 데이터센터 건설은 2~5년, 발전·송전망 보강은 5~8년 이상 걸릴 수 있어 접속대기와 조달계약이 입지경쟁을 좌우한다. [S018]"
+    },
+    {
+     "label": null,
+     "text": "인도네시아의 바탐 데이터센터와 스마트시티 양해각서는 AI 투자의 공급 측면을 보여준다. 말레이시아의 구글 소송은 서비스 운영의 책임선을 법정으로 옮긴다. 같은 ‘디지털’ 항목이지만 하나는 칩·전력·용수, 다른 하나는 삭제기록·허가조건·손해입증으로 검증자료가 다르다. [S017·S020·S021]"
+    },
+    {
+     "label": null,
+     "text": "음성 AI를 공공서비스에 쓰자는 제안은 ISEAS 목록에 포함됐지만, 오늘 확인된 신규 조달·법적 근거는 없었다. [S001]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "11개국 상태판",
+   "title": "11개국 상태판",
+   "countries": [],
+   "issue_ids": [
+    "id-succession",
+    "my-state-elections-2026",
+    "myanmar-icj",
+    "th-myanmar-river-pollution",
+    "asean-delivery",
+    "us-trade",
+    "malaysia-politics"
+   ],
+   "lede": null,
+   "paragraphs": [],
+   "table": {
+    "title": null,
+    "columns": [
+     "국가",
+     "상태",
+     "확인된 변화",
+     "다음 문서"
+    ],
+    "rows": [
+     [
+      "브루나이",
+      "QUIET",
+      "중대 신규자료 없음",
+      "공식 발표"
+     ],
+     [
+      "캄보디아",
+      "UP",
+      "중국 합동훈련·CLMV 참석",
+      "훈련결과·정상문서"
+     ],
+     [
+      "인도네시아",
+      "UP",
+      "부통령 검증·철도 기본합의",
+      "12/1 판정·타당성조사"
+     ],
+     [
+      "라오스",
+      "CONT",
+      "CLMV·ACMECS 참석",
+      "정상 공동문서"
+     ],
+     [
+      "말레이시아",
+      "UP",
+      "GE16 발언·사라왁 등록 대기",
+      "11/28 후보등록"
+     ],
+     [
+      "미얀마",
+      "UP",
+      "ICJ 판결 불이행 가능성 시사",
+      "구제명령 이행계획"
+     ],
+     [
+      "필리핀",
+      "SIGNAL",
+      "치누크 6대 요청",
+      "미 승인·계약"
+     ],
+     [
+      "싱가포르",
+      "UP",
+      "미 301조 20% 상한 제안",
+      "예외·협상결과"
+     ],
+     [
+      "태국",
+      "UP",
+      "국경하천 공동점검 합의",
+      "8개 지점 검사결과"
+     ],
+     [
+      "동티모르",
+      "QUIET",
+      "중대 신규자료 없음",
+      "공식 발표"
+     ],
+     [
+      "베트남",
+      "UP",
+      "미 301조 35% 상한 대응",
+      "1/5 의견서·협정문"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": "myanmar-icj",
+   "issue": "미얀마 · ICJ 본안판결 뒤 부분 불이행 시사",
+   "status": "ICJ 본안판결 뒤 부분 불이행 시사",
+   "events": [
+    {
+     "date": "2026-11-19",
+     "text": "ICJ: 미얀마 집단학살협약 위반 판결",
+     "note": "판결"
+    },
+    {
+     "date": "2026-11-26",
+     "text": "미얀마 정부: ICJ 요구 일부 불이행 시사",
+     "note": "반응"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "베트남",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-21",
+     "text": "베트남: 무역흑자·국제무역 위험관리 계획",
+     "note": "정부결정"
+    }
+   ]
+  },
+  {
+   "issue_id": "us-trade",
+   "issue": "지역경제 · 미 301조 관세안 공개",
+   "status": "미 301조 관세안 공개",
+   "events": [
+    {
+     "date": "2026-11-25",
+     "text": "USTR: 14개 경제권 301조 결정·관세안",
+     "note": "제안"
+    }
+   ]
+  },
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "말레이시아 · GE16 2027년 국경일 전후 언급",
+   "status": "GE16 2027년 국경일 전후 언급",
+   "events": [
+    {
+     "date": "2026-11-25",
+     "text": "말레이시아: 총리가 GE16 시간대 언급",
+     "note": "정치신호"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "캄보디아·중국",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-25",
+     "text": "캄보디아·중국: 골든드래곤 훈련 개시",
+     "note": "훈련"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "인도네시아·중국 기업",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-25",
+     "text": "인도네시아·중국 기업: 칼리만탄 철도 기본합의",
+     "note": "서명"
+    }
+   ]
+  },
+  {
+   "issue_id": "th-myanmar-river-pollution",
+   "issue": "태국 · 미얀마와 하천·광산 공동점검 합의",
+   "status": "미얀마와 하천·광산 공동점검 합의",
+   "events": [
+    {
+     "date": "2026-11-25~26",
+     "text": "태국·미얀마: 하천 공동점검 작업반 합의",
+     "note": "합의"
+    }
+   ]
+  },
+  {
+   "issue_id": "id-succession",
+   "issue": "인도네시아 · 부통령 후보 건강·사실검증",
+   "status": "부통령 후보 건강·사실검증",
+   "events": [
+    {
+     "date": "2026-11-26",
+     "text": "MPR: 부통령 후보 건강·사실검증",
+     "note": "검증"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "필리핀",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-26",
+     "text": "필리핀: 치누크 6대 금융지원 요청 공개",
+     "note": "요청"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "11월 28일: 사라왁 후보등록 뒤 무투표·무소속·다자대결 선거구 수.",
+  "11월 28일: CLMV·ACMECS 공동문서의 연결망·온라인 사기·국경무역 조항.",
+  "12월 1일: 인도네시아 MPR 합동회의의 부통령 후보 적격 판정.",
+  "12월 10~11일: MPR 결의안 의결과 부통령 선출·취임 방식.",
+  "2027년 1월 5일: USTR 301조 의견서·청문 참가 신청 마감.",
+  "2027년 1월 25일: 301조 제안조치 공개청문 시작. / 말레이시아 최저임금: RM2,000 시행 관보와 중소기업 예외 정의."
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "ISEAS Library",
+   "title": "Daily News on Southeast Asia – 26 November 2026",
+   "date": "2026-11-26",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261126",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "USTR",
+   "title": "Determinations and proposed actions in 14 Section 301 investigations",
+   "date": "2026-11-25",
+   "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "USTR",
+   "title": "Section 301 structural excess capacity case documents",
+   "date": "2026-11-25",
+   "url": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "Vietnam Ministry of Industry and Trade",
+   "title": "US preliminary Section 301 findings and proposed tariff",
+   "date": "2026-11-26",
+   "url": "https://moit.gov.vn/tin-tuc/hoa-ky-ban-hanh-ket-luan-so-bo-trong-vu-viec-dieu-tra-theo-muc-301-ve-du-thua-cong-suat.html",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "Vietnam MFA",
+   "title": "Regular press conference on the US tariff proposal",
+   "date": "2026-11-26",
+   "url": "https://mofa.gov.vn/vi/tin-chi-tiet/chi-tiet/hop-bao-thuong-ky-ngay-26-thang-11-nam-2026-63639-254.html",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "International Court of Justice",
+   "title": "Judgment in The Gambia v Myanmar",
+   "date": "2026-11-19",
+   "url": "https://www.refworld.org/sites/default/files/2026-11/178-20261119-jud-01-00-en.pdf",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "United Nations",
+   "title": "Secretary-General statement on the ICJ judgment",
+   "date": "2026-11-19",
+   "url": "https://myanmar.un.org/en/326406-statement-secretary-general-international-court-justice-judgment-%E2%80%9C-gambia-v-myanmar%E2%80%9D",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "Myanmar MFA",
+   "title": "Statement on the ICJ judgment",
+   "date": "2026-11-20",
+   "url": "https://www.mofa.gov.mm/en/press-statement-by-the-ministry-of-foreign-affairs-of-the-republic-of-the-union-of-myanmar-on-the-judgment-of-the-international-court-of-justice-delivered-on-19-november-2026/",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "AP",
+   "title": "Myanmar leader says country will not fully comply with ICJ requirements",
+   "date": "2026-11-26",
+   "url": "https://apnews.com/article/2722adf3c380f04c4ff627340f04d45d",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "MPR RI",
+   "title": "Verification of vice-presidential nominees on 25–26 November",
+   "date": "2026-11-24",
+   "url": "https://www.mpr.go.id/berita/ahmad-basarah-verifikasi-bakal-calon-wapres-25-26-november-2026",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "MPR RI",
+   "title": "Six draft resolutions for the vice-presidential succession",
+   "date": "2026-11-25",
+   "url": "https://mpr.go.id/berita/panitia-ad-hoc-mpr-enam-rancangan-tap-pengisian-wapres",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "MPR RI",
+   "title": "Health examinations of both vice-presidential nominees",
+   "date": "2026-11-26",
+   "url": "https://www.mpr.go.id/album/eyJpdiI6IkhXYnUwRkJnK1c4aFZHK0ZOZW1SZVE9PSIsInZhbHVlIjoiV0k0azhTeTJpUDlFSUhOWnFpZWhKQT09IiwibWFjIjoiZDlkYzlhNjY4NzMxYjkwODI4ZjBhNzI4YWEwNjBiMWM3ODY1MTIzNTE5MTE4ODBlZDJlYmRiNWEwMjc4YmZlMiIsInRhZyI6IiJ9/Pokja-III-Tim-Verifikasi-MPR-RI-Mendampingi-Pemeriksaan-Kesehatan-Calon-Wakil-Presiden-di-RSPAD",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "Malaysia Prime Minister's Office",
+   "title": "Verbatim Dialog Negara interview",
+   "date": "2026-11-26",
+   "url": "https://www.pmo.gov.my/ms/ucapanterkini/teks-verbatim-rakaman-program-dialog-negara-bersama-yab-perdana-menteri-terbitan-rtm/",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "Malay Mail",
+   "title": "Anwar says GE16 likely around National Day 2027",
+   "date": "2026-11-26",
+   "url": "https://www.malaymail.com/news/malaysia/2026/11/26/dialog-negara-anwar-seeks-fresh-mandate-with-ge16-due-before-february-2028/244783",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "Free Malaysia Today",
+   "title": "Bersatu to sit out Sarawak polls",
+   "date": "2026-11-25",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/25/bersatu-to-sit-out-sarawak-polls-says-azmin/",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "Parliament of Malaysia",
+   "title": "Minimum-wage compliance and enforcement statistics",
+   "date": "2026-11-23",
+   "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23?search=undefined",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "Bernama",
+   "title": "MCMC sues Google for RM600 million over YouTube content",
+   "date": "2026-11-25",
+   "url": "https://web26.bernama.com/en/region/news.php?id=2639231",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "ASEAN Centre for Energy",
+   "title": "Powering Data Centre Growth in the Age of AI",
+   "date": "2026-11-12",
+   "url": "https://aebf.aseanenergy.org/index.php/publications/powering-data-centre-growth-in-the-age-of-ai",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "Indonesia Ministry of Transportation",
+   "title": "Framework agreement for Trans-Kalimantan Railway",
+   "date": "2026-11-25",
+   "url": "https://www.kemenhub.go.id/post/read/kemenhub-dukung-pengembangan-kereta-api-di-kalimantan-melalui-kerja-sama-indonesia-tiongkok",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "Indonesia Presidential Secretariat",
+   "title": "Four Indonesia–China cooperation packages worth USD 71.8 billion",
+   "date": "2026-11-18",
+   "url": "https://www.youtube.com/watch?v=CRUh4HGg0q8",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "CNN Indonesia",
+   "title": "Government says Nvidia-linked Batam data-centre construction continues",
+   "date": "2026-11-26",
+   "url": "https://www.cnnindonesia.com/ekonomi/20261125163528-532-1431447/ekspor-nvidia-dibatasi-airlangga-yakin-investasi-data-center-ri-aman",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "Thailand MFA",
+   "title": "Thailand–Myanmar working group on transboundary river water quality",
+   "date": "2026-11-24",
+   "url": "https://www.mfa.go.th/en/content/jcthmm-eng?cate=5d5bcb4e15e39c306000683e&menu=5d5bd3da15e39c306002aafa",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "Thai PBS World",
+   "title": "Thailand and Myanmar agree on joint river and mine inspections",
+   "date": "2026-11-26",
+   "url": "https://www.thaipbsworld.com/pollution/573373",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "Philippine News Agency",
+   "title": "Chinook plan includes training and logistics support",
+   "date": "2026-11-26",
+   "url": "https://www.pna.gov.ph/article/chinook-acquisition-program-includes-training-logistics-support-dnd-chief",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "White House",
+   "title": "US–Philippines FMF loan package of more than USD 2 billion",
+   "date": "2026-11-18",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-secures-historic-economic-deals-for-american-workers-and-strengthens-americas-leadership-in-asia/",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "China Ministry of National Defense",
+   "title": "Golden Dragon 2026 troops arrive in Cambodia",
+   "date": "2026-11-25",
+   "url": "https://eng.mod.gov.cn/2025xb/N/T/16501985.html",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "Vietnam Government News",
+   "title": "CLMV and ACMECS summits to be held in Hanoi",
+   "date": "2026-11-24",
+   "url": "https://en.baochinhphu.vn/viet-nam-to-host-clvm-summit-and-acmesc-summits-this-week-111261124214652201.htm",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "Vietnam Government News",
+   "title": "Action plan for national master plan towards 2030",
+   "date": "2026-11-23",
+   "url": "https://en.baochinhphu.vn/viet-nams-major-development-goals-through-2030-11126112309271154.htm",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "Fulcrum",
+   "title": "Will Greater Defence Spending by ASEAN Countries Compromise Their Economic Growth",
+   "date": "2026-10-14",
+   "url": "https://fulcrum.sg/article/commentaries/will-greater-defence-spending-by-asean-countries-compromise-their-economic-growth/",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "Asian Development Bank",
+   "title": "Bullets and Budgets Measuring Defense Spending Multipliers",
+   "date": "2026-07-01",
+   "url": "https://www.adb.org/publications/bullets-budgets-measuring-defense-spending-multipliers",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "publisher": "The Vietnamese Magazine",
+   "title": "Vietnam's nuclear partnerships and domestic capacity",
+   "date": "2026-11-26",
+   "url": "https://thevietnamese.org/2026/11/viet-nams-nuclear-gambit-to-lams-strategic-play-between-global-powers/",
+   "text": null
+  }
+ ]
+}

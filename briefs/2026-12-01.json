@@ -1,0 +1,983 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-01",
+ "weekday": "화",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-11-30 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "인도네시아 부통령 선출을 앞두고 수기오노에게 공개 지지가 모였다. 게린드라·나스뎀·골카르·PAN이 지지 의사를 밝혔지만, MPR 검증팀의 12월 1일 문서 완결성 판단과 본회의 표결은 남아 있다. 지지선언을 당선 확정으로 바꿔 읽을 단계는 아니다. [S002·S003·S004]",
+  "프라보워 대통령은 전 경찰청장 리스티요 시깃이 자신을 제거하고 살해하려 했다고 주장했다. 연설에서는 이를 뒷받침할 증거가 제시되지 않았다. 전 경찰청장에 대한 내부 윤리처분과 형사재판의 유죄판결도 구별해야 한다. [S005·S006]",
+  "말레이시아에서는 안와르 총리가 앤서니 록 교통장관의 사임을 수리하지 않은 채 복귀를 요청했다. 사라왁에서는 PKR 주 지도부가 DAP·PBDS 지지 호소를 공식 입장으로 인정하지 않았고, 청년조직은 개인 자격의 지원을 허용했다. 연방 연정의 유지와 주 선거 현장의 선택이 같은 명령선으로 움직이지 않는다. [S011·S012·S014·S015]",
+  "미얀마에서는 국제사법재판소가 국가의 집단학살 책임을 인정한 뒤 군정·민족주의 시위대·국민통합정부가 서로 다른 반응을 내놨다. 판결은 국가책임에 관한 최종 판단이다. 개인의 형사책임을 다루는 국제형사재판소 절차와 섞을 수 없다. [S019·S020·S021·S022]",
+  "필리핀 해안경비대는 정부 승인 없이 배타적경제수역에 들어온 중국 연구선 탄쒀얼하오에 항공기와 순찰함을 보냈다. 같은 날 헤이그에서는 로드리고 두테르테 전 대통령의 국제형사재판소 본안재판이 시작됐고, 피고인은 세 혐의 모두에 무죄를 주장했다. 해양법 집행과 국제형사재판은 별개의 사건이다. [S024·S025·S035]",
+  "베트남의 정의로운 에너지 전환 파트너십은 155억 달러를 3~5년에 걸쳐 동원하겠다는 약속에서 출발했다. 베트남 산업무역부가 확인한 현재 성과는 50개 후보사업, 필요자금 110억 달러 이상, 자금조달에 성공한 3개 사업 약 8억 달러다. 155억 달러 전체가 약정·집행됐다는 뜻은 아니다. [S027·S028·S029]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "id-succession",
+   "issue": "인도네시아 · 수기오노 공개지지 4개 정당",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "수기오노 공개지지 4개 정당",
+   "delta": "수기오노 공개지지 4개 정당 [S002·S004]",
+   "next_trigger": "12/1 MPR 완결성 판단",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-presidential-allegations",
+   "issue": "인도네시아 법치",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "대통령의 살해·전복 주장",
+   "delta": "대통령의 살해·전복 주장 [S005·S006]",
+   "next_trigger": "증거공개·정식 기소",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "말레이시아 · 록 사임 미수리·복귀 요청",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "록 사임 미수리·복귀 요청",
+   "delta": "록 사임 미수리·복귀 요청 [S011·S012]",
+   "next_trigger": "장관 복귀 또는 후임 지명",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-state-elections-2026",
+   "issue": "사라왁 선거",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "PKR 공식선과 개인지원 분화",
+   "delta": "PKR 공식선과 개인지원 분화 [S013·S014·S015]",
+   "next_trigger": "12/8·12/12 투표",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "myanmar-icj",
+   "issue": "미얀마 · ICJ 판결 뒤 반응 분기",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "ICJ 판결 뒤 반응 분기",
+   "delta": "ICJ 판결 뒤 반응 분기 [S019·S023]",
+   "next_trigger": "이행조치·ASEAN 공식결정",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "duterte-icc",
+   "issue": "필리핀 · ICC 본안재판 개시·연구선 대응",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "ICC 본안재판 개시·연구선 대응",
+   "delta": "ICC 본안재판 개시·연구선 대응 [S024·S025]",
+   "next_trigger": "첫 증인·선박 퇴거 여부",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-jetp",
+   "issue": "베트남 JETP",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "3개 사업 약 8억 달러 조달",
+   "delta": "3개 사업 약 8억 달러 조달 [S027·S028]",
+   "next_trigger": "금융종결·대출조건·사회대책",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-data-centre-power",
+   "issue": "말레이시아 디지털",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "데이터센터 전력수요 확대",
+   "delta": "데이터센터 전력수요 확대 [S017·S018]",
+   "next_trigger": "실제 사용량·계통 증설",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-succession",
+    "id-presidential-allegations"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "수기오노 우세와 적격판정은 다른 절차",
+     "text": "게린드라·나스뎀·골카르·PAN이 수기오노 지지를 공개했다. 네 정당의 MPR 의석을 그대로 합치면 선두 구도가 만들어지지만, 의원별 투표와 아직 입장을 내지 않은 정당의 선택은 확정되지 않았다. 안디 암란 술라이만은 남술라웨시 출신 DPD 인사들의 지지를 확보했다. [S004]"
+    },
+    {
+     "label": null,
+     "text": "MPR 검증팀은 신원·국적·학력·납세·재산·형사기록·건강자료를 확인했고 12월 1일 전체회의에서 서류가 ‘완결’됐는지 판단한다. 미비하면 보완기간을 줄 수 있다. 본회의 날짜를 둘러싼 MPR 보도자료가 12월 2일과 11일로 엇갈린 만큼, 최신 소집공고가 기준이 돼야 한다. [S002·S003]"
+    },
+    {
+     "label": "대통령의 살해 주장은 아직 입증자료가 없다",
+     "text": "프라보워는 11월 29일 연설에서 전 경찰청장 리스티요 시깃이 취임 전 정부 전복과 자신에 대한 살해를 모의했다고 말했다. AP와 ABC가 확인한 연설에는 구체적인 증거가 제시되지 않았다. 경찰은 도청·반역 혐의를 수사 중이며 리스티요 시깃은 내부 윤리절차에서 파면됐지만, 형사법원의 유죄판결은 없다. [S005·S006]"
+    },
+    {
+     "label": null,
+     "text": "이 구분은 표현의 강도보다 절차 때문에 필요하다. 대통령 발언, 수사기관의 피의자 지정, 경찰 내부 징계, 법원의 형사판결은 서로 다른 단계다."
+    },
+    {
+     "label": "연료값 인상은 검토 보도, 올해 동결은 공식 방침",
+     "text": "Reuters는 정부 관계자 네 명을 인용해 2027년 초 보조금 연료 가격 인상이 논의됐다고 보도했다. 보도 시점까지 인상폭도 결정도 없었다. 정부 소통기관은 대통령 지시가 없다고 답했고 재무부는 관련 논의를 알지 못한다고 밝혔다. 반면 정부는 2026년 말까지 가격을 올리지 않는다는 방침을 재확인했다. [S007·S008]"
+    },
+    {
+     "label": null,
+     "text": "원유가격과 루피아 약세가 보조금 부담을 키웠다는 설명은 재정압력을 말해줄 뿐, 2027년 가격 결정을 대신하지 않는다."
+    },
+    {
+     "label": "자본시장 단속은 행정제재에서 형사수사로 넓어졌다",
+     "text": "OJK는 11월 21일 주식거래 조작과 공시·재무보고 위반 등 10건에 행정제재를 부과했다. 대통령은 27일 주가조작에 더 강한 대응을 주문했고 경찰은 특정 종목 사건의 피의자를 공개했다. 시장 신뢰 회복은 구호보다 환수액·기소·확정판결로 측정해야 한다. [S009]"
+    },
+    {
+     "label": null,
+     "text": "Danantara가 처음 공개한 2025년 연결재무제표는 자산 1경1,607조 루피아와 순이익 203조4,000억 루피아를 제시했고 감사원은 적정의견을 냈다. 다만 9개월 실적과 12개월 추정치를 같은 성과지표로 섞지 않는 편이 안전하다. [S010]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "검증팀의 완결성 결정문, 본회의 소집공고, 표결방식과 정당별 공식 지침을 대조한다. / 영장·기소장·증거목록의 공개 여부와 피의자 측의 공식 답변을 본다. / 2027년 예산의 에너지보조금 배정, 대통령령·장관고시, Pertamina 보전액을 확인한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-state-elections-2026",
+    "my-minwage",
+    "digital-ai",
+    "malaysia-politics",
+    "asean-data-centre-power"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "록 사임은 제출됐지만 행정상 공석은 확정되지 않았다",
+     "text": "앤서니 록은 11월 10일 교통장관 사임을 발표했다. 안와르는 사표를 수리하지 않고 휴가로 처리했으며 28일에는 복귀를 공개 요청했다. 록은 DAP 사무총장으로서 연정 지지를 철회하지 않았다. 장관직의 불확실성이 곧 DAP의 연정 이탈을 뜻하지는 않는다. [S011·S012]"
+    },
+    {
+     "label": "사라왁 선거 특집  연방 연정의 균열은 지지지침에서 드러났다",
+     "text": "GPS가 29석을 무투표로 확보한 사실은 전일 확정됐다. 11월 30일의 새 변화는 PKR 내부의 지지선 분화다. 사라왁 PKR 지도부는 DAP·PBDS 후보 지지 호소를 당의 공식 방침으로 인정하지 않았다. PKR 청년조직은 당원 개인이 DAP나 GPS를 돕는 것은 막지 않겠다고 밝혔다. [S013·S014·S015]"
+    },
+    {
+     "label": null,
+     "text": "PKR과 Amanah가 출마하지 않은 지역에서 유권자 동원조직이 누구에게 붙는지가 남은 53석의 실제 변수다. GPS 지도부는 이미 당선된 지역에서도 선거운동을 계속하라고 지시했다. 연방정부에서 한편인 GPS와 DAP가 주 선거에서는 경쟁하는 구조가 캠페인 현장에 그대로 나타난다."
+    },
+    {
+     "label": "최저임금 집중 추적",
+     "text": "법정 최저임금은 현재 월 RM1,700이다. 2027년 예산은 6월부터 RM2,000으로 올리고 연매출 RM5,000만 미만 중소기업을 한시적으로 제외하는 방향을 제시했다. 새 최저임금명령과 면제 세칙은 관찰 마감까지 확인되지 않았다. 예산 발표와 사업장별 법적 의무의 발생일을 같게 볼 수 없다. [S016]"
+    },
+    {
+     "label": "데이터센터가 재생에너지 투자를 당기지만 예약수요는 소비량이 아니다",
+     "text": "Fulcrum은 2026년 6월까지 데이터센터가 TNB에 8.35GW를 예약했다고 분석했다. 에너지전환부의 의회 답변은 8월 기준 운영 중인 45개 시설에 공급되는 계통용량을 6.04GW, 2030년 예상 최대수요를 8.39GW로 제시한다. 예약·공급용량·실제 전력소비는 서로 다른 수치다. [S017·S018]"
+    },
+    {
+     "label": null,
+     "text": "재생에너지 직접구매와 저장장치 투자가 늘 수 있지만, 수요가 둔화되면 계통증설과 발전자산의 회수 위험도 커진다. 2035년 데이터센터 소비가 반도 전력수요의 31%에 이를 수 있다는 값은 정부 전망이지 확정 소비량이 아니다. [S038]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "총리실의 수리 여부, 관보·내각명단, 록의 업무 복귀 또는 후임 임명을 확인한다. / DAP 출마 14곳에서 PKR 조직의 실제 동원, 농촌 다약계 경합지의 투표율, 12월 8일 조기투표를 본다. / 인적자원부 관보, 매출 산정기간, 면제 종료일, 사라왁 노동당국의 집행계획을 확인한다. / 시설별 상업가동, 실제 최대수요, 30% 재생에너지 조달조건, 계통증설 비용의 부담주체를 본다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-icj"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "ICJ 판결 뒤 세 갈래 반응",
+     "text": "국제사법재판소는 11월 19일 미얀마가 북부 라카인주의 로힝야 집단에 집단학살을 저질렀다고 판단했다. 이는 집단학살방지협약상 국가책임에 관한 최종판결이다. 군정 외교부는 판단을 거부했고, 국민통합정부는 재판소 권위와 판결을 존중한다고 밝혔다. 29일 바고에서는 승려와 민족주의 단체가 판결 반대 시위를 열었다. [S019·S020·S021·S022]"
+    },
+    {
+     "label": null,
+     "text": "군정의 ‘부적절한 부분은 따르지 않겠다’는 발언은 이행 거부의 정치적 선언이다. 판결 효력이 사라지거나 항소절차가 열린다는 의미는 아니다. 반대로 국민통합정부의 환영도 집행권한 확보를 뜻하지 않는다."
+    },
+    {
+     "label": "ASEAN 탈퇴 언급은 결정이 아니다",
+     "text": "ASEAN 정상들은 11월 15일 5개 합의사항의 실질적 진전이 있을 때까지 정상회의와 외교장관회의에 미얀마의 비정치적 대표만 받기로 했다. 부문별 장관회의 참여는 제한하지 않았다. 군정 주변의 탈퇴 언급은 불만과 협상압박으로 보도됐지만, 탈퇴 통보나 국내 법적 절차는 확인되지 않았다. [S023]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "미얀마 정부의 구체적 이행계획, 피해자 배상·귀환 관련 후속문서, 유엔과 방글라데시의 대응을 확인한다. / 2027년 싱가포르 의장국의 초청장, 군정의 공식 외교문서, 단계적 대표권 복원의 조건을 본다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남 4단 Deep Dive",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-bac-ai",
+    "us-trade",
+    "vn-jetp"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "1단계  155억 달러는 동원목표",
+     "text": "2022년 정치선언은 3~5년에 걸쳐 최소 155억 달러를 동원한다는 틀을 만들었다. 국제파트너그룹의 공공금융 77억5,000만 달러와 민간금융 77억5,000만 달러를 합친 구조다. 선언문은 모든 금액이 즉시 법적 약정이나 현금 집행으로 전환됐다고 말하지 않는다. [S029]"
+    },
+    {
+     "label": "2단계  공식 확인된 조달은 약 8억 달러",
+     "text": "산업무역부는 JETP 대상 50개 사업에 110억 달러 이상이 필요하지만, 자금조달에 성공한 사업은 세 건, 약 8억 달러라고 밝혔다. 호찌민시–빈즈엉 송전선 7,800만 달러, 찌안 수력발전 확대 7,900만 달러, 박아이 양수발전 5억6,500만 달러다. 후보목록과 금융종결을 구분한 공식 기준선이다. [S028]"
+    },
+    {
+     "label": "3단계  ‘정의로운 전환’ 자금은 더 작다",
+     "text": "International Rivers와 베트남 기후수호자연합 보고서는 전체 금융의 약 2%만 보조금이며, 공공 약속 가운데 보조금 비중도 약 4%라고 계산했다. 2026~2030년 전력계획 이행에 필요한 1,363억 달러와 비교하면 155억 달러는 약 11%다. 이 수치는 시민사회 보고서의 평가이며 정부의 집행통계가 아니다. [S027]"
+    },
+    {
+     "label": null,
+     "text": "수익을 내기 어려운 노동자 재교육·지역경제 전환·피해복구가 대출 중심 구조에서 뒤로 밀릴 수 있다는 것이 보고서의 문제 제기다. 실제 부족액은 사업범위와 환율, 원전·LNG 포함 여부에 따라 달라질 수 있다."
+    },
+    {
+     "label": "4단계  정책변경과 외부충격을 분리한다",
+     "text": "베트남은 2026년 갱신 이행계획에서 재생에너지 설비비중 약 47%와 전력부문 배출정점 1억7,000만tCO₂e 상한을 제시했다. 미국의 무역법 301조 조사에서 베트남산 제품에 최대 35% 관세가 제안됐지만, 이는 의견수렴 중인 무역조치다. JETP 금융의 지연이나 사업선정에 직접 영향을 줬다는 자료는 아직 없다. [S028·S034]"
+    },
+    {
+     "label": null,
+     "text": "하노이 Trump Tower도 5월 제출된 제안으로 정부 승인을 받지 못했다. 무역협상과 같은 시기에 논의됐다는 사실만으로 승인 대가나 인과관계를 만들 수 없다. [S030]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "파트너별 약정서, 통화·금리·만기, 보증과 환위험 조건을 확인한다. / 세 사업의 최초 인출, 발주·착공, 나머지 47개 사업의 금융종결을 본다. / 보조금의 수혜기관과 용도, 석탄지역 노동자·지역사회 예산, 독립 이의제기 절차를 확인한다. / 갱신 전력계획의 시행규정, JETP 금융계약, 301조 최종고시를 각각 따로 추적한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "id-succession",
+    "sara-duterte",
+    "duterte-icc"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "중국 연구선에 항공기와 순찰함을 보냈다",
+     "text": "필리핀 해안경비대는 중국과학원 소속 탄쒀얼하오가 11월 26일 필리핀 배타적경제수역에 들어와 일로코스노르테주 부르고스 북서쪽 약 49해리에서 활동했다고 밝혔다. 외교부에는 해양과학조사 신청이 접수되지 않았다. 항공기의 무선 호출에 응답하지 않자 BRP 말라파스쿠아를 보냈지만 악천후로 접근이 지연됐다. [S024·S035]"
+    },
+    {
+     "label": null,
+     "text": "정부 동의 없는 조사를 ‘불법’으로 규정한 것은 필리핀 측의 법적 입장이다. 중국 측의 활동 목적과 답변은 관찰 마감까지 확인되지 않았다."
+    },
+    {
+     "label": "로드리고 두테르테 재판은 사라 두테르테 탄핵과 별개",
+     "text": "국제형사재판소 제3재판부는 11월 30일 로드리고 두테르테 전 대통령의 본안재판을 열었다. 피고인은 살인과 살인미수의 인도에 반한 죄 세 건에 무죄를 주장했다. 첫 다섯 검찰 증인은 12월 18일 겨울휴정 전 증언할 예정이다. [S025]"
+    },
+    {
+     "label": null,
+     "text": "사라 두테르테 부통령은 필리핀 상원의 탄핵재판 피고인이다. 그는 사임하지 않겠다고 밝혔고 12월 4일 증언을 예고했다. 아버지의 ICC 재판은 개인의 국제형사책임, 딸의 탄핵은 국내 헌정책임을 다룬다. [S026]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "선박의 항적·조사장비 운용, 중국의 외교답변, 순찰함의 현장접촉과 퇴거 여부를 본다. / ICC 첫 증인의 증언·증거채택과 상원 탄핵재판의 반대신문·표결규칙을 분리해 기록한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "캄보디아·라오스·태국",
+   "countries": [
+    "TH",
+    "KH",
+    "LA"
+   ],
+   "issue_ids": [
+    "th-myanmar-river-pollution",
+    "la-ldc-graduation"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "최빈개도국 졸업 일정은 국가별로 다르다",
+     "text": "라오스는 11월 24일 유엔 최빈개도국 분류에서 졸업했다. 캄보디아의 예정일은 2029년 12월 19일이다. 캄보디아의 5년 전환기간은 지연이라기보다 유엔 총회가 정한 별도 일정이다. 특혜관세·개발금융의 종료시점도 양국별 이행계획에 따라 달라진다. [S031]"
+    },
+    {
+     "label": "태국은 오염원 입증자료를 1월까지 보강한다",
+     "text": "태국과 미얀마는 콕·사이·루악강 12개 지점에서 12월~1월 공동 시료채취를 시작하기로 했다. 태국 측은 1월까지 샨주의 금·희토류 광산과 오염의 연결을 보여주는 자료를 제공하고 6개월 안에 공동조치를 추진하겠다고 밝혔다. 광산 다수는 군정의 직접 통제 밖에 있다. [S033]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "EU·주요 수입국의 특혜원산지 전환, 양국의 졸업전략과 지원연장 조치를 확인한다. / 채취지점 좌표, 비소·중금속 수치, 광산별 통제주체와 결과공개 방식을 본다.",
+   "update": null
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN과 싱가포르",
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "us-trade",
+    "th-kh-border"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "2027년 의장국은 통합·전력망·평화를 성과기준으로 제시했다",
+     "text": "싱가포르는 2027년 ASEAN 의장국 주제를 ‘더 깊은 통합, 더 넓은 파트너십’으로 정했다. 외교장관은 경제통합, 평화·안보, ASEAN 전력망과 디지털경제협정의 진전을 성과기준으로 들었다. 연설은 우선순위 선언이며 예산·법적 의무가 붙은 사업계획은 아니다. [S032]"
+    },
+    {
+     "label": null,
+     "text": "ISEAS 후보군의 ASEAN 해양센터 제안은 기능 중복을 줄이자는 정책논평이다. ASEAN 공식 센터 목록에서는 설치·예산·상근조직을 확인하지 못했다. 본문에서는 설립 사실로 올리지 않았다. [S001·S036]"
+    },
+    {
+     "label": "미국 301조 관세는 여전히 제안 단계",
+     "text": "USTR는 14개 경제권의 제조업 과잉생산 관련 정책을 문제 삼아 베트남 최대 35%, 싱가포르 20%, 인도네시아·말레이시아·캄보디아·태국 18% 관세를 제안했다. 2027년 1월 5일 의견마감과 1월 25일 공청회가 남았다. 국가별 실제 세율·품목·예외는 최종고시 전 확정할 수 없다. [S034]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 1~2일 ASEAN 사무총장 방문 결과, 2027 의장국 업무계획, 해양센터에 관한 정상·장관 문서를 확인한다.",
+   "update": null
+  },
+  {
+   "type": "special",
+   "heading": null,
+   "title": "특별 분석  세 법률사건의 서로 다른 문턱",
+   "countries": [
+    "ID",
+    "PH",
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-icj",
+    "duterte-icc"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "인도네시아 대통령의 살해 주장은 정치연설에서 나왔다. 수사와 내부징계는 진행됐지만 공개된 증거와 형사판결이 없다. 미얀마 사건은 국제사법재판소가 국가책임에 대해 최종판결을 내렸다. 필리핀에서는 국제형사재판소가 로드리고 두테르테 개인의 본안재판을 시작했다. [S005·S019·S025]"
+    },
+    {
+     "label": null,
+     "text": "세 사건을 모두 ‘법적 위기’로 묶으면 판단단계가 지워진다. 첫째는 입증되지 않은 주장과 수사, 둘째는 국가 간 재판의 확정판결, 셋째는 개인 형사책임을 가리는 재판 개시다. 독자가 다음에 볼 문서도 각각 기소장·증거, 판결 이행조치, 증인신문 기록으로 달라진다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 투자·예산·산업정책",
+   "title": "디지털과 AI",
+   "countries": [
+    "ID",
+    "MY"
+   ],
+   "issue_ids": [
+    "digital-ai",
+    "asean-data-centre-power"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "말레이시아 데이터센터의 전력수요는 재생에너지 직접구매와 저장장치 투자를 늘리는 동력이 됐다. 그러나 8.35GW 예약, 6.04GW 계통공급용량, 9.28% 현재 소비비중, 2030년 8.39GW 전망은 같은 지표가 아니다. 신규 설비가 가동될 때 실제 최대수요와 전력구매계약을 다시 확인해야 한다. [S017·S018·S038]"
+    },
+    {
+     "label": null,
+     "text": "인도네시아 바탐 AI 팩토리는 전일 호에서 공사와 GPU 반입을 분리해 다뤘다. 11월 30일 현재 미국 수출허가나 서버 선적을 확인할 새 문서는 나오지 않았다. 중복 기사 대신 허가·반입·상업가동의 세 단계를 추적선으로 남긴다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "11개국 상태판",
+   "title": "11개국 상태판",
+   "countries": [],
+   "issue_ids": [
+    "id-succession",
+    "my-state-elections-2026",
+    "myanmar-icj",
+    "th-myanmar-river-pollution",
+    "la-ldc-graduation",
+    "malaysia-politics",
+    "duterte-icc",
+    "vn-jetp"
+   ],
+   "lede": null,
+   "paragraphs": [],
+   "table": {
+    "title": null,
+    "columns": [
+     "국가",
+     "상태",
+     "확인된 변화",
+     "다음 문서"
+    ],
+    "rows": [
+     [
+      "브루나이",
+      "QUIET",
+      "중대 신규자료 없음",
+      "공식 발표"
+     ],
+     [
+      "캄보디아",
+      "CONT",
+      "LDC 졸업 2029 일정 재확인",
+      "전환전략·특혜연장"
+     ],
+     [
+      "인도네시아",
+      "UP",
+      "부통령 지지구도·대통령 주장",
+      "MPR 결정·형사문서"
+     ],
+     [
+      "라오스",
+      "UP",
+      "LDC 졸업일 도래",
+      "지원전환 계획"
+     ],
+     [
+      "말레이시아",
+      "UP",
+      "록 사임 미수리·사라왁 지지선 분화",
+      "내각명단·투표"
+     ],
+     [
+      "미얀마",
+      "UP",
+      "ICJ 판결 후 국내 반응 분기",
+      "이행계획·ASEAN 초청"
+     ],
+     [
+      "필리핀",
+      "UP",
+      "ICC 재판 개시·중국 연구선 대응",
+      "증인신문·현장접촉"
+     ],
+     [
+      "싱가포르",
+      "SIGNAL",
+      "2027 의장국 성과기준 제시",
+      "업무계획·방문 결과"
+     ],
+     [
+      "태국",
+      "UP",
+      "국경하천 오염원 검증계획",
+      "12개 지점 수질자료"
+     ],
+     [
+      "동티모르",
+      "QUIET",
+      "중대 신규자료 없음",
+      "공식 발표"
+     ],
+     [
+      "베트남",
+      "UP",
+      "JETP 조달·정의격차 재검증",
+      "금융종결·사회대책"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": "myanmar-icj",
+   "issue": "미얀마 · ICJ 판결 뒤 반응 분기",
+   "status": "ICJ 판결 뒤 반응 분기",
+   "events": [
+    {
+     "date": "2026-11-19",
+     "text": "ICJ: 미얀마의 로힝야 집단학살 국가책임 인정",
+     "note": "최종판결"
+    },
+    {
+     "date": "2026-11-29",
+     "text": "미얀마 민족주의 단체: 바고에서 ICJ 판결 반대시위",
+     "note": "국내정치 반응"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "OJK",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-21",
+     "text": "OJK: 자본시장 위반 10건 행정제재",
+     "note": "행정집행"
+    }
+   ]
+  },
+  {
+   "issue_id": "us-trade",
+   "issue": "USTR",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-25",
+     "text": "USTR: 동남아 6개국 포함 301조 관세 제안",
+     "note": "의견수렴"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "Reuters",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-27",
+     "text": "Reuters: 인니 2027 연료값 인상 논의 보도",
+     "note": "익명소식통·미결정"
+    }
+   ]
+  },
+  {
+   "issue_id": "th-myanmar-river-pollution",
+   "issue": "태국 정부",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-27",
+     "text": "태국 정부: 국경하천 공동시료·6개월 조치 목표",
+     "note": "검증계획"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "안와르",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-28",
+     "text": "안와르: 록 장관에게 복귀 요청",
+     "note": "사임 미수리"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "필리핀 해안경비대",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-29",
+     "text": "필리핀 해안경비대: 중국 연구선에 항공기·순찰함 대응",
+     "note": "현장집행"
+    }
+   ]
+  },
+  {
+   "issue_id": "duterte-icc",
+   "issue": "필리핀 · ICC 본안재판 개시·연구선 대응",
+   "status": "ICC 본안재판 개시·연구선 대응",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "text": "ICC: 로드리고 두테르테 본안재판 개시",
+     "note": "재판 개시"
+    }
+   ]
+  },
+  {
+   "issue_id": "my-state-elections-2026",
+   "issue": "사라왁 선거",
+   "status": "PKR 공식선과 개인지원 분화",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "text": "사라왁 PKR: DAP·PBDS 지지 호소를 공식선에서 배제",
+     "note": "당내 결정"
+    }
+   ]
+  },
+  {
+   "issue_id": "id-succession",
+   "issue": "인도네시아 · 수기오노 공개지지 4개 정당",
+   "status": "수기오노 공개지지 4개 정당",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "text": "인도네시아 MPR: 부통령 후보 서류 완결성 판단 예정",
+     "note": "예정"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "12월 1일: 인도네시아 MPR 검증팀의 두 부통령 후보 서류 완결성 결정.",
+  "12월 1~2일: ASEAN 사무총장의 싱가포르 방문과 2027 의장국 업무계획 산출물. / 12월 4일: 사라 두테르테 직접증언과 검찰 반대신문 범위.",
+  "12월 8일·12일: 사라왁 조기·본투표, DAP 14개 출마지와 농촌 다약계 경합지 투표율.",
+  "12월 18일 전: 로드리고 두테르테 사건의 첫 다섯 검찰 증인신문. / 베트남 JETP: 세 금융조달 사업의 최초 인출·발주와 나머지 47개 사업의 금융종결.",
+  "말레이시아 최저임금: RM2,000 명령의 관보와 중소기업 면제기한.",
+  "태국·미얀마 국경하천: 12개 지점의 최초 비소·중금속 공동측정값. / 미국 301조: 2027년 1월 5일 의견서 마감과 1월 25일 공청회."
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "ISEAS Library",
+   "title": "Daily News on Southeast Asia – 30 November 2026",
+   "date": "2026-11-30",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261130",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "MPR RI",
+   "title": "Verification team plans 1 December plenary on nominee documents",
+   "date": "2026-11-28",
+   "url": "https://www.mpr.go.id/berita/chusnunia-pastikan-verifikasi-berkas-dua-cawapres",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "MPR RI",
+   "title": "Health examination results and completeness standard",
+   "date": "2026-11-26",
+   "url": "https://www.mpr.go.id/berita/tim-verifikasi-mpr-ri-terima-hasil-pemeriksaan-kesehatan-calon-wapres",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "Asia News Network / Jakarta Post",
+   "title": "Party support map for Sugiono",
+   "date": "2026-11-30",
+   "url": "https://asianews.network/indonesian-minister-sugiono-becomes-leading-vp-contender-after-parties-backing/",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "Associated Press",
+   "title": "Prabowo alleges former police chief wanted to kill him",
+   "date": "2026-11-30",
+   "url": "https://apnews.com/article/0494fa9614fdc3cf0707f58ee8702bb7",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "ABC News Australia",
+   "title": "President’s allegation and status of police case",
+   "date": "2026-11-30",
+   "url": "https://www.abc.net.au/news/2026-11-30/indonesia-president-alleges-ex-police-chief-wants-to-kill-him/107443312",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "Reuters / Investing",
+   "title": "Indonesia considers 2027 subsidised fuel price rise",
+   "date": "2026-11-27",
+   "url": "https://www.investing.com/news/economy-news/exclusiveindonesia-considers-subsidised-fuel-price-hike-as-fiscal-pressure-mounts-sources-say-5052951",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "Indonesia Finance Ministry",
+   "title": "Subsidised fuel prices stable through end-2026",
+   "date": "2026-04-06",
+   "url": "https://www.fiskal.kemenkeu.go.id/baca/2026/04/06/4595-pemerintah-pastikan-harga-bbm-subsidi-tidak-naik-apbn-2026-tetap-terjaga",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "OJK",
+   "title": "Sanctions in ten capital-market violation cases",
+   "date": "2026-11-21",
+   "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Tetapkan-Sanksi-10-Kasus-Pelanggaran-Perdagangan-Saham-dan-Ketentuan-Emiten.aspx",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "Danantara Indonesia",
+   "title": "First consolidated financial statements",
+   "date": "2026-11-25",
+   "url": "https://www.danantaraindonesia.co.id/media-center/press-releases/danantara-net-profit-2025",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "Bernama",
+   "title": "Loke remains on leave; resignation not accepted",
+   "date": "2026-11-25",
+   "url": "https://www.bernama.com/en/news.php?id=2639229",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "Daily Express / FMT",
+   "title": "Anwar urges Loke to resume duties",
+   "date": "2026-11-28",
+   "url": "https://www.dailyexpress.com.my/news/292340/anwar-urges-loke-to-resume-duties-as-transport-minister/",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "Bernama / Election Commission",
+   "title": "No voting in 29 Sarawak seats",
+   "date": "2026-11-29",
+   "url": "https://www.bernama.com/en/region/news.php?id=2641154",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "Bernama",
+   "title": "Sarawak PKR rejects call to support DAP and PBDS",
+   "date": "2026-11-30",
+   "url": "https://www.bernama.com/en/politics/news.php?id=2641342",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "Free Malaysia Today / Sarawaku",
+   "title": "PKR Youth permits personal support for DAP or GPS",
+   "date": "2026-11-30",
+   "url": "https://news.sarawaku.com/s-wak-pkr-youth-says-members-free-to-back-dap-or-gps-46732",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "Bernama",
+   "title": "Budget 2027 proposes RM2,000 minimum wage",
+   "date": "2026-10-09",
+   "url": "https://www.bernama.com/en/region/news.php?id=2617639",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "Fulcrum 2026/312",
+   "title": "Malaysia’s data centres and renewable energy",
+   "date": "2026-11-18",
+   "url": "https://fulcrum.sg/article/commentaries/malaysias-data-centres-and-renewable-energy-enjoying-the-boom-avoiding-the-bust/",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "Bernama / PETRA",
+   "title": "Data-centre electricity demand projection",
+   "date": "2026-10-19",
+   "url": "https://www.bernama.com/en/region/news.php?id=2622718",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "International Court of Justice / Refworld",
+   "title": "Summary of judgment in The Gambia v Myanmar",
+   "date": "2026-11-19",
+   "url": "https://www.refworld.org/sites/default/files/2026-11/178-20261119-sum-01-00-en.pdf",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "Myanmar Ministry of Foreign Affairs",
+   "title": "Statement rejecting the ICJ judgment",
+   "date": "2026-11-21",
+   "url": "https://mdn.gov.mm/en/52/2026-11-21t1305040630",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "Myanmar National Unity Government",
+   "title": "Statement on the ICJ judgment",
+   "date": "2026-11-19",
+   "url": "https://mofa.nugmyanmar.org/page/4/",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "Al Jazeera / AFP",
+   "title": "Nationalist protest in Bago",
+   "date": "2026-11-30",
+   "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "ASEAN",
+   "title": "Leaders’ review of the Five-Point Consensus",
+   "date": "2026-11-15",
+   "url": "https://asean.org/wp-content/uploads/2026/11/FINAL-ASEAN-Leaders-Review-and-Decision-on-the-Implementation-of-the-Five-Point-Consensus-15-November-2026.pdf",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "Reuters / CNA",
+   "title": "Philippines challenges Chinese research vessel",
+   "date": "2026-11-29",
+   "url": "https://www.channelnewsasia.com/east-asia/philippines-challenges-chinese-vessel-over-illegal-survey-northern-province-6590451",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "International Criminal Court",
+   "title": "Duterte trial opens",
+   "date": "2026-11-30",
+   "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "Reuters",
+   "title": "Sara Duterte rules out resignation",
+   "date": "2026-11-27",
+   "url": "https://wmbdradio.com/2026/11/27/philippine-vp-duterte-says-resignation-out-of-the-question-amid-impeachment-trial/",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "International Rivers",
+   "title": "Energy Transition at Whose Expense?",
+   "date": null,
+   "url": "https://www.internationalrivers.org/resources/reports-and-publications/vietnam-just-energy-transition-partnership-report/",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "Viet Nam Ministry of Industry and Trade",
+   "title": "JETP implementation and financing progress",
+   "date": null,
+   "url": "https://moit.gov.vn/en/news/just-energy-transition-a-strategic-solution-on-the-path-to-net-zero.html",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "UK Government",
+   "title": "Political declaration establishing Viet Nam JETP",
+   "date": "2022-12-14",
+   "url": "https://www.gov.uk/government/publications/vietnams-just-energy-transition-partnership-political-declaration/political-declaration-on-establishing-the-just-energy-transition-partnership-with-viet-nam",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "Reuters / Investing",
+   "title": "Hanoi Trump Tower plan not yet approved",
+   "date": "2026-11-27",
+   "url": "https://www.investing.com/news/stock-market-news/vietnamese-partners-of-trump-organization-plan-trump-tower-in-hanoi-sources-say-5053107",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "publisher": "United Nations OHRLLS",
+   "title": "LDC graduation schedule",
+   "date": null,
+   "url": "https://www.un.org/ohrlls/content/ldc-graduation",
+   "text": null
+  },
+  {
+   "id": "S032",
+   "publisher": "Singapore Ministry of Foreign Affairs",
+   "title": "ASEAN chairmanship success markers",
+   "date": "2026-11-27",
+   "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/transcript-of-fireside-chat-by-minister-for-foreign-affairs-dr-vivian-balakrishnan-at-sph-asia-future-summit-on-27-november-2026/",
+   "text": null
+  },
+  {
+   "id": "S033",
+   "publisher": "Reuters",
+   "title": "Thailand seeks evidence on Myanmar mine pollution",
+   "date": "2026-11-27",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/27/thailand-moves-to-pin-down-source-of-myanmar-mine-river-pollution",
+   "text": null
+  },
+  {
+   "id": "S034",
+   "publisher": "USTR",
+   "title": "Proposed Section 301 actions for 14 economies",
+   "date": "2026-11-25",
+   "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+   "text": null
+  },
+  {
+   "id": "S035",
+   "publisher": "GMA News / Philippine Coast Guard",
+   "title": "Patrol vessel deployed off Ilocos Norte",
+   "date": "2026-11-30",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1011203/pcg-sends-patrol-vessel-to-challenge-chinese-research-ship-off-ilocos-norte/story/",
+   "text": null
+  },
+  {
+   "id": "S036",
+   "publisher": "ASEAN",
+   "title": "Maritime cooperation mechanisms and centres",
+   "date": null,
+   "url": "https://asean.org/our-communities/asean-political-security-community/peaceful-secure-and-stable-region/maritime-cooperation/",
+   "text": null
+  },
+  {
+   "id": "S037",
+   "publisher": "MPR RI",
+   "title": "Earlier plenary scheduling announcement",
+   "date": "2026-11-13",
+   "url": "https://www.mpr.go.id/berita/sidang-paripurna-mpr-pengisian-wakil-presiden-2-desember-2026",
+   "text": null
+  },
+  {
+   "id": "S038",
+   "publisher": "SEDA Malaysia",
+   "title": "Data-centre electricity demand and PV-grid outlook",
+   "date": "2026-09-24",
+   "url": "https://www.seda.gov.my/ms/malaysias-data-centre-boom-is-changing-the-pv-grid-equation/",
+   "text": null
+  }
+ ]
+}

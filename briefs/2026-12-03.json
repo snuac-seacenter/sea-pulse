@@ -1,0 +1,972 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-03",
+ "weekday": "목",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-02 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "말레이시아 정치의 두 장면이 같은 날 겹쳤다. 안와르 이브라힘 총리는 국왕이 앤서니 록에게 교통장관 업무를 계속하라는 뜻을 전했다고 밝혔다. 네그리슴빌란에서는 툰쿠 나자루딘이 자신을 제12대 양 디페르투안 브사르로 인정해 달라는 확인청구를 세렘반 고등법원에 냈다. 전자는 사임 의사를 둘러싼 행정적 불확실성을 정리한 조치이고, 후자는 4월 포고의 효력을 법원이 판단해 달라는 소송이다. 소 제기만으로 현 군주의 지위가 바뀌지는 않는다. [S002·S003·S004]",
+  "베트남은 인력과 사법조직을 동시에 손보고 있다. 중앙·지방기관이 2031년까지 제시한 감축안은 2026년 정원보다 7만4,595명 적지만 아직 정치국 승인을 받지 않았다. 11월 26일자 정치국 지시 18호는 법원에 대한 당의 직접적·전면적 지도를 재확인하면서도 판사와 배심원의 독립, 불법 개입 금지를 함께 적었다. 두 문서는 하나의 완성된 개편안이 아니다. 인력안은 12월 심사를 앞둔 제안이고, 지시문은 법률 개정과 기관별 실행계획으로 옮겨져야 한다. [S005·S006·S007]",
+  "필리핀에서는 로드리고 두테르테 변호인단이 국제형사재판소에서 사망이 광범위하거나 체계적인 민간인 공격을 구성하지 않는다고 주장했다. 변론 개요일 뿐 재판부의 판단은 아니다. 검찰은 세 범주의 반인도범죄 혐의를 입증해야 하고, 피해자대리인과 첫 증인 진술이 이어진다. 같은 날 Pax Silica의 뉴클라크시티 사업은 필리핀 정부가 최종 사업선택권을 가진다는 미국 측 설명이 나왔지만 양국은 여전히 사업 틀을 협상 중이다. [S008·S009·S010]",
+  "베트남의 국제 데이터 경로는 계획에서 서로 다른 두 집행단계로 갈라졌다. 민간 MViSTA는 11월 25일 설치허가를 받았고 2029년 상업운전을 목표로 한다. Viettel·Singtel 주도의 VTS는 NEC 등과 건설계약을 맺어 2030년 4분기 완공을 겨냥한다. 이름과 노선 길이가 비슷해도 사업자·설계용량·완료시점이 다르다. [S011·S012]",
+  "말레이시아의 국가신용등급은 BBB+로 유지됐고 전망만 ‘안정적’에서 ‘긍정적’으로 바뀌었다. Fitch는 제조업 투자와 반도체 공급망을 강점으로 들었지만, 등급 상향은 아직 이뤄지지 않았다. 국내에서는 쿠알라룸푸르와 다섯 주가 2025년 GDP의 73.2%를 차지했다. 전망 개선과 지역집중을 한 방향의 성과로 묶기 어려운 이유다. [S013·S014]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "말레이시아 내각",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "행정결정",
+   "delta": "록 장관 업무복귀 지시 [S002·S003]",
+   "next_trigger": "교통부 공식 업무일정",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "negeri-sembilan-succession",
+   "issue": "네그리슴빌란",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "소송 접수 · 다툼 중",
+   "delta": "왕위 관련 확인청구 접수 [S004]",
+   "next_trigger": "심리기일·피고 답변",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vietnam-public-staffing",
+   "issue": "베트남 인사",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "제안",
+   "delta": "약 7만4,600명 감축 제안 [S005·S006]",
+   "next_trigger": "12월 정치국 승인안",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vietnam-courts",
+   "issue": "베트남 사법",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "당 지시",
+   "delta": "정치국 지시 18호 공개 [S007]",
+   "next_trigger": "법률·법원 실행계획",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "duterte-icc",
+   "issue": "필리핀 ICC",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "본재판 변론",
+   "delta": "변호인 사건개요 제시 [S008·S009]",
+   "next_trigger": "첫 증인·증거결정",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vietnam-subsea-cables",
+   "issue": "베트남 디지털",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "설치허가 · 계약 체결",
+   "delta": "MViSTA 허가·VTS 건설계약 [S011·S012]",
+   "next_trigger": "금융종결·해상공사",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "malaysia-credit-outlook",
+   "issue": "말레이시아 신용",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "평가",
+   "delta": "BBB+ 유지·전망 긍정적 [S013]",
+   "next_trigger": "재정수지·실제 등급",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "thaksin-section-112",
+   "issue": "태국 사법",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "항소심 판결",
+   "delta": "탁신 112조 무죄 항소심 유지 [S020·S021]",
+   "next_trigger": "상고 여부",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "malaysia-politics",
+    "negeri-sembilan-succession",
+    "malaysia-credit-outlook",
+    "my-state-elections-2026"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "록의 장관직은 계속된다",
+     "text": "안와르는 11월 30일 국왕에게 록의 복귀를 건의했고, 국왕은 12월 2일 알현에서 장관 업무를 계속하라는 뜻을 전했다. 사표가 수리되지 않았다는 전일 상태에서 실제 복귀지시로 한 단계 이동했다. 새 교통장관 임명이나 내각개편은 없었다. [S002·S003]"
+    },
+    {
+     "label": "네그리슴빌란 왕위 분쟁이 고등법원으로 갔다",
+     "text": "툰쿠 나자루딘은 12월 1일 세렘반 고등법원에 확인청구를 냈다. 피고는 이스마일 라심 주총리, 주정부 사무총장, 네그리슴빌란 정부다. 그는 네 명의 운당에게 군주 폐위·선출·임명 권한이 전속된다는 선언, 4월 19일 포고의 효력 인정, 관보 게재를 요구했다. [S004]"
+    },
+    {
+     "label": null,
+     "text": "이 청구는 4월 포고와 10월 데완 케아딜란 단 운당 결정이 충돌하는 지점을 법정으로 옮긴다. 청구인은 주총리의 공동서명을 사후적 행정의무로 본다. 반면 현 단계에서 확인된 것은 소송 접수와 청구취지뿐이다. 법원이 관할·당사자적격·본안을 어떻게 다룰지는 열려 있다."
+    },
+    {
+     "label": null,
+     "text": "주정부가 새 집행위원 여섯 명의 포트폴리오를 발표한 일은 별도의 행정 재편이다. 왕위청구와 인사개편 사이의 직접 인과는 공개문서로 확인되지 않았다."
+    },
+    {
+     "label": "신용전망은 좋아졌지만 등급은 그대로다",
+     "text": "Fitch는 말레이시아 장기 발행자등급 BBB+를 유지하고 전망을 긍정적으로 올렸다. 2026년 성장률 전망은 5.3%, 2027년 4.8%, 2028년 4.3%다. AI 관련 전자제품 수요와 데이터센터 투자가 성장 배경으로 제시됐다. 외화표시 정부부채 비중은 약 2%, 10월 외환보유액은 1,326억 달러로 집계됐다. [S013]"
+    },
+    {
+     "label": null,
+     "text": "DOSM의 2025년 주별 GDP 자료에서는 셀랑고르·쿠알라룸푸르·조호르·사라왁·페낭·페락이 전국 GDP의 73.2%를 차지했다. 총리의 ‘경제적 분절’ 발언은 이 공식 통계를 인용한 것이다. 국가신용 전망과 지역 생산기반 집중은 서로 다른 지표다. [S014]"
+    },
+    {
+     "label": "최저임금 집중 추적",
+     "text": "월 RM2,000 최저임금은 2027년 6월 시행을 목표로 하지만, 영세·중소기업의 면제와 단계적 적용 범위는 아직 관보 명령으로 확정되지 않았다. 발효조건을 바꾸는 새 문서는 확인되지 않았다. 사라왁 선거의 다음 관찰 대상은 도시 경합지의 후보·조직지원과 12월 8일 조기투표다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "교통부의 장관 일정, 내각 명부, DAP가 사임 배경으로 제기한 사안의 후속협의를 확인한다.\n사건번호, 첫 심리기일, 피고의 답변서, 주헌법 제7·10·11·29조와 연방헌법 제71조에 대한 법원의 판단을 본다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남 4단 Deep Dive",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vietnam-public-staffing",
+    "vietnam-courts",
+    "vietnam-subsea-cables"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "1단계  감축 숫자는 기관 제안의 합계다",
+     "text": "정치국 조직위원회가 비교 가능한 중앙기관 43곳을 취합한 결과, 2031년 중앙 정원 감축 제안은 8,659명으로 2026년 대비 7.42%다. 지방정부는 6만5,936명, 3.67% 감축을 제시했다. 합계는 7만4,595명이다. 그러나 중앙기관 8곳은 자료를 내지 않았고 10곳은 비교자료가 충분하지 않다. 지방 34곳 가운데 세 곳은 증원을 요청했다. [S005·S006]"
+    },
+    {
+     "label": "2단계  교육·보건은 일률감축에서 제외될 여지가 있다",
+     "text": "정부는 업무량과 직위기술서를 기준으로 인력을 다시 배치하라고 지시했다. 교육·보건의 전문직 기준은 12월 10일까지 보완하고, 잉여지역 인력을 부족지역으로 옮기는 방안도 포함됐다. 지방 제안의 차이는 크다. 특별시 동급 지역의 읍면급 공무원 한 명이 처리한 행정신청은 평균 303건, 산악지역은 138건으로 제시됐다. [S005·S006]"
+    },
+    {
+     "label": null,
+     "text": "숫자를 곧바로 해고 규모로 읽을 수 없다. 승인된 정원, 자연감소, 기관통합, 직무전환, 공공서비스기관의 자율화가 실제 인원에 미치는 효과는 별도다."
+    },
+    {
+     "label": "3단계  지시 18호는 지도와 재판독립을 한 문서에 담았다",
+     "text": "정치국 지시 18-CT/TW는 11월 26일 발행됐다. 문서는 당의 직접적·전면적 지도를 강화하라고 요구하면서, 법원과 소송관계자의 권한을 구분하고 판사·배심원의 독립, 불법적 재판개입 금지를 명시했다. 행정사건 집행, 장기미제, 내부 권력통제, 온라인 조정·심리, 법원 데이터 기반 관리도 과제로 올렸다. [S007]"
+    },
+    {
+     "label": null,
+     "text": "지시 자체가 재판절차법을 바꾼 것은 아니다. 국회 당조직에는 관련 법률 정비, 정부 당조직에는 자원과 민사·행정판결 집행 지원, 중앙내정위원회에는 감독이 배정됐다."
+    },
+    {
+     "label": "4단계  국제 데이터 경로는 두 사업이 병행한다",
+     "text": "MViSTA는 Stavian Hightech와 싱가포르 AsiaHub One의 민간사업이다. 11월 25일 설치허가를 받았고 12월 1일 허가서가 전달됐다. 16개 광섬유쌍, 설계용량 최대 576Tbps, 베트남 배정 최대 432Tbps로 제시됐으며 2029년 상업운전이 목표다. MB은행의 약 7,000만 달러 지원은 금융확약 양해각서 단계다. [S011]"
+    },
+    {
+     "label": null,
+     "text": "VTS는 Viettel·Singtel이 공동주도하고 FPT·VNPT·AIS 등이 참여한다. 11월 26일 NEC·ASEAN Cableship과 상업·건설계약을 체결했으며 설계용량 600Tbps, 2030년 4분기 완공을 목표로 한다. MViSTA는 설치허가, VTS는 건설계약 단계다. [S012]"
+    },
+    {
+     "label": null,
+     "text": "고속철도는 국회결의와 사업준비가 진행 중이지만, 사업자 선정·금융종결·착공이 끝난 상태는 아니다. 하노이 초등학교 급식은 2026~2027학년도 시의회 결의에 따라 하루 4만 동을 기준으로 우선대상은 100%, 그 밖의 대상은 70%인 2만8,000동을 지원한다. 최근 보도는 새 정책 발표가 아니라 운영기준의 설명이다. [S015]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 5일 기관별 제출안, 12월 10일 조직위원회 심사, 정치국 최종 정원을 대조한다.\n최고인민법원 실행계획, 소송법 개정안, 행정판결 불이행 제재, 지역법원 당조직 규칙을 확인한다.\nMViSTA 금융종결·해양조사·착공, VTS 제작 일정, 케이블별 육양국 허가와 실제 개통일을 본다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "Danantara CIO 사임 뒤 권한이 CEO에게 모였다",
+     "text": "Pandu Sjahrir는 11월 30일 Danantara 최고투자책임자와 Danantara Investment Management 대표에서 물러났다. Danantara는 12월 1일 성명을 냈고, CEO Rosan Roeslani가 CIO 업무를 직접 맡는다고 밝혔다. 사임 사유는 공개되지 않았다. 투자방향 변경이나 자금유출을 사임에서 추론할 근거는 없다. [S016]"
+    },
+    {
+     "label": "노동집약 산업대책은 11개 주 시범계획이다",
+     "text": "정부와 중앙은행은 11개 시범주에서 12개 행동계획을 추진하기로 했다. 원료공급·부가가치·내수시장 보호, 섬유·신발 부가가치세 지원, 원료 수입규제 간소화가 포함됐다. 정책조정에는 합의했지만 예산집행이나 고용증가 실적은 아니다. [S017]"
+    },
+    {
+     "label": null,
+     "text": "원전 분야에서는 미국계 ThorCon의 부지평가 인허가, 러시아 Rosatom의 부유식 원전 전력공급 협약 등 서로 다른 사업이 진행된다. 정부 전력계획, 규제기관 허가, 사업자 계약, 실제 건설을 나눠야 한다. [S018·S019]"
+    },
+    {
+     "label": null,
+     "text": "프라보워의 군 지지 및 전 경찰청장 음모 발언, 212 집회의 조코위·기브란 처벌 요구는 정치적 주장이다. 공개된 증거목록이나 새 기소결정은 확인되지 않았다. [S030·S031]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "duterte-icc"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "ICC에서 변호인 사건개요가 제시됐다",
+     "text": "두테르테 변호인은 12월 1일 약물전쟁이 인구를 더 안전하게 만들었고 사망이 광범위·체계적 공격에 이르지 않았다고 주장했다. ICC가 확인한 혐의는 다바오시장기, 대통령 재임기 고가치 표적, 바랑가이 소탕작전의 살인·살인미수 세 범주다. 변호인 발언은 검찰 증거와 피해자대리인 진술을 거친 뒤 재판부가 평가한다. [S008·S009]"
+    },
+    {
+     "label": "Pax Silica는 부지와 사업 틀을 협상 중이다",
+     "text": "미 국무부 관계자는 뉴클라크시티 4,000에이커 부지에 들어설 사업을 필리핀이 결정한다고 설명했다. 약 30개 기업이 관심을 표했다는 보도도 나왔지만, 협상 중인 틀과 관심표명을 계약·착공으로 바꿀 수 없다. 지방협의, 전력·용수, 데이터·수출통제 규칙도 남아 있다. [S010]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "thaksin-section-112"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "탁신 무죄가 항소심에서도 유지됐다",
+     "text": "태국 항소법원은 12월 2일 형법 112조와 컴퓨터범죄법 위반 혐의에 대한 탁신 친나왓의 무죄를 유지했다. 사건은 2015년 한국 언론 인터뷰에서 2014년 쿠데타를 언급한 발언에서 시작됐다. 법원은 발언이 고 푸미폰 국왕을 지칭하려 했다는 증거가 충분하지 않다고 판단했다. 2025년 8월 형사법원 무죄 뒤 검찰의 항소가 기각된 것이다. [S020·S021]"
+    },
+    {
+     "label": null,
+     "text": "외국인 콘도 매입 동향은 거래건수·금액·면적을 구분해 살펴야 한다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "검찰의 최종 상고 여부와 별도 민사·세무사건을 구분해 확인한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "캄보디아",
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "캄보디아 새 정당은 등록 신청 단계다",
+     "text": "Candlelight 사무총장이었던 Ly Sothearayuth는 11월 27일 내무부에 Our House Party 등록을 신청했다고 밝혔다. 2027년 지방선거와 2028년 총선 참여가 목표다. 내무부 등록 승인과 선관위 후보등록은 아직 별도 절차다. 새 조직이 야권표를 나눌 것이라는 평가는 분석가의 전망이지 확인된 선거효과가 아니다. [S022]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-normalisation"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "미얀마 중부 공습의 민간인 피해 주장이 엇갈린다",
+     "text": "Reuters가 인용한 유엔 인권최고대표 자료는 11월 마지막 주 결혼식장·주거지·학교 공격으로 어린이를 포함해 약 80명이 숨졌다고 전했다. 군부는 마궤 학교 공습이 PDF 집결지를 겨냥했고 민간인 피해는 없었다고 주장했다. 사건별 위치·사망자 명단·공격수단은 추가 교차확인이 필요하다. [S023]"
+    },
+    {
+     "label": null,
+     "text": "ICJ의 로힝야 국가책임 판결과 이번 국내 군사작전은 법적 대상과 사실관계가 다르다. 새 ASEAN 대표권 결정이나 추가 국제제재는 관찰 마감까지 확인되지 않았다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "브루나이",
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "브루나이는 11월 30일 중국과 공동주최하는 Aman Damai–Shared Future 2026 훈련을 시작했다. 공개자료는 훈련 개시와 장소를 확인하지만 전력규모·종료평가까지 제시하지 않는다. [S024]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "라오스",
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "라오스의 11월 소비자물가 상승률은 7.7%로 보도됐다. 정책금리·환율·품목별 기여는 추가 확인이 필요하다. [S025]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "동티모르",
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "동티모르 정부는 12월 2일 11개 회원국을 반영한 ASEAN 헌장 개정판을 공개했다. 세부 법적 변화는 11월 11일 발효된 세부 프로토콜에 따른 것으로, 신규 가입결정 자체가 이날 이루어진 것은 아니다. 정부는 2029년 ASEAN 의장국 준비조직도 가동 중이다. [S026·S027]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN·싱가포르·환경",
+   "countries": [
+    "SG",
+    "ID"
+   ],
+   "issue_ids": [
+    "us-trade",
+    "asean-agenda",
+    "climate-haze"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "미국 무역대표부의 301조 조치는 아직 제안단계다. 싱가포르 상품에 최대 20%, 말레이시아·인도네시아·태국·캄보디아 상품에 최대 18%, 베트남에 최대 35%를 검토한다. 기존 301조 관세를 뺀 순증 방식, 일부 품목 예외, 2027년 1월 5일 의견마감과 1월 25일 공청회가 명시됐다. 싱가포르의 CPF와 저축정책에 대한 논쟁이 제안 관세의 즉시 발효를 뜻하지 않는다. [S028]"
+    },
+    {
+     "label": null,
+     "text": "COP31에서는 일부 결정이 채택됐지만 의장국 주도 포괄결정에는 합의하지 못했다. UNFCCC는 정의로운 전환·재원·적응에서 진전이 있었다고 설명했고, 포괄결정 실패가 모든 의제의 ‘무합의’를 뜻하지는 않는다. [S029]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "디지털과 AI",
+   "title": "디지털과 AI",
+   "countries": [
+    "PH",
+    "VN",
+    "SG"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience",
+    "vietnam-subsea-cables"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "‘동남아 데이터센터 신용경색’이라는 지역 단위 표현은 프로젝트별 대출·취소자료가 없으면 과하다. 오늘 확인된 변화는 필리핀의 Pax Silica 사업선택권 설명, 베트남 MViSTA 설치허가, VTS 건설계약이다. 미국의 반도체·클라우드 통제와 301조 관세도 법적 수단이 다르다. [S010·S011·S012·S028]"
+    },
+    {
+     "label": null,
+     "text": "해저케이블은 데이터센터 입지와 연결되지만 자동으로 AI 투자수익을 보장하지 않는다. 육양국 인허가, 해양공사, 장비조달, 전력과 고객계약을 각각 확인해야 한다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "11개국 상태판",
+   "title": "11개국 상태판",
+   "countries": [],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [],
+   "table": {
+    "title": null,
+    "columns": [
+     "국가",
+     "상태",
+     "확인된 변화",
+     "다음 문서"
+    ],
+    "rows": [
+     [
+      "브루나이",
+      "CONT",
+      "중·브루나이 공동훈련 개시",
+      "종료평가·참가전력"
+     ],
+     [
+      "캄보디아",
+      "UP",
+      "Our House Party 등록 신청",
+      "내무부 승인·선관위 등록"
+     ],
+     [
+      "인도네시아",
+      "UP",
+      "Danantara CIO 사임·CEO 겸임",
+      "후임·권한규정"
+     ],
+     [
+      "라오스",
+      "CONT",
+      "11월 물가 7.7% 보도",
+      "원통계·정책대응"
+     ],
+     [
+      "말레이시아",
+      "UP",
+      "록 복귀·왕위 확인청구·Fitch 전망",
+      "법원 심리·재정지표"
+     ],
+     [
+      "미얀마",
+      "UP",
+      "중부 공습 피해 보고",
+      "사건별 독립검증"
+     ],
+     [
+      "필리핀",
+      "UP",
+      "ICC 변호인 개요·Pax Silica 권한 설명",
+      "증인·사업협정"
+     ],
+     [
+      "싱가포르",
+      "CONT",
+      "미 301조 협상 유지",
+      "1/5 의견서·협상문"
+     ],
+     [
+      "태국",
+      "UP",
+      "탁신 112조 무죄 유지",
+      "최종 상고 여부"
+     ],
+     [
+      "동티모르",
+      "UP",
+      "ASEAN 헌장 개정판 공개",
+      "2029 준비 예산·조직"
+     ],
+     [
+      "베트남",
+      "UP",
+      "인력감축 제안·지시 18호·케이블 허가",
+      "정치국 승인·실행계획"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": "vietnam-subsea-cables",
+   "issue": "베트남 해저케이블",
+   "status": "계약",
+   "events": [
+    {
+     "date": "2026-11-25",
+     "text": "베트남 과학기술부 · MViSTA 설치허가 발급",
+     "note": "인허가"
+    },
+    {
+     "date": "2026-11-26",
+     "text": "VTS 컨소시엄 · NEC 등과 상업·건설계약",
+     "note": "계약"
+    }
+   ]
+  },
+  {
+   "issue_id": "vietnam-courts",
+   "issue": "베트남 사법",
+   "status": "당 지시",
+   "events": [
+    {
+     "date": "2026-11-26",
+     "text": "베트남 정치국 · 법원 관련 지시 18호 발행",
+     "note": "당 지시"
+    }
+   ]
+  },
+  {
+   "issue_id": "danantara-governance",
+   "issue": "Danantara 지배구조",
+   "status": "지배구조 변경",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "text": "Danantara · CIO·투자법인 대표 사임",
+     "note": "지배구조 변경"
+    }
+   ]
+  },
+  {
+   "issue_id": "vietnam-public-staffing",
+   "issue": "베트남 공공부문 인력",
+   "status": "제안·심사 전",
+   "events": [
+    {
+     "date": "2026-012-1",
+     "text": "베트남 당·국가기관 · 2027~2031 정원안 보고",
+     "note": "제안·심사 전"
+    }
+   ]
+  },
+  {
+   "issue_id": "negeri-sembilan-succession",
+   "issue": "네그리슴빌란 왕위 분쟁",
+   "status": "소송 접수",
+   "events": [
+    {
+     "date": "2026-012-1",
+     "text": "네그리슴빌란 · 왕위 관련 확인청구 제기",
+     "note": "소송 접수"
+    }
+   ]
+  },
+  {
+   "issue_id": "duterte-icc",
+   "issue": "두테르테 ICC",
+   "status": "본재판 변론",
+   "events": [
+    {
+     "date": "2026-012-1",
+     "text": "ICC · 두테르테 변호인 사건개요 제시",
+     "note": "본재판 변론"
+    }
+   ]
+  },
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "말레이시아 내각",
+   "status": "행정결정",
+   "events": [
+    {
+     "date": "2026-012-2",
+     "text": "말레이시아 국왕·총리 · 록 교통장관 업무계속 지시",
+     "note": "행정결정"
+    }
+   ]
+  },
+  {
+   "issue_id": "thaksin-section-112",
+   "issue": "탁신 형법 112조",
+   "status": "항소심 판결",
+   "events": [
+    {
+     "date": "2026-012-2",
+     "text": "태국 항소법원 · 탁신 112조 무죄 유지",
+     "note": "항소심 판결"
+    }
+   ]
+  },
+  {
+   "issue_id": "malaysia-credit-outlook",
+   "issue": "말레이시아 신용전망",
+   "status": "신용평가",
+   "events": [
+    {
+     "date": "2026-012-2",
+     "text": "Fitch · 말레이시아 BBB+ 유지·전망 상향",
+     "note": "신용평가"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": null,
+   "status": null,
+   "events": [
+    {
+     "date": "2026-12-05",
+     "text": "베트남 기관별 정원안",
+     "note": "베트남 기관별 정원안"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "사라왁 조기투표",
+     "note": "사라왁 조기투표"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "베트남 조직위원회 심사",
+     "note": "베트남 조직위원회 심사"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "인도네시아 부통령 표결",
+     "note": "인도네시아 부통령 표결"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "사라왁 본투표",
+     "note": "사라왁 본투표"
+    },
+    {
+     "date": "2027-01-05",
+     "text": "미국 301조 의견서 마감",
+     "note": "미국 301조 의견서 마감"
+    },
+    {
+     "date": "2027-01-25",
+     "text": "미국 301조 공청회",
+     "note": "미국 301조 공청회"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "네그리슴빌란: 고등법원 사건번호·심리기일·피고 답변, 현 군주 지위에 관한 잠정명령 여부.",
+  "말레이시아: 록의 교통부 일정, RM2,000 최저임금 관보, 사라왁 12월 8일 조기투표·12일 본투표.",
+  "베트남: 12월 5일 기관별 정원안, 10일 조직위원회 심사, 지시 18호 실행계획. 디지털 인프라: MViSTA 금융종결과 VTS 제작착수, 육양국별 설치허가.",
+  "필리핀 ICC: 첫 검찰 증인, 피해자대리인 진술, 재판부의 증거채택 결정.",
+  "인도네시아: Danantara CIO 후임과 투자위원회 권한, 12월 11일 부통령 표결.",
+  "미국 301조: 2027년 1월 5일 의견서와 25일 공청회 전까지 제안·확정 표현을 분리."
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "ISEAS Library",
+   "title": "Daily News on Southeast Asia",
+   "date": "2026-12-02",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261202",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "Bernama",
+   "title": "King decrees Anthony Loke resume duties",
+   "date": "2026-12-02",
+   "url": "https://www.bernama.com/en/general/news.php?id=2642515",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "Malaysiakini",
+   "title": "Agong instructs Loke to continue",
+   "date": "2026-12-02",
+   "url": "https://www.malaysiakini.com/news/890323-pm-agong-instructs-loke-to-continue-as-transport-minister",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "The Star",
+   "title": "Tunku Nadzaruddin files originating summons",
+   "date": "2026-12-02",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/02/negri-crisis-tunku-nadzaruddin-wants-court-declaration-that-he-is-rightful-ruler",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "VietnamNet",
+   "title": "Proposed 2027–2031 staffing reductions",
+   "date": "2026-12-02",
+   "url": "https://vietnamnet.vn/en/vietnam-proposes-cutting-nearly-75-000-public-sector-positions-by-2031-2580882.html",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "Viet Nam Government Portal",
+   "title": "Tô Lâm remarks on job-position system",
+   "date": "2026-12-01",
+   "url": "https://en.baochinhphu.vn/to-lams-remarks-on-completing-public-sector-job-position-system-111261201160935725.htm",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "Viet Nam Government Portal",
+   "title": "Politburo Directive 18-CT/TW",
+   "date": "2026-12-01",
+   "url": "https://baochinhphu.vn/chi-thi-ve-tang-cuong-su-lanh-dao-cua-dang-doi-voi-toa-an-nhan-dan-trong-giai-doan-moi-102261130231737231.htm",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "International Criminal Court",
+   "title": "Duterte trial opens",
+   "date": "2026-11-30",
+   "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "Reuters",
+   "title": "Duterte defence outline",
+   "date": "2026-12-01",
+   "url": "https://www.reuters.com/world/asia-pacific/duterte-made-philippine-population-safer-defence-lawyer-tells-icc-trial-2026-12-01/",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "BusinessMirror",
+   "title": "Philippines retains project choice at Pax Silica hub",
+   "date": "2026-12-02",
+   "url": "https://businessmirror.com.ph/2026/12/02/phl-retains-final-say-over-pax-silica-hub-us-says/",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "VietnamPlus",
+   "title": "MViSTA installation licence",
+   "date": "2026-12-02",
+   "url": "https://en.vietnamplus.vn/vietnams-first-privately-owned-submarine-cable-gets-installation-licence-post356424.vnp",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "Singtel",
+   "title": "VTS construction contracts",
+   "date": "2026-11-26",
+   "url": "https://www.singtel.com/about-us/media-centre/news-releases/vts-subsea-cable-project-moves-into-implementation-following-contract-signings",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "Malaysia Ministry of Finance",
+   "title": "Fitch outlook positive, BBB+ affirmed",
+   "date": "2026-12-02",
+   "url": "https://mof.gov.my/portal/ms/berita/siaran-media/fitch-semak-naik-tinjauan-penarafan-kredit-malaysia-02122026",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "Department of Statistics Malaysia",
+   "title": "State Socioeconomic Report 2025",
+   "date": null,
+   "url": "https://www.dosm.gov.my/portal-main/release-content/state-socioeconomic-report-2025",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "Hanoi Education Department",
+   "title": "School meal support mechanism",
+   "date": "2026-11-28",
+   "url": "https://hanoi.edu.vn/giao-duc-thu-do-doi-moi-hoi-nhap-phat-trien/ha-noi-chia-se-kinh-nghiem-thuc-hien-chinh-sach-ban-tru-va-co-che-ho-tro-bua-an/ctmb/1142/17198",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "IDNFinancials",
+   "title": "Pandu Sjahrir resigns from Danantara",
+   "date": "2026-12-01",
+   "url": "https://media.aisaham.id/news/72535/pandu-sjahrir-resigns-from-danantara-indonesia",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "Jakarta Globe",
+   "title": "Five-point industrial strategy",
+   "date": "2026-12-02",
+   "url": "https://jakartaglobe.id/business/indonesia-unveils-fivepoint-industrial-strategy-to-boost-growth-and-create-jobs",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "World Nuclear News",
+   "title": "Rosatom floating nuclear power deal",
+   "date": "2026-10-19",
+   "url": "https://www.world-nuclear-news.org/articles/rosatom-signs-floating-nuclear-power-deal-for-indonesia",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "World Nuclear News",
+   "title": "Indonesian site-survey approval",
+   "date": null,
+   "url": "https://www.world-nuclear-news.org/articles/regulatory-approval-for-indonesian-site-survey",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "The Nation",
+   "title": "Thaksin acquittal upheld",
+   "date": "2026-12-02",
+   "url": "https://www.nationthailand.com/news/politics/40074166",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "Associated Press",
+   "title": "Thai appeals court upholds acquittal",
+   "date": "2026-12-02",
+   "url": "https://apnews.com/article/ed70e6d7b17351896523089f4a50b703",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "CamboJA",
+   "title": "Our House Party registration application",
+   "date": "2026-12-01",
+   "url": "https://cambojanews.com/candlelight-official-launches-new-party-raising-questions-over-opposition-unity/",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "Reuters / Yahoo",
+   "title": "Myanmar central-heartland strikes",
+   "date": "2026-12-01",
+   "url": "https://malaysia.news.yahoo.com/myanmar-military-strikes-central-heartland-085042308.html",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "Brunei MINDEF",
+   "title": "Aman Damai–Shared Future exercise begins",
+   "date": "2026-11-30",
+   "url": "https://www.mindef.gov.bn/news/",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "Lao News Agency",
+   "title": "November inflation 7.7%",
+   "date": "2026-12-01",
+   "url": "https://kpl.gov.la/en/default.aspx/detail.aspx?id=111671",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "Government of Timor-Leste",
+   "title": "Updated ASEAN Charter publication",
+   "date": "2026-12-02",
+   "url": "https://timor-leste.gov.tl/?cat=32&lang=en",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "ASEAN",
+   "title": "Updated emblem and Timor-Leste status",
+   "date": "2026-11-15",
+   "url": "https://asean.org/secretary-general-of-asean-witnesses-the-ceremonial-unveiling-of-the-updated-asean-emblem-and-flag-raising-of-the-updated-asean-flag/",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "USTR",
+   "title": "Section 301 determinations and proposed actions",
+   "date": "2026-11-25",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "UNFCCC",
+   "title": "COP31 outcomes and failed cover decision",
+   "date": "2026-11-23",
+   "url": "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "Associated Press",
+   "title": "Prabowo allegation without public evidence",
+   "date": "2026-11-30",
+   "url": "https://apnews.com/article/0494fa9614fdc3cf0707f58ee8702bb7",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "publisher": "Jakarta provincial news monitor",
+   "title": "212 rally demands",
+   "date": "2026-12-02",
+   "url": "https://analisaberita.jakarta.go.id/kliping/online",
+   "text": null
+  }
+ ]
+}

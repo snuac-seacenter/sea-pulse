@@ -1,0 +1,935 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-02",
+ "weekday": "수",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-01 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "인도네시아 MPR는 안디 암란 술라이만과 수기오노가 부통령 후보 요건을 모두 충족했다고 결정했다. 전일의 ‘서류 검증 대기’가 후보 확정으로 바뀌었고, 다음 절차는 12월 11일 본회의 표결이다. 정당들의 지지선언은 수기오노 우세를 만들지만 의원별 투표 결과까지 확정하지는 않는다. [S002·S003]",
+  "헤이그에서는 로드리고 두테르테 전 필리핀 대통령의 국제형사재판소 본재판이 시작됐다. 재판부는 다바오시장기, 대통령 취임 뒤 고가치 표적, 바랑가이 소탕작전으로 나눈 세 혐의를 심리한다. 피고인은 무죄를 주장했고 첫 증인신문이 이어진다. 사라 두테르테 부통령의 국내 탄핵절차와는 법원·피고인·책임의 성격이 모두 다르다. [S004·S005]",
+  "첨단 반도체 통제를 둘러싼 말레이시아와 싱가포르의 대응은 같은 방향으로 수렴하지 않았다. 안와르 총리는 미국 기업의 투자에는 미국 규칙을 따를 수 있지만, 중국 등 제3국 기업의 대중국 판매까지 일괄 제한하는 조건은 받아들이지 않겠다고 말했다. 싱가포르는 미국과 ‘신뢰할 수 있는 접근’의 실행방안을 협의 중이다. 두 나라 모두 공급망 접근을 원하지만 국내 적용범위에 대한 정치적 선은 다르다. [S010·S011·S012]",
+  "태국은 미얀마 국경하천 오염에 대응해 광석의 수입·수출·환적 검사와 고위험 금속폐기물 반입 규칙을 강화하기로 했다. 채굴용 화학물질 네 종의 수출통제도 심사를 통과했다. 오염원과 광산별 책임은 아직 수질·농작물 검사로 입증해야 하며, 농작물 결과 공개 목표일은 12월 15일이다. [S016·S017]",
+  "아세안-중국 자유무역지대 3.0 의정서는 12월 1일 발효 문턱을 넘었다. 디지털·녹색경제와 공급망 조항이 추가됐지만 실제 적용은 각국의 비준서, 세관고시, 원산지 운영지침을 따라야 한다. 정상성명도 남은 당사국의 국내절차 완료를 별도로 촉구했다. ‘역내 전체 즉시 시행’으로 줄여 쓰기 어려운 이유다. [S023·S024·S025]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "id-succession",
+   "issue": "인도네시아 정치",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "두 후보 적격 확정",
+   "delta": "두 후보 적격 확정 [S002·S003]",
+   "next_trigger": "12/11 MPR 표결",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-inflation",
+   "issue": "인도네시아 경제",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "11월 CPI -0.04% 전월비·3.01% 전년비",
+   "delta": "11월 CPI -0.04% 전월비·3.01% 전년비 [S006]",
+   "next_trigger": "식품·관리물가 12월 흐름",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "duterte-icc",
+   "issue": "필리핀 법치",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "두테르테 ICC 본재판 개시",
+   "delta": "두테르테 ICC 본재판 개시 [S004·S005]",
+   "next_trigger": "첫 증인·증거채택",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "digital-ai",
+   "issue": "말레이시아 반도체",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "제3국 투자에 대한 미국식 일괄제한 거부",
+   "delta": "제3국 투자에 대한 미국식 일괄제한 거부 [S010·S011]",
+   "next_trigger": "국내 이행규칙",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-myanmar-river-pollution",
+   "issue": "태국 환경",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "광석·폐기물·화학물질 통제 확대",
+   "delta": "광석·폐기물·화학물질 통제 확대 [S016·S017]",
+   "next_trigger": "12/15 농작물 검사",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-death-penalty",
+   "issue": "베트남 법제",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "사형수 수천 명 무기징역 감형",
+   "delta": "사형수 수천 명 무기징역 감형 [S019·S020]",
+   "next_trigger": "추가 심사·개정법 발효",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-acfta",
+   "issue": "ASEAN 통상",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "ACFTA 3.0 발효 문턱 통과",
+   "delta": "ACFTA 3.0 발효 문턱 통과 [S023·S024]",
+   "next_trigger": "국가별 세관고시",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-power-grid",
+   "issue": "ASEAN 전력",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "강화 MOU 전 회원국 서명",
+   "delta": "강화 MOU 전 회원국 서명 [S026·S027]",
+   "next_trigger": "거래규칙·은행가능 사업",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-succession",
+    "id-inflation"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "두 후보가 적격판정을 받았다",
+     "text": "MPR 지도부는 12월 1일 검증팀 보고를 받아 안디 암란 술라이만과 수기오노가 모두 후보 요건을 갖췄다고 선언하고 결정서를 발부했다. 두 사람은 결정서를 수령한 뒤 청렴서약에 서명하게 된다. 본회의 선출일은 12월 11일로 제시됐다. [S002]"
+    },
+    {
+     "label": null,
+     "text": "수기오노에게 여러 원내정당의 지지가 모였다는 전일 보도는 정치적 우세를 설명한다. 이번 결정이 추가한 것은 법정 후보자 지위다. 정당 지지, 후보 적격, 본회의 당선은 한 문장에 섞지 않았다."
+    },
+    {
+     "label": "11월 물가는 전월비 하락, 전년비 3.01%",
+     "text": "11월 소비자물가는 전월보다 0.04% 내렸고 전년 같은 달보다 3.01% 올랐다. 전년비만 보면 물가상승이 이어졌지만 10월의 3.23%보다는 낮다. 근원물가는 전년비 2.41%, 변동성 식품은 5.23%, 관리물가는 3.14%였다. 닭고기·계란·매운고추 가격 하락이 월간 식품 디플레이션에 기여했고 항공운임은 관리물가를 밀어 올렸다. [S006]"
+    },
+    {
+     "label": null,
+     "text": "‘식품과 운송이 3.01%를 만들었다’는 제목보다 월간과 연간 지표를 나누는 편이 정확하다. 중앙은행 목표범위 2.5±1% 안이지만 식품의 연간 상승률은 전체보다 높다."
+    },
+    {
+     "label": "Pax Silica 가입 논의는 없었다",
+     "text": "미 국무부 제이컵 헬버그 차관은 인도네시아와의 회담에서 Pax Silica 가입 가능성을 다루지 않았다고 밝혔다. 양측이 논의한 것은 AI 산업용 전력·통신망을 포함한 20억 달러 이상 규모의 잠재적 협력기회다. 금액은 계약·투자집행이 아니라 ‘잠재적 거래’로 제시됐다. [S007]"
+    },
+    {
+     "label": null,
+     "text": "골카르의 지방정부 수장 간접선거 제안도 입법 단계에 이르지 않았다. 하원 제2위원회는 장단점을 검토하겠다고 했고, 현재 처리 중인 것은 총선법 개정안이며 지방선거법안 논의는 시작되지 않았다. [S008]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "MPR의 본회의 소집공고, 표결방식, 두 후보의 청렴서약과 정당별 공식 투표지침을 대조한다. / 12월 엘니뇨 영향, 항공유 할증료, 보조연료 가격과 지역별 식품기여도를 본다. / 미·인도네시아 공동문서, 사업별 계약·금융종결, 지방선거법의 정식 발의문을 확인한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-state-elections-2026",
+    "my-minwage",
+    "digital-ai",
+    "malaysia-politics"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "미국 기업 규칙과 제3국 기업 제한을 갈랐다",
+     "text": "안와르는 미국 기업이 말레이시아에서 미국 시장용 반도체를 생산한다면 미국 수출규칙을 따르는 것이 합리적이라고 말했다. 반면 비미국 기업의 투자와 대중국 판매까지 금지하는 조건에는 선을 그었다. 이는 기존 미·말레이시아 합의문이 국내 규제절차를 거쳐 미국의 일방적 수출통제와 정렬하고 우회수출을 막겠다고 적은 대목과 긴장을 만든다. [S010·S011]"
+    },
+    {
+     "label": null,
+     "text": "발언이 합의문을 폐기한 것은 아니다. 실제 충돌 여부는 품목·최종사용자·기업 국적을 어떻게 규정하는지, 투자심사 제도가 어느 범위까지 적용되는지에서 드러난다."
+    },
+    {
+     "label": "록 사임은 여전히 미수리 상태",
+     "text": "안와르는 앤서니 록 교통장관의 사임을 받아들이지 않았고 복귀를 요청했다. 12월 1일 보도는 이 결정이 연정 안정과 DAP 내부정치에 미치는 영향을 분석했지만, 장관의 업무복귀나 후임 지명이라는 새 행정결정은 확인하지 못했다. [S013]"
+    },
+    {
+     "label": "최저임금 집중 추적",
+     "text": "2027년 예산은 월 최저임금을 6월 1일부터 RM2,000으로 올리겠다고 밝혔다. 의회 답변은 연매출 RM5,000만 미만 영세·중소기업을 제외한다고 설명했고, 2024년 명령 위반에 대해 조사서 128건, 기소 46건, 벌금 RM56,900이 집행됐다고 밝혔다. [S014]"
+    },
+    {
+     "label": null,
+     "text": "다만 총리의 후속 연설은 영세·중소기업에 ‘단계적 일정’을 주겠다는 표현도 썼다. 전면 면제인지 유예인지, 업종별 경과조치가 있는지는 새 최저임금명령이 정리해야 한다."
+    },
+    {
+     "label": "사라왁 선거 특집  경쟁석의 조직동원이 남았다",
+     "text": "GPS의 29석 무투표 확보는 전일 확정 사실이다. 12월 1일 기사들은 시부의 SUPP 후보, 다섯 곳의 격전지, 바투카와 공약을 다뤘지만 판세를 바꾼 공식 후보변경이나 새 연정합의는 확인되지 않았다. 이미 확보된 의석보다 PKR이 출마하지 않은 지역의 조직지원, 도시 DAP 경합지, 농촌 다약계 투표율을 추적한다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "말레이시아의 국내 이행명령, 미 상무부의 허가심사, 제3국 기업에 대한 투자심사 기준을 본다. / 인적자원부 관보, 연매출 계산기준, 면제·유예 종료일, 사라왁·사바 노동당국의 집행지침을 확인한다. / 12월 8일 조기투표, 12월 12일 본투표, DAP 출마지의 PKR 조직동원을 본다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-icj"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "러시아 T-90S 인도는 러시아 국방TV가 1차 출처다",
+     "text": "Reuters는 러시아 국방부 방송 즈베즈다를 인용해 T-90S 전차와 군수차량이 수출계약에 따라 미얀마에 도착했다고 보도했다. 운용교육도 포함됐지만 인도 수량과 계약금액은 공개되지 않았다. 독립 현장확인보다 러시아 측 발표에 기반한 보도라는 출처 사슬을 남겨야 한다. [S015]"
+    },
+    {
+     "label": null,
+     "text": "중국 접경 신퓨 국경통로의 화물중단은 현지 주민과 무역업자들을 인용한 단일매체 보도다. 중·미얀마 양국 세관의 공문이나 재개 일정은 확인되지 않았다. 군정의 대러 군사조달과 대중 국경마찰을 하나의 외교노선 변화로 묶을 근거도 부족하다."
+    },
+    {
+     "label": "ICJ 판결 뒤 제재 주장은 정책 제안",
+     "text": "군정의 자금을 차단해야 한다는 기고와 ASEAN의 재관여가 어려워졌다는 분석이 나왔다. 이는 11월 19일 ICJ의 국가책임 판결 이후 제기된 정책논쟁이다. 새 금융제재, ASEAN 대표권 변경, 탈퇴 통보는 12월 1일까지 확인되지 않았다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "유엔·EU·ASEAN의 공식 결정, 러시아 장비의 수량·대금·부대배치, 중국 접경 세관공고를 확인한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "duterte-icc"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "두테르테 본재판이 시작됐다",
+     "text": "ICC 제3재판부는 11월 30일 로드리고 두테르테의 본재판을 개시했다. 혐의는 다바오시장 재임기 살인, 대통령 재임기 고가치 표적 살인, 바랑가이 소탕작전의 살인·살인미수 등 세 건이다. 피고인은 모두 무죄라고 답했다. 2025년 첫 출석, 2026년 2월 혐의확인 심리, 4월 혐의확정, 10월 재판능력 인정에 이어 본안 증거심리로 넘어간 것이다. [S004·S005]"
+    },
+    {
+     "label": null,
+     "text": "필리핀 여론조사의 ‘유죄·무죄 분열’은 법원의 판단을 대체하지 않는다. 소셜미디어에서 반복된 귀국설도 사건기록과 어긋난다. 재판부가 채택한 증거와 증언이 판단 기준이다. [S005]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "첫 다섯 검찰 증인의 증언, 피해자대리인 참여범위, 증거채택 결정과 변호인 반대신문을 본다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "th-myanmar-river-pollution"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "하천오염 대응이 검사·통제로 옮겨갔다",
+     "text": "태국 정부는 광석의 수입·수출·환적을 세관·상무부·산업부가 함께 점검하도록 지시했다. 고위험 금속폐기물은 제련로를 갖춘 허가사업자만 수입하게 하고, 선적 전 신고·검사·영상기록을 요구하는 방안을 제시했다. 채굴용 화학물질 네 종의 수출통제는 11월 30일 심사를 통과했다. [S016·S017]"
+    },
+    {
+     "label": null,
+     "text": "콕·사이·루악강의 오염원을 미얀마 샨주의 특정 광산으로 확정하려면 공통 분석기준과 시료연결성이 필요하다. 태국은 중국과 공동실험실을 논의하고 12월 15일 농작물 검사결과를 공개할 계획이다."
+    },
+    {
+     "label": "청정대기법은 왕실재가·관보가 남았다",
+     "text": "상원은 양원 합동위원회의 청정대기법 수정안을 반대 없이 통과시켰다. 법안은 총리를 거쳐 왕실재가와 관보 게재가 이뤄져야 효력이 생긴다. 오염자부담 원칙과 지방정부 집행권을 담았지만 기금 등 일부 조항은 시행 준비에 더 긴 시간이 필요하다. [S018]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "왕실재가·관보일, 네 종 화학물질 고시, 12월 15일 농작물 중금속 수치를 확인한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남 4단 Deep Dive",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-long-thanh",
+    "vn-death-penalty"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "1단계  사형제 개정은 적용범위를 넓혔다",
+     "text": "국회는 11월 20일 형법개정 시행결의안을 469명 중 466명의 찬성으로 통과시켰다. 피고인에게 유리한 조항은 소급 적용하고, 불리한 조항은 2027년 3월 1일 이전 행위에 적용하지 않는 틀이다. 최고인민법원은 기존 형법과 2025·2026년 개정규정을 근거로 사형수 수천 명을 무기징역으로 감형했다고 밝혔다. [S019·S020]"
+    },
+    {
+     "label": "2단계  감형은 범주별로 집행됐다",
+     "text": "법원이 밝힌 대상은 75세 이상, 확정판결 뒤 15년 경과, 사형이 폐지된 횡령·마약운반죄, 마약 3kg 미만, 조직책이 아니고 가중사유가 둘 미만인 일부 마약범죄다. 공개된 세부수는 75세 이상 3명, 15년 경과 6명, 횡령 14명이며 나머지는 마약범죄였다. 전체 명단과 총계는 공개되지 않았다. [S019]"
+    },
+    {
+     "label": null,
+     "text": "수천 명이라는 규모는 국가기관 발표로 확인되지만, 외부기관이 개별 사건을 전수검증한 수치는 아니다."
+    },
+    {
+     "label": "3단계  녹색교통·APEC 개발은 지시와 운영을 나눠야 한다",
+     "text": "교통부문의 녹색전환 행동계획은 대중교통과 저소득층 지원을 포함한 유연한 수단을 검토 중이다. 푸꾸옥에서는 지도부가 APEC 2027 관련 인프라를 2027년 5월 31일까지 기본 완공하라고 주문했다. 두 사안 모두 정책방향과 공정목표가 제시됐지만, 사업별 예산·입찰·진척률은 따로 확인해야 한다. [S021·S022]"
+    },
+    {
+     "label": null,
+     "text": "롱타인공항도 12월 상업운항이 목표다. 11월 28일 정부문서는 공정점검 결론을 냈고 ACV는 시험운영·면허절차를 진행 중이라고 밝혔다. 관찰 마감까지 상업운항이 시작됐다는 공식 확인은 없었다. [S031]"
+    },
+    {
+     "label": "4단계  감형 확대와 표현규제 강화가 같은 주에 나타났다",
+     "text": "하노이 인민법원은 ‘Chuyện với Thanh’ 제작·출판·홍보에 관여한 다섯 명에게 형법 117조를 적용해 징역 3년 6개월에서 6년을 선고했다. 저자 응우옌 타인 남은 6년, Spiderum 설립자 쩐 비엣 아인은 5년형을 받았다. 이는 1심 판결이며 항소 여부가 남았다. [S032·S033]"
+    },
+    {
+     "label": null,
+     "text": "사형 감형은 형벌의 상한을 낮췄고, 출판사건은 온라인 유통·토론을 형사처벌 범위에 넣었다. 두 조치를 한 방향의 ‘자유화’나 ‘통제 강화’로 합치지 않는다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "개정 형법과 시행결의의 정확한 발효일, 대상 범죄별 소급규칙을 본다. / 범죄유형별 최종 인원, 개별 결정문, 추가 심사 일정과 교정시설 이송을 확인한다. / 푸꾸옥 사업별 계약·공정률, 롱타인 운영허가·첫 상업편, 녹색교통 최종결정문을 본다. / 1심 판결문, 항소, 형법 117조의 행위별 적용과 출판사 행정처분을 확인한다.",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "캄보디아·라오스·브루나이·동티모르",
+   "countries": [
+    "KH",
+    "LA",
+    "BN",
+    "TL"
+   ],
+   "issue_ids": [
+    "asean-acfta"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "캄보디아 관광부 자료를 인용한 보도에 따르면 1~10월 국제관광객은 272만 명으로 전년 동기보다 42.6% 줄었다. 베트남 73만1,862명, 중국 70만8,954명, 미국 15만6,463명이 상위 출발지였다. 원보고서 전문은 확인하지 못해 부처 집계의 재보도라는 한계를 남긴다. [S009]"
+    },
+    {
+     "label": null,
+     "text": "라오스·브루나이·동티모르에서는 관찰 마감까지 정부·법원·국제기구 원문으로 확인된 중대 신규 변화가 없었다. 동티모르는 ACFTA 3.0 당사국·비준현황에서 기존 ASEAN 10개국과 같은 방식으로 표기됐는지 법률문서의 가입조항을 추가 확인한다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN과 싱가포르",
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "asean-acfta"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": "ACFTA 3.0은 발효와 국가별 시행을 나눠 읽어야 한다",
+     "text": "ASEAN 정상성명은 12월 1일 발효를 예고하면서도 남은 당사국에 국내절차 완료를 촉구했다. ASEAN 법률문서 데이터베이스는 회원국별 비준·승인서를 따로 기록한다. 디지털경제, 녹색경제, 공급망, 경쟁정책, 소비자보호가 새 범위에 포함됐지만 통관현장의 적용은 세관고시와 원산지 절차에 달려 있다. [S023·S024·S025]"
+    },
+    {
+     "label": "전력망 MOU는 완성됐고 거래규칙은 남았다",
+     "text": "ASEAN 모든 회원국은 강화된 전력망 양해각서 서명을 마쳤다. 문서는 계획·기관·규제·금융 협력의 틀을 제공하지만, 국경간 전력거래 가격·망사용료·정산·분쟁해결을 자동으로 정하지 않는다. 정상성명도 은행가능한 사업과 완전한 운영화를 후속과제로 남겼다. [S026·S027]"
+    },
+    {
+     "label": null,
+     "text": "역내 QR 결제도 하나의 공통망이 일시에 열린 것이 아니다. 현재는 양자 또는 소수국 연결을 넓히고 상호운용성을 높이는 과정이다. 참여국·실제 거래량·정산통화를 함께 확인해야 한다. [S028]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "각국 발효통지, 품목별 원산지 규정, 전자원산지증명과 세관시스템 적용일을 확인한다.",
+   "update": null
+  },
+  {
+   "type": "special",
+   "heading": null,
+   "title": "특별 분석  반도체 통제의 세 가지 국내경로",
+   "countries": [
+    "ID",
+    "MY",
+    "SG"
+   ],
+   "issue_ids": [
+    "digital-ai"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "인도네시아는 미국과 AI 전력·통신 협력을 논의했지만 Pax Silica 가입은 의제가 아니었다. 말레이시아는 미국 기업의 규칙 준수와 제3국 기업의 영업권을 분리하겠다고 밝혔다. 싱가포르는 미국과 신뢰할 수 있는 사용자 접근 및 수출통제 협력을 구체화하고 있다. [S007·S010·S012]"
+    },
+    {
+     "label": null,
+     "text": "세 나라를 ‘미국 공급망 편입’으로 한꺼번에 묶으면 국내 규제 선택이 사라진다. 다음 비교점은 선언이 아니라 허가 대상 반도체, 최종사용자 심사, 원격접속, 재수출 통제, 투자심사의 법적 근거다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 금융·시장·은행",
+   "title": "디지털과 AI",
+   "countries": [
+    "ID",
+    "MY",
+    "SG"
+   ],
+   "issue_ids": [
+    "digital-ai"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "사바 AI 데이터센터 계획은 전력·물·통신망의 수용능력을 먼저 검증해야 한다는 경고와 함께 제시됐다. 투자발표만으로 계통접속과 상업가동을 확정할 수 없다. 인도네시아의 20억 달러 이상 AI 관련 협력기회도 잠재거래다. [S007]"
+    },
+    {
+     "label": null,
+     "text": "싱가포르의 ‘신뢰할 수 있는 접근’은 고성능 칩의 무제한 반입을 뜻하지 않는다. 미국 허가와 싱가포르 집행, 데이터센터 운영자의 고객확인이 맞물리는 구조다. 말레이시아에서는 합의문과 총리 발언 사이의 적용범위를 국내 규정이 정리해야 한다. [S010·S011·S012]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "11개국 상태판",
+   "title": "11개국 상태판",
+   "countries": [],
+   "issue_ids": [
+    "id-succession",
+    "digital-ai",
+    "duterte-icc",
+    "id-inflation",
+    "vn-death-penalty",
+    "asean-acfta"
+   ],
+   "lede": null,
+   "paragraphs": [],
+   "table": {
+    "title": null,
+    "columns": [
+     "국가",
+     "상태",
+     "확인된 변화",
+     "다음 문서"
+    ],
+    "rows": [
+     [
+      "브루나이",
+      "QUIET",
+      "중대 신규자료 없음",
+      "정부·ASEAN 발표"
+     ],
+     [
+      "캄보디아",
+      "UP",
+      "1~10월 관광객 42.6% 감소",
+      "관광부 원보고서"
+     ],
+     [
+      "인도네시아",
+      "UP",
+      "부통령 후보 적격 확정·11월 CPI 3.01%",
+      "12/11 표결·12월 CPI"
+     ],
+     [
+      "라오스",
+      "QUIET",
+      "중대 신규자료 없음",
+      "정부·ASEAN 발표"
+     ],
+     [
+      "말레이시아",
+      "UP",
+      "반도체 통제 적용범위에 선 긋기",
+      "국내 이행명령"
+     ],
+     [
+      "미얀마",
+      "UP",
+      "러시아 전차 인도 보도",
+      "수량·대금·배치"
+     ],
+     [
+      "필리핀",
+      "UP",
+      "두테르테 ICC 본재판 개시",
+      "증인·증거결정"
+     ],
+     [
+      "싱가포르",
+      "CONT",
+      "미국과 신뢰접근 실무협의",
+      "허가·통제방식"
+     ],
+     [
+      "태국",
+      "UP",
+      "광석·폐기물 검사와 화학물질 통제",
+      "12/15 검사결과"
+     ],
+     [
+      "동티모르",
+      "QUIET",
+      "중대 신규자료 없음",
+      "ACFTA 법적 적용"
+     ],
+     [
+      "베트남",
+      "UP",
+      "사형 감형 집행·표현사건 1심",
+      "추가 결정·항소"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": "베트남 국회",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-20",
+     "text": "베트남 국회: 형법개정 시행결의 통과",
+     "note": "입법"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "미·말레이시아",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-25",
+     "text": "미·말레이시아: 수출통제 정렬·우회방지 합의문",
+     "note": "국제합의·국내절차 필요"
+    }
+   ]
+  },
+  {
+   "issue_id": "duterte-icc",
+   "issue": "필리핀 법치",
+   "status": "두테르테 ICC 본재판 개시",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "text": "ICC: 로드리고 두테르테 본재판 개시",
+     "note": "재판 개시"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "태국 상원",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-30",
+     "text": "태국 상원: 청정대기법 수정안 승인",
+     "note": "왕실재가 대기"
+    }
+   ]
+  },
+  {
+   "issue_id": "vn-death-penalty",
+   "issue": "베트남 법제",
+   "status": "사형수 수천 명 무기징역 감형",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "text": "베트남 최고인민법원: 사형수 수천 명 감형 발표",
+     "note": "사법집행"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "하노이 인민법원",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-11-30",
+     "text": "하노이 인민법원: 출판사건 피고인 5명 징역형",
+     "note": "1심 판결"
+    }
+   ]
+  },
+  {
+   "issue_id": "id-succession",
+   "issue": "인도네시아 정치",
+   "status": "두 후보 적격 확정",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "text": "인도네시아 MPR: 부통령 후보 2명 적격 확정",
+     "note": "후보 확정"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": "태국 내각 브리핑",
+   "status": null,
+   "events": [
+    {
+     "date": "2026-12-01",
+     "text": "태국 내각 브리핑: 광석·폐기물 검사강화 발표",
+     "note": "집행설계"
+    }
+   ]
+  },
+  {
+   "issue_id": "asean-acfta",
+   "issue": "ASEAN 통상",
+   "status": "ACFTA 3.0 발효 문턱 통과",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "text": "ASEAN·중국: ACFTA 3.0 발효 문턱 통과",
+     "note": "국가별 시행 필요"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "12월 4일: 사라 두테르테의 국내 탄핵절차와 로드리고 두테르테 ICC 재판을 분리해 확인.",
+  "12월 8일·12일: 사라왁 조기·본투표, DAP 도시경합지와 농촌 다약계 투표율.",
+  "12월 11일: 인도네시아 MPR 부통령 선출 본회의와 정당별 실제 투표. / 12월 15일: 태국 북부 농작물 중금속 검사결과와 네 종 화학물질 고시.",
+  "12월 18일 전: ICC의 첫 다섯 검찰 증인신문과 증거채택.",
+  "베트남: 사형 감형의 범죄유형별 최종 인원, 하노이 출판사건 항소, 롱타인 첫 상업편.",
+  "ACFTA 3.0: 국가별 세관고시·원산지 규정·전자통관 적용일. / 말레이시아 최저임금: RM2,000 명령, 중소기업 면제 또는 유예의 정확한 범위."
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "ISEAS Library",
+   "title": "Daily News on Southeast Asia – 1 December 2026",
+   "date": "2026-12-01",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261201",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "CNN Indonesia",
+   "title": "MPR declares Amran and Sugiono qualified",
+   "date": "2026-12-01",
+   "url": "https://www.cnnindonesia.com/nasional/20261201173726-12-1433779/mpr-resmi-tetapkan-amran-dan-sugiono-lolos-verifikasi-calon-wapres",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "MPR RI",
+   "title": "Verification and 11 December plenary timetable",
+   "date": "2026-11-27",
+   "url": "https://www.mpr.go.id/berita/chusnunia-pastikan-verifikasi-berkas-dua-cawapres",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "International Criminal Court",
+   "title": "Duterte trial opens",
+   "date": "2026-11-30",
+   "url": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "International Criminal Court",
+   "title": "The Prosecutor v. Rodrigo Roa Duterte",
+   "date": null,
+   "url": "https://www.icc-cpi.int/philippines/duterte",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "Bank Indonesia",
+   "title": "November 2026 CPI",
+   "date": "2026-12-01",
+   "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826226.aspx",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "Antara",
+   "title": "Indonesia-US AI infrastructure opportunities; no Pax Silica discussion",
+   "date": "2026-12-01",
+   "url": "https://en.antaranews.com/news/446635/indonesia-us-discuss-us2-billion-energy-communications-partnership",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "Antara",
+   "title": "House commission to study indirect regional elections proposal",
+   "date": "2026-11-30",
+   "url": "https://www.antaranews.com/berita/5888083/komisi-ii-dpr-kaji-ide-bahlil-soal-baik-dan-buruk-pilkada-melalui-dprd",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "The Star / Xinhua",
+   "title": "Cambodia tourist arrivals Jan-Oct 2026",
+   "date": "2026-11-30",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/cambodia039s-international-tourist-arrivals-plunge-426-per-cent-to-272-million-in-jan-oct-2026",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "Malaysia PMO",
+   "title": "PM Anwar verbatim remarks on chip investment rules",
+   "date": "2026-11-30",
+   "url": "https://www.pmo.gov.my/wp-content/uploads/301126-TEKS-UCAPAN-VERBATIM-YAB-PM-SEMPENA-PROGRAM-TEMU-ANWAR-DI-MENARA-AFFIN-2026.pdf",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "USTR",
+   "title": "US-Malaysia agreement, Article 5.2",
+   "date": null,
+   "url": "https://ustr.gov/sites/default/files/files/agreements/ARTs/MALAYSIA%20ART%20Text%20Final%20Clean%20treaty%20size%20with%20Schedules%20rev.pdf",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "CNA",
+   "title": "Singapore-US trusted access arrangements",
+   "date": "2026-11-18",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-us-semiconductor-mddi-josephine-teo-6560761",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "CNA",
+   "title": "Analysis of Anwar’s refusal to accept Loke resignation",
+   "date": "2026-12-01",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-anthony-loke-resign-anwar-najib-house-arrest-6594826",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "Parliament of Malaysia",
+   "title": "Hansard on RM2,000 minimum wage and enforcement",
+   "date": "2026-11-23",
+   "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-23?search=Insuran",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "Reuters / MarketScreener",
+   "title": "Russian T-90S tanks delivered to Myanmar",
+   "date": "2026-11-30",
+   "url": "https://www.marketscreener.com/news/russia-delivers-t-90-battle-tanks-to-myanmar-defence-ministry-tv-reports-ce7851dede81ff25",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "Thailand Public Relations Department",
+   "title": "Kok-Sai-Ruak response strategy",
+   "date": "2026-11-26",
+   "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/564244",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "The Nation",
+   "title": "Mineral and toxic-waste checks; crop results due 15 December",
+   "date": "2026-12-01",
+   "url": "https://www.nationthailand.com/news/general/40074146",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "CNA",
+   "title": "Thailand clean air bill and polluter-pays framework",
+   "date": "2026-11-30",
+   "url": "https://www.channelnewsasia.com/asia/thailand-clean-air-bill-polluters-6592381",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "Vietnam Government Portal / Supreme People’s Court",
+   "title": "Death sentences commuted",
+   "date": "2026-11-30",
+   "url": "https://www2.en.baochinhphu.vn/chuyen-hinh-phat-tu-hinh-thanh-tu-chung-than-cho-nhieu-truong-hop-du-dieu-kien-10226113021321367.htm",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "National Assembly of Viet Nam",
+   "title": "Resolution implementing amended Penal Code",
+   "date": "2026-11-20",
+   "url": "https://quochoi.vn/tintuc/Pages/tin-hoat-dong-cua-quoc-hoi.aspx?ItemID=103124",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "VietNamNet",
+   "title": "Green transport policy options",
+   "date": "2026-11-30",
+   "url": "https://vietnamnet.vn/en/flexible-options-strengthen-vietnam-green-transport-transition-beyond-vehicles-2576110.html",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "Vietnam News Agency",
+   "title": "Phu Quoc APEC 2027 infrastructure direction",
+   "date": "2026-11-30",
+   "url": "https://vietnam.vnanet.vn/english/english/tin-van/top-leader-calls-on-phu-quoc-to-become-model-of-island-urban-development-ahead-of-apec-2027-479844.html",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "ASEAN",
+   "title": "Chair’s Statement of the 29th ASEAN-China Summit",
+   "date": null,
+   "url": "https://asean.org/wp-content/uploads/2026/11/Final-Chairs-Statement-of-the-29th-ASEAN-China-Summit.pdf",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "ASEAN Legal Instruments",
+   "title": "ACFTA 3.0 instrument and ratifications",
+   "date": null,
+   "url": "https://agreement.asean.org/agreement/detail/407.html",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "Singapore METI",
+   "title": "ACFTA 3.0 entry-into-force condition",
+   "date": null,
+   "url": "https://www.meti.gov.sg/trade-international-economic-relations/agreements-/international-investment-agreements--iias-/",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "ASEAN",
+   "title": "All member states sign enhanced ASEAN Power Grid MOU",
+   "date": "2026-11-15",
+   "url": "https://asean.org/asean-advances-regional-power-connectivity-as-all-member-states-sign-enhanced-mou-on-the-power-grid-ahead-of-philippine-chairships-conclusion",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "ASEAN",
+   "title": "Chair’s Statement of the 49th ASEAN Summit",
+   "date": "2026-11-15",
+   "url": "https://asean.org/wp-content/uploads/2026/11/Final-Chairs-Statement-of-the-49th-ASEAN-Summit-15-November-2026.pdf",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "ASEAN Finance Cooperation",
+   "title": "Payment and QR linkages",
+   "date": null,
+   "url": "https://afcwp.asean.org/about-afcwp/",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "Airports Corporation of Vietnam",
+   "title": "Long Thanh operational-readiness target",
+   "date": "2026-10-04",
+   "url": "https://acv.vn/en/sgn/tin-tuc/tin-tuc-hoat-dong-tong-cong-ty/standing-deputy-prime-minister-pham-gia-tuc-inspects-progress-of-long-thanh-international-airport-project?id=123624",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "Vietnam Government Office",
+   "title": "Long Thanh progress review conclusion",
+   "date": "2026-11-28",
+   "url": "https://vanban.chinhphu.vn/?docid=220420&orggroupid=2&pageid=27160",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "publisher": "Airports Corporation of Vietnam",
+   "title": "Long Thanh operational readiness",
+   "date": "2026-11-11",
+   "url": "https://acv.vn/en/tin-tuc/tin-tuc-hoat-dong-tong-cong-ty/long-thanh-international-airport-strengthening-operational-readiness-and-expanding-international-connectivity?id=124248",
+   "text": null
+  },
+  {
+   "id": "S032",
+   "publisher": "Vietnam News Agency",
+   "title": "Sentences in Chuyện với Thanh case",
+   "date": "2026-11-30",
+   "url": "https://vnanet.vn/vi/tin-tuc/toi-pham-2/footer2/page/5.html",
+   "text": null
+  },
+  {
+   "id": "S033",
+   "publisher": "The Vietnamese Magazine",
+   "title": "Hanoi court sentences five defendants",
+   "date": "2026-11-30",
+   "url": "https://thevietnamese.org/2026/11/ha-noi-court-hands-maximum-sentences-to-chuyen-voi-thanh-author-spiderum-founder-and-three-other-defendants/",
+   "text": null
+  }
+ ]
+}
