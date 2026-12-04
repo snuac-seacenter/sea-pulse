@@ -1,0 +1,983 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-04",
+ "weekday": "금",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-03 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "필리핀에서는 Sara Duterte 부통령 탄핵심리와 대법원 소송이 나란히 진행된다. 대법원은 유죄 정족수 산정 방식을 다투는 청원에 대해 의회 측 답변을 요구했지만, 사건을 본안 심리로 받아들이거나 탄핵심리를 멈추지는 않았다. 상원은 12월 4일로 예정된 부통령 본인 증언을 진행하기로 했다. [S001·S002·S003]",
+  "베트남과 싱가포르의 제3차 연례 정상회의는 예정됐던 방문을 실제 협력 의제로 전환했다. 양국 총리는 재생에너지, 탄소배출권, 식량안보, 디지털경제와 인력개발을 후속 분야로 정했고, 베트남–싱가포르 산업단지(VSIP)는 친환경·혁신형 ‘VSIP 2.0’으로 확장하기로 했다. 구체적인 사업 규모와 자금 조달은 후속 문서에서 확인해야 한다. [S004]",
+  "인도네시아에서는 권력 재편과 국가자산 재편이 함께 진행된다. 경찰은 전 경찰청장 Listyo Sigit Prabowo 등 고위 경찰을 반역 혐의 피의자로 지정했고 Joko Widodo 전 대통령 조사 여부를 검토하고 있다. 별도로 국민협의회(Majelis Permusyawaratan Rakyat, MPR)는 12월 11일 부통령 선출을 준비한다. Danantara가 관리하는 국영기업 축소 목표는 발표됐지만, 해산·합병 기업 목록과 의결 방식은 아직 공개되지 않았다. [S005·S006·S007]",
+  "말레이시아는 고령화 대응을 연금이나 복지 한 분야가 아닌 노동시장·재정·보건·돌봄 정책으로 묶었다. 하원을 통과한 백서는 12월 15일 공개될 국가고령화청사진(National Ageing Blueprint 2045, NAB 2045)의 방향을 정한다. 금요일 경제 포커스에서는 고령자의 노동시장 잔류와 돌봄 인력 5만 명 목표가 가계와 고용에 미칠 변화를 살핀다. [S008·S009]",
+  "인도네시아가 싱가포르 전력 수출가격으로 제시한 27 US센트/kWh는 확정 계약이 아니다. 싱가포르가 조건부 허가한 인도네시아 프로젝트는 해저케이블·저장장치·금융비용을 포함한 별도 사업심사를 거친다. 발전원가보다 높은 숫자만으로 가격의 적정성을 판단하기 어려운 이유를 특별 분석에서 다룬다. [S010·S011·S012]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "sara-duterte",
+   "issue": "필리핀 Sara Duterte 탄핵",
+   "status": "UP",
+   "stage": "다툼 중 · 탄핵심리 병행",
+   "delta": "대법원 청원에도 상원심리는 계속됐고 임시중지명령은 나오지 않았다. [S001·S002]",
+   "next_trigger": "12월 4일 증언과 12월 9일 상원 답변",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "id-treason",
+   "issue": "인도네시아 반역 수사",
+   "status": "UP",
+   "stage": "수사 중",
+   "delta": "경찰이 Jokowi 전 대통령 조사 여부를 검토한다고 밝혔다. [S005]",
+   "next_trigger": "소환장 또는 기소 문서",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "id-vp-succession",
+   "issue": "인도네시아 부통령 승계",
+   "status": "WATCH",
+   "stage": "본회의 준비",
+   "delta": "MPR 특별위원회가 합의 우선 선출 방식을 준비했다. [S006]",
+   "next_trigger": "12월 11일 MPR 본회의",
+   "economic_signal": null,
+   "period": {
+    "start": "2026-12-02",
+    "end": "2026-12-11"
+   },
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "id-soe-reform",
+   "issue": "Danantara 국영기업 재편",
+   "status": "UP",
+   "stage": "발표 · 일부 이행",
+   "delta": "2027년 약 70개 체제 목표가 공개됐다. [S007]",
+   "next_trigger": "기업별 해산·합병 목록",
+   "economic_signal": "국가자산과 투자권한 집중",
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "id-sg-power",
+   "issue": "인도네시아–싱가포르 전력",
+   "status": "NEW",
+   "stage": "협상 중 · 계약 미체결",
+   "delta": "27 US센트/kWh가 인도네시아의 협상 기준으로 제시됐다. [S010]",
+   "next_trigger": "PPA·수입자 면허·금융종결",
+   "economic_signal": "국경간 전력가격과 녹색산업 투자",
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "my-ageing",
+   "issue": "말레이시아 고령화 정책",
+   "status": "UP",
+   "stage": "승인 · 청사진 공개 전",
+   "delta": "하원이 고령국가 대비 백서를 통과시켰다. [S008]",
+   "next_trigger": "12월 15일 NAB 2045",
+   "economic_signal": "돌봄인력·재정·고령자 고용",
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "my-state-elections-2026",
+   "issue": "Sarawak 주선거",
+   "status": "CONTINUITY",
+   "stage": "선거운동",
+   "delta": "GPS 공약과 도시 경합지 선거운동이 이어졌다. [S013·S014]",
+   "next_trigger": "12월 8일 조기투표, 12월 12일 본투표",
+   "economic_signal": null,
+   "period": {
+    "start": "2026-11-28",
+    "end": "2026-12-12"
+   },
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "vn-sg-csp",
+   "issue": "베트남–싱가포르 협력",
+   "status": "UP",
+   "stage": "합의 · 후속사업 준비",
+   "delta": "제3차 연례 정상회의가 열리고 VSIP 2.0 방향이 확인됐다. [S004]",
+   "next_trigger": "공동사업·투자계약",
+   "economic_signal": "재생에너지·산업단지·디지털경제",
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "myanmar-normalisation",
+   "issue": "미얀마 민간시설 공습",
+   "status": "CONTINUITY",
+   "stage": "무력분쟁 지속",
+   "delta": "Reuters가 병원·학교 공격 자료와 현장 사례를 종합했다. [S024]",
+   "next_trigger": "사건별 피해 검증과 ASEAN 대응",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "th-censure",
+   "issue": "태국 불신임안",
+   "status": "WATCH",
+   "stage": "표결 대기",
+   "delta": "18개 각료를 대상으로 한 토론 일정이 임박했다. [S020]",
+   "next_trigger": "12월 7~11일 토론·표결",
+   "economic_signal": null,
+   "period": {
+    "start": "2026-12-07",
+    "end": "2026-12-11"
+   },
+   "status_label": null,
+   "level": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-ageing",
+    "my-state-elections-2026"
+   ],
+   "lede": "고령화 백서 통과, 청사진은 12월 15일 공개",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "고령화 백서 통과, 청사진은 12월 15일 공개"
+    },
+    {
+     "label": null,
+     "text": "하원은 12월 2일 「고령국가 대비 백서」를 구두표결로 통과시켰다. 백서를 실행계획으로 옮길 NAB 2045는 거시경제·재정, 고용·기술·교육, 사회보장, 생애주기 건강, 장기돌봄의 다섯 축 아래 34개 전략과 125개 과제를 담는다. 2026~2027년 기반 구축, 2028~2030년 제도 통합, 2031~2045년 성과 정착의 세 단계로 운영될 예정이다. [S008]"
+    },
+    {
+     "label": null,
+     "text": "정부가 제시한 기준에서 말레이시아는 65세 이상 인구가 14%에 이르는 2048년에 고령국가가 된다. 아무 조치가 없을 경우 고령화 관련 공공지출이 2023년 GDP의 4.1%에서 2050년 7.5%로 늘 수 있다는 전망도 백서 설명에 포함됐다. 이 수치는 장래 추계이며 확정 지출이 아니다. 정부는 반기마다 국가경제행동위원회에 진행 상황을 보고하고 고령화 지수를 만들 계획이다. [S008·S009]"
+    },
+    {
+     "label": null,
+     "text": "Sarawak 주선거에서는 Gabungan Parti Sarawak(GPS)이 경제 전환과 주민 복지를 중심으로 공약을 발표했다. 선거관리위원회가 확정한 조기투표일은 12월 8일, 본투표일은 12월 12일이다. 이미 확정된 무투표 의석보다 남은 도시 경합지에서 Democratic Action Party(DAP)가 어느 정도 견제 의석을 확보하는지가 다음 변수다. [S013·S014]"
+    },
+    {
+     "label": null,
+     "text": "다음 확인점: NAB 2045의 과제별 예산·책임부처, 50,000명 돌봄인력 목표의 자격·임금 기준, Sarawak 조기투표율."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 8일 조기투표, 12월 12일 본투표, 12월 15일 NAB 2045 공개",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-treason",
+    "id-vp-succession",
+    "id-soe-reform",
+    "id-sg-power"
+   ],
+   "lede": "반역 수사와 12월 11일 부통령 선출",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "반역 수사와 12월 11일 부통령 선출"
+    },
+    {
+     "label": null,
+     "text": "경찰은 전 경찰청장 Listyo Sigit Prabowo를 포함한 고위 경찰 6명을 Prabowo Subianto 대통령을 겨냥한 반역 혐의 피의자로 지정했다. 경찰은 Joko Widodo 전 대통령을 조사할 필요가 있는지 검토하고 있다고 밝혔다. 현재 확인된 단계는 수사와 피의자 지정이다. 대통령의 공개 발언이나 집회 참가자들의 처벌 요구가 법정에서 입증된 사실을 뜻하지는 않는다. [S005·S015]"
+    },
+    {
+     "label": null,
+     "text": "Gibran Rakabuming Raka의 사임으로 공석이 된 부통령직은 12월 11일 MPR 본회의에서 다뤄질 예정이다. 후보는 농업부 장관 Andi Amran Sulaiman과 외교부 장관 Sugiono다. MPR 특별위원회는 우선 합의로 한 명을 선택하는 방식을 정했으며, 합의가 이뤄지지 않을 때의 표결 세칙은 본회의 문서에서 확인할 부분이다. [S006·S016]"
+    },
+    {
+     "label": null,
+     "text": "Danantara, 약 70개 국영기업 체제 목표"
+    },
+    {
+     "label": null,
+     "text": "Prabowo 대통령은 국영기업을 2027년까지 약 70개로 줄이겠다고 밝혔다. 발표 당시 정부가 제시한 기존 모수는 1,000여 개이며, 약 400개가 정리됐다는 설명이 뒤따랐다. 국부펀드 Danantara가 관리하는 자산은 대통령 발언 기준 약 1조 달러다. 목표와 이미 완료된 구조조정은 구분할 필요가 있다. 해산 기업 명단, 합병 존속법인, 부채·소수주주 처리 방식이 공개돼야 실제 축소폭을 계산할 수 있다. [S007]"
+    },
+    {
+     "label": null,
+     "text": "Papua 주도 Jayapura에서는 독립선언 기념일 전후 방화와 충돌로 6명이 숨졌다. 경찰 발표는 건물과 차량 피해를 확인했지만 공격 주체와 동기는 수사 중이다. 같은 Reuters 보도를 전재한 여러 매체는 하나의 취재원으로 처리했다. [S017]"
+    },
+    {
+     "label": null,
+     "text": "다음 확인점: Jokowi 소환 여부, MPR 본회의 세칙, Danantara의 기업별 구조조정 목록."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 11일 MPR 본회의와 전력 PPA·최종 수입자 면허",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "sara-duterte"
+   ],
+   "lede": "대법원 소송과 탄핵심리, 서로 다른 시계로 진행",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "대법원 소송과 탄핵심리, 서로 다른 시계로 진행"
+    },
+    {
+     "label": null,
+     "text": "대법원은 Sara Duterte 부통령이 제기한 유죄 정족수 소송에서 상원과 하원에 답변을 요구했다. 청원은 헌법이 규정한 ‘상원 전체 의원의 3분의 2’를 직무상 참여 가능한 의원 수를 기준으로 계산한 상원 탄핵법정의 9월 23일 결정을 다툰다. 대법원은 청원을 본안 심리로 받아들이지 않은 상태이며, 현상회복명령이나 임시중지명령도 내리지 않았다. [S001·S002]"
+    },
+    {
+     "label": null,
+     "text": "이 때문에 탄핵법정은 심리를 계속한다. 상원은 12월 4일 Sara Duterte의 증언을 예정대로 진행하고, 대법원에는 12월 9일까지 의견서를 제출하기로 했다. 12월 3일 심리에서는 Cale88 Foods의 금융거래와 소유권 이전을 두고 증인신문이 이어졌다. 이번 대법원 절차는 전 대통령 Rodrigo Duterte의 국제형사재판소(ICC) 재판과 별개의 사건이다. [S002·S003]"
+    },
+    {
+     "label": null,
+     "text": "다음 확인점: 부통령 증언 범위, 상원·하원 답변서, 대법원의 청원 수리 및 임시명령 여부."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 4일 증언, 12월 9일 상원 의견서와 대법원 명령",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "싱가포르",
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "vn-sg-csp",
+    "id-sg-power",
+    "us-trade"
+   ],
+   "lede": "베트남과 재생에너지·디지털 협력 의제 구체화",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "베트남과 재생에너지·디지털 협력 의제 구체화"
+    },
+    {
+     "label": null,
+     "text": "Lawrence Wong 총리는 12월 3일 호찌민시에서 Le Minh Hung 베트남 총리와 제3차 연례 정상회의를 공동 주재했다. 양국은 2025년 격상한 포괄적 전략동반자관계의 실행계획을 점검하고 재생에너지, 탄소배출권, 식량안보, 디지털경제, 인력개발을 다음 협력 분야로 정했다. VSIP 2.0은 보다 친환경적이고 혁신적인 산업단지로 조성하는 방향이 제시됐다. [S004]"
+    },
+    {
+     "label": null,
+     "text": "미국 무역대표부(USTR)가 중앙적립기금(Central Provident Fund, CPF)을 높은 저축률과 소비 억제의 한 요인으로 지목한 데 대해 싱가포르 내 전문가들은 인과가 충분히 입증되지 않았다고 반박했다. 301조 조치는 아직 제안 단계이며, 의견수렴과 공청회를 거쳐야 한다. [S018·S019]"
+    },
+    {
+     "label": null,
+     "text": "다음 확인점: VSIP 2.0의 신규 부지·투자액, 재생에너지와 탄소배출권 협력의 계약 문서."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "ALM 후속사업과 인도네시아 전력 계약 조건",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "th-censure"
+   ],
+   "lede": "Anutin Charnvirakul 총리와 17개 각료를 대상으로 한 불신임 토론은 12월 7~10일, 표결은 11일로 예정돼 있다. 야당은 상원의원 선거, 지방정부 채용, 경제 및 홍수 대응을 문제 삼고 있다. 연립정부는 하원 499석 가운데 292",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Anutin Charnvirakul 총리와 17개 각료를 대상으로 한 불신임 토론은 12월 7~10일, 표결은 11일로 예정돼 있다. 야당은 상원의원 선거, 지방정부 채용, 경제 및 홍수 대응을 문제 삼고 있다. 연립정부는 하원 499석 가운데 292석을 확보한 것으로 보도돼, 표결 자체보다 토론 과정에서 공개될 자료와 이후 개각 여부에 관심이 쏠린다. [S020]"
+    },
+    {
+     "label": null,
+     "text": "12월 2일 항소법원이 Thaksin Shinawatra 전 총리의 형법 112조 사건 무죄를 유지한 뒤, 검찰의 추가 상고 여부는 아직 발표되지 않았다. [S021]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 7~11일 불신임 토론·표결",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-sg-csp",
+    "econ-digital-resilience"
+   ],
+   "lede": "1단계 | 제도: 12월 금융·데이터 법령 발효",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "1단계 | 제도: 12월 금융·데이터 법령 발효"
+    },
+    {
+     "label": null,
+     "text": "12월 1일부터 법률 23/2026/QH16이 중앙은행법·자금세탁방지법·신용기관법 일부를 개정해 외화 사용 제한과 가상자산 서비스의 자금세탁방지 의무를 강화했다. 시행령 386/2026/ND-CP는 데이터·AI·디지털 기술 인력의 채용·보수·세제 우대와 국가 데이터거래소 육성 근거를 마련했다. 세부 공시는 통지 165/2026/TT-BTC, 금융기관 위험분류는 통지 57/2026/TT-NHNN이 담당한다. 서로 다른 법률 수단이므로 실제 효과는 감독기관별 후속 집행에서 나타난다. [S022]"
+    },
+    {
+     "label": null,
+     "text": "2단계 | 외교: 연례 정상회의의 실제 결과"
+    },
+    {
+     "label": null,
+     "text": "12월 3일 정상회의에서 양국은 포괄적 전략동반자관계의 기존 실행계획을 재확인하고, 재생에너지와 탄소배출권·디지털경제·인력개발을 후속 의제로 명시했다. 다만 발표문은 개별 프로젝트의 규모나 계약 당사자를 열거하지 않았다. 2027년 싱가포르의 ASEAN 의장국 수임과 베트남의 APEC 개최를 앞두고 지역 의제 조율도 약속했다. [S004]"
+    },
+    {
+     "label": null,
+     "text": "3단계 | 경제: 세입 목표 초과와 집행 속도"
+    },
+    {
+     "label": null,
+     "text": "재무부 집계로 1~11월 국가 재정수입은 2,673조 동으로 연간 목표의 105.7%, 전년 동기보다 11.1% 늘었다. 같은 기간 공공투자 집행률은 정부가 제시한 연간 계획의 83.5%였다. 세입 목표 초과가 곧바로 성장률이나 재정 여력의 동일한 개선을 뜻하지는 않는다. 12월 결산에서는 토지·무역 관련 일회성 수입과 공공투자의 실제 지급액을 분리해 볼 필요가 있다. [S023]"
+    },
+    {
+     "label": null,
+     "text": "4단계 | 노동·디지털: 인재 유치와 규제 집행"
+    },
+    {
+     "label": null,
+     "text": "시행령 393/2026/ND-CP는 12월 5일부터 국가 AI 인재 프로그램과 전략기술 분야 외국인 전문가의 노동허가 면제를 넓힌다. 시행령 401/2026/ND-CP는 12월 22일부터 디지털기술 위반에 대한 과태료를 적용한다. 인재 유입 문턱을 낮추는 조치와 데이터·AI 사업자의 책임을 강화하는 조치가 같은 달 시행되는 셈이다. 기업이 체감할 변화는 면제 대상 직종 목록, 신청 처리기간, 첫 제재 사례에서 확인될 것이다. [S022]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 법령 집행지침과 베트남–싱가포르 공동사업",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-normalisation"
+   ],
+   "lede": "Reuters는 2026년 1월부터 11월 20일까지 학교·병원을 겨냥한 공습과 드론 공격을 최소 144건, 사망자를 최소 143명으로 집계했다. 이는 분쟁사건 자료기관 ACLED의 분류를 Reuters가 분석한 결과이며, 모든 사건을 현장 취재로 확",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Reuters는 2026년 1월부터 11월 20일까지 학교·병원을 겨냥한 공습과 드론 공격을 최소 144건, 사망자를 최소 143명으로 집계했다. 이는 분쟁사건 자료기관 ACLED의 분류를 Reuters가 분석한 결과이며, 모든 사건을 현장 취재로 확인한 수치는 아니다. 보도는 Karen주 Mutraw의 U Mi Hta 병원 파괴 사례를 별도로 현장 확인했다. [S024]"
+    },
+    {
+     "label": null,
+     "text": "군정이 Chin 지역 평화협상에서 분리독립을 제외한 연방제 논의를 제안했다는 보도도 나왔다. 제안은 Mizoram 주총리의 설명을 통해 알려졌으며, 당사 무장세력의 공식 수용이나 협상 개시는 확인되지 않았다. [S025]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "사건별 민간인 피해 검증과 ASEAN 대응",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "캄보디아",
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [
+    "th-kh-border"
+   ],
+   "lede": "캄보디아와 태국은 12월 3일 해양경계 협상에서 진전이 있었다고 발표했다. 협의가 최종 경계획정이나 공동개발 합의로 이어진 단계는 아니다. 양국은 육상 국경과 지뢰 제거를 둘러싼 별도 갈등도 안고 있어, 해양 협의의 의제와 육상 분쟁을 구분해 볼 필요",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "캄보디아와 태국은 12월 3일 해양경계 협상에서 진전이 있었다고 발표했다. 협의가 최종 경계획정이나 공동개발 합의로 이어진 단계는 아니다. 양국은 육상 국경과 지뢰 제거를 둘러싼 별도 갈등도 안고 있어, 해양 협의의 의제와 육상 분쟁을 구분해 볼 필요가 있다. [S026]"
+    },
+    {
+     "label": null,
+     "text": "CPTPP 가입과 관련해 캐나다의 지지를 얻기 위한 투자보호·이중과세 협정 체결 필요성을 제기한 글은 정책 제안이다. 캄보디아의 가입 협상 개시에는 회원국의 공식 결정이 남아 있다. [S027]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "ASEAN 인도주의 통로 운영과 태국 접경 합의",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "라오스",
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "lede": "11월 소비자물가 상승률은 전년 동월 대비 7.7%로 집계됐다. 전기요금 상승이 물가를 끌어올린 반면 연료와 일부 식품가격은 완화 요인으로 작용했다. 정부가 11월 각료회의에서 승인한 2026~2035년 전기·신에너지차 로드맵은 원칙 승인 단계이며, ",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "11월 소비자물가 상승률은 전년 동월 대비 7.7%로 집계됐다. 전기요금 상승이 물가를 끌어올린 반면 연료와 일부 식품가격은 완화 요인으로 작용했다. 정부가 11월 각료회의에서 승인한 2026~2035년 전기·신에너지차 로드맵은 원칙 승인 단계이며, 배터리 품질·폐기물 관리와 부처별 시행계획이 보완돼야 한다. [S028·S029]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "2027년 거시경제 로드맵과 물가·부채 지표",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "브루나이",
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [
+    "asean-agenda"
+   ],
+   "lede": "외교부의 12월 1일 최신 공지는 일본대사 이임 접견이었다. 11월 30일 시작된 중국과의 공동훈련 Aman Damai–Shared Future 2026은 결과 발표를 기다리고 있다. 관찰 마감까지 새 정책 결정은 확인되지 않았다. [S030]",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "외교부의 12월 1일 최신 공지는 일본대사 이임 접견이었다. 11월 30일 시작된 중국과의 공동훈련 Aman Damai–Shared Future 2026은 결과 발표를 기다리고 있다. 관찰 마감까지 새 정책 결정은 확인되지 않았다. [S030]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "ASEAN 의장국 준비와 후속 각료회의",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "동티모르",
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [
+    "asean-delivery"
+   ],
+   "lede": "2027년 국가예산안은 11월 11일 총액 25억6,850만 달러로 일반 원칙 승인을 받았고 세부 심의가 이어지고 있다. 공공투자 5억3,530만 달러와 2027년 대통령선거, 2029년 ASEAN 의장국 준비가 포함됐다. 최종 의결과 대통령 공포 전",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "2027년 국가예산안은 11월 11일 총액 25억6,850만 달러로 일반 원칙 승인을 받았고 세부 심의가 이어지고 있다. 공공투자 5억3,530만 달러와 2027년 대통령선거, 2029년 ASEAN 의장국 준비가 포함됐다. 최종 의결과 대통령 공포 전까지는 정부 제안 예산이다. [S031]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "2027년 예산안 표결과 ASEAN 이행계획",
+   "update": null
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN 및 대외관계",
+   "countries": [
+    "ID",
+    "SG"
+   ],
+   "issue_ids": [
+    "asean-agenda",
+    "asean-delivery",
+    "id-sg-power"
+   ],
+   "lede": "인도네시아는 11월 ASEAN 정상회의를 앞두고 강화된 ASEAN 전력망 양해각서 참여 의사를 공식화하면서도 국내 규제와 국가이익을 조건으로 내걸었다. 양해각서 이후에는 ASEAN 전력망협의위원회 산하 실무그룹이 국가 간 거래 규칙과 연결망 계획을 구",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "인도네시아는 11월 ASEAN 정상회의를 앞두고 강화된 ASEAN 전력망 양해각서 참여 의사를 공식화하면서도 국내 규제와 국가이익을 조건으로 내걸었다. 양해각서 이후에는 ASEAN 전력망협의위원회 산하 실무그룹이 국가 간 거래 규칙과 연결망 계획을 구체화한다. 인도네시아–싱가포르 가격협상은 이런 지역 규칙이 실제 양자사업에 적용될 때 생기는 조정 문제를 보여준다. [S012·S032]"
+    },
+    {
+     "label": null,
+     "text": "미국의 기술·무역정책에 대한 동남아 각국의 대응은 여전히 주로 양자 협상으로 진행된다. ASEAN 차원의 공동입장이 공개되지 않았다는 사실만으로 공동조정이 없다고 단정할 수는 없다. 싱가포르의 경제안보 ‘선도 참여’ 구상은 특정국을 배제하기보다 참여 가능한 국가가 먼저 규칙과 사업을 시험하자는 정책 제안이다. [S033]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 노동·사회정책·소비",
+   "title": "고령화가 노동시장과 소비를 바꾸는 방식",
+   "countries": [
+    "MY",
+    "VN"
+   ],
+   "issue_ids": [
+    "my-ageing",
+    "econ-digital-resilience"
+   ],
+   "lede": "말레이시아 NAB 2045는 고령자 고용을 정년 연장 하나로 처리하지 않는다. 유연근무, 재고용, 직무 재설계, 멘토링을 함께 검토하고, 장기돌봄 인력 5만 명을 2030년까지 양성한다는 목표를 제시했다. 고령자의 근로소득이 유지되면 은퇴저축 부족을 ",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "말레이시아 NAB 2045는 고령자 고용을 정년 연장 하나로 처리하지 않는다. 유연근무, 재고용, 직무 재설계, 멘토링을 함께 검토하고, 장기돌봄 인력 5만 명을 2030년까지 양성한다는 목표를 제시했다. 고령자의 근로소득이 유지되면 은퇴저축 부족을 완화할 수 있고, 가족 돌봄 부담을 줄이면 중년층의 노동시장 복귀에도 영향을 준다. 반면 돌봄 일자리의 임금·자격 기준과 재원 조달이 빠지면 인력 목표만으로 서비스 공급을 늘리기 어렵다. [S008]"
+    },
+    {
+     "label": null,
+     "text": "베트남은 AI·전략기술 전문가의 노동허가 면제를 확대한다. 기업에는 채용기간 단축 효과가 있을 수 있지만, 면제 대상과 국내 인력양성의 연결 방식은 시행자료가 나와야 판단할 수 있다. 두 나라의 조치는 서로 다른 인구구조에서 노동공급을 보완하려는 정책이라는 정도까지만 비교할 수 있다. [S022]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "27센트는 무엇의 가격인가: 인도네시아–싱가포르 저탄소 전력 협상의 쟁점",
+   "countries": [
+    "ID",
+    "SG"
+   ],
+   "issue_ids": [
+    "id-sg-power",
+    "asean-delivery"
+   ],
+   "lede": "27 US센트/kWh는 확정 계약가격이 아니라 국경간 전력의 위험과 산업정책을 둘러싼 협상 기준이다.",
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "인도네시아의 Bahlil Lahadalia 에너지·광물자원부 장관은 싱가포르에 수출할 친환경 전력의 기준가격으로 1kWh당 27 US센트를 제시했다고 12월 2일 밝혔다. 발언은 양국 정상 간 협상 뒤 정부가 높은 가격을 받을 수 있다는 취지로 나왔다. 숫자는 분명하지만 법적 성격은 제한적이다. 사업자와 물량, 인도 지점, 계약기간, 물가연동 방식이 적힌 전력구매계약(PPA)이 아니라 인도네시아 정부의 협상 입장이다. 최종 거래가격으로 받아들이면 협상의 가장 중요한 부분을 건너뛰게 된다. [S010]"
+    },
+    {
+     "label": null,
+     "text": "양국의 전력협력은 이미 여러 단계를 거쳤다. 싱가포르 에너지시장청(Energy Market Authority, EMA)은 2024년 인도네시아 기반 5개 프로젝트, 합계 2GW에 조건부 면허를 부여했다. 이 사업들은 해양조사와 타당성 검토를 진행해 2028년부터 상업운전을 목표로 했다. 조건부 면허는 착공 허가가 아니다. 기술·상업 요건을 충족하면 수입자 면허가 추가로 발급되고, 그 뒤에야 건설과 상업운전으로 넘어갈 수 있다. 2025년에는 Singa Renewables의 1GW 사업이 조건부 면허 단계로 진전됐다. 싱가포르는 2035년까지 약 6GW의 저탄소 전력을 수입해 예상 전력수요의 약 3분의 1을 충당하려 한다. [S011·S034]"
+    },
+    {
+     "label": null,
+     "text": "가격 비교가 어려운 이유는 각 숫자가 가리키는 비용의 범위가 다르기 때문이다. 인도네시아 대형 태양광의 5~10 US센트/kWh는 발전소 단위 발전원가 추정치다. 반면 국경을 넘어 싱가포르에 도착하는 전력에는 해저케이블, 변환설비, 배터리 저장, 예비전력, 송전손실, 금융비용과 장기계약 위험이 붙는다. 싱가포르 가정용 규제요금에는 발전비뿐 아니라 전력망·시장지원 비용과 소매 단계가 포함된다. 27센트를 이 두 값과 바로 나란히 놓아 ‘몇 배’ 또는 ‘몇 퍼센트 비싸다’고 말하면 서로 다른 상품을 비교하게 된다. [S010·S011]"
+    },
+    {
+     "label": null,
+     "text": "그렇다고 높은 숫자가 기술비용만을 반영한 것은 아니다. Bahlil 장관은 국내 다운스트림 정책과 녹색산업 육성을 가격 논리와 직접 연결했다. 2025년 양국이 체결한 양해각서도 전력거래, 탄소포집·저장, Riau Islands의 지속가능 산업단지를 하나의 협력 묶음으로 다뤘다. 인도네시아는 태양광과 배터리 생산시설을 국내에 유치하고 전력 수출에서 더 많은 부가가치를 확보하려 한다. 싱가포르는 수입 전력의 신뢰성과 가격경쟁력, 탄소감축 기여를 확인해야 한다. 가격협상에는 발전비뿐 아니라 산업입지와 공급망 협상력이 들어가 있다. [S012·S035]"
+    },
+    {
+     "label": null,
+     "text": "Danantara가 사업 이행을 감독하도록 지정된 점도 중요하다. 인도네시아 정부는 국영기업을 약 70개로 재편하면서 대형 국가사업의 자본과 의사결정을 Danantara에 모으고 있다. 전력 수출 협상에서 Danantara는 단순한 재무투자자가 아니라 국영 전력망, 산업단지, 국내 제조업의 이해를 조정하는 창구가 될 수 있다. 다만 이번 국영기업 재편과 27센트 제안이 하나의 공식 정책 패키지라는 문서는 아직 없다. 두 움직임은 동일한 국가자산 운용 기조 안에서 관찰되지만, 직접 인과관계는 후속 의결과 계약으로 확인해야 한다. [S007·S010]"
+    },
+    {
+     "label": null,
+     "text": "싱가포르의 선택지도 단일하지 않다. EMA는 인도네시아 외에도 호주·캄보디아·말레이시아·베트남에서 들어오는 전력 프로젝트에 조건부 승인이나 면허를 부여했다. 공급원을 나누면 특정 사업의 지연 위험을 낮출 수 있지만, 모든 노선이 같은 시간표와 비용을 갖는 것은 아니다. 인도네시아는 지리적으로 가깝고 이미 다수 프로젝트가 진전됐다는 이점이 있다. 반대로 가격이 사업성을 훼손하면 싱가포르가 다른 노선이나 국내 발전설비를 더 오래 활용할 가능성도 있다. [S034·S036]"
+    },
+    {
+     "label": null,
+     "text": "이 협상은 ASEAN 전력망의 현실도 드러낸다. 지역 차원의 양해각서가 있어도 실제 전력은 국가별 허가, 양자 가격협상, 사업자 금융조달과 해저케이블 공사를 통과해야 흐른다. ‘국가이익’은 지역 연계와 반대되는 구호라기보다, 각국 정부가 연결망 참여를 국내에 설명하는 조건이다. 인도네시아가 자국 산업 육성을 가격에 반영하고 싱가포르가 상업성·안정성 심사를 고수하면, 합의는 평균적인 시장가격보다 위험과 산업정책을 어떻게 나누느냐에 달려 있다. [S011·S012·S032]"
+    },
+    {
+     "label": null,
+     "text": "다음 판단 기준은 구체적이다. 인도네시아 정부가 27센트의 인도 지점과 비용 구성, 연동 방식을 문서로 제시하는지, EMA가 조건부 면허 사업에 최종 수입자 면허를 발급하는지, 사업자들이 PPA와 금융종결을 발표하는지, 2028년 상업운전 목표가 유지되는지를 봐야 한다. 이 네 단계 가운데 하나라도 지연되면 가격 발언은 협상 지렛대에 머물 수 있다. 반대로 계약과 금융이 뒤따르면 27센트는 동남아 국경간 전력의 새로운 가격 기준을 만드는 출발점이 된다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "PPA, 최종 수입자 면허, 금융종결, 2028년 상업운전 일정",
+   "update": null
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": "id-sg-power",
+   "issue": "인도네시아–싱가포르 전력",
+   "status": "가격 협상 중",
+   "events": [
+    {
+     "date": "2024-09-05",
+     "text": "EMA, 인도네시아 5개 사업 2GW에 조건부 면허 [S011]"
+    },
+    {
+     "date": "2026-07-07",
+     "text": "가격 협상 지속 확인 [S012]"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "27 US센트/kWh 협상 기준 공개 [S010]"
+    }
+   ]
+  },
+  {
+   "issue_id": "sara-duterte",
+   "issue": "Sara Duterte 탄핵",
+   "status": "사법심사와 상원심리 병행",
+   "events": [
+    {
+     "date": "2026-09-23",
+     "text": "상원 탄핵법정, 정족수 산정 기준 결정 [S001]"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "대법원 청원에도 심리 계속, TRO 없음 [S002]"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": null,
+   "status": "다가오는 일정",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "text": "Sara Duterte 증언"
+    },
+    {
+     "date": "2026-12-07~11",
+     "text": "태국 불신임 토론·표결"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "Sarawak 조기투표"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "인도네시아 MPR 부통령 선출"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Sarawak 본투표"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "12월 4일 필리핀 부통령 증언",
+  "12월 7~11일 태국 불신임 토론·표결",
+  "12월 8일 Sarawak 조기투표",
+  "12월 9일 필리핀 상원 의견서",
+  "12월 11일 인도네시아 MPR 본회의",
+  "12월 15일 말레이시아 NAB 2045 공개"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "GMA News",
+   "date": "2026-12-03",
+   "title": "SC asks Senate, House to reply on VP Sara's petition on conviction vote requirement",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1011523/sc-asks-senate-house-to-reply-on-vp-sara-s-petition-on-impeachment-vote-requirement/story/",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "Philippine News Agency",
+   "date": "2026-12-03",
+   "title": "Senate court to proceed with VP Sara trial despite SC petition",
+   "url": "https://www.pna.gov.ph/article/senate-court-to-proceed-with-vp-sara-trial-despite-sc-petition",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "House of Representatives Philippines",
+   "date": "2026-12-03",
+   "title": "House to comment on VP Duterte SC petition",
+   "url": "https://www.congress.gov.ph/media/press-releases/10419",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "Ministry of Foreign Affairs Singapore",
+   "date": "2026-12-03",
+   "title": "Visit by Prime Minister and Minister for Finance Lawrence Wong to Ho Chi Minh City, Vietnam, 3 December 2026",
+   "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/visit-by-prime-minister-and-minister-for-finance-lawrence-wong-to-ho-chi-minh-city--vietnam--3-december-2026/",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "The Jakarta Post",
+   "date": "2026-12-03",
+   "title": "Police weigh questioning Jokowi in treason probe",
+   "url": "https://www.thejakartapost.com/indonesia/2026/12/03/police-weigh-questioning-jokowi-in-treason-probe",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "Kompas",
+   "date": "2026-12-02",
+   "title": "Ad Hoc Committee of the MPR Agrees on Vice Presidential Election via Deliberative Consensus",
+   "url": "https://go.kompas.com/read/2026/12/02/153940174/ad-hoc-committee-of-the-mpr-agrees-on-vice-presidential-election-via-deliberative",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "Reuters/The Edge Malaysia",
+   "date": "2026-12-03",
+   "title": "Indonesia's Danantara to cut state companies from 1,000 to 70 by 2027, Prabowo says",
+   "url": "https://theedgemalaysia.com/node/828343",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "Malaysiakini",
+   "date": "2026-12-02",
+   "title": "Dewan Rakyat passes blueprint to prepare nation for ageing population",
+   "url": "https://www.malaysiakini.com/news/890382-dewan-rakyat-passes-blueprint-to-prepare-nation-for-ageing-population",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "Parliament of Malaysia Digital Hansard",
+   "date": "2026-10-05",
+   "title": "Population ageing and the National Ageing Blueprint",
+   "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-10-05",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "Antara",
+   "date": "2026-12-02",
+   "title": "Indonesia proposes 27-cent per kWh tariff for Singapore power exports",
+   "url": "https://en.antaranews.com/news/446911/indonesia-proposes-27-cent-per-kwh-tariff-for-singapore-power-exports",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "Energy Market Authority Singapore",
+   "date": "2024-09-05",
+   "title": "Singapore and Indonesia Make Substantive Progress on Electricity Imports",
+   "url": "https://www.ema.gov.sg/news-events/news/media-releases/2024/singapore-indonesia-make-substantive-progress-on-electricity-imports",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "Ministry of Energy and Mineral Resources Indonesia",
+   "date": "2026-07-07",
+   "title": "Ekspor Listrik ke Singapura, Menteri ESDM Tegaskan Harus Saling Menguntungkan",
+   "url": "https://www.esdm.go.id/en/media-center/news-archives/ekspor-listrik-ke-singapura-menteri-esdm-tegaskan-harus-saling-menguntungkan",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "Election Commission of Malaysia",
+   "date": "2026-11-06",
+   "title": "Kenyataan Media Bil.58/2026: PRU DUN Sarawak Ke-13",
+   "url": "https://spr.gov.my/wp-content/uploads/2026/11/KM-BIL-58_2026-MESYUARAT-KHAS-PRU-DUN-SARAWAK-KE-13.pdf",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "The Vibes",
+   "date": "2026-12-03",
+   "title": "GPS manifesto to focus on economic transformation, greater well-being of the people",
+   "url": "https://www.thevibes.com/articles/news/130281/gps-manifesto-to-focus-on-economic-transformation-greater-well-being-of-the-people",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "Taipei Times",
+   "date": "2026-12-01",
+   "title": "Prabowo accuses ex-police chief of treason",
+   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/01/2003868692",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "Antara",
+   "date": "2026-11-23",
+   "title": "Parliament reschedules vice presidential election to December 11",
+   "url": "https://en.antaranews.com/news/444659/parliament-reschedules-vice-presidential-election-to-december-11",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "Reuters",
+   "date": "2026-12-02",
+   "title": "Six killed after attack in Indonesia's Papua around independence anniversary",
+   "url": "https://www.reuters.com/world/asia-pacific/six-killed-after-attack-indonesias-papua-around-independence-anniversary-2026-12-02/",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "Channel NewsAsia",
+   "date": "2026-12-02",
+   "title": "US claims Singapore’s CPF scheme depresses domestic consumption. Experts say it is ‘dubious’",
+   "url": "https://www.channelnewsasia.com/singapore/us-report-cpf-savings-consumption-tariffs-6595656",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "USTR",
+   "date": "2026-11-25",
+   "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "Channel NewsAsia/Reuters",
+   "date": "2026-11-03",
+   "title": "Thai PM Anutin to face his first censure debate in December",
+   "url": "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-censure-debate-6515851",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "The Nation",
+   "date": "2026-12-02",
+   "title": "Court of Appeal upholds Thaksin’s Section 112 acquittal",
+   "url": "https://www.nationthailand.com/news/politics/40074166",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "LuatVietnam",
+   "date": "2026-12-01",
+   "title": "New policies taking effect in December",
+   "url": "https://english.luatvietnam.vn/legal-news/new-policies-taking-effect-in-december-4729-116427-article.html",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "VietNamNet",
+   "date": "2026-12-03",
+   "title": "Vietnam's state budget revenue exceeds $101 billion in 11 months",
+   "url": "https://vietnamnet.vn/en/vietnam-s-state-budget-revenue-exceeds-101-billion-in-11-months-2581295.html",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "Reuters/Media Selangor",
+   "date": "2026-12-03",
+   "title": "Myanmar's ruler is courted abroad. His air force is levelling hospitals at home",
+   "url": "https://mediaselangor.com/en/2026/12/410657",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "Burma News International",
+   "date": "2026-12-02",
+   "title": "Myanmar junta offers federalism without secession in bid for Chin peace talks",
+   "url": "https://www.bnionline.net/en/news/myanmar-junta-offers-federalism-without-secession-bid-chin-peace-talks-mizoram-chief-minister",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "Khmer Times",
+   "date": "2026-12-03",
+   "title": "Cambodia, Thailand make progress in maritime boundary talks",
+   "url": "https://www.khmertimeskh.com/502065420/cambodia-thailand-make-progress-in-maritime-boundary-talks/",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "Khmer Times",
+   "date": "2026-12-02",
+   "title": "How Cambodia can earn Canada's backing for CPTPP bid",
+   "url": "https://www.khmertimeskh.com/502064928/how-cambodia-can-earn-canadas-backing-for-cptpp-bid/",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "IntelliNews",
+   "date": "2026-12-03",
+   "title": "Electricity bills keep Laos inflation stuck at 7.7% in November",
+   "url": "https://www.intellinews.com/laos/",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "Lao News Agency",
+   "date": "2026-11-24",
+   "title": "Cabinet Approves 10-Year Electric Vehicle Roadmap, New Asset and Digital Data Decrees",
+   "url": "https://kpl.gov.la/Detail.aspx?id=111939",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "Ministry of Foreign Affairs Brunei Darussalam",
+   "date": "2026-12-03",
+   "title": "Latest releases",
+   "url": "https://www.mfa.gov.bn/site/home-mfa40.aspx",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "publisher": "Government of Timor-Leste",
+   "date": "2026-11-11",
+   "title": "National Parliament Approves 2027 General State Budget Proposal in General Terms",
+   "url": "https://timor-leste.gov.tl/?lang=en&n=1&p=53780",
+   "text": null
+  },
+  {
+   "id": "S032",
+   "publisher": "Ministry of Energy and Mineral Resources Indonesia",
+   "date": "2026-11-14",
+   "title": "Indonesia Ready to Sign Enhanced ASEAN Power Grid MoU with National Safeguards",
+   "url": "https://www.esdm.go.id/en/media-center/news-archives/jelang-ktt-asean-ke-49-indonesia-siap-teken-enhanced-mou-asean-power-grid-dengan-prinsip-saling-menguntungkan",
+   "text": null
+  },
+  {
+   "id": "S033",
+   "publisher": "Lowy Institute",
+   "date": "2026-12-03",
+   "title": "Pathfinding lets Singapore lead on economic security without dividing ASEAN",
+   "url": "https://www.lowyinstitute.org/the-interpreter/pathfinding-lets-singapore-lead-economic-security-without-dividing-asean",
+   "text": null
+  },
+  {
+   "id": "S034",
+   "publisher": "Energy Market Authority Singapore",
+   "date": "2025-05-20",
+   "title": "Singapore Grants Conditional Licence to Singa Renewables for Electricity Imports from Indonesia",
+   "url": "https://www.ema.gov.sg/news-events/news/media-releases/2025/sg-grants-conditional-licence-to-singa-renewables-for-electricity-imports-from-indonesia",
+   "text": null
+  },
+  {
+   "id": "S035",
+   "publisher": "Ministry of Energy and Mineral Resources Indonesia",
+   "date": "2025-06-13",
+   "title": "Indonesia-Singapura Sepakat Bangun Kawasan Industri Berkelanjutan",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/indonesia-singapura-sepakat-bangun-kawasan-industri-berkelanjutan",
+   "text": null
+  },
+  {
+   "id": "S036",
+   "publisher": "Energy Market Authority Singapore",
+   "date": "2026-12-03",
+   "title": "Regional Power Grids",
+   "url": "https://www.ema.gov.sg/our-energy-story/energy-supply/regional-power-grids",
+   "text": null
+  },
+  {
+   "id": "S037",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-03",
+   "title": "Daily News on Southeast Asia – 3 December 2026",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261203",
+   "text": null
+  }
+ ]
+}
