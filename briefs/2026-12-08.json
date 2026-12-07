@@ -1,0 +1,836 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-08",
+ "weekday": "화",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-08 05:45 KST",
+ "headline": null,
+ "pulse": [
+  "12월 7일 태국 하원은 Anutin Charnvirakul 총리와 17개 각료에 대한 불신임 토론을 시작했다. 토론은 10일까지 이어지고 11일 각료별 표결이 예정돼 있다. 야당의 부패·권한남용 주장은 아직 의회의 정치적 주장 단계이며, 표결 결과가 정부 존속과 각료 책임을 가른다. [S001·S002]",
+  "말레이시아는 이민구금시설에 있던 미얀마 국적자 1,450명을 Lumut 해군기지에서 미얀마 해군 함정으로 송환했다. 내무부는 신원·법률·건강·자발성 확인을 거쳤다고 밝혔고, 인권단체는 분쟁국 송환과 비호 접근을 문제 삼았다. 출항 완료는 확인됐지만 귀환 뒤 보호 상황은 별도다. [S003·S004]",
+  "베트남과 체코는 2027~2029 전략적 동반자관계 행동계획을 채택했다. 공동성명은 에너지·디지털 전환·인공지능·광업·보건·노동을 협력 분야로 적었지만, 개별 사업의 투자액과 착수일은 제시하지 않았다. 발표 분야의 폭보다 후속 계약과 예산을 봐야 한다. [S007·S008]",
+  "ASEAN 정상들은 11월 공동 경제안보 이해와 접근법을 발전시키는 작업을 맡겼다. 미국의 원격 연산 규칙은 이미 동남아 데이터센터의 고객 확인과 허가 부담을 바꾸고 있다. 오늘 특별 분석은 공동 대응이 가능한 영역과 국가별 판단이 남을 영역을 나눈다. [S012·S013·S014·S015]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "th-politics-2026",
+   "issue": "태국 불신임 표결",
+   "status": "UP",
+   "stage": "심의 중",
+   "delta": "하원이 18개 각료를 상대로 불신임 토론을 시작했다. [S001·S002]",
+   "next_trigger": "12월 11일 각료별 표결",
+   "period": {
+    "start": "2026-12-07",
+    "end": "2026-12-11"
+   },
+   "economic_signal": "정책 불확실성과 연정 결속",
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "myanmar-normalisation",
+   "issue": "미얀마 송환·보호",
+   "status": "UP",
+   "stage": "이행 중 · 2차 송환",
+   "delta": "말레이시아가 미얀마 국적자 1,450명을 선박편으로 송환했다. [S003·S004]",
+   "next_trigger": "도착·인계 확인과 비호신청 접근",
+   "period": null,
+   "economic_signal": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "scs",
+   "issue": "북루손 EEZ 해상 갈등",
+   "status": "UP",
+   "stage": "당사국 발표 · 사실관계 다툼",
+   "delta": "중국 연구선 두 척은 필리핀 EEZ를 벗어났고 한 척은 이탈 중이라고 필리핀 해경이 밝혔다. [S005·S006]",
+   "next_trigger": "항적·영상·외교문서 공개",
+   "period": null,
+   "economic_signal": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "my-state-elections-2026",
+   "issue": "Sarawak 주선거",
+   "status": "WATCH",
+   "stage": "선거운동 · 조기투표",
+   "delta": "17,647명이 12월 8일 조기투표한다. 82석 중 53석에서 경쟁이 이어진다. [S010·S011]",
+   "next_trigger": "12월 8일 조기투표율, 12월 12일 본투표",
+   "period": {
+    "start": "2026-12-08",
+    "end": "2026-12-12"
+   },
+   "economic_signal": "MA63·주 개발공약",
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "sara-duterte",
+   "issue": "Sara Duterte 탄핵",
+   "status": "WATCH",
+   "stage": "심리 중 · 잠정 일정",
+   "delta": "12월 16일 최종변론과 17일 잠정 표결 일정이 유지되고 있다. [S031]",
+   "next_trigger": "증거종결·대법원 정족수 판단",
+   "period": {
+    "start": "2026-12-16",
+    "end": "2026-12-17"
+   },
+   "economic_signal": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "econ-digital-resilience",
+   "issue": "AI 연산·데이터센터 규제",
+   "status": "UP",
+   "stage": "규칙 발효 · 적응 중",
+   "delta": "미국 원격 연산 규칙의 고객·용량 기준이 동남아 사업 심사에 반영되기 시작했다. [S013·S014·S017]",
+   "next_trigger": "12월 21일 운송 유예 종료, 2027년 1월 19일 의견 마감",
+   "period": null,
+   "economic_signal": "42개 태국 승인 사업의 고객구성별 위험 차등",
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "asean-delivery",
+   "issue": "ASEAN 경제안보 이행",
+   "status": "NEW",
+   "stage": "위임 · 공동 접근법 준비",
+   "delta": "49차 정상회의는 공동 경제안보 이해와 접근법을 발전시키도록 관련 장관급 채널에 맡겼다. [S012]",
+   "next_trigger": "2027년 싱가포르 의장국의 작업계획",
+   "period": null,
+   "economic_signal": "비축·통보·투자심사·기술규정 조정 가능성",
+   "status_label": null,
+   "level": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "lede": "불신임 토론이 시작되면서 연정의 결속이 11일 표결로 수치화된다.",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "th-politics-2026"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "하원은 7일 Anutin Charnvirakul 총리 겸 내무부 장관과 17개 각료에 대한 불신임 토론을 시작했다. 야당에는 51시간, 정부에는 17시간, 의장단에는 4시간이 배정됐다. 야당은 부패·권한남용·경제운영 실패를 제기했고 정부는 부인했다. 토론은 조사나 유죄 판단이 아니라 정치적 책임을 묻는 의회 절차다. [S001·S002]"
+    },
+    {
+     "label": null,
+     "text": "표결은 11일 각료별로 진행된다. 재적·출석 의원 구도와 연정 내부 이탈표가 실제 판단 기준이며, 토론 중 제시되는 문서가 감사·수사기관 자료인지 정치인 발언인지 구별해야 한다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 11일 각료별 찬반표와 연정 이탈 규모."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "lede": "미얀마인 2차 송환과 Sarawak 조기투표가 같은 날 정책·정치 책임을 각각 드러낸다.",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "myanmar-normalisation",
+    "my-state-elections-2026"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "내무부는 7일 이민구금시설 14곳의 미얀마 국적자 1,450명—성인 남성 1,265명, 성인 여성 152명, 13~17세 남아 26명과 여아 7명—을 세 척의 미얀마 해군 함정으로 송환했다. 정부는 신원·국적·법률·자발성·건강 확인을 거쳤다고 밝혔다. 9월 1차 1,476명을 합치면 양국이 합의한 5,000명 가운데 2,926명이다. [S003]"
+    },
+    {
+     "label": null,
+     "text": "Associated Press는 인권단체들이 강제송환 금지와 비호 접근을 우려한다고 보도했다. 정부 설명과 보호단체의 문제 제기는 송환 절차의 서로 다른 부분을 다룬다. 실제로 누가 UNHCR 심사에 접근했고, 미얀마 도착 뒤 어떤 기관에 인계됐는지는 아직 공개된 명단으로 확인되지 않는다. [S004]"
+    },
+    {
+     "label": null,
+     "text": "Sarawak에서는 군·경과 배우자 17,647명이 8일 조기투표한다. 82석 중 GPS가 29석을 무투표로 확보해 53석에서 경쟁이 이어진다. 본투표는 12일이다. [S010·S011]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "송환자 도착·인계와 비호심사 접근, 8일 조기투표율, 12일 53개 경쟁석 결과."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "lede": "해상 충돌 뒤 중국 연구선은 빠져나가고 있지만 양측의 법적 설명은 평행선이다.",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "scs",
+    "sara-duterte"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "필리핀 해안경비대는 7일 Ilocos Norte와 Batanes 인근에서 감시하던 중국 연구·시험선 세 척 가운데 두 척이 배타적경제수역(EEZ)을 벗어났고 Bei Diao 996은 밖으로 이동 중이라고 밝혔다. 5일 중국 해경의 물대포 사용 뒤의 변화다. [S005·S006]"
+    },
+    {
+     "label": null,
+     "text": "필리핀은 허가 없는 해양과학조사라고 주장하고 중국은 자국 법에 따른 합법적 조치였다고 맞선다. 연구선 이탈은 사건의 종료와 같지 않다. 항적, 조사 장비, 외교 항의문이 공개돼야 활동의 성격과 재발 가능성을 판단할 수 있다. [S005·S021]"
+    },
+    {
+     "label": null,
+     "text": "Sara Duterte 탄핵은 16일 최종변론, 17일 잠정 표결 일정이 남아 있다. 증거 제출이 끝나지 않거나 대법원이 유죄 정족수에 관해 별도 명령을 내리면 달력은 달라질 수 있다. [S031]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "중국 연구선의 EEZ 이탈 완료, 항적·외교문서, 12월 16~17일 탄핵 절차."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "lede": "이번 주의 확정 일정은 11일 부통령 선출이며, 전일 보도 이후 새 공식 결정은 없었다.",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국민협의회(MPR)는 11일 Andi Amran Sulaiman과 Sugiono 가운데 부통령을 선출할 예정이다. 후보 확정과 선출·취임은 서로 다른 단계다. Danantara의 국영기업 축소 목표도 기업별 해산·합병 목록이 공개되기 전까지는 대통령의 정책 목표로 남는다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 11일 MPR 표결 결과와 취임 일정, Danantara 기업별 정리 목록."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "lede": "말레이시아발 송환선의 출항은 확인됐지만 귀환자의 보호와 인계는 미얀마 쪽에서 확인해야 한다.",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-normalisation"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "미얀마 외교당국은 세 척의 해군 함정이 7일 저녁 Lumut에서 Yangon을 향해 출항했다고 밝혔다. 말레이시아는 이번 조치가 이민구금자 송환이며 포괄적인 난민 송환 프로그램은 아니라고 설명했다. 분쟁지역 귀환의 안전성, 가족 분리, 재구금 여부는 도착 뒤 자료가 필요하다. [S003·S004]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "Yangon 도착·인계 명단과 귀환자 접근, UNHCR의 사후 확인."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "캄보디아",
+   "lede": "LDC 졸업은 취소가 아니라 2029년 12월 19일로 잡힌 공식 일정이다.",
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [
+    "th-kh-border"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "유엔 최빈개도국(LDC) 포털은 캄보디아의 졸업일을 2029년 12월 19일로 명시한다. 캄보디아 정부도 2027년 즉시 졸업이 아니라 2029년 전환을 준비한다고 설명했다. 무역특혜의 종료 시점은 시장과 제도별 유예가 달라, 유엔 분류 변경일과 EU·각국 특혜 종료일을 같은 날짜로 쓸 수 없다. [S009·S029]"
+    },
+    {
+     "label": null,
+     "text": "12월 25일 7-Eleven 영업 종료와 2027년 1월 8일 8 Star Sportswear 폐업은 별도 기업 일정이다. 국경 갈등이 각 결정의 직접 원인이라고 확정할 자료는 아직 부족하다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "졸업 전환전략의 시장별 특혜 일정, 12월 25일과 1월 8일 기업 조치의 실제 이행."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "싱가포르",
+   "lede": "2027년 ASEAN 의장국을 앞두고 역내 전력망·디지털경제 금융 지원의 세부 사업이 쟁점이다.",
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "asean-delivery"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "아시아개발은행(ADB)은 싱가포르의 2027년 의장국 우선순위 가운데 ASEAN 전력망과 디지털경제를 지원하겠다고 밝혔다. 2027년 말까지 60억달러가 넘는 지역금융 승인을 목표로 제시했지만, 이는 개별 사업의 승인·집행액이 아니라 기관 차원의 목표다. [S024]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "ADB의 국가별 사업 목록·승인일·공동재원 구조와 싱가포르 의장국 작업계획."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "라오스",
+   "lede": "Tajikistan 정상 방문은 경제·에너지 협력을 넓히기로 했으나 사업 문서의 범위는 더 확인해야 한다.",
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Emomali Rahmon Tajikistan 대통령은 6~8일 라오스를 국빈 방문했다. 양측은 무역·농업·에너지·교육·기술 협력 확대와 2027년 수교 30주년 준비에 합의했다고 라오스 국영통신이 전했다. 구체적 투자액·사업자·착공 일정은 공개 기사에 제시되지 않았다. [S019]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "서명 문서 목록과 에너지·농업 사업별 재원·착수일."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "브루나이",
+   "lede": "다자 평화유지훈련이 10일까지 이어지지만 신규 정책 결정으로 확대해 읽을 단계는 아니다.",
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "브루나이와 중국이 공동 주최하는 Aman Damai–Shared Future 2026 훈련은 11개 ASEAN 회원국과 7개 ADMM-Plus 대화상대국이 참가한 가운데 10일까지 진행된다. 7일 브루나이 국방부 고위 인사가 현장을 점검했다. 훈련 참가와 별도 안보협정 체결은 구분해야 한다. [S020]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 10일 종료 성명과 실제 훈련 평가·후속 합의."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "동티모르",
+   "lede": "2027년 국가예산안은 의회를 통과했고 이제 공포와 분기별 집행으로 넘어간다.",
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국민의회는 4일 2027년 국가예산안을 찬성 42, 반대 0, 기권 23으로 최종 의결했다. 예산 규모는 25억6,800만달러이며 경제 다변화와 생산적 투자를 우선한다고 정부는 설명했다. 의회 통과는 집행성과가 아니다. [S018]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "대통령 공포, 부문별 예산표와 2027년 1분기 집행률."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남",
+   "lede": "체코와의 행동계획이 채택됐지만 산업·기술 협력은 후속 계약과 예산으로 판별해야 한다.",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "① 제도. 베트남과 체코는 2027~2029 전략적 동반자관계 행동계획을 채택했다. 공동성명이 확인하는 것은 양국 정부의 이행 틀이다. 개별 부처 사업, 예산, 기업 계약을 자동으로 승인한 문서는 아니다. [S007]"
+    },
+    {
+     "label": null,
+     "text": "② 대외관계. Andrej Babis 체코 총리는 6~9일 베트남을 방문해 Le Minh Hung 총리와 회담하고 To Lam 당서기 겸 국가주석, Tran Thanh Man 국회의장을 만났다. 양측은 EU–베트남 자유무역협정 활용과 투자보호협정 비준, ASEAN·EU 시장 접근 협력을 언급했다. [S007·S008]"
+    },
+    {
+     "label": null,
+     "text": "③ 산업·경제. 양국은 교역을 50억달러로 확대한다는 목표를 제시했다. 2026년 1~9월 교역은 24억달러로 2025년 연간 23억달러를 이미 웃돌았다는 베트남 정부 설명이 나왔다. 목표 달성에는 품목 다변화와 실제 투자계약이 필요하다. [S008]"
+    },
+    {
+     "label": null,
+     "text": "④ 디지털 전환과 사회. 공동성명은 에너지·디지털 전환·인공지능·광업·환경·보건·교육·노동을 협력 가능 분야로 열거하고 의료 전문인력 이동을 환영했다. 어느 분야도 사업비·수혜자·시행일은 적시하지 않았다. 베트남의 2030년 데이터 허브 목표와 연결하려면 별도 사업 문서가 필요하다. [S007·S030]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "행동계획 전문, 50억달러 목표의 연도, 분야별 MOU·계약·예산과 직접항공 운항실적."
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN 및 대외관계",
+   "lede": "공동 경제안보 접근법은 위임됐고, 한–ASEAN FTA 개선협상은 별도 통상 절차로 진행 중이다.",
+   "countries": [],
+   "issue_ids": [
+    "asean-delivery"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "49차 ASEAN 정상회의 의장성명은 경제안보와 회복력에 관한 공동 이해와 접근법을 발전시키는 작업을 관련 채널에 맡겼다. 세율·투자심사·비축을 공동 정책으로 확정한 것은 아니다. [S012]"
+    },
+    {
+     "label": null,
+     "text": "한국과 ASEAN은 7~10일 부산에서 자유무역협정 개선을 위한 3차 공식협상을 연다. 협상 개시는 합의문 타결이나 발효와 다르며, 원산지·서비스·디지털 규범의 실제 문안 공개가 다음 단계다. [S027]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "협상 라운드 결과문과 2027년 ASEAN 경제안보 작업계획."
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 투자·예산·산업정책",
+   "title": "태국 데이터센터 42개 사업, 동일한 위험이 아니다",
+   "lede": "7,500억바트는 손실액이 아니라 투자촉진 승인을 받은 사업 묶음의 규모다.",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "태국개발연구원(TDRI)은 2024~2026년 투자촉진 승인을 받은 데이터센터 42개 사업, 약 7,500억바트의 파이프라인이 미국의 첨단 반도체 규칙에 서로 다른 정도로 노출된다고 분석했다. 사업 전체가 취소되거나 같은 허가를 받아야 한다는 뜻은 아니다. 고객 소재지, 원격 연산량, 칩 성능, 미국 모기업·공급자와의 관계에 따라 적용이 갈린다. [S013·S014·S017]"
+    },
+    {
+     "label": null,
+     "text": "산업정책의 다음 질문은 승인액이 아니라 사업별 착공·가동, 실제 전력 부하, 고객 구성, 규정 준수 비용이다. 투자촉진기관이 승인한 규모와 금융기관이 실제 집행한 대출도 같은 지표가 아니다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "태국 BOI의 사업별 착공·가동표, 데이터센터 고객실사 지침, 은행의 대출조건 변경."
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 투자·예산·산업정책",
+   "title": "동티모르 예산과 ADB 지역금융",
+   "lede": "국가예산의 의결과 지역금융 목표를 실제 집행표로 옮기는 단계가 남았다.",
+   "countries": [
+    "TL",
+    "SG"
+   ],
+   "issue_ids": [
+    "asean-delivery"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "동티모르 2027년 예산은 의회를 통과했고, ADB는 2027년까지 ASEAN 지역 사업에 60억달러가 넘는 승인을 목표로 잡았다. 둘 다 지출 실적이 아니라 집행 전 단계다. 부문별 배정, 공동재원, 조달, 분기별 지출을 확인해야 경제 다변화와 인프라 연결이라는 정책 목표가 실제 사업으로 전환됐는지 알 수 있다. [S018·S024]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "동티모르 공포·분기 집행표, ADB 사업별 승인서와 공동재원."
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "경제안보의 지역화와 기술통제의 역외화: ASEAN 공동 대응은 어디까지 가능한가",
+   "lede": "ASEAN의 공동 경제안보 작업과 미국 원격 연산 규칙 사이의 시간차를 분석한다.",
+   "countries": [
+    "ID",
+    "MY",
+    "SG",
+    "TH",
+    "VN"
+   ],
+   "issue_ids": [
+    "asean-delivery",
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ASEAN은 11월 정상회의에서 경제안보와 회복력에 관한 공동 이해와 접근법을 발전시키기로 했다. 선언의 방향은 분명하지만, 미국의 첨단 반도체 원격접속 규칙은 이미 기업 계약과 고객 심사에 적용되고 있다. 지역의 공동 작업은 2027년 의장국 계획을 기다리는 반면 외부 규제는 현재형이다. 이 시간차가 오늘의 쟁점이다. [S012·S013·S014]"
+    },
+    {
+     "label": null,
+     "text": "미국 산업안보국(BIS)의 11월 19일 규칙은 두 경로로 작동한다. Indonesia, Malaysia, Singapore, Thailand, Brazil을 대상으로 한 목적지 기반 통제와, 전 세계 데이터센터에서 특정 최종사용자·용도의 원격 연산을 제한하는 규정이다. 베트남이 앞의 5개국 목록에 없더라도 뒤의 규정까지 면제되는 것은 아니다. 동남아 각국을 단일한 위험군으로 묶기 어려운 이유가 여기에 있다. [S013·S014]"
+    },
+    {
+     "label": null,
+     "text": "90일 유예도 전면적인 적용 연기가 아니다. 11월 19일 이미 서비스를 제공하던 일부 사업자가 D:5 연계 고객에게 기준을 넘는 연산을 제공했거나, 상업용 추천시스템에 한해 규정을 위반한 경우 2027년 2월 17일까지 승인을 받을 수 있다. 11월 19일 이후 새로 시작한 서비스에는 같은 유예가 없고, 12월 21일은 당시 운송 중이던 물리적 물품의 이전 완료일이다. [S014]"
+    },
+    {
+     "label": null,
+     "text": "이 구조에서 공동 대응의 첫 영역은 정보다. 회원국이 데이터센터 승인액, 실제 전력 부하, 칩·고객 구성, 해외 규제에 따른 사업 변경을 같은 방식으로 공개하면 기업과 금융기관이 국가별 소문 대신 비교 가능한 자료를 쓸 수 있다. 두 번째는 사전통보다. 외부 조치에 대응해 한 회원국이 세제·수출·투자심사를 갑자기 바꾸면 사업이 이웃 국가로 이동하고 보조금 경쟁이 커질 수 있다. 공동 통보 원칙은 정책 선택을 없애지 않으면서 충격을 줄인다. [S012·S015]"
+    },
+    {
+     "label": null,
+     "text": "반대로 허가 결정과 국가안보 심사는 쉽게 공동화되기 어렵다. 전력 여유, 미국산 장비 의존, 중국 고객 비중, 금융기관 노출이 국가와 사업마다 다르다. 태국 TDRI가 42개 승인 사업을 동일한 위험으로 보지 않은 것도 이 차이 때문이다. ASEAN 차원의 일괄 면제 요구보다 국가별 사업 자료와 공통 최소기준을 결합하는 편이 현실적이다. [S017]"
+    },
+    {
+     "label": null,
+     "text": "지역 산업정책은 “데이터센터를 더 유치할 것인가”보다 “어떤 기능이 현지에 남는가”를 물어야 한다. 서버 건물과 전력판매만 늘고 설계·보안·운영인력·연구개발이 외부에 남으면 투자액은 커져도 기술 통제의 영향을 줄이기 어렵다. 싱가포르의 2027년 의장국과 ADB 지원은 전력망·디지털경제·자본시장 사업을 묶을 기회를 제공하지만, 금융 목표는 사업 승인과 집행으로 확인돼야 한다. [S024]"
+    },
+    {
+     "label": null,
+     "text": "앞으로 판단할 문서는 구체적이다. 싱가포르가 제시할 경제안보 작업계획, BIS 의견수렴에 제출되는 동남아 정부·기업 의견서, 태국 BOI와 말레이시아·싱가포르 당국의 사업별 지침, 그리고 2027년 2월 이후 실제 허가·서비스 변경 사례다. 공동체 차원의 진전은 성명 문구보다 회원국이 서로의 조치를 미리 알리고 비교 가능한 자료를 내놓는지에서 먼저 드러날 것이다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "싱가포르 의장국 작업계획, BIS 의견서, 사업별 허가·서비스 변경 사례."
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": "th-politics-2026",
+   "issue": "태국 불신임 표결",
+   "status": "토론 중",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "text": "18개 각료 대상 토론 개시",
+     "note": "12월 11일 각료별 표결"
+    }
+   ]
+  },
+  {
+   "issue_id": "my-state-elections-2026",
+   "issue": "Sarawak 주선거",
+   "status": "조기투표·본투표 대기",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "text": "17,647명 조기투표",
+     "note": "투표율"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "53개 경쟁석 본투표",
+     "note": "선거구별 결과"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": null,
+   "status": null,
+   "events": [
+    {
+     "date": "2026-12-11",
+     "text": "태국 불신임 표결·인도네시아 부통령 선출",
+     "note": "각료별 표·MPR 결과"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Sarawak 본투표",
+     "note": "53개 경쟁석 결과"
+    },
+    {
+     "date": "2026-12-16~17",
+     "text": "필리핀 탄핵 최종변론·잠정 표결",
+     "note": "증거종결·정족수 판단"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "BIS 운송 중 물품 유예 종료",
+     "note": "11월 19일 당시 운송 물품에 한정"
+    },
+    {
+     "date": "2027-01-19",
+     "text": "BIS 원격 연산 규칙 의견 마감",
+     "note": "동남아 정부·기업 의견서"
+    },
+    {
+     "date": "2027-02-17",
+     "text": "일부 기존 원격서비스 승인 유예 종료",
+     "note": "승인·중단·조건 변경"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "12월 8일 Sarawak 조기투표율과 12월 12일 53개 경쟁석 결과",
+  "12월 11일 태국 18개 각료별 불신임 표결과 인도네시아 부통령 선출",
+  "말레이시아발 송환선의 Yangon 도착·인계와 비호신청자 보호 접근",
+  "12월 16~17일 필리핀 탄핵 증거종결·잠정 표결과 대법원 정족수 판단",
+  "BIS 규칙의 12월 21일 운송 유예 종료와 2027년 1월 19일 의견서"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "The Nation Thailand",
+   "title": "Thai Parliament begins no-confidence debate against PM and 17 ministers",
+   "date": "2026-12-07",
+   "url": "https://www.nationthailand.com/news/politics/40074354",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "Associated Press",
+   "title": "Thai Prime Minister faces no-confidence vote in Parliament as opposition accuses him of corruption",
+   "date": "2026-12-07",
+   "url": "https://apnews.com/article/4813c9d58ec149f0cf94934b5e0dc6ef",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "말레이시아 내무부",
+   "title": "Pemindahan Tahanan Warga Myanmar Fasa Kedua",
+   "date": "2026-12-07",
+   "url": "https://dmedia.penerangan.gov.my/upload/km/07122026.1605541450.pdf",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "Associated Press",
+   "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+   "date": "2026-12-07",
+   "url": "https://apnews.com/article/8dc1740186817ef30db9cf9cc357e2e7",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "GMA News",
+   "title": "Chinese research ships retreated after Dec. 5 water cannon incident — PCG",
+   "date": "2026-12-07",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1011885/chinese-research-ships-retreat-after-dec-5-water-cannon-incident-pcg/story/",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "ABS-CBN News",
+   "title": "Two Chinese research vessels leave Philippine EEZ; one lingers off Batanes — coast guard",
+   "date": "2026-12-07",
+   "url": "https://www.abs-cbn.com/news/nation/2026/12/7/two-chinese-research-vessels-leave-philippine-eez-one-lingers-off-batanes-coast-guard-1503",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "베트남 정부",
+   "title": "Full Joint Statement on outcomes of Czech Prime Minister’s official visit to Viet Nam",
+   "date": "2026-12-07",
+   "url": "https://en.baochinhphu.vn/full-joint-statement-on-outcomes-of-czech-prime-ministers-official-visit-to-viet-nam-111261207195222618.htm",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "베트남 정부",
+   "title": "Vietnamese, Czech Prime Ministers hold talks in Ha Noi",
+   "date": "2026-12-07",
+   "url": "https://en.baochinhphu.vn/vietnamese-czech-prime-ministers-hold-talks-in-ha-noi-111261207143637003.htm",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "유엔 LDC 포털",
+   "title": "Cambodia graduation status",
+   "date": null,
+   "url": "https://www.un.org/ldcportal/en/content/cambodia-graduation-status",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "Bernama",
+   "title": "Sarawak Polls: Early Voters To Cast Their Ballots Tomorrow",
+   "date": "2026-12-07",
+   "url": "https://web26.bernama.com/en/politics/news.php?id=2645046",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "말레이시아 선거위원회",
+   "title": "Mesyuarat Khas PRU DUN Sarawak Ke-13",
+   "date": "2026-11-06",
+   "url": "https://spr.gov.my/wp-content/uploads/2026/11/KM-BIL-58_2026-MESYUARAT-KHAS-PRU-DUN-SARAWAK-KE-13.pdf",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "ASEAN 사무국",
+   "title": "Chair’s Statement of the 49th ASEAN Summit",
+   "date": "2026-11-15",
+   "url": "https://asean.org/wp-content/uploads/2026/11/Final-Chairs-Statement-of-the-49th-ASEAN-Summit-15-November-2026.pdf",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "미국 상무부 산업안보국",
+   "title": "Addressing Remote Access to Advanced Semiconductors",
+   "date": "2026-11-19",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "미국 상무부 산업안보국",
+   "title": "Remote Access Rule Frequently Asked Questions",
+   "date": "2026-12-01",
+   "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "The Straits Times",
+   "title": "ASEAN must turn declarations into regional resilience",
+   "date": "2026-12-07",
+   "url": "https://www.straitstimes.com/opinion/asean-must-turn-declarations-into-regional-resilience",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "The Straits Times",
+   "title": "The great game of squeezing AI compute access has intensified",
+   "date": "2026-12-07",
+   "url": "https://www.straitstimes.com/opinion/the-great-game-of-squeezing-ai-compute-access-has-intensified",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "The Nation Thailand",
+   "title": "TDRI warns US chip curbs threaten Thailand’s data centre boom",
+   "date": "2026-12-04",
+   "url": "https://www.nationthailand.com/business/economy/40074254",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "동티모르 정부",
+   "title": "National Parliament Approves 2027 GSB, Prioritising Economic Diversification and Productive Investment",
+   "date": "2026-12-04",
+   "url": "https://timor-leste.gov.tl/?cat=9&lang=en&page=1",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "KPL Lao News Agency",
+   "title": "Laos, Tajikistan Agree to Expand Cooperation Across Key Sectors",
+   "date": "2026-12-07",
+   "url": "https://kpl.gov.la/en/detail.aspx/detail.aspx?id=112202",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "브루나이 국방부",
+   "title": "Working Visit to Exercise Aman Damai · Shared Future 2026",
+   "date": "2026-12-07",
+   "url": "https://www.mindef.gov.bn/coordinating-minister-for-national-security-minister-at-the-prime-ministers-office-and-minister-of-defence-ii-conducts-working-visit-to-exercise-aman-damai-%E2%97%8F-shared-future-2026/",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "Philippine News Agency",
+   "title": "US condemns China’s water cannon attack on PCG vessel off Ilocos Norte",
+   "date": "2026-12-06",
+   "url": "https://www.pna.gov.ph/article/us-condemns-chinas-water-cannon-attack-on-pcg-vessel-off-ilocos-norte",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "싱가포르 외교부",
+   "title": "Visit by Prime Minister Lawrence Wong to Ho Chi Minh City, Vietnam, 3 December 2026",
+   "date": "2026-12-03",
+   "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/visit-by-prime-minister-and-minister-for-finance-lawrence-wong-to-ho-chi-minh-city--vietnam--3-december-2026/",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "싱가포르 총리실",
+   "title": "PM Lawrence Wong at the 30th Anniversary of the Vietnam-Singapore Industrial Park",
+   "date": "2026-12-03",
+   "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-30th-anniversary-of-the-vietnam-singapore-industrial-park/",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "아시아개발은행",
+   "title": "ADB President Meets Singapore Prime Minister, Pledges Support for ASEAN 2027 Chairmanship",
+   "date": "2026-12-01",
+   "url": "https://www.adb.org/news/adb-president-meets-singapore-prime-minister-pledges-support-asean-2027-chairmanship",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "title": "Daily News on Southeast Asia – 4 December 2026",
+   "date": "2026-12-04",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261204",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "title": "Daily News on Southeast Asia – 7 December 2026",
+   "date": "2026-12-07",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261207",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "대한민국 산업통상자원부",
+   "title": "Korea and ASEAN hold third official round of negotiations to upgrade FTA",
+   "date": "2026-12-07",
+   "url": "https://english.motir.go.kr/eng/15/topics/4",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "태국 외교부",
+   "title": "Prime Minister of Malaysia to pay an official visit to Thailand",
+   "date": "2026-12-06",
+   "url": "https://www.mfa.go.th/en/content/my-pm-to-visit-th-dec-2026-en?cate=5d5bcb4e15e39c306000683e&menu=5d5bd3cb15e39c306002a9b0",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "캄보디아 정부",
+   "title": "Cambodia prepares for LDC graduation in 2029",
+   "date": "2026-11-27",
+   "url": "https://www.information.gov.kh/articles/207847",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "베트남 정부",
+   "title": "Viet Nam aims to become ASEAN’s data hub by 2030",
+   "date": "2026-11-30",
+   "url": "https://en.baochinhphu.vn/viet-nam-aims-to-become-aseans-data-hub-by-2030-11126113010245084.htm",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "publisher": "Philippine News Agency",
+   "title": "Senate court sets tentative Dec. 17 vote on VP Sara impeachment",
+   "date": "2026-12-06",
+   "url": "https://www.pna.gov.ph/article/senate-court-sets-tentative-dec-17-vote-on-vp-sara-impeachment",
+   "text": null
+  }
+ ]
+}
