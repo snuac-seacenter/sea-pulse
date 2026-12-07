@@ -1,0 +1,787 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-07",
+ "weekday": "월",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-07 04:30 KST",
+ "headline": null,
+ "pulse": [
+  "주말 사이 가장 구체적으로 움직인 것은 이미 발표된 정책의 다음 단계였다. 말레이시아와 싱가포르는 Johor–Singapore Special Economic Zone(JS-SEZ) 기본계획 최종 초안에 합의했고, 필리핀 상원 탄핵법원은 Sara Duterte 부통령 사건의 잠정 표결일을 12월 17일로 잡았다. 인도네시아 국민협의회는 12월 11일 부통령 선출에 나설 두 후보의 기호를 확정했다. [S001·S002·S003·S006]",
+  "태국은 7일부터 나흘간 18개 각료를 대상으로 불신임 토론을 시작한다. 표결은 11일이다. 같은 날 인도네시아 부통령 선출도 예정돼 있어 이번 주 정치 일정은 방콕과 자카르타에서 나란히 결론을 향한다. [S003·S010]",
+  "월요일 디지털·AI 워치에서는 데이터센터의 ‘계획 용량’보다 실제 전력 부하를 본다. 말레이시아 전력회사 TNB의 데이터센터 부하는 2025년 9월 710MW에서 2026년 9월 1,493MW로 늘었지만, 23.5GW의 전체 승인 규모와 같은 지표로 비교할 수는 없다. 미국의 원격 연산 규제와 베트남의 2030년 데이터 허브 목표도 투자 발표와 운영 능력을 나눠 읽어야 한다. [S022·S023·S024]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "asean-agenda",
+   "issue": "말레이시아–싱가포르 협력",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "합의 · 기본계획 공개 전",
+   "delta": "두 정상은 JS-SEZ 기본계획 최종 초안 합의를 확인했다. 2025년 1월~2026년 6월 승인 투자는 888억3천만링깃, 실제 집행은 403억링깃이다. [S001·S002]",
+   "next_trigger": "2027년 초 JS-SEZ 기본계획 공개일과 사업별 집행표",
+   "period": null,
+   "economic_signal": "승인액 가운데 집행액은 약 45%"
+  },
+  {
+   "issue_id": "sara-duterte",
+   "issue": "Sara Duterte 탄핵",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "심리 중 · 잠정 표결일 제시",
+   "delta": "상원 탄핵법원은 12월 16일 최종변론, 17일 표결 일정을 잠정 제시했다. 대법원의 유죄 정족수 판단은 아직 남아 있다. [S006·S007]",
+   "next_trigger": "대법원 정족수 사건 결정과 12월 16일 증거 종결 여부",
+   "period": {
+    "start": "2026-12-16",
+    "end": "2026-12-17"
+   },
+   "economic_signal": null
+  },
+  {
+   "issue_id": "scs",
+   "issue": "남중국해·북루손 해상 충돌",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "당사국 발표 · 사실관계 다툼",
+   "delta": "필리핀은 Dalupiri 북서쪽 약 118해리에서 중국 해경이 BRP Teresa Magbanua에 물대포를 쐈다고 밝혔다. 중국은 Dongsha 동쪽에서 법 집행을 했다고 반박했다. [S008·S009]",
+   "next_trigger": "필리핀·중국의 항적자료, 영상 원본, 외교문서 공개",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "indonesia-vp-succession",
+   "issue": "인도네시아 부통령 승계",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "후보 확정 · 선출 대기",
+   "delta": "MPR은 Andi Amran Sulaiman을 1번, Sugiono를 2번 후보로 확정했다. 본회의는 12월 11일이다. [S003]",
+   "next_trigger": "12월 11일 MPR 본회의 표결과 취임 일정",
+   "period": {
+    "start": "2026-12-11",
+    "end": "2026-12-11"
+   },
+   "economic_signal": null
+  },
+  {
+   "issue_id": "thailand-censure",
+   "issue": "태국 불신임 표결",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "토론 개시",
+   "delta": "하원은 12월 7~10일 Anutin Charnvirakul 총리 등 18개 각료를 상대로 토론하고 11일 표결한다. [S010]",
+   "next_trigger": "12월 11일 각료별 표결 결과",
+   "period": {
+    "start": "2026-12-07",
+    "end": "2026-12-11"
+   },
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-kh-border",
+   "issue": "태국–캄보디아 국경과 경제 충격",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "고용 흡수 중 · 기업 철수 예정",
+   "delta": "귀환 노동자 약 75만명 가운데 65만명이 취업했다는 행정 집계가 나왔지만 29만명은 비공식부문이다. 7-Eleven 캄보디아 영업은 12월 25일 종료 예정이다. [S015·S021]",
+   "next_trigger": "12월 25일 매장 종료, 2027년 1월 8일 8 Star 폐업과 보상 지급",
+   "period": null,
+   "economic_signal": "수출은 견조하지만 국경 교역·가계소득·유통망은 압박"
+  },
+  {
+   "issue_id": "econ-digital-resilience",
+   "issue": "동남아 데이터센터 확장",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "가동 확대 · 규제 적응 중",
+   "delta": "TNB 계통의 데이터센터 실제 부하는 1년 새 710MW에서 1,493MW로 늘었다. 미국은 첨단 반도체 원격접속 규칙을 발효했고, 베트남은 2030년 ASEAN 데이터 허브 목표를 제시했다. [S022·S023·S024]",
+   "next_trigger": "2027년 1월 19일 미국 규칙 의견 마감과 TNB 4분기 실제 부하",
+   "period": null,
+   "economic_signal": "승인 용량과 실제 전력수요 사이의 시간차가 금융·계통 투자의 기준"
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아·싱가포르",
+   "lede": "양국 정상회담은 JS-SEZ를 선언에서 사업 집행표로 옮기는 단계에 들어갔다.",
+   "countries": [
+    "MY",
+    "SG"
+   ],
+   "issue_ids": [
+    "asean-agenda"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Anwar Ibrahim 말레이시아 총리와 Lawrence Wong 싱가포르 총리는 12월 4~5일 Perak Tambun에서 열린 제13차 정상회담에서 JS-SEZ 기본계획 최종 초안에 합의했다. 공식 공동성명에 따르면 2025년 1월부터 2026년 6월까지 승인된 투자는 888억3천만링깃, 실제 집행액은 403억링깃이다. 고용은 잠재치 2만8,755명 가운데 1만2,796명이 현실화됐다. [S001]"
+    },
+    {
+     "label": null,
+     "text": "기본계획 공개는 2027년 초로 잡혔지만 정확한 날짜는 정해지지 않았다. 승인과 집행의 차이를 줄일 전력·용수·통관·인력 정책이 문서에 어떻게 배치되는지가 다음 판단 기준이다. 회담에서 서명된 두 건의 양해각서와 해양경계 좌표 합의도 실행계획이 공개돼야 실제 범위를 알 수 있다. [S001·S002]"
+    }
+   ],
+   "table": {
+    "title": "JS-SEZ 투자·고용 진행률",
+    "columns": [
+     "항목",
+     "승인·잠재",
+     "집행·현실화",
+     "비고"
+    ],
+    "rows": [
+     [
+      "투자",
+      "RM88.83bn",
+      "RM40.3bn",
+      "약 45%"
+     ],
+     [
+      "고용",
+      "28,755명",
+      "12,796명",
+      "약 45%"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": "2027년 초 기본계획 공개일, 전력·용수·통관 사업의 예산과 착수 일정."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "lede": "부통령 선출과 조달개혁 구상이 같은 주에 각각 의회 절차와 대통령 발표 단계로 들어갔다.",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "indonesia-vp-succession"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국민협의회(Majelis Permusyawaratan Rakyat, MPR)는 대통령이 제출한 두 부통령 후보의 기호를 확정했다. 농업부 장관 Andi Amran Sulaiman이 1번, 외교부 장관 Sugiono가 2번이다. 12월 11일 본회의에서 선출하며, 후보 확정은 당선이나 취임과 다른 단계다. [S003]"
+    },
+    {
+     "label": null,
+     "text": "Prabowo Subianto 대통령은 연간 1,000조루피아가 넘는 정부 조달을 통합 관리할 새 기관을 이번 주 또는 다음 주 발표하겠다고 말했다. 조달 누수가 최대 40%, 약 400조루피아라는 수치는 대통령이 인용한 추산으로 감사 결과가 아니다. 기관의 법적 근거, 기존 조달청과의 권한 관계, 예산 통제 방식은 아직 공개되지 않았다. [S004·S005]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 11일 MPR 결과와 조달기관 설립 문서·조직도·감사 기준."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "lede": "탄핵 표결의 달력은 제시됐지만 유죄 정족수와 해상 충돌의 사실관계는 각각 사법·외교 절차에 남아 있다.",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "sara-duterte",
+    "scs"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": "탄핵",
+     "text": "상원 탄핵법원은 Sara Duterte 부통령 사건의 최종변론을 12월 16일 오후 3시, 표결을 17일 오전 10시로 잠정 배치했다. 증거 제출이 예정대로 끝나야 하는 조건부 일정이다. 상원의 유죄 정족수 계산을 다투는 대법원 사건도 결론이 나오지 않았다. [S006·S007]"
+    },
+    {
+     "label": "북루손 해상 충돌",
+     "text": "필리핀 해안경비대는 중국 해경 4304호가 Dalupiri 북서쪽 약 118해리에서 BRP Teresa Magbanua를 향해 물대포를 쏘고 30m 안쪽까지 접근했다고 밝혔다. 중국은 Dongsha 동쪽 해역에서 필리핀 선박이 조사 활동을 방해해 합법적이고 절제된 조치를 취했다고 반박했다. 양측이 제시한 위치와 행위 설명이 다르다. [S008·S009]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "대법원 정족수 결정, 12월 16일 증거 종결, 양측 항적·영상·외교문서."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "lede": "불신임 토론은 Anutin 정부 출범 뒤 처음으로 다수 의석의 결속을 수치로 확인하는 절차다.",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "thailand-censure"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "하원은 12월 7일부터 10일까지 Anutin Charnvirakul 총리 겸 내무부 장관을 포함한 18개 각료를 상대로 불신임 토론을 연다. 야당에는 51시간, 정부에는 17시간이 배정됐고 표결은 11일 오전 10시다. 동의안은 부패, 권한 남용, 편파 인사 등을 제기하지만 토론 개시는 혐의의 입증이나 각료 해임을 뜻하지 않는다. [S010]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 11일 각료별 찬반표와 연정 이탈표 규모."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마·말레이시아",
+   "lede": "대규모 송환 계획과 유엔 인권이사회 특별회기가 같은 날 진행되며 보호 의무와 본국 위험 평가가 다시 맞물렸다.",
+   "countries": [
+    "MM",
+    "MY"
+   ],
+   "issue_ids": [
+    "myanmar-normalisation"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "말레이시아 당국은 미얀마 국적자 6,803명을 송환할 계획이다. 인권단체가 공개한 일정은 12월 6~7일 선박편 1,500명과 이후 항공편 5,303명이다. 이는 예정 규모이며 7일 마감 현재 전체 출항·출국 완료를 확인할 공개 명단은 나오지 않았다. [S011]"
+    },
+    {
+     "label": null,
+     "text": "유엔 인권이사회는 12월 7일 Rohingya와 미얀마 내 다른 소수집단의 권리를 다루는 특별회기를 연다. 회의 결과 문서가 송환국의 개별 난민심사나 강제송환 금지 의무를 어떻게 다루는지가 실제 정책 연결점이다. [S012]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "선박·항공편 실제 출국 인원, 난민·비호신청자 선별 여부, 특별회기 결의문."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "라오스",
+   "lede": "Nam Ngum 3의 가동은 발표된 발전계획이 실제 공급으로 전환된 신규 변화다.",
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국영전력공사 EDL 소유의 Nam Ngum 3 수력발전소가 12월 4일 상업운전을 시작했다. 설비용량은 480MW, 연간 발전량 전망은 2,345GWh다. 전망치는 실제 1년 발전실적이 아니며 수문 조건과 송전계통 이용률을 함께 봐야 한다. [S014]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "첫 연간 발전량, 국내 공급과 수출 배분, 송전 손실."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "동티모르",
+   "lede": "2027년 예산은 선거와 ASEAN 회원국 의무를 별도 지출 항목으로 반영했다.",
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [
+    "asean-agenda"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국민의회는 12월 4일 25억6,800만달러 규모의 2027년 국가예산을 찬성 42, 반대 0, 기권 23으로 통과시켰다. 정부안보다 늘어난 2,750만달러는 대통령·의회 선거와 ASEAN 관련 의무를 포함한다. 의회 승인은 집행의 시작이며 부처별 분기 지출과 조달이 성과를 좌우한다. [S013]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "대통령 공포, 선거·ASEAN 항목별 배정표와 1분기 집행률."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "브루나이",
+   "lede": "관찰 마감까지 독립적으로 확인된 중대한 신규 정책 결정은 없었다.",
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "주말 동안 기존 정책의 단계가 바뀌었다고 볼 공식 발표는 확인되지 않았다. 이번 호 11개국 비교표에는 상태를 유지하되, 반복 보도를 위해 이전 조치를 재서술하지 않았다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "총리실·재무경제부의 신규 관보와 예산 집행 공지."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남",
+   "lede": "데이터 허브 목표는 국가 데이터 통합과 민간 인프라 확충을 함께 요구하지만 현재 공개된 것은 목표와 보유 현황이다.",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": "① 제도",
+     "text": "정치국 결론 129-KL/TW는 국가 데이터의 표준화·연계·보안과 데이터 주권을 2030년까지의 정책축으로 제시했다. 중앙집중형 국가 데이터 기반을 강화하되 부처·지방 간 상호운용성을 확보한다는 방향이다. 법률이나 예산의 개별 집행조항은 후속 문서에서 나와야 한다. [S024]"
+    },
+    {
+     "label": "② 대외관계",
+     "text": "2030년 ASEAN 데이터 허브, 2045년 지역 데이터 거버넌스 선도라는 목표는 역내 기능을 지향하지만 ASEAN 공동사업 승인을 뜻하지 않는다. 해외 플랫폼 의존을 줄인다는 국내 목표와 외국기업·자본 유치가 어떤 계약 조건으로 조정되는지가 남아 있다. [S024]"
+    },
+    {
+     "label": "③ 산업·경제",
+     "text": "베트남 통신당국 관계자는 국내 데이터센터가 42곳, 총 설비가 373MW이며 그중 AI 데이터센터가 10곳이라고 밝혔다. 모두 베트남 기업 소유라는 설명도 덧붙였다. 소유권, 실제 가동률, GPU 구성, 전력 사용량은 별도 지표다. [S025]"
+    },
+    {
+     "label": "④ 디지털 전환과 사회적 영향",
+     "text": "국가 데이터 통합은 행정서비스와 AI 학습 기반을 넓히지만 접근권한, 개인정보 보호, 감사 가능성이 함께 설계돼야 한다. 미국의 새 원격접속 규칙에서 베트남은 목적지 기반 5개국 목록에 없지만, 특정 최종사용자·용도를 겨냥한 전 세계 규정까지 면제되는 것은 아니다. [S023·S024]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "결론 129 후속 시행계획, 데이터센터별 실제 부하·가동률, 미국 규칙의 2027년 1월 19일 의견서."
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN 투자에서 발표액보다 국내 가치획득으로",
+   "lede": "기록적인 FDI 유입과 제조업 신규사업 감소가 같은 통계 안에 공존한다.",
+   "countries": [],
+   "issue_ids": [
+    "asean-delivery",
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ASEAN Investment Report 2026은 2025년 역내 외국인직접투자(FDI)를 2,460억달러로 집계했다. 전년보다 10% 늘어난 기록이다. 반면 발표 기준 신규투자 금액은 1,060억달러로 10%, 건수는 17%, 제조업 발표액은 23% 줄었다. 유입액과 향후 사업 파이프라인은 다른 시계다. [S026]"
+    },
+    {
+     "label": null,
+     "text": "보고서는 2003~2025년 신규투자 사업의 56%가 무형자산 관련 분야였지만 연구개발이 금액에서 차지한 비중은 19%로 세계 평균 25%보다 낮다고 분석했다. 데이터센터와 반도체 투자를 유치한 뒤 설계·연구·운영 인력을 어느 정도 현지에 남기는지가 다음 단계다. [S026]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "2026년 국가별 집행 FDI, 제조업 신규사업 수, 연구개발·현지조달 비중."
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": "데이터센터 전력은 얼마나 실제로 쓰이고 있나",
+   "lede": "승인 규모와 계통에서 측정된 부하를 섞으면 과잉과 부족을 모두 과장할 수 있다.",
+   "countries": [
+    "MY",
+    "SG",
+    "ID",
+    "VN",
+    "TH"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Tenaga Nasional Berhad(TNB) 계통의 데이터센터 실제 부하는 2025년 9월 710MW에서 2026년 9월 1,493MW로 늘었다. 같은 기간 9개월 전력소비는 3.1TWh에서 7.3TWh로 증가했다. [S022]"
+    },
+    {
+     "label": null,
+     "text": "TNB가 전력공급계약을 맺은 73개 사업의 최대수요는 9.70GW다. 이 가운데 완공 55개 6.11GW, 공사 중 14개 2.23GW, 계약만 체결한 4개 1.36GW다. 전체 승인 117개 약 23.5GW는 더 넓은 파이프라인이다. 실제 부하 1.493GW와 승인 최대수요 23.5GW의 차이는 공급과잉률이 아니라 건설·접속·가동의 시간차를 담는다. [S022]"
+    },
+    {
+     "label": null,
+     "text": "미국 산업안보국의 11월 19일 규칙은 Indonesia, Malaysia, Singapore, Thailand, Brazil에 목적지 기반 허가를 적용하고, 별도로 전 세계 데이터센터에서 특정 고객의 원격 연산을 통제한다. 기업의 계약 취소나 대출 부실은 개별 자료가 있어야 판단할 수 있다. [S023]"
+    }
+   ],
+   "table": {
+    "title": "TNB 데이터센터 지표의 서로 다른 분모",
+    "columns": [
+     "지표",
+     "2026년 9월",
+     "뜻"
+    ],
+    "rows": [
+     [
+      "실제 계통 부하",
+      "1.493GW",
+      "측정된 전력수요"
+     ],
+     [
+      "계약 최대수요",
+      "9.70GW",
+      "73개 사업의 계약 용량"
+     ],
+     [
+      "전체 승인",
+      "약 23.5GW",
+      "117개 사업 파이프라인"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": "TNB 4분기 실제 부하, 사업별 접속·가동일, 2027년 1월 19일 미국 의견 마감."
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "국경이 닫힌 뒤 일자리는 어디로 갔나: 캄보디아 귀환 노동과 소비·유통망 재편",
+   "lede": "대규모 귀환 뒤 ‘취업자 수’는 빠르게 늘었지만, 비공식 고용과 가계소득·유통망의 변화가 회복의 성격을 가른다.",
+   "countries": [
+    "KH",
+    "TH"
+   ],
+   "issue_ids": [
+    "th-kh-border"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "캄보디아 노동직업훈련부가 7월 공개한 집계는 국경분쟁 이후 귀환한 약 100만명 가운데 재출국자를 뺀 약 75만명이 국내에 머물렀고, 6월까지 약 65만명이 일자리를 얻었다고 설명한다. 공식부문 36만명, 비공식부문 29만명이다. 단순 차감으로 남는 10만명을 실업자로 부를 수는 없다. 구직 중인 사람, 노동시장 밖 인구, 집계 시차가 섞여 있기 때문이다. [S015]"
+    },
+    {
+     "label": null,
+     "text": "숫자의 두 번째 층은 일자리의 질이다. 공식부문 취업자는 국내 체류 귀환자의 48%, 비공식부문은 38.7%에 해당한다. 태국에서 받던 임금과 캄보디아에서 새로 얻은 소득, 사회보험 가입, 직무 일치율은 행정 집계만으로 드러나지 않는다. 농촌 가족이 송금 감소를 흡수하거나 의료비·부채 상환을 미루는 경우라면 취업자 증가와 생활 안정이 같은 속도로 움직이지 않는다. [S015·S016]"
+    },
+    {
+     "label": null,
+     "text": "국제노동기구의 9월 연구는 귀환 규모를 82만~95만명으로 추정하고, 90% 이상이 비공식 고용 또는 비고용 상태로 흡수될 수 있다고 모형화했다. 노동부의 75만명·65만 취업은 행정 집계이고, 국제노동기구 수치는 관측치가 아니라 공간경제 모형의 결과다. 두 자료의 차이는 어느 하나가 틀렸다는 뜻보다 등록되지 않은 일자리와 지역별 흡수능력을 측정하기 어렵다는 사실을 드러낸다. [S015·S016]"
+    },
+    {
+     "label": null,
+     "text": "국경 충격은 노동시장만 거치지 않았다. 2026년 1~7월 캄보디아–태국 교역은 약 16억달러로 전년 동기보다 32.7% 줄었다. 캄보디아의 대태국 수입 감소폭은 37.5%로 수출 감소보다 컸다. 7-Eleven의 캄보디아 23개 매장은 12월 25일 영업을 끝낼 예정이고, 8 Star Sportswear는 약 700명의 노동자에게 2027년 1월 8일 폐업 계획을 알렸다. 다만 기업 공시와 회사 응답에는 국경분쟁이 각 결정을 직접 만들었다는 입증이 없다. 수요 부진, 수주 감소, 물류 차질, 기업 전략을 분리해 확인해야 한다. [S018·S019·S020·S021]"
+    },
+    {
+     "label": null,
+     "text": "거시 지표는 전면 붕괴라는 설명을 지지하지 않는다. 세계은행은 2026년 성장률을 3.5%로 낮춰 보면서도 1~8월 상품수출이 전년보다 19.2% 늘었다고 평가했다. 수출 제조업 일부가 버티는 동안 국경도시의 소매·운송, 태국 소비재에 의존하던 유통, 귀환 노동자 가계가 더 큰 비용을 부담하는 비대칭 충격에 가깝다. 기업 철수 기사만으로 캄보디아 경제 전체를 판단하면 수출과 투자 부문의 차이를 놓친다. [S017]"
+    },
+    {
+     "label": null,
+     "text": "앞으로 볼 것은 취업자 수보다 세 가지 관측값이다. 첫째, 8 Star가 약속한 법정급여·보상과 주 2일 유급 구직휴가가 실제 지급되는지. 둘째, 7-Eleven 종료 뒤 점포·고용·공급망이 다른 사업자에게 승계되는지. 셋째, 세관의 10~11월 품목별 교역과 노동부의 후속조사에서 귀환자의 소득·사회보험·재이주가 어떻게 변하는지다. 지역별 임금과 가계부채 자료가 더해지면 수도권 제조업과 국경 농촌이 받은 충격의 차이도 드러날 수 있다. 이 지표들이 있어야 국경분쟁이 일시적 단절인지, 노동과 소비망을 장기간 재배치하는 사건인지 구별할 수 있다. [S015·S018·S020·S021]"
+    }
+   ],
+   "table": {
+    "title": "귀환 노동자의 2026년 6월 고용 상태",
+    "columns": [
+     "구분",
+     "인원",
+     "국내 체류 귀환자 대비"
+    ],
+    "rows": [
+     [
+      "공식부문 취업",
+      "약 36만명",
+      "48.0%"
+     ],
+     [
+      "비공식부문 취업",
+      "약 29만명",
+      "38.7%"
+     ],
+     [
+      "차감 잔여",
+      "약 10만명",
+      "13.3% · 실업자와 동일하지 않음"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": "12월 25일 매장 종료, 2027년 1월 8일 공장 폐업·보상, 10~11월 품목별 교역과 귀환자 소득 조사."
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": "th-kh-border",
+   "issue": "태국–캄보디아 국경과 경제 충격",
+   "status": "재취업 진행, 기업 철수·폐업 일정 대기",
+   "events": [
+    {
+     "date": "2026-06",
+     "text": "캄보디아 내 체류 귀환자 약 75만명 중 약 65만명 취업",
+     "note": "비공식부문 약 29만명"
+    },
+    {
+     "date": "2026-12-25",
+     "text": "7-Eleven 캄보디아 영업 종료 예정",
+     "note": "점포·고용 승계 여부"
+    },
+    {
+     "date": "2027-01-08",
+     "text": "8 Star Sportswear 폐업 예정",
+     "note": "약 700명 보상·재취업"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": null,
+   "status": null,
+   "events": [
+    {
+     "date": "2026-12-11",
+     "text": "태국 불신임 표결·인도네시아 부통령 선출",
+     "note": "각료별 표와 MPR 결과"
+    },
+    {
+     "date": "2026-12-16~17",
+     "text": "필리핀 탄핵 최종변론·잠정 표결",
+     "note": "증거 종결과 대법원 정족수 판단"
+    },
+    {
+     "date": "2026-12-25",
+     "text": "7-Eleven 캄보디아 영업 종료 예정",
+     "note": "점포·고용 승계 여부"
+    },
+    {
+     "date": "2027-01-19",
+     "text": "미국 원격 연산 규칙 의견 제출 마감",
+     "note": "동남아 데이터센터 관련 의견서"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "12월 11일 태국 18개 각료별 불신임 표결과 인도네시아 MPR 부통령 선출 결과",
+  "12월 16~17일 필리핀 탄핵 증거 종결·표결과 대법원 정족수 판단",
+  "말레이시아의 미얀마 국적자 실제 송환 인원과 난민·비호신청자 선별 결과",
+  "12월 25일 7-Eleven 캄보디아 영업 종료 뒤 점포·고용·공급망 승계",
+  "2027년 초 JS-SEZ 기본계획의 전력·용수·통관 사업과 실제 투자 집행표"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "싱가포르 외교부",
+   "title": "Joint Statement by Prime Minister Lawrence Wong and Prime Minister Dato’ Seri Anwar Ibrahim at the 13th Malaysia-Singapore Leaders’ Retreat",
+   "date": "2026-12-05",
+   "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato--seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders--retreat/",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "Bernama",
+   "title": "Johor-Singapore SEZ master plan final draft agreed, launch targeted for early 2027",
+   "date": "2026-12-06",
+   "url": "https://web26.bernama.com/en/news.php?id=2644463",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "인도네시아 국민협의회",
+   "title": "MPR RI Tetapkan Amran-Sugiono Calon Wakil Presiden",
+   "date": "2026-12-06",
+   "url": "https://www.mpr.go.id/berita/mpr-ri-tetapkan-amran-sugiono-calon-wakil-presiden",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "인도네시아 대통령실",
+   "title": "Presiden Prabowo Paparkan Potensi Indonesia, Dorong Kemandirian Energi dan Efisiensi Belanja Negara",
+   "date": "2026-12-05",
+   "url": "https://presidenri.go.id/siaran-pers/presiden-prabowo-paparkan-potensi-indonesia-dorong-kemandirian-energi-dan-efisiensi-belanja-negara/",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "Antara",
+   "title": "Prabowo plans new agency to curb procurement leakages",
+   "date": "2026-12-06",
+   "url": "https://en.antaranews.com/news/447879/prabowo-plans-new-agency-to-curb-procurement-leakages",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "Philippine News Agency",
+   "title": "Senate court sets tentative Dec. 17 vote on VP Sara impeachment",
+   "date": "2026-12-06",
+   "url": "https://www.pna.gov.ph/article/senate-court-sets-tentative-dec-17-vote-on-vp-sara-impeachment",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "GMA News",
+   "title": "Gatchalian defers to SC on impeachment voting threshold",
+   "date": "2026-12-06",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1011812/sherwin-gatchalian-defers-to-sc-on-impeachment-voting-threshold/story/",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "ABS-CBN News",
+   "title": "China Coast Guard ship carried out dangerous maneuvers vs BRP Teresa Magbanua, PCG says",
+   "date": "2026-12-05",
+   "url": "https://www.abs-cbn.com/news/nation/2026/12/5/china-coast-guard-ship-carried-out-dangerous-maneuvers-vs-brp-teresa-magbanua-pcg-says-1819",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "GMA News",
+   "title": "China: Water cannon use vs PCG ship off Ilocos Norte was legitimate, restrained",
+   "date": "2026-12-06",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1011818/china-water-cannons-vs-pcg-ship-off-ilocos-norte-was-legitimate-restrained/story/",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "The Nation Thailand",
+   "title": "Censure debate set for December 7-10, vote on December 11",
+   "date": "2026-12-06",
+   "url": "https://www.nationthailand.com/news/politics/40074261",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "Human Rights Watch",
+   "title": "Malaysia: Thousands Face Deportation to Myanmar",
+   "date": "2026-12-03",
+   "url": "https://www.hrw.org/news/2026/12/03/malaysia-thousands-face-deportation-to-myanmar",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "UN Geneva",
+   "title": "Human Rights Council to Hold Special Session on the Rights of Rohingya Muslims and Other Minorities in Myanmar",
+   "date": "2026-12-04",
+   "url": "https://www.ungeneva.org/en/news-media/press-release/2026/12/human-rights-council-hold-special-session-rights-rohingya-muslims",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "동티모르 정부",
+   "title": "National Parliament approves the 2027 General State Budget",
+   "date": "2026-12-04",
+   "url": "https://timor-leste.gov.tl/?lang=en&p=54491",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "Vientiane Times",
+   "title": "Nam Ngum 3 hydropower plant starts operation",
+   "date": "2026-12-06",
+   "url": "https://vientianetimes.org.la/freefreenews/freecontent_Po6Dec26_NamNgum_y26.php",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "캄보디아 노동직업훈련부",
+   "title": "Labour Market Update Report, Volume 1",
+   "date": "2026-07-01",
+   "url": "https://mlvt.gov.kh/media/k2/attachments/Final_LabourZMarketZUpdateZReport.pdf",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "국제노동기구",
+   "title": "When the border closes: A demand-driven spatial model of mass return migration",
+   "date": "2026-09-30",
+   "url": "https://www.ilo.org/publications/when-border-closes-demand-driven-spatial-model-mass-return-migration",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "World Bank",
+   "title": "Cambodia: Overview and 2026 East Asia and Pacific Economic Update",
+   "date": "2026-10-01",
+   "url": "https://www.worldbank.org/ext/en/country/cambodia?banner_id=171",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "Fresh News",
+   "title": "Cambodia-Thailand trade drops 32.7 percent in first seven months of 2026",
+   "date": "2026-08-11",
+   "url": "https://m-english.freshnews.com.kh/index.php/en/70871-2026-08-11-07-47-28.html",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "The Straits Times",
+   "title": "Cambodia’s economy struggles to reboot",
+   "date": "2026-12-04",
+   "url": "https://www.straitstimes.com/asia/se-asia/factory-closures-thailand-border-conflict-weigh-on-cambodias-economy/",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "CamboJA News",
+   "title": "Two-decade-old garment factory to close; older workers face uncertain future",
+   "date": "2026-10-23",
+   "url": "https://cambojanews.com/two-decade-old-garment-factory-to-close-older-workers-face-uncertain-future/",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "The Nation Thailand",
+   "title": "CP All to end 7-Eleven operations in Cambodia on December 25",
+   "date": "2026-11-25",
+   "url": "https://www.nationthailand.com/business/corporate/40073899",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "Tenaga Nasional Berhad",
+   "title": "3QFY2026 Analyst Briefing",
+   "date": "2026-11-27",
+   "url": "https://www.tnb.com.my/assets/quarterly_results/Analyst_Briefing_-_3QFY2026.pdf",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "미국 상무부 산업안보국",
+   "title": "Addressing Remote Access to Advanced Semiconductors",
+   "date": "2026-11-19",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "베트남 정부",
+   "title": "Viet Nam aims to become ASEAN’s data hub by 2030",
+   "date": "2026-11-30",
+   "url": "https://en.baochinhphu.vn/viet-nam-aims-to-become-aseans-data-hub-by-2030-11126113010245084.htm",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "People’s Army Newspaper",
+   "title": "Viet Nam now has 10 AI data centers",
+   "date": "2026-12-04",
+   "url": "https://en.qdnd.vn/economy/news/viet-nam-now-has-10-ai-data-centers-597857",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "UNCTAD·ASEAN Secretariat",
+   "title": "ASEAN Investment Report 2026: Foreign Direct Investment and Supply Chain Development",
+   "date": "2026-11-27",
+   "url": "https://unctad.org/publication/asean-investment-report-2026",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "title": "Daily News on Southeast Asia – 4 December 2026",
+   "date": "2026-12-04",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261204",
+   "text": null
+  }
+ ]
+}
