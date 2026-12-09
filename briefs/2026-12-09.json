@@ -10,8 +10,8 @@
  "pulse": [
   "말레이시아와 태국 정상은 8일 국경 보안·교통·에너지 협력의 후속 조치를 공개했다. Ban Dan Nok-Bukit Kayu Hitam 단일 장벽 각서의 부속 약정을 고쳤고, 양국 교역 300억달러 목표가 2027년보다 앞서 달성됐다고 밝혔다. 철도·교량·가스전은 승인과 계약 단계가 달라 이행표를 따로 봐야 한다. [S001]",
   "태국 불신임 토론 이틀째에는 공항 여객서비스요금 인상과 면세사업권 조정, 4,000억바트 차입 칙령이 쟁점이 됐다. 800억바트 손실 추정 등 핵심 수치는 야당 의원의 주장이다. 감사기관의 확정 결과와 구분한다. [S002·S003·S004]",
-  "말레이시아는 미국 첨단 반도체 규칙에 관해 산업안보국(BIS)에 공식 해명을 요청했고, 위반 기업이 확인되면 집행에 협력하겠다고 밝혔다. 12월 6일 총리의 영향 검토 지시에서 한 단계 나아갔지만, 미국의 회신과 국내 지침은 아직 나오지 않았다. [S006·S007]",
-  "베트남의 1~11월 상품수출은 5,646억8,000만달러로 31.0% 늘었다. 수입이 39.5% 증가해 누적 무역수지는 78억1,000만달러 적자였다. 수출 증가율만으로 대외수지 개선을 뜻하지 않는다. [S014]"
+  "말레이시아에서는 DAP가 Anthony Loke의 장관직 복귀를 결정했다. Najib 관련 사면·가택연금 문제에서 시작된 연정 내 갈등이 직위 문제의 정리로 이어졌다. 미국 첨단칩 규칙에 대한 산업부의 해명 요청은 기술·투자 분야의 별도 현안이다. [S006·S007·S027·S028]",
+  "베트남 정치국의 Long Thanh 경제특구 설치 방침이 공개됐다. 공항과 첨단산업을 연결하는 구상은 기존 제조·수출 성장의 다음 단계로 제시되지만, 정부 인정과 세부 투자규칙, 실제 운영이 남아 있다. 1~11월 수출은 31.0% 늘었고 수입은 39.5% 증가해 무역수지가 적자로 바뀌었다. [S014·S033·S034]"
  ],
  "monitor": [
   {
@@ -94,6 +94,30 @@
    "economic_signal": "연료가격 +57%, 4~10월 물가상승률 평균 21.6%",
    "status_label": null,
    "level": null
+  },
+  {
+   "issue_id": "vn-long-thanh-sez",
+   "issue": "Long Thanh 경제특구",
+   "status": "NEW",
+   "stage": "정치국 방침 승인",
+   "delta": "결론 138-KL/TW가 공항 연계 경제특구 설립 방침과 행정절차 목표를 제시했다. [S033·S034]",
+   "next_trigger": "행정구역 결정·정부 특구 인정·세부 제도",
+   "period": null,
+   "economic_signal": "항공·반도체·AI·금융 산업거점 계획",
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "말레이시아 연정",
+   "status": "UP",
+   "stage": "정당 결정",
+   "delta": "DAP 중앙집행위가 Loke의 교통부 장관 직무 복귀를 결정했다. [S027·S028]",
+   "next_trigger": "실제 직무 복귀와 연정 입장",
+   "period": null,
+   "economic_signal": null,
+   "status_label": null,
+   "level": null
   }
  ],
  "sections": [
@@ -101,7 +125,7 @@
    "type": "country",
    "heading": null,
    "title": "태국",
-   "lede": "불신임 공방과 정상회담 성과가 같은 날 의회와 정부청사에서 병행됐다.",
+   "lede": "불신임 토론에서는 공항사업의 공공수익과 재정정책을 둘러싼 책임 문제가 부상했다. 국경협력 정상회담은 별도의 외교 일정으로 진행됐다.",
    "countries": [
     "TH"
    ],
@@ -112,15 +136,23 @@
    "update": null,
    "paragraphs": [
     {
-     "label": null,
+     "label": "공항사업권과 공공수익",
      "text": "불신임 토론 이틀째 People’s Party의 Sirikanya Tansakun 의원은 국제선 여객서비스요금이 730바트에서 1,120바트로 오른 과정과 Airports of Thailand(AOT)의 면세·상업사업권 보장금 인하를 연결했다. 계약기간 손실 800억바트는 의원의 추산이며, 감사·수사기관의 확정액이 아니다. Thai PBS World도 같은 의회 발언을 별도로 보도했다. [S002·S003]"
     },
     {
      "label": null,
+     "text": "공항시설 이용요금은 공항 이용자의 부담인 반면 면세점·상업시설 사업권 보장금은 운영기관의 수입이다. 두 조치가 결합돼 공공부문 수익구조를 바꿨다는 것이 야당의 문제 제기다. 실제 계약 변경 전후의 보장금 산정 방식, 이용요금 인상 승인 자료, 여객 수요와 계약기간을 대조해야 손실 여부를 판단할 수 있다. [S002·S003]"
+    },
+    {
+     "label": "차입 칙령과 재정정책",
      "text": "Veerayooth Kanchoochat 부대표는 4,000억바트 차입 칙령이 단기 소비지원에 치우쳤다고 비판했다. 정부 정책의 구조적 효과에 관한 야당의 평가다. 11일 표결에서 각료별 찬반과 연정 이탈이 먼저 확인된다. [S004]"
     },
     {
      "label": null,
+     "text": "차입 규모 자체가 적정한지와 그 돈이 어떤 사업에 배분되는지는 구별된다. 경기 둔화 대응을 위한 단기 지출이 가계의 소비를 늘릴 수는 있지만 산업 경쟁력·부채 조정·고용의 구조적 개선을 자동으로 보장하지 않는다. 토론 과정에서 공개되는 자금 배분표와 재정상 의무, 사업별 집행 방식이 정책 논쟁을 검증할 자료다. [S004]"
+    },
+    {
+     "label": "말레이시아와 국경협력",
      "text": "Anutin Charnvirakul 총리는 Anwar Ibrahim 말레이시아 총리와 국경 장벽 부속 약정, 합동순찰·정보공유, 도로·교량·철도 연결을 논의했다. 최남부 평화대화 지속 의지도 재확인했지만 새 협상 일정이나 합의문은 공개되지 않았다. [S001]"
     }
    ],
@@ -132,7 +164,7 @@
    "type": "country",
    "heading": null,
    "title": "말레이시아",
-   "lede": "대외 협력은 이행과제로 넘어갔고, 국내에서는 Sarawak 본투표와 칩 규정의 적용범위가 남았다.",
+   "lede": "국경협력에 이어 DAP가 장관 복귀를 결정했고 Sarawak 본투표와 미국 반도체 규칙 대응이 남아 있다.",
    "countries": [
     "MY"
    ],
@@ -144,27 +176,43 @@
    "update": null,
    "paragraphs": [
     {
-     "label": null,
+     "label": "태국과 경제·안보 협력",
      "text": "태국과의 정상회담에서는 2027년 목표였던 양국 교역 300억달러를 앞서 달성했다고 발표했다. 단일 장벽 TOR 개정 문서는 교환됐으나, 제2 Su-ngai Kolok-Rantau Panjang 교량과 복선철도는 각각 착공·예산·조달을 확인해야 한다. [S001]"
     },
     {
+     "label": "연정정치와 장관직",
+     "text": "12월 7일 밤 민주행동당(Democratic Action Party, DAP) 중앙집행위원회는 Anthony Loke 사무총장의 교통부 장관 직무 복귀를 결정했다. 당은 장관 임기 중 남은 급여와 수당을 교육 분야에 기부하겠다는 Loke의 의사도 공개했다. 12월 2일 국왕의 복귀 지시에 이어 당의 공식 입장이 정해졌다는 점이 새 변화다. 실제 직무 수행 재개 시점은 별도로 확인된다. [S027·S028]"
+    },
+    {
      "label": null,
+     "text": "분쟁의 발단은 전 총리 Najib Razak의 가택연금과 관련한 사법·사면 절차에 대한 DAP의 반발이었다. Loke는 9월 28일 사직서를 제출하고 11월 10일 사임 의사를 재확인했으나 총리는 이를 수용하지 않았다. 국왕의 지시와 당 지도부의 결정은 장관직 문제를 일단 정리하는 조치지만, Najib 사건을 둘러싼 연정 정당들의 입장 차이까지 해소된 것은 아니다. 연정 운영의 실제 변화는 내각 활동과 의회 표결로 확인할 필요가 있다. [S027·S028]"
+    },
+    {
+     "label": "Sarawak 선거",
      "text": "Sarawak 조기투표는 대상자 17,647명 가운데 16,457명이 참여했다. 82석 중 GPS가 무투표로 얻은 29석을 제외한 53석의 결과는 12일 본투표에서 정해진다. [S005]"
     },
     {
      "label": null,
+     "text": "GPS의 무투표 당선 29석은 전체 82석의 35.4%에 해당한다. 나머지 53석에서의 승패, 특히 도심 경쟁구도와 농촌 의석 분포가 주정부의 의회 기반을 결정한다. 조기투표율은 경찰·군인 등 해당 유권자 집단의 참여율이므로 12일 일반 유권자의 투표율이나 정당 지지를 예고하는 통계로 해석하기 어렵다. [S005]"
+    },
+    {
+     "label": "미국 첨단칩 규칙",
      "text": "투자통상산업부(MITI)는 미국 BIS에 첨단칩 규칙의 해명과 추가정보를 요청했다. 차관은 위반 기업이 확인되면 집행에 협력하겠다고 밝혔지만, 서한 발송일·회신시한·국내 기업지침은 공개되지 않았다. [S006·S007]"
+    },
+    {
+     "label": null,
+     "text": "미국의 규칙은 일정한 목적지에 대한 첨단 반도체 이전과 특정 최종사용자의 원격 연산 접근을 각각 규율한다. 말레이시아의 해명 요청은 국내 데이터센터 사업자와 외국 고객의 계약·고객확인·허가 조건을 명료하게 하려는 단계다. 기존 투자 전체가 금지되거나 취소된 것으로 볼 근거는 없다. 규제 대상 기업과 실제 설비의 허가 상태가 구별돼야 한다. [S006·S007]"
     }
    ],
    "table": null,
    "point": null,
-   "next_check": "BIS 회신과 MITI 지침, 12월 12일 경쟁석별 개표."
+   "next_check": "장관 직무 복귀와 연정의 후속 입장, BIS 회신·MITI 지침, 12월 12일 경쟁석 개표."
   },
   {
    "type": "country",
    "heading": null,
    "title": "인도네시아",
-   "lede": "11일 부통령 선출 규칙은 정리됐고, Wamena에서는 대피 규모가 공식 발표됐다.",
+   "lede": "부통령 선출 절차가 정리된 가운데 Papua 대피와 콩 가격 문제가 정부의 당면 과제로 남았다.",
    "countries": [
     "ID"
    ],
@@ -175,23 +223,35 @@
    "update": null,
    "paragraphs": [
     {
-     "label": null,
+     "label": "부통령 선출",
      "text": "국민협의회(MPR)는 부통령 선출에서 합의를 우선하고 합의가 이뤄지지 않으면 비밀투표로 넘어가기로 했다. Andi Amran Sulaiman과 Sugiono는 후보 검증을 통과했다. 11일 본회의의 실제 선택과 취임은 별도 단계다. [S010·S011]"
     },
     {
      "label": null,
-     "text": "공군은 7일까지 Wamena에서 3,489명을 다른 지역으로 수송했다고 밝혔다. 단일 정부계 통신 보도이므로 사건 원인·피해·귀환 가능성에 관한 판단은 독립 자료가 더 필요하다. [S012]"
+     "text": "후보의 적격심사가 끝났다는 것은 선택 가능한 인물이 확정됐다는 의미다. 합의 방식은 공개된 정당별 지지 숫자가 실제 표결로 옮겨가기 전에 연정 내부 조정의 여지를 준다. 합의가 무산되면 비밀투표에서 공식 당론과 의원 개인의 선택이 달라질 수도 있다. MPR 회의록과 선출·취임 문서가 결정적이다. [S010·S011]"
+    },
+    {
+     "label": "Papua 대피",
+     "text": "공군은 7일까지 Wamena에서 3,489명을 수송했다고 ANTARA와 Kompas를 통해 밝혔다. Reuters가 전한 공군 대변인 설명은 3,664명으로, 발표 수치가 일치하지 않는다. 수송 대상과 집계 시점이 같은지 공개 자료만으로 해소되지 않아 서로 다른 발표로 남겨 둔다. 현재 중요한 문제는 대피자의 안전한 거처, 재산·생계 손실, 귀환 여건이다. [S012·S039·S040]"
+    },
+    {
+     "label": null,
+     "text": "Papua 사안은 치안 안정만으로 종료되는 문제가 아니다. 대피가 장기화되면 노동·상업 활동의 중단과 거주지 복귀 문제가 발생한다. 수송인원과 실제 피해인원, 귀환을 원하지 않는 사람의 규모를 별도로 집계해야 한다. 공군 대변인의 발표를 독립적인 현장 피해조사로 간주할 수는 없다. [S039·S040]"
+    },
+    {
+     "label": "콩 수입가격과 식품업체",
+     "text": "농업부 장관 Andi Amran Sulaiman은 8일 콩 수입업자와 두부·템페 생산업체 대표가 가격을 안정시키기로 합의했다고 설명했다. 앞서 생산자 협회는 수입 콩 가격과 생산비 부담을 이유로 조업 중단 계획을 알렸다. 공급업자와 영세 식품업체 사이의 가격 조정은 가계가 소비하는 기본 식품의 가격과 연결된다. 합의 발표와 실제 도매가격 하락, 조업 재개는 별도 단계이며 지역별 중단 일정에는 서로 다른 보도가 있다. [S041·S042]"
     }
    ],
    "table": null,
    "point": null,
-   "next_check": "12월 11일 MPR 선택·취임, Papua 피해·대피자 수의 독립 집계."
+   "next_check": "12월 11일 MPR 선출 및 취임, Papua 대피 집계 기준·귀환 상황, 콩 도매가격과 생산 정상화."
   },
   {
    "type": "country",
    "heading": null,
    "title": "필리핀",
-   "lede": "탄핵법원의 정족수 결정이 대법원 심사와 본안심리를 동시에 받는다.",
+   "lede": "상원 탄핵재판의 정족수 문제와 별개로 Ombudsman의 조사 절차가 진행될 가능성이 구체화됐다.",
    "countries": [
     "PH"
    ],
@@ -201,23 +261,31 @@
    "update": null,
    "paragraphs": [
     {
-     "label": null,
+     "label": "탄핵 정족수에 대한 사법심사",
      "text": "법무차관실은 Senate Impeachment Court를 대리해 Sara Duterte 부통령의 청원을 기각하고 현상유지명령·가처분도 거부해 달라는 47쪽 의견서를 냈다. 상원은 9월 23일 법적·사실적으로 표결 가능한 의원을 기준으로 14표를 유죄 정족수로 정했다. [S008]"
     },
     {
      "label": null,
-     "text": "대법원은 아직 본안을 판단하지 않았다. 11월 11일 응답 명령을 내렸다는 사실과 각 당사자의 의견 제출만 확인된다. 16일 최종변론과 17일 잠정 표결은 법원 명령이나 심리 진행에 따라 달라질 수 있다. [S009]"
+     "text": "대법원은 아직 본안을 판단하지 않았다. 11월 11일 응답 명령과 당사자들의 의견 제출은 심리 과정의 일부다. 16일 최종변론과 17일 잠정 표결은 법원 명령이나 심리 진행에 따라 달라질 수 있다. 정족수 산정 방식에 대한 판단은 탄핵법원의 권한과 헌법적 심사 범위를 가르는 문제가 된다. [S009]"
+    },
+    {
+     "label": "별도 부패 조사",
+     "text": "하원 소추위원 Joel Chua는 8일 옴부즈만(Office of the Ombudsman)이 Sara Duterte 부통령의 기밀자금 사용과 뇌물 관련 의혹에 관한 자료 제출을 요청했다고 밝혔다. 두 혐의는 10월 하원 소추단이 탄핵심판에서 철회한 조항에 속한다. 탄핵에서 남은 쟁점과 별개의 부패 조사 절차가 유지될 수 있다는 점이 중요하다. 다만 자료 제출 요구는 유죄 판단이나 형사 기소를 의미하지 않는다. [S031·S032]"
+    },
+    {
+     "label": null,
+     "text": "탄핵심판은 공직 유지와 정치적 책임을 다루는 헌법 절차이고, 별도의 조사·형사 절차는 해당 행위가 법률상 범죄를 구성하는지 살핀다. 철회된 탄핵조항에 관련된 자료가 다른 기관으로 넘어가더라도 기존 혐의가 입증된 것은 아니다. 각 절차의 증거 기준과 당사자 방어권을 구분해야 한다."
     }
    ],
    "table": null,
    "point": null,
-   "next_check": "대법원의 긴급구제 판단, 12월 16일 증거종결과 17일 잠정 표결."
+   "next_check": "대법원 긴급구제 판단, 16일 최종변론, 17일 잠정 표결, Ombudsman의 자료 확보와 조사 단계."
   },
   {
    "type": "country",
    "heading": null,
    "title": "미얀마",
-   "lede": "세계은행은 낮은 성장률보다 기업 비용과 가계 구매력의 동반 악화를 강조했다.",
+   "lede": "1% 성장률 전망보다 더 주목할 것은 전력·연료·물가가 기업 운영과 가계 생계에 미친 비용 압박이다.",
    "countries": [
     "MM"
    ],
@@ -233,6 +301,14 @@
     {
      "label": null,
      "text": "전력 부족, 분쟁, 수입·외환 제약이 생산비와 고용을 압박한다는 진단이다. 정책 변화가 확인되지 않은 상태에서 성장률 전망을 회복 신호로 읽기 어렵다."
+    },
+    {
+     "label": "기업의 비용과 생계",
+     "text": "물가 21.6%는 4~10월 평균, 연료가격 상승은 전년 대비, 기업 이익 감소는 3~10월의 조사 결과다. 서로 다른 통계의 기간과 모집단을 하나의 성장률로 합쳐 해석할 수 없다. 연료와 전력 비용이 오를 때 기업은 생산시간을 줄이거나 자체 발전·운송비를 부담하고, 가격 인상 여력이 부족하면 이익과 고용이 압박받을 수 있다. 실제 기업의 매출·비용 구성과 표본 변화가 이 경로의 확인에 필요하다. [S013]"
+    },
+    {
+     "label": null,
+     "text": "정치적 재관여와 경제활동 정상화도 서로 다른 문제다. 외교 접촉이 늘어나도 수입 결제, 전력 공급, 생산시설 접근, 분쟁 지역의 물류 여건이 개선되지 않으면 국내 기업이 느끼는 부담은 지속된다. 세계은행 전망은 이런 국내 제약을 평가하는 자료이며 국제적 승인이나 제재 완화를 확인하는 문서는 아니다. [S013]"
     }
    ],
    "table": null,
@@ -243,41 +319,97 @@
    "type": "country",
    "heading": null,
    "title": "베트남",
-   "lede": "수출 기록과 수입 가속이 함께 나타났고, 중앙아시아 정상외교는 결과문을 기다린다.",
+   "lede": "정치국이 Long Thanh 경제특구 설치 방침을 승인했다. 수출 성장과 생산재 수입 확대를 함께 보면 신규 산업거점에 필요한 제도·자원의 성격이 선명해진다.",
    "countries": [
     "VN"
    ],
    "issue_ids": [
-    "vn-trade-2026"
+    "vn-trade-2026",
+    "vn-long-thanh-sez",
+    "econ-digital-resilience"
    ],
    "update": null,
    "paragraphs": [
     {
-     "label": null,
-     "text": "① 제도. 1~11월 국영 투자 집행은 913조7,000억동으로 연간 계획의 77.4%였다. 같은 기간 예산수입은 연간 목표의 105.7%에 이르렀다. 계획 대비 집행률과 전년 대비 증가율은 서로 다른 지표다. [S014]"
+     "label": "1. 정치·제도 — 특별경제구역 설치 방침",
+     "text": "정치국은 12월 4일 회의에서 Dong Nai의 Long Thanh 국제공항에 연계된 특별경제구역 설립 방침을 승인했고, 5일 서명된 결론 제138-KL/TW를 정부 정책포털이 8일 공개했다. 문서는 도시개발법 등 관련 법령의 범위에서 특례와 우대제도를 적용하도록 방향을 정했다. 항공산업·반도체·AI·물류·금융을 한 공간에 결합하려는 구상이다. [S033·S034]"
     },
     {
      "label": null,
-     "text": "② 대외관계. Emomali Rahmon 타지키스탄 대통령은 8~10일 공식방문을 시작했다. 1999년 이후 두 번째 방문이며, 대표단에는 경제·산업·에너지·금융 당국자가 포함됐다. 협정 서명과 사업 확정은 회담 결과문으로 확인해야 한다. [S015·S016]"
+     "text": "정치국 결론은 별도 행정구역 및 경계 조정을 위한 절차를 12월 25일 이전에 국회 상무위원회 결정으로 이어가고, 12월 31일 이전 정부의 특별경제구역 인정을 추진하도록 지시했다. 두 날짜는 문서상의 행정처리 목표이지 특구의 개업일이 아니다. 구체적 조세·토지·투자 규칙, 관리기관의 권한, 사업별 예산과 계약은 후속 법적·행정적 조치를 통해 정해진다. [S033]"
     },
     {
      "label": null,
-     "text": "③ 산업·경제. 1~11월 상품수출은 5,646억8,000만달러, 수입은 5,724억9,000만달러였다. 가공·제조품이 수출의 91.0%를 차지했고 외국인투자 부문은 수출의 81.6%를 담당했다. 누적 무역수지는 78억1,000만달러 적자다. [S014]"
+     "text": "1~11월 국가 투자 집행은 913조7,000억동으로 연간 계획의 77.4%, 예산수입은 연간 목표의 105.7%였다. 재정수입 목표를 초과했다고 해서 모든 공공투자가 예정대로 집행됐다는 뜻은 아니다. 새 경제구역을 기존 교통망·전력·도시 기반시설과 연결하려면 계획액과 집행액의 차이를 사업별로 해소해야 한다. [S014]"
+    },
+    {
+     "label": "2. 대외관계 — 중앙아시아와의 정상외교",
+     "text": "Emomali Rahmon 타지키스탄 대통령은 8~10일 베트남 공식방문을 시작했다. 1999년 이후 두 번째 방문으로 경제·산업·에너지·금융 분야 당국자들이 대표단에 포함됐다. 두 국가는 내륙 중앙아시아와 해양 동남아시아에 놓여 있어 교역로와 운송비가 협력의 실제 조건이 된다. 방문 시작은 확인됐으나 분야별 협정의 서명, 발효 및 구체적 사업은 결과문에서 확인해야 한다. [S015·S016]"
     },
     {
      "label": null,
-     "text": "④ 디지털 전환과 사회. 전자·컴퓨터·부품의 높은 수입이 무역적자의 한 축으로 제시됐다. 반도체·AI 산업 확대가 국내 부가가치로 이어지는지는 수입 장비, 국내 설계·패키징, 전력·인력 지표를 함께 봐야 한다. 이번 통계만으로 기술 자립의 방향을 단정할 수 없다. [S014]"
+     "text": "베트남은 다양한 외부 파트너와 관계를 확대하면서 생산·물류 거점을 연결하려는 목표를 제시한다. 하지만 이번 타지키스탄 방문과 Long Thanh 특구가 하나의 공동사업으로 묶였다는 근거는 없다. 협력 성과를 평가할 때에는 정상 접촉 자체보다 교역·투자·운송협정 등 해당 회담의 구체적 제도를 살펴야 한다."
+    },
+    {
+     "label": "3. 산업·경제 — 수출 확대와 수입 가속",
+     "text": "1~11월 상품수출은 5,646억8,000만달러로 전년 동기보다 31.0% 증가했고, 수입은 5,724억9,000만달러로 39.5% 늘었다. 총교역은 약 1조1,371억7,000만달러다. 무역수지는 전년 동기 206억3,000만달러 흑자에서 78억1,000만달러 적자로 전환됐다. 수입 증가율이 수출보다 8.5%포인트 높았다. [S014]"
+    },
+    {
+     "label": null,
+     "text": "가공·제조품의 수출 비중은 91.0%, 외국인투자 부문의 수출 비중은 81.6%다. 수출이 확대되어도 생산에 필요한 설비와 중간재를 수입하는 기업이 많다면 국내에서 새로 창출되는 부가가치와 수출 총액의 증가폭은 다를 수 있다. 무역적자가 투자재 수입에 따른 일시적 확대인지, 부품의 구조적 해외 의존에 따른 것인지 구분하려면 품목별 수입·국내조달·기업별 생산통계를 함께 살펴야 한다. [S014]"
+    },
+    {
+     "label": "4. 디지털 전환과 사회 — AI 산업거점의 실제 조건",
+     "text": "Long Thanh 특구는 공항과 연계한 과학기술·혁신, 첨단산업, 국제 물류, 항공금융, 도시서비스를 중점 분야로 설정했다. 베트남 정부는 항공 운항계획과 연결망을 설명했으나 계획된 운항편과 실제 운영 실적은 다르다. 공항의 건설 진행과 특구 인정, 기업 입주·설비 가동 역시 별개 단계다. [S033·S034]"
+    },
+    {
+     "label": null,
+     "text": "AI·반도체라는 산업 명칭은 설계·검증·패키징·전자부품 제조·연산서비스의 어느 기능이 현지에 자리 잡을지 알려주지 않는다. 고부가가치 산업을 유치하려면 전력·냉각수·광통신망·전문인력·금융·연구기관의 조합이 필요하다. 우대정책을 실제 계약과 기술교육, 현지 연구개발로 연결하는지가 중요하다. 공항 주변 토지와 생활 인프라, 인력 이동과 주거 문제도 경제특구의 운영비용을 결정하는 요소다. [S033·S034]"
     }
    ],
-   "table": null,
+   "table": {
+    "title": "Long Thanh 특구의 제도화 과정",
+    "columns": [
+     "날짜·목표",
+     "조치",
+     "단계"
+    ],
+    "rows": [
+     [
+      "12월 4일",
+      "정치국 회의에서 설립 방침 승인",
+      "방침 결정"
+     ],
+     [
+      "12월 5일",
+      "결론 138-KL/TW 서명",
+      "당 결론"
+     ],
+     [
+      "12월 25일 이전",
+      "관련 행정구역 결정 추진",
+      "문서상 목표"
+     ],
+     [
+      "12월 31일 이전",
+      "정부의 특구 인정 추진",
+      "문서상 목표"
+     ],
+     [
+      "이후",
+      "세부 관리규칙·사업 승인·입주·운영",
+      "후속 단계"
+     ]
+    ]
+   },
    "point": null,
-   "next_check": "타지키스탄 방문 결과문, 12월 세관 확정치, 전자부품 수입과 국내 생산의 품목별 자료."
+   "next_check": "국회 상무위원회 행정구역 결정·정부 특구 인정, 공항 실제 운항, 투자·전력·인력 계획, 타지키스탄 회담 결과문."
   },
   {
    "type": "country",
    "heading": null,
    "title": "싱가포르",
-   "lede": "Oman 국빈방문은 인프라·대외관계 협력 문서를 갱신했지만 동남아 지역정책의 변화는 확인되지 않았다.",
+   "lede": "Oman과 기존 인프라 협력 문서가 갱신됐다. 2027년 ASEAN 의장국 준비는 별도의 지역 외교 과제다.",
    "countries": [
     "SG"
    ],
@@ -287,6 +419,10 @@
     {
      "label": null,
      "text": "Tharman Shanmugaratnam 대통령은 6~8일 Oman을 국빈방문했고 양국은 Regional Institute of Infrastructure Development 관련 양해각서를 갱신했다. 협력 문서의 갱신과 신규 사업 발주는 구분해야 한다. [S017]"
+    },
+    {
+     "label": "2027년 의장국 준비",
+     "text": "2027년 의장국을 앞두고 Dylan Loh와 Sarah Teo는 중국을 지역 협력에 계속 참여시키면서 남중국해 등 민감한 쟁점을 관리해야 한다고 분석했다. 이는 학자들의 정책 평가이며 싱가포르 정부의 신규 의장국 의제나 ASEAN의 확정 합의는 아니다. 의장국의 실제 역할을 판단할 때에는 연간 작업계획과 회원국들이 합의한 문서를 따로 볼 필요가 있다. [S043]"
     }
    ],
    "table": null,
@@ -307,6 +443,10 @@
     {
      "label": null,
      "text": "양국 고위당국자는 7일 Naypyidaw에서 제13차 공동위원회 의제를 점검했다. 협력 분야의 확대 여부는 회의 결과문과 서명 문서가 공개된 뒤 판단할 수 있다. [S018]"
+    },
+    {
+     "label": null,
+     "text": "공동위원회는 양국의 분야별 협력 경과를 확인하고 후속 정부 간 논의를 조정하는 방식이다. 양자 위원회 개최 자체를 미얀마의 ASEAN 차원 대표권 회복으로 해석해서는 안 된다. 양자협의 결과와 ASEAN의 집단적 결정은 각각의 문서에서 확인돼야 한다. [S018]"
     }
    ],
    "table": null,
@@ -327,6 +467,10 @@
     {
      "label": null,
      "text": "Brunei와 중국이 공동 주최한 Aman Damai-Shared Future 2026은 10일까지 이어진다. 참가 훈련과 양자 안보협정은 다른 단계다. [S019]"
+    },
+    {
+     "label": null,
+     "text": "ADMM-Plus 훈련은 ASEAN 국방협력과 역외 파트너가 함께 참여하는 기존 기능별 협력이다. 평화유지 관련 훈련이 진행됐다는 점은 참가국 간 실무 협력의 증거이지만 별도 군사동맹이나 새로운 상호방위 의무를 뜻하지 않는다. 훈련 종료 뒤 공개되는 참가국·성과와 후속 활동이 실제 협력의 범위를 보여줄 것이다. [S019]"
     }
    ],
    "table": null,
@@ -337,7 +481,7 @@
    "type": "country",
    "heading": null,
    "title": "캄보디아",
-   "lede": "8일 새 자료는 분석·현장보도 중심이었고 정책 단계가 바뀐 공식 결정은 확인되지 않았다.",
+   "lede": "Angkor와 Sambor Prei Kuk의 보존·개발 국제조정위원회가 기술회의를 열었다. 교역과 노동 문제는 기존 전환 일정이 계속된다.",
    "countries": [
     "KH"
    ],
@@ -347,13 +491,21 @@
    "update": null,
    "paragraphs": [
     {
+     "label": "문화유산 국제협력",
+     "text": "캄보디아 문화예술부에 따르면 Phoeurng Sackona 장관은 8일 Angkor와 Sambor Prei Kuk의 보존 및 개발을 위한 국제조정위원회(ICC-Angkor and Sambor Prei Kuk) 제43차 기술회의에 참석했다. 프랑스와 일본이 공동의장을 맡은 회의에서는 현장 작업단의 보고와 6월 회의 권고의 후속 상황을 검토한다. 9일 제33차 총회가 예정돼 있다. [S035]"
+    },
+    {
      "label": null,
-     "text": "최빈개도국 졸업일은 2029년 12월 19일로 유지된다. Angkor 보존과 대외관계 분석이 새로 소개됐지만, 졸업 일정이나 국경·산업정책의 단계 변화로 이어지는 공식 문서는 없었다. [S021·S022]"
+     "text": "Angkor는 1992년 세계유산 등재 이후 국제적 지원이 이어져 왔다. 여러 국가와 캄보디아 기관이 복원, 유물 보존, 전문인력 교육 및 현장 관리에 관여해 왔다. ICC의 역할은 단순한 원조 제공국 모임이 아니라 다양한 작업단의 기술적 권고와 보존 우선순위를 조정하는 데 있다. 회의의 실질적 성과는 권고의 이행, 현지 전문인력의 지속적인 역할, 관광·도시개발과 보존의 조정으로 확인할 수 있다. [S035·S036]"
+    },
+    {
+     "label": "무역·산업 전환",
+     "text": "경제 분야에서는 유엔이 공지한 최빈개도국 졸업 예정일 2029년 12월 19일이 유지된다. 수출시장별 특혜 전환과 노동·유통의 국경분쟁 영향은 계속 살필 과제다. 12월 8일 ISEAS 목록에 실린 문화·외교·경제 분석은 장기적 배경 자료이며 그 자체가 새로운 무역정책 결정은 아니다. [S021·S022]"
     }
    ],
    "table": null,
    "point": null,
-   "next_check": "시장별 무역특혜 전환 일정과 12월 25일 7-Eleven 영업 종료 이행."
+   "next_check": "ICC 총회의 기술 권고와 보존사업별 이행 자료, 무역특혜 전환 일정, 12월 25일 7-Eleven 영업 종료."
   },
   {
    "type": "country",
@@ -369,6 +521,10 @@
     {
      "label": null,
      "text": "25억6,800만달러 규모의 2027년 국가예산은 4일 의회를 통과했다. 8일 마감까지 공포·부문별 집행표의 새 공개는 확인되지 않았다. [S020]"
+    },
+    {
+     "label": null,
+     "text": "예산 승인 뒤 공포, 부처별 배정과 사업 집행까지의 단계가 남아 있다. 경제 다각화에 예산 우선순위를 둔다는 설명은 어느 부문에 얼마가 배분되고 실제 집행되는지와 구별된다. 석유수입에 대한 재정 의존을 낮추는 목표를 평가하려면 신규 투자사업의 완료, 비석유 부문의 고용·세수 및 재정 조달 구조를 살펴야 한다. [S020]"
     }
    ],
    "table": null,
@@ -379,61 +535,116 @@
    "type": "asean",
    "heading": null,
    "title": "ASEAN 및 대외관계",
-   "lede": "양자 제도는 구체적인 국경 사업을 움직이지만 ASEAN 차원의 새 합의로 확대된 것은 아니다.",
+   "lede": "양자협력의 지역적 확장 가능성, 미얀마 재관여, 식량안보의 실제 대응수단이 서로 다른 차원에서 논의되고 있다.",
    "countries": [
     "MY",
-    "TH"
+    "TH",
+    "MM",
+    "SG",
+    "LA"
    ],
    "issue_ids": [
     "my-th-bilateral",
-    "asean-delivery"
+    "asean-agenda",
+    "myanmar-normalisation",
+    "econ-digital-resilience"
    ],
    "update": null,
    "paragraphs": [
     {
-     "label": null,
-     "text": "말레이시아-태국 정상회담은 국경보안·교통·식량·에너지 분야의 기존 양자기구를 통해 후속사업을 밀어붙였다. 단일 장벽 TOR 개정, 교량·철도, 공동개발구역 가스 계약은 ASEAN 문서가 아니라 양국 협력체계의 산물이다. [S001]"
+     "label": "지역 전력망과 양자 협력",
+     "text": "Anutin 총리는 8일 말레이시아와의 회담에서 라오스–태국–말레이시아–싱가포르 전력 통합 사업을 바탕으로 싱가포르와 녹색에너지 협력을 모색하고 ASEAN 전력망 및 연무 없는 ASEAN 의제에 대한 말레이시아의 지지를 요청했다. 이는 양자협의가 지역 사업과 연결되는 경로를 보여준다. 하지만 전력거래 용량·가격·망 이용규칙이 정해진 새로운 지역 협정이 체결됐다는 뜻은 아니다. [S023]"
+    },
+    {
+     "label": "미얀마 재관여",
+     "text": "두 정상은 ASEAN이 미얀마와 대화를 계속해야 한다는 입장도 밝혔다. 양자간 의견 일치는 개별 국가의 정책적 선호를 보여주는 자료지만, 모든 회원국이 대표권·재관여 조건을 변경했다는 증거는 아니다. 실제 ASEAN 차원의 변화는 정상회의·외교장관회의 결정, 참여 지위, 특사 활동 및 인도적 지원의 실행 내용으로 판단해야 한다. [S023]"
+    },
+    {
+     "label": "식량안보 — 생산량보다 공급체계의 회복력",
+     "text": "Paul Teng은 4일 Fulcrum에 처음 발표되고 8일 Asialink에 재게재된 글에서 기후 충격, 공급망 교란, 비료·연료 비용, 병해충, 농업 금융의 취약성을 함께 다룰 것을 제안했다. 국내 증산에만 의존하기보다 수입처 분산, 비축과 유통, 농가의 위험관리, 취약계층 지원 및 역내 조기경보를 결합하는 접근이다. [S037·S038]"
     },
     {
      "label": null,
-     "text": "지역 차원의 시사점은 선언보다 국경 사업의 운영 방식에 있다. 통관시간, 철도 연결, 합동순찰, 남부 평화대화가 서로 다른 부처와 위원회에 흩어져 있어 결과를 하나의 정상회담 합의로만 평가하기 어렵다."
+     "text": "ASEAN 차원의 식량안보에서 중요한 것은 공동 비축이나 정보체계가 존재한다는 사실에 그치지 않는다. 위기 때 수출제한이 발생할 경우 회원국 간 정보가 얼마나 빨리 공유되고, 쌀 비축의 방출·운송·수령이 실제로 작동하는지를 점검해야 한다. Teng의 제안은 이런 문제를 구체화하지만 새 비축 규칙이 채택되거나 재원이 확정됐다는 뜻은 아니다. [S037]"
+    },
+    {
+     "label": "경제안보 — 대외 통상 충격",
+     "text": "David Nellor는 8일 Lowy Institute 기고에서 중국의 수출 증가와 미국의 추가 관세 제안이 동남아의 생산·고용에 서로 다른 압력을 가한다고 지적했다. 국내 산업을 보호하려는 정책과 역내 생산네트워크의 개방성을 유지하려는 정책 사이의 긴장을 분석한 글이다. 실제 관세 확정과 품목별 수입·투자 변화는 각각 공식 자료로 확인할 문제다. [S044]"
     }
    ],
    "table": null,
    "point": null,
-   "next_check": "양국 공동위원회의 사업별 일정표와 2027년 ASEAN 의장국 작업계획."
+   "next_check": "싱가포르 2027년 작업계획, 미얀마 대표권·특사 활동의 실제 결정, 전력거래 사업과 식량비축 운영 자료."
   },
   {
    "type": "theme",
    "heading": "경제 포커스 · 금융·시장·은행",
-   "title": "베트남 무역 증가, 수입 속도가 더 빨랐다",
-   "lede": "1~11월 총교역은 커졌지만 수입 증가율이 수출보다 8.5%포인트 높았다.",
+   "title": "1MDB 자산환수와 재정부담: 미회수액을 어떻게 이해해야 하나",
+   "lede": "말레이시아 재무차관의 의회 답변은 과거 금융 스캔들의 비용이 현재 정부의 재정관리 문제로 이어지고 있음을 보여준다.",
    "countries": [
-    "VN"
+    "MY"
    ],
    "issue_ids": [
-    "vn-trade-2026"
+    "malaysia-politics",
+    "my-1mdb-recovery"
    ],
    "update": null,
    "paragraphs": [
     {
      "label": null,
-     "text": "수출 5,646억8,000만달러와 수입 5,724억9,000만달러의 차이는 78억1,000만달러 적자다. 전년 동기의 206억3,000만달러 흑자에서 방향이 바뀌었다. 전자·컴퓨터·부품 등 생산재 수입이 커진 점은 투자와 생산 확대의 신호일 수 있으나, 기업의 환위험·운전자금 부담과도 연결된다. [S014]"
+     "text": "Liew Chin Tong 재무차관은 8일 하원 질의에서 1MDB 관련 손실과 금융부담을 약 514억링깃으로 제시하고 320억링깃을 환수했으며, 남은 약 200억링깃은 협상 중이라고 설명했다. 미회수액이 결국 납세자의 부담이 될 가능성을 언급했지만 진행 중인 협상의 상세 내용은 공개하지 않았다. The Star와 Malaysiakini가 같은 의회 답변을 보도했다. [S029·S030]"
     },
     {
      "label": null,
-     "text": "외국인투자 부문이 수출의 81.6%를 차지한다. 금융기관은 총수출액보다 수입결제, 환율, 현지조달 비중, 기업별 현금흐름을 더 세밀하게 봐야 한다. 같은 통계가 산업 확장과 대외의존을 동시에 담고 있다."
+     "text": "공개 수치의 단순 차감은 514억-320억=194억링깃이고 환수액은 제시된 총액의 약 62.3%다. 의회에서 언급된 약 200억링깃은 반올림된 잔액으로 이해할 수 있다. 다만 총손실·금융부담과 환수금의 회계 범위, 기준일, 이자 및 법률 비용을 상세 결산표로 확인하지 않았으므로 이 비율을 확정된 회계상 손실 회수율로 일반화할 수 없다. [S029·S030]"
+    },
+    {
+     "label": null,
+     "text": "국가가 이미 지출한 자금의 회수, 보증채무의 상환, 자산매각 및 민사합의로 들어오는 현금은 서로 다른 재정 흐름이다. 회수 가능한 자산을 모두 찾아도 채무의 만기와 이자 지급 일정이 일치하지 않을 수 있다. 반대로 미회수액 전부가 특정 회계연도의 신규 재정지출로 기록되는 것도 아니다. 재정 부담을 판단할 때에는 정부의 직접 부담, 보증·우발채무, 실제 유입금과 상환계획을 나누어 볼 필요가 있다."
+    },
+    {
+     "label": null,
+     "text": "금융기관과 납세자가 주목할 자료는 환수 협상의 진행, 결산에서 확인되는 순현금 유입, 차입금 상환 및 향후 이자 비용이다. 1MDB의 재정 부담 문제는 Loke 장관 복귀와 같은 정치적 논쟁의 배경이지만 두 사안을 동일한 결과로 평가할 수는 없다. 정권 내부의 정치적 타협이 자산회수 협상 결과를 직접 바꿨는지는 별도의 증거가 필요하다."
     }
    ],
-   "table": null,
+   "table": {
+    "title": "12월 8일 의회 답변 수치의 단순 대조 [S029·S030]",
+    "columns": [
+     "항목",
+     "금액·비율",
+     "해석"
+    ],
+    "rows": [
+     [
+      "제시된 총손실·금융부담",
+      "RM51.4bn",
+      "재무차관 설명"
+     ],
+     [
+      "환수액",
+      "RM32.0bn",
+      "재무차관 설명"
+     ],
+     [
+      "단순 차감 잔액",
+      "RM19.4bn",
+      "최종 확정 손실 아님"
+     ],
+     [
+      "환수액/제시 총액",
+      "62.3%",
+      "단순 비율; 회계 범위 확인 필요"
+     ]
+    ]
+   },
    "point": null,
-   "next_check": "12월 세관 확정치, 전자부품 수입단가와 환율·기업대출 자료."
+   "next_check": "재무부·의회 결산자료, 환수 협상 결과, 실제 채무 및 이자 상환 일정."
   },
   {
    "type": "special",
    "heading": "특별 분석",
-   "title": "말레이시아-태국 정상회담, 합의를 실제 국경 사업으로 옮길 수 있을까",
-   "lede": "정상회담에서 언급된 항목을 문서·승인·계약·착공 단계로 나눠 본다.",
+   "title": "말레이시아–태국 정상외교: 국경 협력은 어떻게 사업으로 이어지는가",
+   "lede": "7월 정상회담, 9월 외교장관 협의, 10월 공동위원회, 12월 정상회담의 연결을 통해 양자협력의 제도적 기능과 한계를 살펴본다.",
    "countries": [
     "MY",
     "TH"
@@ -446,36 +657,74 @@
    "paragraphs": [
     {
      "label": null,
-     "text": "Anwar Ibrahim과 Anutin Charnvirakul은 8일 방콕에서 국경보안, 교통, 에너지, 최남부 평화대화를 한 묶음으로 제시했다. 발표 항목은 많지만 법적·행정적 단계는 같지 않다. 단일 장벽 양해각서의 부속 약정을 고친 조치는 문서 교환이 끝났고, 복선철도는 태국 내각 승인, 제2 교량은 착공 계획, 공동개발구역 Block A-18은 생산분배·가스판매 계약의 이행 단계에 있다. 정상회담의 성패는 이 네 갈래가 각각 다음 문서로 넘어가는지에 달렸다. [S001]"
+     "text": "12월 8일 Bangkok 회담의 주된 성과는 새로운 지역협력 기구의 출범보다 기존 양자협력의 구체화에 있다. 양국은 Ban Dan Nok–Bukit Kayu Hitam 단일 장벽의 건설·유지에 관한 약정을 개정했고, 교통과 에너지 분야에서는 기존 사업의 후속 조치를 논의했다. Anutin Charnvirakul 총리는 새 방위협력 양해각서와 국경 교통계획을 내년 과제로 제시했다. 같은 회담에서 2027년 교역 목표 300억달러의 조기 달성도 발표됐다. 이처럼 합의문 교환, 내각 승인, 계약, 착공 계획이 한꺼번에 제시됐을 때 무엇이 실제 이행이고 무엇이 다음 약속인지를 구별할 필요가 있다. [S001·S023]"
     },
     {
      "label": null,
-     "text": "두 나라는 새 틀을 만든 것이 아니라 기존 장치를 다시 연결했다. 국경지역 공동개발전략, 양자 공동위원회, 교통 장관급 협의, 치안 실무그룹, Malaysia-Thailand Joint Authority가 이미 분야별 권한을 나눠 갖고 있다. 정상은 방향을 정하지만 통관시설, 철도 선로, 교량, 가스 판매조건은 각 기구가 예산·조달·운영규칙으로 바꿔야 한다."
+     "text": "이번 회담의 출발점은 7월이다. Anutin은 7월 9~10일 말레이시아를 방문해 농업협력 양해각서 교환과 Sadao–Bukit Kayu Hitam 검문소를 잇는 도로 개통 행사에 참여했다. 9월 7일 외교장관 협의에서는 국경 안보·개발·연결성과 최남부 평화대화의 후속 문제를 다뤘다. 10월 27일 방콕의 제16차 양자 공동위원회(Joint Commission, JC)와 제7차 국경지역 공동개발전략 장관회의(Joint Development Strategy for Border Areas, JDS)는 이미 개통한 연결도로와 아직 추진 중인 제2 교량 및 철도 재연결을 구분했다. 12월 정상회담은 이 연속된 협의 과정의 한 단계이며, 제8차 Annual Consultation은 2027년 개최 예정으로 언급됐다. 12월 회담 자체를 제8차 정례회의로 세어서는 안 된다. [S024·S026·S025·S023]"
     },
     {
      "label": null,
-     "text": "교역 300억달러 목표를 2027년보다 앞서 달성했다는 발표는 정치적으로 눈에 띈다. 그러나 총액만으로 국경경제의 질을 판단하기는 어렵다. 어느 통화와 기간을 썼는지, 에너지·전자·고무·할랄산업 가운데 증가분이 어디에서 나왔는지, 중간재가 국경 지역의 고용과 소득으로 얼마나 연결됐는지가 공개돼야 한다. 정상회담 수치와 세관의 품목별 통계를 맞추는 작업이 먼저다. [S001]"
+     "text": "정례적인 고위급 접촉은 기존 협력 장치에 정치적 우선순위를 부여한다. JC는 양자관계 전체의 진행 상황과 방향을 조정하고 JDS는 국경지역 개발 문제를 다룬다. 10월 회의는 국경안보 분야의 실무 협의와 무역위원회, 신설된 교통협력 장관급 공동위원회를 연결했다. 즉 정상의 정치적 합의가 여러 분야의 시행기관으로 전달되는 구조다. 그렇다고 협의체 수가 많다는 사실만으로 조정이 효율적으로 이뤄진다고 단정할 수는 없다. 각 기구의 업무 범위, 예산, 책임기관과 실제 후속 회의록이 공개돼야 의제 중첩이 해결됐는지 확인할 수 있다. [S025]"
     },
     {
      "label": null,
-     "text": "교통사업도 서로 다른 병목을 갖는다. Surat Thani-Padang Besar 복선철도는 내각 승인 뒤 예산과 조달, 말레이시아 선로와의 운행규칙이 필요하다. Su-ngai Kolok-Rantau Panjang 제2 교량은 “내년 초 착공”이라는 시간표가 제시됐으나 공사계약과 접속도로가 뒤따라야 한다. 물리적 연결만 완성돼도 통관시간과 검역, 화물운영이 바뀌지 않으면 경제효과는 제한된다."
+     "text": "교통은 이 구조의 작동을 구체적으로 보여준다. 태국 내각의 Surat Thani–Padang Besar 복선철도 승인은 사업의 중요한 행정 단계지만 공사 발주나 실제 운행 개시와 다르다. 태국 정부는 Perlis 내륙항과의 화물 연결을 기대하고, 일부 검문소의 운영시간 확대도 논의했다. 동쪽에서는 Su-ngai Kolok–Rantau Panjang 제2 교량의 착공과 끊어진 철도 연결의 복원이 과제다. 2027년 첫 교통협력 장관회의가 구체적인 국경 교통계획을 다룰 예정이다. 7월 연결도로 개통과 달리 제2 교량·철도는 아직 다음 행정 단계가 필요하다. 선로와 교량을 건설하더라도 세관·검역·화물 운행시간과 비용이 맞지 않으면 물류 개선 효과는 제한적일 수 있다. [S024·S025·S023]"
     },
     {
      "label": null,
-     "text": "보안 협력은 경제사업보다 민감하다. 양국은 정보공유와 합동순찰, 사기·마약·밀수 단속을 확대하기로 했다. 국경 장벽의 설계와 운영이 이동노동자, 지역 주민, 합법적 교역에 어떤 영향을 주는지 공개적 검토가 필요하다. 단속 건수만 늘어나는지, 통관 대기와 범죄수익이 함께 줄어드는지를 나눠 봐야 한다."
+     "text": "에너지에서는 Malaysia–Thailand Joint Development Area Block A-18의 35년 생산분배·가스판매 계약을 양국이 환영했다. 가스의 계약 기간, 실제 생산 개시, 공급가격과 물량은 각각 다른 지표다. 한편 라오스–태국–말레이시아–싱가포르 전력 통합 사업을 토대로 녹색에너지 협력을 더 모색하기로 했다는 발표는 양자 협력이 지역 전력망으로 확장될 가능성을 보여준다. 실제 거래는 송전망 이용권, 수출입 허가, 가격과 계약 책임이 맞아야 성립하므로 정상의 협력 선언과 전력 판매량을 동일시해서는 안 된다. [S023]"
     },
     {
      "label": null,
-     "text": "태국 최남부 평화대화에서 말레이시아는 촉진자다. Anutin 정부는 대화와 폭력 감소 의지를 확인했지만 새 회담일이나 합의문은 내놓지 않았다. 국경개발과 평화대화가 같은 정상회담에 올랐다는 사실은 정치적 연계를 시사할 뿐, 인프라 투자가 폭력을 낮춘다는 인과를 입증하지 않는다. 안전지표, 주민 참여, 협상 당사자의 합의가 별도로 필요하다. [S001]"
+     "text": "국경 경제의 성과를 평가하는 데 교역액 300억달러도 제한적인 지표다. 목표 조기 달성은 양국 경제관계의 규모를 보여주지만, 에너지·제조업 중간재·식품의 품목별 구성과 통계 기간을 알지 못하면 어느 부문이 성장을 견인했는지 설명하기 어렵다. 두 정상은 농산물 교역, 비료, 결제 연계와 기술협력도 논의했다. 7월 농업 양해각서가 실제 검역기준이나 수입 허가·물류 조건으로 이어졌는지가 국경의 영세 사업자와 소비자에게 더 직접적이다. 교역 목표, 국경 검문소 처리량, 지방의 생산과 고용을 구별한 자료가 필요하다. [S024·S023]"
     },
     {
      "label": null,
-     "text": "다음 판단 기준은 선언문의 길이가 아니다. 장벽 TOR의 실제 변경 내용, 철도 예산·조달공고, 교량 착공계약, A-18 생산계획, 최남부 평화대화 일정, 국경 통관시간이 공개되는지 본다. 두 정부가 분야별 자료를 한 일정표로 묶어 내놓는다면 정례 정상외교가 이행 조정 장치로 작동한 증거가 된다. 지방정부와 국경 상공회의소가 그 일정에 참여하는지도 중요하다. 그렇지 않으면 이번 회담은 여러 기구의 기존 사업을 다시 열거한 데 머문다."
+     "text": "안보와 주민생활 사이에는 별도의 긴장이 있다. 단일 장벽 약정 개정과 합동순찰·정보공유 강화는 국경안보 문제에 대응하는 조치다. 하지만 국경을 통한 일상적 이동과 합법적 노동·상업 활동에도 운영 규칙이 영향을 준다. 치안 개선을 평가하려면 단속 활동뿐 아니라 주민의 이동 편의, 합법 교역의 처리시간, 피해 예방을 살펴야 한다. 최남부 평화대화에서 말레이시아가 촉진자라는 점도 중요하다. 두 정상은 대화를 위한 환경 조성을 재확인했지만 회담에서 새 협상 결과가 제시되지는 않았다. 국경개발이 분쟁의 정치적 원인을 해소했다는 결론에는 별도의 증거가 필요하다. [S026·S023]"
+    },
+    {
+     "label": null,
+     "text": "이 사례는 양자협력이 ASEAN 다자협력을 대체한다기보다 국경에 구체적으로 걸려 있는 조정 문제를 처리하는 장이 될 수 있음을 보여준다. 두 국가는 공동위원회와 부문별 장관급 협의를 통해 실무 문제를 해결하고, 그 가운데 전력이나 연무처럼 지역 전체의 참여가 필요한 의제는 ASEAN 협력과 연결하려 한다. 실제 이행을 판단하는 기준은 2027년 제8차 Annual Consultation의 개최 자체가 아니다. 교통 마스터플랜, 장벽 약정 후속 조치, 제2 교량 계약과 착공, 가스 생산·판매 이행, 평화대화 일정, 통관 성과가 연속해서 공개되는지를 추적해야 한다. 이 기준은 단순한 고위급 접촉의 빈도와 정례 정상외교의 제도적 효과를 구분하는 데도 유용하다. [S025·S023]"
     }
    ],
-   "table": null,
+   "table": {
+    "title": "양자협력의 주요 경과와 현재 이행 단계 [S023·S024·S025·S026]",
+    "columns": [
+     "시기",
+     "사건·기구",
+     "확인된 단계"
+    ],
+    "rows": [
+     [
+      "7월 9~10일",
+      "정상 방문·농업 MOU·국경 연결도로",
+      "MOU 교환·도로 개통"
+     ],
+     [
+      "9월 7일",
+      "외교장관 후속 협의",
+      "기존 기구 활용·안보·평화대화"
+     ],
+     [
+      "10월 27일",
+      "제16차 JC·제7차 JDS",
+      "회의기록 채택·부문별 과제 점검"
+     ],
+     [
+      "12월 8일",
+      "정상회담·장벽 약정",
+      "문서 교환·철도 내각 승인·후속 계획"
+     ],
+     [
+      "2027년",
+      "제8차 Annual Consultation·첫 교통 장관회의",
+      "예정; 개최·결과 확인 필요"
+     ]
+    ]
+   },
    "point": null,
-   "next_check": "장벽 TOR 변경문, 철도 예산·조달, 교량 공사계약, A-18 생산계획, 평화대화 일정."
+   "next_check": "교통 마스터플랜, 장벽 약정 이행, 제2 교량 계약·착공, A-18 생산·판매, 평화대화 및 통관 지표."
   }
  ],
  "chronology": [
@@ -484,6 +733,21 @@
    "issue": "말레이시아-태국 정상협력",
    "status": "합의·이행 혼재",
    "events": [
+    {
+     "date": "2026-07-10",
+     "text": "Sadao–Bukit Kayu Hitam 연결도로 개통",
+     "note": "7월 정상 방문의 확인된 조치 [S024]"
+    },
+    {
+     "date": "2026-09-07",
+     "text": "외교장관 후속 협의",
+     "note": "기존 양자협력 기구 활용 [S026]"
+    },
+    {
+     "date": "2026-10-27",
+     "text": "제16차 JC·제7차 JDS 개최",
+     "note": "회의기록 채택 및 사업 점검 [S025]"
+    },
     {
      "date": "2026-12-08",
      "text": "국경 장벽 TOR 개정 문서 교환",
@@ -512,6 +776,18 @@
      "date": "2026-12-08",
      "text": "조기투표율 93.26%",
      "note": "12월 12일 본투표"
+    }
+   ]
+  },
+  {
+   "issue_id": "vn-long-thanh-sez",
+   "issue": "Long Thanh 경제특구",
+   "status": "방침 승인",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "text": "정치국 회의에서 설립 방침 승인",
+     "note": "12월 5일 결론 서명, 8일 공개 [S033]"
     }
    ]
   },
@@ -559,7 +835,11 @@
   "태국 불신임 표결·인도네시아 부통령 선출 - 각료별 표·MPR 선택과 취임",
   "Sarawak 본투표 - 53개 경쟁석 결과",
   "필리핀 탄핵 최종변론 - 증거종결·대법원 판단",
-  "필리핀 탄핵 잠정 표결 - 실시 여부·정족수"
+  "필리핀 탄핵 잠정 표결 - 실시 여부·정족수",
+  "Long Thanh 행정구역·경제특구 인정 절차 - 문서상 12월 25일·31일 이전 목표",
+  "1MDB 환수 협상·재정공시 - 실제 회수 및 상환 자료",
+  "12월 9일 ICC-Angkor 및 Sambor Prei Kuk 총회 - 권고문과 후속 보존사업",
+  "미국 BIS 의견 마감 2027년 1월 19일 - 정부·기업 제출 의견"
  ],
  "verification_notes": [],
  "sources": [
@@ -737,6 +1017,182 @@
    "title": "Daily News on Southeast Asia - 8 December 2026",
    "date": "2026-12-08",
    "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261208",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "태국 정부 홍보국",
+   "title": "Thai-Malaysian Discussions Covering Five Key Areas",
+   "date": "2026-12-08",
+   "url": "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/567392",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "태국 외교부",
+   "title": "Deputy Prime Minister and Minister of Foreign Affairs accompanies the Prime Minister on his Official Visit to Malaysia",
+   "date": "2026-07-10",
+   "url": "https://www.mfa.go.th/en/content/dpmfm-accompanies-pm-official-visit-malaysia-2?cate=5d5bcb4e15e39c306000683c",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "태국 외교부",
+   "title": "Deputy Prime Minister and Minister of Foreign Affairs holds talks with the Minister of Foreign Affairs of Malaysia on the occasion of the latter’s working visit to Thailand",
+   "date": "2026-10-27",
+   "url": "https://www.mfa.go.th/en/content/jcjds2en?menu=5d5bd3dd15e39c306002ab1d&page=5d5bd3da15e39c306002aaf9",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "태국 외교부",
+   "title": "Deputy Prime Minister and Minister of Foreign Affairs meets over working lunch with the Minister of Foreign Affairs of Malaysia",
+   "date": "2026-09-07",
+   "url": "https://www.mfa.go.th/en/content/dpm-fm-meets-malaysia-fm-7-sep-2026-en?cate=5d5bcb4e15e39c306000683e",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "Bernama",
+   "title": "DAP CEC Decides Loke Should Resume Duties As Transport Minister",
+   "date": "2026-12-08",
+   "url": "https://web26.bernama.com/en/politics/news.php?id=2645198",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "The Straits Times",
+   "title": "Anthony Loke to resume duties as Malaysia’s transport minister, DAP says after party meeting",
+   "date": "2026-12-08",
+   "url": "https://www.straitstimes.com/asia/se-asia/malaysias-democratic-action-party-agrees-for-anthony-loke-to-resume-transport-minister-duties/",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "The Star",
+   "title": "Nearly RM20bil in 1MDB losses may be borne by taxpayers, Parliament heard",
+   "date": "2026-12-08",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/08/nearly-rm20bil-in-1mdb-losses-may-be-borne-by-taxpayers-parliament-heard",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "Malaysiakini",
+   "title": "Rakyat likely to bear RM20b 1MDB losses - deputy finance minister",
+   "date": "2026-12-08",
+   "url": "https://www.malaysiakini.com/news/890743-rakyat-likely-to-bear-rm20b-1mdb-losses-deputy-finance-minister",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "publisher": "GMA News Online",
+   "title": "Ombudsman subpoenas House evidence vs. VP Sara over confi funds, bribery — Chua",
+   "date": "2026-12-08",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1011993/ombudsman-subpoenas-house-evidence-vs-vp-sara-over-confi-funds-bribery-chua/story/",
+   "text": null
+  },
+  {
+   "id": "S032",
+   "publisher": "The Manila Times",
+   "title": "Ombudsman subpoenas records on VP’s confidential funds, bribery allegations",
+   "date": "2026-12-08",
+   "url": "https://s14255.pcdn.co/2026/12/08/news/ombudsman-subpoenas-records-on-vps-confidential-funds-bribery-allegations/2485478",
+   "text": null
+  },
+  {
+   "id": "S033",
+   "publisher": "베트남 정부 정책포털",
+   "title": "Kết luận số 138-KL/TW của Bộ Chính trị về chủ trương thành lập Khu kinh tế đặc biệt Long Thành, TP Đồng Nai",
+   "date": "2026-12-08",
+   "url": "https://xaydungchinhsach.chinhphu.vn/ket-luan-so-138-kl-tw-cua-bo-chinh-tri-ve-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-tp-dong-nai-11926120811092566.htm",
+   "text": null
+  },
+  {
+   "id": "S034",
+   "publisher": "베트남 정부",
+   "title": "Viet Nam mulls over establishment of Special Economic Zone in Dong Nai City",
+   "date": "2026-12-08",
+   "url": "https://en.baochinhphu.vn/viet-nam-mulls-over-establishment-of-special-economic-zone-in-dong-nai-city-11126120814353639.htm",
+   "text": null
+  },
+  {
+   "id": "S035",
+   "publisher": "캄보디아 문화예술부",
+   "title": "Her Excellency Academician Dr. Phoeurng Sackona Attends the 43rd Technical Session of the International Coordinating Committee for ICC-Angkor and Sambor Prei Kuk",
+   "date": "2026-12-08",
+   "url": "https://mcfa.gov.kh/her-excellency-academician-dr-phoeurng-sackona-attends-the-43rd-technical-session-of-the-international-coordinating-committee-for-icc-angkor-and-sambor-prei-kuk/",
+   "text": null
+  },
+  {
+   "id": "S036",
+   "publisher": "Cambodianess",
+   "title": "How Big is the International Effort at Angkor Archaeological Park?",
+   "date": "2026-12-08",
+   "url": "https://cambodianess.com/article/how-big-is-the-international-effort-at-angkor-archaeological-park",
+   "text": null
+  },
+  {
+   "id": "S037",
+   "publisher": "Asialink",
+   "title": "Ramping Up ASEAN’s Food Resilience",
+   "date": "2026-12-08",
+   "url": "https://asialink.unimelb.edu.au/diplomacy/insights/ramping-aseans-food-resilience/",
+   "text": null
+  },
+  {
+   "id": "S038",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "title": "“Ramping Up ASEAN’s Food Resilience” – Op-Ed by Paul Teng in Asialink",
+   "date": "2026-12-08",
+   "url": "https://www.iseas.edu.sg/media/op-eds/ramping-up-aseans-food-resilience-op-ed-by-paul-teng-in-asialink/",
+   "text": null
+  },
+  {
+   "id": "S039",
+   "publisher": "CNA (Reuters)",
+   "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says",
+   "date": "2026-12-08",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-evacuates-papua-riots-military-6620946",
+   "text": null
+  },
+  {
+   "id": "S040",
+   "publisher": "Kompas",
+   "title": "Indonesian Air Force Evacuates 3,489 People from Wamena",
+   "date": "2026-12-08",
+   "url": "https://go.kompas.com/read/2026/12/08/133117874/indonesian-air-force-evacuates-3489-people-from-wamena-using-c-130-hercules",
+   "text": null
+  },
+  {
+   "id": "S041",
+   "publisher": "Kompas",
+   "title": "Soybean Producers Threaten Strike, Minister: Don’t Raise Soybean Prices",
+   "date": "2026-12-08",
+   "url": "https://go.kompas.com/read/2026/12/08/162616874/soybean-producers-threaten-strike-minister-dont-raise-soybean-prices",
+   "text": null
+  },
+  {
+   "id": "S042",
+   "publisher": "CNBC Indonesia",
+   "title": "Tahu Tempe Bakal Langka di Jakarta dan Jabar 8-10 Desember, Ada Apa?",
+   "date": "2026-12-06",
+   "url": "https://www.cnbcindonesia.com/news/20261206111641-4-791448/tahu-tempe-bakal-langka-di-jakarta-dan-jabar-8-10-desember-ada-apa/amp",
+   "text": null
+  },
+  {
+   "id": "S043",
+   "publisher": "ThinkChina",
+   "title": "The China factor in Singapore’s ASEAN chairmanship year",
+   "date": "2026-12-07",
+   "url": "https://www.thinkchina.sg/politics/china-factor-singapores-asean-chairmanship-year",
+   "text": null
+  },
+  {
+   "id": "S044",
+   "publisher": "Lowy Institute",
+   "title": "ASEAN: Caught between China’s export surge and new US tariffs",
+   "date": "2026-12-08",
+   "url": "https://www.lowyinstitute.org/the-interpreter/asean-caught-between-china-s-export-surge-and-new-us-tariffs",
    "text": null
   }
  ]
