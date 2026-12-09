@@ -1,0 +1,743 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-09",
+ "weekday": "수",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-09 05:50 KST",
+ "headline": null,
+ "pulse": [
+  "말레이시아와 태국 정상은 8일 국경 보안·교통·에너지 협력의 후속 조치를 공개했다. Ban Dan Nok-Bukit Kayu Hitam 단일 장벽 각서의 부속 약정을 고쳤고, 양국 교역 300억달러 목표가 2027년보다 앞서 달성됐다고 밝혔다. 철도·교량·가스전은 승인과 계약 단계가 달라 이행표를 따로 봐야 한다. [S001]",
+  "태국 불신임 토론 이틀째에는 공항 여객서비스요금 인상과 면세사업권 조정, 4,000억바트 차입 칙령이 쟁점이 됐다. 800억바트 손실 추정 등 핵심 수치는 야당 의원의 주장이다. 감사기관의 확정 결과와 구분한다. [S002·S003·S004]",
+  "말레이시아는 미국 첨단 반도체 규칙에 관해 산업안보국(BIS)에 공식 해명을 요청했고, 위반 기업이 확인되면 집행에 협력하겠다고 밝혔다. 12월 6일 총리의 영향 검토 지시에서 한 단계 나아갔지만, 미국의 회신과 국내 지침은 아직 나오지 않았다. [S006·S007]",
+  "베트남의 1~11월 상품수출은 5,646억8,000만달러로 31.0% 늘었다. 수입이 39.5% 증가해 누적 무역수지는 78억1,000만달러 적자였다. 수출 증가율만으로 대외수지 개선을 뜻하지 않는다. [S014]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "my-th-bilateral",
+   "issue": "말레이시아-태국 정상협력",
+   "status": "UP",
+   "stage": "합의·후속 이행 혼재",
+   "delta": "국경 장벽 TOR 개정 문서를 교환하고 보안·교통·에너지 협력의 후속 과제를 확인했다. [S001]",
+   "next_trigger": "교량 착공, 철도 예산·조달, JDA 계약 발효와 생산계획",
+   "period": null,
+   "economic_signal": "교역 300억달러 목표 조기 달성 발표",
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "th-politics-2026",
+   "issue": "태국 불신임 표결",
+   "status": "UP",
+   "stage": "심의 중",
+   "delta": "야당이 공항사업권 조정과 차입 칙령을 문제 삼았다. 수치는 의회 주장 단계다. [S002·S003·S004]",
+   "next_trigger": "12월 11일 각료별 표결과 제출 문서",
+   "period": {
+    "start": "2026-12-07",
+    "end": "2026-12-11"
+   },
+   "economic_signal": "공항요금·재정차입의 정치적 책임 공방",
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "my-state-elections-2026",
+   "issue": "Sarawak 주선거",
+   "status": "UP",
+   "stage": "조기투표 완료",
+   "delta": "조기투표 대상 17,647명 중 16,457명이 투표해 93.26%를 기록했다. [S005]",
+   "next_trigger": "12월 12일 53개 경쟁석 본투표",
+   "period": {
+    "start": "2026-12-08",
+    "end": "2026-12-12"
+   },
+   "economic_signal": "MA63·주 개발공약의 경쟁석별 반응",
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "econ-digital-resilience",
+   "issue": "미국 첨단칩 규칙 대응",
+   "status": "UP",
+   "stage": "해명 요청·국내 영향 검토",
+   "delta": "말레이시아 MITI가 BIS에 공식 서한을 보내 적용범위와 추가정보를 요청했다. [S006·S007]",
+   "next_trigger": "BIS 회신, 말레이시아 기업지침, 2027년 1월 19일 의견 마감",
+   "period": null,
+   "economic_signal": "반도체·데이터센터의 고객실사와 허가비용",
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "sara-duterte",
+   "issue": "Sara Duterte 탄핵",
+   "status": "UP",
+   "stage": "사법심사 병행",
+   "delta": "법무차관실이 14표 유죄 정족수에 대한 부통령의 청원을 기각해 달라는 의견서를 냈다. [S008·S009]",
+   "next_trigger": "대법원의 가처분 판단과 12월 16일 최종변론",
+   "period": {
+    "start": "2026-12-16",
+    "end": "2026-12-17"
+   },
+   "economic_signal": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "myanmar-economy",
+   "issue": "미얀마 경제·생계",
+   "status": "DOWN",
+   "stage": "전망 하향·비용 압박",
+   "delta": "세계은행은 FY2026/27 성장률을 1%로 전망하고 연료비·전력·분쟁이 기업과 가계에 미친 충격을 제시했다. [S013]",
+   "next_trigger": "전력공급, 환율·수입규제, 다음 기업조사",
+   "period": null,
+   "economic_signal": "연료가격 +57%, 4~10월 물가상승률 평균 21.6%",
+   "status_label": null,
+   "level": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "lede": "불신임 공방과 정상회담 성과가 같은 날 의회와 정부청사에서 병행됐다.",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "th-politics-2026",
+    "my-th-bilateral"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "불신임 토론 이틀째 People’s Party의 Sirikanya Tansakun 의원은 국제선 여객서비스요금이 730바트에서 1,120바트로 오른 과정과 Airports of Thailand(AOT)의 면세·상업사업권 보장금 인하를 연결했다. 계약기간 손실 800억바트는 의원의 추산이며, 감사·수사기관의 확정액이 아니다. Thai PBS World도 같은 의회 발언을 별도로 보도했다. [S002·S003]"
+    },
+    {
+     "label": null,
+     "text": "Veerayooth Kanchoochat 부대표는 4,000억바트 차입 칙령이 단기 소비지원에 치우쳤다고 비판했다. 정부 정책의 구조적 효과에 관한 야당의 평가다. 11일 표결에서 각료별 찬반과 연정 이탈이 먼저 확인된다. [S004]"
+    },
+    {
+     "label": null,
+     "text": "Anutin Charnvirakul 총리는 Anwar Ibrahim 말레이시아 총리와 국경 장벽 부속 약정, 합동순찰·정보공유, 도로·교량·철도 연결을 논의했다. 최남부 평화대화 지속 의지도 재확인했지만 새 협상 일정이나 합의문은 공개되지 않았다. [S001]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 11일 각료별 표결, 국경교량 착공일과 남부 평화대화 일정."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "lede": "대외 협력은 이행과제로 넘어갔고, 국내에서는 Sarawak 본투표와 칩 규정의 적용범위가 남았다.",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-th-bilateral",
+    "my-state-elections-2026",
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "태국과의 정상회담에서는 2027년 목표였던 양국 교역 300억달러를 앞서 달성했다고 발표했다. 단일 장벽 TOR 개정 문서는 교환됐으나, 제2 Su-ngai Kolok-Rantau Panjang 교량과 복선철도는 각각 착공·예산·조달을 확인해야 한다. [S001]"
+    },
+    {
+     "label": null,
+     "text": "Sarawak 조기투표는 대상자 17,647명 가운데 16,457명이 참여했다. 82석 중 GPS가 무투표로 얻은 29석을 제외한 53석의 결과는 12일 본투표에서 정해진다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "투자통상산업부(MITI)는 미국 BIS에 첨단칩 규칙의 해명과 추가정보를 요청했다. 차관은 위반 기업이 확인되면 집행에 협력하겠다고 밝혔지만, 서한 발송일·회신시한·국내 기업지침은 공개되지 않았다. [S006·S007]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "BIS 회신과 MITI 지침, 12월 12일 경쟁석별 개표."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "lede": "11일 부통령 선출 규칙은 정리됐고, Wamena에서는 대피 규모가 공식 발표됐다.",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-vp-succession",
+    "papua-unrest"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국민협의회(MPR)는 부통령 선출에서 합의를 우선하고 합의가 이뤄지지 않으면 비밀투표로 넘어가기로 했다. Andi Amran Sulaiman과 Sugiono는 후보 검증을 통과했다. 11일 본회의의 실제 선택과 취임은 별도 단계다. [S010·S011]"
+    },
+    {
+     "label": null,
+     "text": "공군은 7일까지 Wamena에서 3,489명을 다른 지역으로 수송했다고 밝혔다. 단일 정부계 통신 보도이므로 사건 원인·피해·귀환 가능성에 관한 판단은 독립 자료가 더 필요하다. [S012]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 11일 MPR 선택·취임, Papua 피해·대피자 수의 독립 집계."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "lede": "탄핵법원의 정족수 결정이 대법원 심사와 본안심리를 동시에 받는다.",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "sara-duterte"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "법무차관실은 Senate Impeachment Court를 대리해 Sara Duterte 부통령의 청원을 기각하고 현상유지명령·가처분도 거부해 달라는 47쪽 의견서를 냈다. 상원은 9월 23일 법적·사실적으로 표결 가능한 의원을 기준으로 14표를 유죄 정족수로 정했다. [S008]"
+    },
+    {
+     "label": null,
+     "text": "대법원은 아직 본안을 판단하지 않았다. 11월 11일 응답 명령을 내렸다는 사실과 각 당사자의 의견 제출만 확인된다. 16일 최종변론과 17일 잠정 표결은 법원 명령이나 심리 진행에 따라 달라질 수 있다. [S009]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "대법원의 긴급구제 판단, 12월 16일 증거종결과 17일 잠정 표결."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "lede": "세계은행은 낮은 성장률보다 기업 비용과 가계 구매력의 동반 악화를 강조했다.",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-economy"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "세계은행은 FY2026/27 국내총생산 증가율을 1%로 전망했다. 2026년 4~10월 물가상승률은 평균 21.6%, 국내 연료가격은 전년보다 57% 올랐고, 3~10월 기업 이익은 약 16% 줄었다는 조사 결과가 함께 제시됐다. 전망과 관측치의 기준기간은 다르다. [S013]"
+    },
+    {
+     "label": null,
+     "text": "전력 부족, 분쟁, 수입·외환 제약이 생산비와 고용을 압박한다는 진단이다. 정책 변화가 확인되지 않은 상태에서 성장률 전망을 회복 신호로 읽기 어렵다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "전력공급시간, 환율·수입규제 변경, 다음 기업조사와 고용지표."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남",
+   "lede": "수출 기록과 수입 가속이 함께 나타났고, 중앙아시아 정상외교는 결과문을 기다린다.",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-trade-2026"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "① 제도. 1~11월 국영 투자 집행은 913조7,000억동으로 연간 계획의 77.4%였다. 같은 기간 예산수입은 연간 목표의 105.7%에 이르렀다. 계획 대비 집행률과 전년 대비 증가율은 서로 다른 지표다. [S014]"
+    },
+    {
+     "label": null,
+     "text": "② 대외관계. Emomali Rahmon 타지키스탄 대통령은 8~10일 공식방문을 시작했다. 1999년 이후 두 번째 방문이며, 대표단에는 경제·산업·에너지·금융 당국자가 포함됐다. 협정 서명과 사업 확정은 회담 결과문으로 확인해야 한다. [S015·S016]"
+    },
+    {
+     "label": null,
+     "text": "③ 산업·경제. 1~11월 상품수출은 5,646억8,000만달러, 수입은 5,724억9,000만달러였다. 가공·제조품이 수출의 91.0%를 차지했고 외국인투자 부문은 수출의 81.6%를 담당했다. 누적 무역수지는 78억1,000만달러 적자다. [S014]"
+    },
+    {
+     "label": null,
+     "text": "④ 디지털 전환과 사회. 전자·컴퓨터·부품의 높은 수입이 무역적자의 한 축으로 제시됐다. 반도체·AI 산업 확대가 국내 부가가치로 이어지는지는 수입 장비, 국내 설계·패키징, 전력·인력 지표를 함께 봐야 한다. 이번 통계만으로 기술 자립의 방향을 단정할 수 없다. [S014]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "타지키스탄 방문 결과문, 12월 세관 확정치, 전자부품 수입과 국내 생산의 품목별 자료."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "싱가포르",
+   "lede": "Oman 국빈방문은 인프라·대외관계 협력 문서를 갱신했지만 동남아 지역정책의 변화는 확인되지 않았다.",
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Tharman Shanmugaratnam 대통령은 6~8일 Oman을 국빈방문했고 양국은 Regional Institute of Infrastructure Development 관련 양해각서를 갱신했다. 협력 문서의 갱신과 신규 사업 발주는 구분해야 한다. [S017]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "공동성명에 따른 사업별 후속기관·예산."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "라오스",
+   "lede": "라오스-미얀마 공동위원회 준비는 확인됐으나 8일 회의 결과문은 마감 전 확보되지 않았다.",
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "양국 고위당국자는 7일 Naypyidaw에서 제13차 공동위원회 의제를 점검했다. 협력 분야의 확대 여부는 회의 결과문과 서명 문서가 공개된 뒤 판단할 수 있다. [S018]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "제13차 공동위원회 결과문과 서명 문서."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "브루나이",
+   "lede": "ADMM-Plus 평화유지훈련이 계속됐으며 새 협정 체결은 확인되지 않았다.",
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Brunei와 중국이 공동 주최한 Aman Damai-Shared Future 2026은 10일까지 이어진다. 참가 훈련과 양자 안보협정은 다른 단계다. [S019]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 10일 종료 성명과 후속 훈련계획."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "캄보디아",
+   "lede": "8일 새 자료는 분석·현장보도 중심이었고 정책 단계가 바뀐 공식 결정은 확인되지 않았다.",
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [
+    "kh-ldc"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "최빈개도국 졸업일은 2029년 12월 19일로 유지된다. Angkor 보존과 대외관계 분석이 새로 소개됐지만, 졸업 일정이나 국경·산업정책의 단계 변화로 이어지는 공식 문서는 없었다. [S021·S022]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "시장별 무역특혜 전환 일정과 12월 25일 7-Eleven 영업 종료 이행."
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "동티모르",
+   "lede": "2027년 예산 의결 이후 새 집행 문서는 확인되지 않았다.",
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "25억6,800만달러 규모의 2027년 국가예산은 4일 의회를 통과했다. 8일 마감까지 공포·부문별 집행표의 새 공개는 확인되지 않았다. [S020]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "대통령 공포와 2027년 1분기 부문별 집행표."
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN 및 대외관계",
+   "lede": "양자 제도는 구체적인 국경 사업을 움직이지만 ASEAN 차원의 새 합의로 확대된 것은 아니다.",
+   "countries": [
+    "MY",
+    "TH"
+   ],
+   "issue_ids": [
+    "my-th-bilateral",
+    "asean-delivery"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "말레이시아-태국 정상회담은 국경보안·교통·식량·에너지 분야의 기존 양자기구를 통해 후속사업을 밀어붙였다. 단일 장벽 TOR 개정, 교량·철도, 공동개발구역 가스 계약은 ASEAN 문서가 아니라 양국 협력체계의 산물이다. [S001]"
+    },
+    {
+     "label": null,
+     "text": "지역 차원의 시사점은 선언보다 국경 사업의 운영 방식에 있다. 통관시간, 철도 연결, 합동순찰, 남부 평화대화가 서로 다른 부처와 위원회에 흩어져 있어 결과를 하나의 정상회담 합의로만 평가하기 어렵다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "양국 공동위원회의 사업별 일정표와 2027년 ASEAN 의장국 작업계획."
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 금융·시장·은행",
+   "title": "베트남 무역 증가, 수입 속도가 더 빨랐다",
+   "lede": "1~11월 총교역은 커졌지만 수입 증가율이 수출보다 8.5%포인트 높았다.",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-trade-2026"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "수출 5,646억8,000만달러와 수입 5,724억9,000만달러의 차이는 78억1,000만달러 적자다. 전년 동기의 206억3,000만달러 흑자에서 방향이 바뀌었다. 전자·컴퓨터·부품 등 생산재 수입이 커진 점은 투자와 생산 확대의 신호일 수 있으나, 기업의 환위험·운전자금 부담과도 연결된다. [S014]"
+    },
+    {
+     "label": null,
+     "text": "외국인투자 부문이 수출의 81.6%를 차지한다. 금융기관은 총수출액보다 수입결제, 환율, 현지조달 비중, 기업별 현금흐름을 더 세밀하게 봐야 한다. 같은 통계가 산업 확장과 대외의존을 동시에 담고 있다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 세관 확정치, 전자부품 수입단가와 환율·기업대출 자료."
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "말레이시아-태국 정상회담, 합의를 실제 국경 사업으로 옮길 수 있을까",
+   "lede": "정상회담에서 언급된 항목을 문서·승인·계약·착공 단계로 나눠 본다.",
+   "countries": [
+    "MY",
+    "TH"
+   ],
+   "issue_ids": [
+    "my-th-bilateral",
+    "th-deep-south"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Anwar Ibrahim과 Anutin Charnvirakul은 8일 방콕에서 국경보안, 교통, 에너지, 최남부 평화대화를 한 묶음으로 제시했다. 발표 항목은 많지만 법적·행정적 단계는 같지 않다. 단일 장벽 양해각서의 부속 약정을 고친 조치는 문서 교환이 끝났고, 복선철도는 태국 내각 승인, 제2 교량은 착공 계획, 공동개발구역 Block A-18은 생산분배·가스판매 계약의 이행 단계에 있다. 정상회담의 성패는 이 네 갈래가 각각 다음 문서로 넘어가는지에 달렸다. [S001]"
+    },
+    {
+     "label": null,
+     "text": "두 나라는 새 틀을 만든 것이 아니라 기존 장치를 다시 연결했다. 국경지역 공동개발전략, 양자 공동위원회, 교통 장관급 협의, 치안 실무그룹, Malaysia-Thailand Joint Authority가 이미 분야별 권한을 나눠 갖고 있다. 정상은 방향을 정하지만 통관시설, 철도 선로, 교량, 가스 판매조건은 각 기구가 예산·조달·운영규칙으로 바꿔야 한다."
+    },
+    {
+     "label": null,
+     "text": "교역 300억달러 목표를 2027년보다 앞서 달성했다는 발표는 정치적으로 눈에 띈다. 그러나 총액만으로 국경경제의 질을 판단하기는 어렵다. 어느 통화와 기간을 썼는지, 에너지·전자·고무·할랄산업 가운데 증가분이 어디에서 나왔는지, 중간재가 국경 지역의 고용과 소득으로 얼마나 연결됐는지가 공개돼야 한다. 정상회담 수치와 세관의 품목별 통계를 맞추는 작업이 먼저다. [S001]"
+    },
+    {
+     "label": null,
+     "text": "교통사업도 서로 다른 병목을 갖는다. Surat Thani-Padang Besar 복선철도는 내각 승인 뒤 예산과 조달, 말레이시아 선로와의 운행규칙이 필요하다. Su-ngai Kolok-Rantau Panjang 제2 교량은 “내년 초 착공”이라는 시간표가 제시됐으나 공사계약과 접속도로가 뒤따라야 한다. 물리적 연결만 완성돼도 통관시간과 검역, 화물운영이 바뀌지 않으면 경제효과는 제한된다."
+    },
+    {
+     "label": null,
+     "text": "보안 협력은 경제사업보다 민감하다. 양국은 정보공유와 합동순찰, 사기·마약·밀수 단속을 확대하기로 했다. 국경 장벽의 설계와 운영이 이동노동자, 지역 주민, 합법적 교역에 어떤 영향을 주는지 공개적 검토가 필요하다. 단속 건수만 늘어나는지, 통관 대기와 범죄수익이 함께 줄어드는지를 나눠 봐야 한다."
+    },
+    {
+     "label": null,
+     "text": "태국 최남부 평화대화에서 말레이시아는 촉진자다. Anutin 정부는 대화와 폭력 감소 의지를 확인했지만 새 회담일이나 합의문은 내놓지 않았다. 국경개발과 평화대화가 같은 정상회담에 올랐다는 사실은 정치적 연계를 시사할 뿐, 인프라 투자가 폭력을 낮춘다는 인과를 입증하지 않는다. 안전지표, 주민 참여, 협상 당사자의 합의가 별도로 필요하다. [S001]"
+    },
+    {
+     "label": null,
+     "text": "다음 판단 기준은 선언문의 길이가 아니다. 장벽 TOR의 실제 변경 내용, 철도 예산·조달공고, 교량 착공계약, A-18 생산계획, 최남부 평화대화 일정, 국경 통관시간이 공개되는지 본다. 두 정부가 분야별 자료를 한 일정표로 묶어 내놓는다면 정례 정상외교가 이행 조정 장치로 작동한 증거가 된다. 지방정부와 국경 상공회의소가 그 일정에 참여하는지도 중요하다. 그렇지 않으면 이번 회담은 여러 기구의 기존 사업을 다시 열거한 데 머문다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "장벽 TOR 변경문, 철도 예산·조달, 교량 공사계약, A-18 생산계획, 평화대화 일정."
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": "my-th-bilateral",
+   "issue": "말레이시아-태국 정상협력",
+   "status": "합의·이행 혼재",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "text": "국경 장벽 TOR 개정 문서 교환",
+     "note": "교량·철도·JDA 사업별 이행"
+    }
+   ]
+  },
+  {
+   "issue_id": "th-politics-2026",
+   "issue": "태국 불신임 표결",
+   "status": "토론 중",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "text": "공항사업권·차입 칙령 공방",
+     "note": "야당 주장 단계"
+    }
+   ]
+  },
+  {
+   "issue_id": "my-state-elections-2026",
+   "issue": "Sarawak 주선거",
+   "status": "조기투표 완료",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "text": "조기투표율 93.26%",
+     "note": "12월 12일 본투표"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": null,
+   "status": null,
+   "events": [
+    {
+     "date": "2026-12-10",
+     "text": "브루나이 Aman Damai-Shared Future 2026 종료",
+     "note": "종료 성명·후속계획"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "태국 불신임 표결·인도네시아 부통령 선출",
+     "note": "각료별 표·MPR 선택과 취임"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Sarawak 본투표",
+     "note": "53개 경쟁석 결과"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "필리핀 탄핵 최종변론",
+     "note": "증거종결·대법원 판단"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "필리핀 탄핵 잠정 표결",
+     "note": "실시 여부·정족수"
+    },
+    {
+     "date": "2027-01-19",
+     "text": "BIS 원격 연산 규칙 의견 마감",
+     "note": "동남아 정부·기업 의견서"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "브루나이 Aman Damai-Shared Future 2026 종료 - 종료 성명·후속계획",
+  "태국 불신임 표결·인도네시아 부통령 선출 - 각료별 표·MPR 선택과 취임",
+  "Sarawak 본투표 - 53개 경쟁석 결과",
+  "필리핀 탄핵 최종변론 - 증거종결·대법원 판단",
+  "필리핀 탄핵 잠정 표결 - 실시 여부·정족수"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "태국 외교부",
+   "title": "Deputy Prime Minister and Minister of Foreign Affairs attends bilateral meeting between the Prime Minister and the Prime Minister of Malaysia during the Malaysian Prime Minister’s official visit to Thailand",
+   "date": "2026-12-08",
+   "url": "https://www.mfa.go.th/en/content/malayan?cate=5d5bcb4e15e39c306000683e&menu=5d5bd3cb15e39c306002a9ad",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "The Nation Thailand",
+   "title": "Sirikanya links THB390 departure fee rise to concession cuts in Dec 8 debate",
+   "date": "2026-12-08",
+   "url": "https://www.nationthailand.com/news/politics/40074391",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "Thai PBS World",
+   "title": "Sirikanya slams Anutin and three deputies over AoT duty-free contract changes",
+   "date": "2026-12-08",
+   "url": "https://www.thaipbsworld.com/politics/573937",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "The Nation Thailand",
+   "title": "Veerayooth challenges Anutin’s THB400bn loan decree in Dec 8 censure debate",
+   "date": "2026-12-08",
+   "url": "https://www.nationthailand.com/news/politics/40074385",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "Bernama",
+   "title": "Sarawak Polls: 93.26 Pct of Early Voters Cast Ballots - EC",
+   "date": "2026-12-08",
+   "url": "https://web26.bernama.com/en/region/news.php?id=2645624",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "Bernama",
+   "title": "US Chip Export Restrictions: MITI Awaits Additional Information, Ready To Cooperate In Enforcement",
+   "date": "2026-12-08",
+   "url": "https://web26.bernama.com/en/news.php?id=2645522",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "미국 연방관보",
+   "title": "Addressing Remote Access to Advanced Semiconductors",
+   "date": "2026-11-19",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "Philippine News Agency",
+   "title": "OSG asks SC to junk petition vs Senate ruling on impeachment conviction threshold",
+   "date": "2026-12-08",
+   "url": "https://www.pna.gov.ph/article/osg-asks-sc-to-junk-petition-vs-senate-ruling-on-impeachment-conviction-threshold",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "필리핀 대법원",
+   "title": "Press Briefer - December 3, 2026",
+   "date": "2026-12-03",
+   "url": "https://sc.judiciary.gov.ph/press-briefer-december-3-2026/",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "인도네시아 국민협의회",
+   "title": "Panitia Ad Hoc MPR Matangkan Aturan Pemilihan Wapres, Musyawarah Mufakat Jadi Prioritas",
+   "date": "2026-12-02",
+   "url": "https://www.mpr.go.id/berita/pah-mpr-matangkan-aturan-mekanisme-pemilihan-wapres",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "인도네시아 국민협의회",
+   "title": "Lolos Verifikasi, MPR RI Tetapkan Amran dan Sugiono sebagai Calon Wapres untuk Pemilihan dalam Sidang Paripurna 11 Desember",
+   "date": "2026-12-03",
+   "url": "https://www.mpr.go.id/berita/mpr-ri-tetapkan-amran-sugiono-calon-wakil-presiden",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "ANTARA",
+   "title": "TNI AU berhasil antar 3.489 pengungsi ke luar Papua",
+   "date": "2026-12-08",
+   "url": "https://www.antaranews.com/berita/5907039/tni-au-berhasil-antar-3489-pengungsi-ke-luar-papua",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "World Bank",
+   "title": "Rising Costs Weigh on Myanmar’s Economy as Growth Outlook Weakens",
+   "date": "2026-12-08",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/12/08/rising-costs-weigh-on-myanmars-economy-as-growth-outlook-weakens",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "베트남 국가통계국",
+   "title": "Báo cáo tình hình kinh tế - xã hội tháng Mười Một và 11 tháng năm 2026",
+   "date": "2026-12-04",
+   "url": "https://www.nso.gov.vn/bai-top/2026/12/bao-cao-tinh-hinh-kinh-te-xa-hoi-thang-muoi-mot-va-11-thang-nam-2026/",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "베트남 정부",
+   "title": "Tajikistani President to pay official visit to Viet Nam next week",
+   "date": "2026-12-05",
+   "url": "https://en.baochinhphu.vn/tajikistani-president-to-pay-official-visit-to-viet-nam-next-week-111261205155611501.htm",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "VietnamPlus",
+   "title": "Tajikistan President Emomali Rahmon begins official visit to Vietnam",
+   "date": "2026-12-08",
+   "url": "https://en.vietnamplus.vn/tajikistan-president-emomali-rahmon-begins-official-visit-to-vietnam-post356773.vnp",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "싱가포르 외교부",
+   "title": "State Visit by President Tharman Shanmugaratnam to the Sultanate of Oman, 6 to 8 December 2026",
+   "date": "2026-12-06",
+   "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/state-visit-by-president-tharman-shanmugaratnam-to-the-sultanate-of-oman--6-to-8-december-2026-/",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "KPL Lao News Agency",
+   "title": "Laos and Myanmar Review Bilateral Cooperation Ahead of Joint Commission Meeting",
+   "date": "2026-12-08",
+   "url": "https://kpl.gov.la/en/default.aspx/detail.aspx?id=112216",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "브루나이 국방부",
+   "title": "Working Visit to Exercise Aman Damai - Shared Future 2026",
+   "date": "2026-12-07",
+   "url": "https://www.mindef.gov.bn/coordinating-minister-for-national-security-minister-at-the-prime-ministers-office-and-minister-of-defence-ii-conducts-working-visit-to-exercise-aman-damai-%E2%97%8F-shared-future-2026/",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "동티모르 정부",
+   "title": "National Parliament Approves 2027 GSB, Prioritising Economic Diversification and Productive Investment",
+   "date": "2026-12-04",
+   "url": "https://timor-leste.gov.tl/?cat=9&lang=en&page=1",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "유엔 LDC 포털",
+   "title": "Cambodia graduation status",
+   "date": null,
+   "url": "https://www.un.org/ldcportal/en/content/cambodia-graduation-status",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "ISEAS - Yusof Ishak Institute",
+   "title": "Daily News on Southeast Asia - 8 December 2026",
+   "date": "2026-12-08",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261208",
+   "text": null
+  }
+ ]
+}
