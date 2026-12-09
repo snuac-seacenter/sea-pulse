@@ -1,0 +1,938 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-10",
+ "weekday": "목",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-10 05:50 KST",
+ "headline": null,
+ "pulse": [
+  "베트남 정부는 미국과의 상호 무역협상이 끝났다고 밝혔다. 공동 결과문, 품목별 관세표, 서명과 발효일은 아직 공개되지 않았다. 협상 완료를 곧바로 협정 발효로 읽을 단계는 아니다. [S002·S003]",
+  "필리핀 대법원은 Sara Duterte 부통령과 일부 상원의원이 낸 탄핵 유죄 정족수 관련 청원을 기각했다. 전날까지 진행 중이던 사법심사가 실제 결정 단계로 넘어갔지만, 재판부의 상세 이유와 표결 내역은 후속 공개를 기다려야 한다. [S008·S009]",
+  "태국 불신임 토론에서는 이민 구금시설에서 이송된 중국인 147명의 행방과 위조 영장 의혹이 새 쟁점이 됐다. 숫자와 금품 규모는 야당 의원이 의회 증언과 자료를 인용해 제기한 주장이다. 11일 각료별 표결과 경찰 수사자료를 분리해 볼 필요가 있다. [S010·S011]",
+  "말레이시아군은 Lahad Datu 인근 해상에서 필리핀인 7명을 무기와 함께 구금했다. 필리핀 경찰관 2명이 포함된 사실은 양측 발표로 확인됐지만, 무기 수와 항로 설명은 일치하지 않는다. 말레이시아 정부는 신원과 목적을 조사 중이며 외교문서 발송 여부도 정하지 않았다. [S012·S013·S014]",
+  "성장 전망은 상향됐지만 성장의 질을 둘러싼 수치는 더 복잡하다. World Bank는 베트남의 2026년 성장률을 9.2%로 보면서도 외국인투자기업과 국내기업의 격차, 은행 유동성, 전력·물류 제약을 함께 지적했다. 인도네시아는 투자효율과 물류비가 2027년 6% 성장 목표의 별도 과제다. [S004·S005·S022·S023]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "us-trade",
+   "issue": "베트남-미국 무역협상",
+   "status": "UP",
+   "stage": "협상 완료 발표 · 공동문안 미공개",
+   "delta": "베트남 총리가 양국 협상 완료를 발표했다. 미국 측 공동 발표와 품목별 조건은 아직 공개되지 않았다. [S002·S003]",
+   "next_trigger": "공동 결과문, 서명·발효 조건, 품목별 관세표",
+   "economic_signal": "대미 수출·FDI 계약의 조건 불확실성 축소 여부",
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "sara-duterte",
+   "issue": "Sara Duterte 탄핵",
+   "status": "UP",
+   "stage": "대법원 청원 기각 · 이유문 대기",
+   "delta": "대법원이 유죄 정족수 관련 청원을 기각했다. 세부 이유와 재판부 표결은 추후 공개된다. [S008]",
+   "next_trigger": "대법원 결정문, 12월 16일 최종변론, 잠정 표결",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "th-politics-2026",
+   "issue": "태국 불신임 표결",
+   "status": "UP",
+   "stage": "의회 토론 중 · 18명 개별 표결 예정",
+   "delta": "147명 중국인 구금자 행방과 위조 영장 의혹이 새 쟁점으로 추가됐다. 정부·경찰의 사실확인은 분리돼 있다. [S010·S011]",
+   "next_trigger": "12월 11일 각료별 표결과 경찰 수사자료",
+   "economic_signal": "정치 불확실성과 재정·투자정책 집행 지속성",
+   "period": {
+    "start": "2026-12-07",
+    "end": "2026-12-11"
+   },
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "my-ph-lahad-datu",
+   "issue": "Lahad Datu 해상 구금",
+   "status": "NEW",
+   "stage": "구금·수사 중 · 양국 사실확인",
+   "delta": "말레이시아군이 필리핀인 7명과 무기를 확보했다. 양국이 경찰관 신원과 이동 경위를 조사하고 있다. [S012·S013·S014]",
+   "next_trigger": "구금 연장 심리, 양국 합동 사실확인, 기소 여부",
+   "economic_signal": "Sabah-Tawi-Tawi 해상 이동·통상 통제 강화 가능성",
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "id-vp-succession",
+   "issue": "인도네시아 부통령 선출",
+   "status": "WATCH",
+   "stage": "후보 확정 · MPR 선택 전",
+   "delta": "합의 우선, 불성립 시 비밀투표라는 절차와 후보 2명이 유지된다. 11일 본회의가 결정 시점이다. [S020·S021]",
+   "next_trigger": "12월 11일 MPR 본회의 선택·취임 문서",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "id-treason-probe",
+   "issue": "인도네시아 반역 수사",
+   "status": "CONTINUITY",
+   "stage": "피의자 구금·수사 중",
+   "delta": "AP가 수사기관 설명과 피의자 측 부인을 종합했다. Jokowi는 피의자가 아니며 소환 가능성만 거론됐다. [S019]",
+   "next_trigger": "기소장, 공개 증거, Jokowi 소환 여부",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "la-kh-power-trade",
+   "issue": "라오스-캄보디아 전력거래",
+   "status": "IMPLEMENTED",
+   "stage": "150MW 태양광 전력 수출 개시 발표",
+   "delta": "라오스가 150MW 태양광 사업에서 캄보디아로 재생전력 수출을 시작했다고 발표했다. [S026]",
+   "next_trigger": "송전량·가동률·정산가격과 계통 안정성",
+   "economic_signal": "국경 전력거래의 실제 운전자료",
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "tl-asean-road",
+   "issue": "동티모르 ASEAN 도로망 연계",
+   "status": "UP",
+   "stage": "양해각서 서명",
+   "delta": "동티모르가 ASEAN Highway Network 양해각서에 서명했다. AH153의 Kupang-Dili 연결이 포함된다. [S028·S029]",
+   "next_trigger": "우선사업, 기술기준, 재원·공사 일정",
+   "economic_signal": "인도네시아-동티모르 육상 물류비·통관시간",
+   "period": null,
+   "status_label": null,
+   "level": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "lede": "불신임 토론의 쟁점이 재정과 공항사업에서 경찰·이민 행정으로 넓어졌다.",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "th-politics-2026"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": "불신임 토론의 새 의혹",
+     "text": "People's Party의 Piyarat Chongthep 의원은 8~9일 토론에서 Suan Phlu 이민 구금시설에서 다른 경찰서로 이송된 중국인 가운데 최소 147명의 행방이 확인되지 않는다고 주장했다. 위조 영장과 1인당 200만~1,000만바트의 금품이 오갔다는 설명도 의원의 주장이다. Royal Thai Police가 1월부터 관련 조사를 진행하고 일부 경찰관을 조사했다는 사실과, 개별 구금자의 실제 이동·금품 흐름이 입증됐다는 판단은 구별해야 한다. [S010]"
+    },
+    {
+     "label": null,
+     "text": "불신임안은 Anutin Charnvirakul 총리와 17명 각료를 각각 대상으로 한다. 토론은 10일까지 이어지고 표결은 11일로 예정돼 있다. 연정이 의석 과반을 유지하더라도 각료별 찬반표와 이탈 규모는 정부의 정책 추진력을 가늠하는 자료가 된다. [S011]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 11일 각료별 표결 결과, 이민 구금자 명단과 경찰 수사·감사 문서"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "lede": "Sabah 해상안보 사건이 새로 발생했고, Anthony Loke는 실제 업무에 복귀했다.",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-ph-lahad-datu",
+    "malaysia-politics",
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": "Lahad Datu 해상 구금",
+     "text": "말레이시아군은 8일 밤 Lahad Datu Tanjung Batu 인근에서 필리핀인 7명이 탄 선박을 구금했다. 말레이시아 국방장관 발표에는 장총 3정과 권총 3정 등이 적시됐고, 필리핀 경찰은 장총 3정과 권총 1정을 언급했다. 두 명이 필리핀 경찰 소속이라는 점은 양측이 확인했지만, 이동 목적과 항로는 조사 중이다. 필리핀 측은 기관 고장으로 표류했다는 초기 설명을 내놨다. [S012·S013·S014]"
+    },
+    {
+     "label": "교통부 장관 복귀",
+     "text": "Anthony Loke는 9일 교통부로 돌아와 East Coast Rail Link와 Johor Bahru-Singapore Rapid Transit System을 우선 과제로 제시했다. 2일 국왕의 복귀 지시와 7일 DAP 지도부 결정 뒤 실제 직무 수행이 재개된 것이다. Najib Razak 관련 사법·사면 문제에서 시작된 연정 내 이견은 남아 있지만, 장관직의 행정적 공백은 끝났다. [S015·S016]"
+    },
+    {
+     "label": "데이터 통제의 범위",
+     "text": "디지털부는 기밀·제한 자료의 저장 위치와 암호화 키 통제를 명확히 했다. 극비·비밀 자료는 정부 데이터센터에 두고, 해외 공공 클라우드에는 공개·비민감 자료만 둘 수 있다는 설명이다. 2027년 예산의 sovereign AI cloud 구상과 미국의 5,000만달러 지원 의향은 사업 구조와 계약이 확정된 단계가 아니다. 말레이시아 법과 국내 키 통제, 조달·보안 요건이 실제 계약에 어떻게 반영되는지가 남아 있다. [S017·S018]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "Lahad Datu 기소·송환 판단, Loke의 사업별 일정, sovereign AI cloud 조달문서와 키 관리규정"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "lede": "부통령 선출을 하루 앞둔 가운데 전 경찰 수뇌부 수사가 정치권의 권력관계로 번졌다.",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-treason-probe",
+    "id-vp-succession"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": "반역 수사의 법적 단계",
+     "text": "AP는 전 경찰청장 Listyo Sigit Prabowo와 5명이 반역 혐의 피의자로 구금됐고 수사기관이 114명의 참고인·전문가를 조사했다고 보도했다. 수사기관은 대통령 임기 중 교체 시나리오를 담은 문서를 근거 중 하나로 들었지만, 구체적인 쿠데타 실행 증거는 공개되지 않았다. Listyo Sigit과 Joko Widodo 전 대통령은 관련성을 부인했다. Widodo는 피의자가 아니며, 수사기관은 소환 가능성을 배제하지 않았다는 수준이다. [S019]"
+    },
+    {
+     "label": "부통령 선출",
+     "text": "MPR은 Andi Amran Sulaiman과 Sugiono 가운데 합의로 부통령을 정하고 합의가 안 되면 비밀투표로 전환할 방침이다. 후보 검증과 선출, 취임은 서로 다른 단계다. 11일 본회의 회의록과 취임 문서가 절차의 적법성과 실제 권력배분을 판단할 자료다. [S020·S021]"
+    },
+    {
+     "label": "투자효율과 물류",
+     "text": "경제조정부는 2025년 전국 ICOR를 6.24로 제시하고 ASEAN 비교군 3.7~4.6보다 높다고 설명했다. 2022년 기준 물류비는 GDP의 14.29%다. 정부는 25개 특별경제구역의 ICOR가 약 4라고 주장하지만, 구역별 산식과 투자 성격을 같은 기준으로 비교해야 한다. 2027년 6% 성장 목표는 투자액뿐 아니라 통관시간·창고비·생산성 개선에 달려 있다. [S022·S023]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "12월 11일 MPR 본회의, 반역사건 기소장·공개 증거, 물류 개혁의 통관시간·비용 지표"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "lede": "대법원이 탄핵 정족수 분쟁에 결정을 내렸고, Sabah 구금 사건은 별도의 양국 수사로 넘어갔다.",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "sara-duterte",
+    "my-ph-lahad-datu"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": "탄핵 정족수 청원 기각",
+     "text": "대법원 전원합의체는 9일 Sara Duterte 부통령과 Robin Padilla·Bong Go 상원의원이 낸 청원을 기각했다. Senate Impeachment Court가 구금·정직·도피·질병 등으로 표결할 수 없는 상원의원을 유죄 정족수 산정에서 제외하고 14표를 기준으로 삼은 판단에 대한 도전이었다. 대법원은 상세 이유와 재판부 표결을 추후 공개하겠다고 밝혔다. [S008·S009]"
+    },
+    {
+     "label": null,
+     "text": "결정은 정족수 분쟁의 급한 불을 껐지만 탄핵사유의 사실판단을 대신하지 않는다. 최종변론과 표결 일정, 증거 채택, 옴부즈만의 별도 조사는 각각 독립된 절차다. Lahad Datu 사건에서는 Bangsamoro 경찰이 소속 경찰관 2명의 귀환을 협의하고 여행·무기 소지 권한을 조사하겠다고 밝혔다. [S008·S014]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "대법원 결정문, 12월 16일 최종변론과 잠정 표결, Lahad Datu 양국 수사 결과"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "lede": "Arakan Army 고위 지휘관의 태국 구금이 난민지위·범죄인인도·국경외 정치압박 문제를 한데 끌어냈다.",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-normalisation"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Arakan Army의 Kyaw Han 준장은 5일 Suvarnabhumi 공항에서 태국 당국에 구금됐다. 태국 외교장관은 미얀마의 체포영장이 출입국 확인 과정에서 발견됐으며, 미얀마가 신병을 요구하면 검찰이 다루는 범죄인인도 절차를 거쳐야 한다고 말했다. Czech Republic 난민지위가 있다는 보도도 있어 단순 송환 사안으로 정리되지 않는다. [S024]"
+    },
+    {
+     "label": null,
+     "text": "미얀마 국민통합정부(NUG)는 8일 안전과 인권 원칙을 우선해 달라고 요청했다. 이는 NUG의 입장이며 태국 법원의 판단이나 태국 정부의 석방 결정이 아니다. 체포영장의 근거, 난민지위의 효력, 검찰·법원의 관할 판단이 확인돼야 한다. [S025]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "태국 검찰의 인도 절차 개시 여부, 체포영장 근거와 난민지위 확인, 법원 심리"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남 | 4단 Deep Dive",
+   "lede": "대미 무역협상 완료 발표와 9%대 성장 전망이 나왔지만, 합의문과 국내 성장기반은 아직 다른 속도로 움직인다.",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "us-trade",
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": "1. 정치·제도 - 협상 완료와 법적 효력",
+     "text": "Le Minh Hung 총리는 9일 Vietnam Business Forum에서 미국과 상호적이고 공정하며 균형 잡힌 무역협상 논의를 마쳤다고 밝혔다. 양측은 결과 발표를 준비 중이다. 협상 종료는 문안 합의의 정치적 신호지만, 공동성명·서명·국내 절차·발효가 모두 끝났다는 뜻은 아니다. 미국 정부의 동시 발표도 마감 전 확인되지 않았다. [S002·S003]"
+    },
+    {
+     "label": "2. 대외관계 - 관세와 정상외교",
+     "text": "기존 2025년 프레임워크에는 베트남산 상품에 20% 상호관세를 유지하고 일부 품목의 0% 적용 가능성을 검토하는 구조가 담겼다. 이번 결과가 그 틀을 어떻게 바꾸는지는 아직 공개되지 않았다. To Lam의 12~15일 미국 방문과 G20 참석은 발표의 정치적 계기가 될 수 있으나, 정상 일정 자체가 관세표의 발효를 의미하지는 않는다. [S002·S003]"
+    },
+    {
+     "label": "3. 산업·경제 - 9.2% 성장과 국내기업 격차",
+     "text": "World Bank는 2026년 성장률을 9.2%, 2027년 8.6%, 2028년 8.2%로 전망했다. 전자 공급망, 공공투자, FDI, 관광이 성장의 주요 동력이다. 그러나 2026년 1~9월 외국인투자기업의 수출 증가율이 국내기업의 네 배였고, 신규 국내 제조기업의 채용과 실질임금 증가가 과거보다 느렸으며 청년실업은 상승했다. 빠른 성장과 국내기업의 생산성·고용 확대는 같은 지표가 아니다. [S004·S005]"
+    },
+    {
+     "label": "4. 디지털 전환과 사회 - AI 수요의 국내 정착",
+     "text": "World Bank와 ADB는 AI 투자 사이클과 전자 수출을 성장 배경으로 들었다. 연산·데이터센터 수요가 늘어도 베트남 기업이 설계·부품·소프트웨어·전력서비스에서 확보하는 몫은 별도로 확인해야 한다. 은행 유동성, 전력·물류 병목, 기술인력 부족은 투자 발표가 실제 생산으로 바뀌는 속도를 제한할 수 있다. [S004·S005·S006]"
+    }
+   ],
+   "table": {
+    "title": "베트남 대미 무역합의의 단계",
+    "columns": [
+     "단계",
+     "12월 10일 상태",
+     "확인 자료"
+    ],
+    "rows": [
+     [
+      "협상",
+      "완료 발표",
+      "베트남 총리 발언"
+     ],
+     [
+      "공동 결과 공개",
+      "대기",
+      "양국 공동문서"
+     ],
+     [
+      "서명·국내 절차",
+      "미확인",
+      "서명본·국내 승인"
+     ],
+     [
+      "발효·집행",
+      "미확인",
+      "관세표·발효일·통관지침"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": "양국 공동 결과문·관세표·서명과 발효일, 12~15일 정상 일정, 은행·전력·물류 지표"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "라오스·캄보디아",
+   "lede": "150MW 태양광 전력의 국경 수출이 시작됐다는 발표가 나왔다.",
+   "countries": [
+    "LA",
+    "KH"
+   ],
+   "issue_ids": [
+    "la-kh-power-trade"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "KPL은 라오스가 150MW 태양광 사업에서 캄보디아로 재생전력 수출을 시작했다고 9일 보도했다. 발전소 완공, 상업운전, 국경 인도량과 구매자의 실제 수전량은 서로 다른 지표다. 초기 발표만으로 연간 발전량이나 수익성을 계산할 수 없다. [S026]"
+    },
+    {
+     "label": null,
+     "text": "라오스에는 외화수입과 발전자산 활용, 캄보디아에는 전력원 다변화라는 목적이 있지만 송전손실·계통 제약·우기와 건기의 발전량·정산가격이 실제 성과를 가른다. 양국 전력당국의 월별 인도량과 대금 지급 자료가 필요하다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "상업운전 확인, 월별 송전량·정산가격·가동률과 캄보디아 계통 수전자료"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "동티모르",
+   "lede": "ASEAN Highway Network에 정식으로 연결되는 양해각서가 서명됐다.",
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [
+    "tl-asean-road"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "동티모르 정부는 9일 ASEAN 도로망 개발 양해각서에 서명했다고 발표했다. 문서는 도로 건설·안전기준 조정, 우선사업 식별, 회원국 간 연결 개선을 목표로 하며 Kupang-Dili를 잇는 AH153이 포함된다. 11월 23일 각료회의가 교통통신장관에게 서명 권한을 부여한 뒤 실제 서명까지 이어진 것이다. [S028·S029]"
+    },
+    {
+     "label": null,
+     "text": "양해각서는 노선의 지역적 지위를 정리하지만 도로 개량과 국경시설, 자금 조달, 토지·환경 절차를 대신하지 않는다. Timor섬의 물류시간을 줄이려면 인도네시아와 동티모르 양쪽의 도로 상태와 통관 운영이 함께 바뀌어야 한다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "AH153 구간별 사업목록, 재원·공사 일정, Mota'ain-Batugade 통관시간"
+  },
+  {
+   "type": "asean",
+   "heading": null,
+   "title": "ASEAN 및 대외관계",
+   "lede": "한-ASEAN FTA 개정협상과 연결성 논의가 같은 주간에 진행되지만 둘 다 결과 합의 전 단계다.",
+   "countries": [],
+   "issue_ids": [
+    "asean-agenda",
+    "asean-delivery"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": "한-ASEAN FTA 개정협상",
+     "text": "한국과 ASEAN은 7~10일 부산에서 자유무역협정 개정협상 3차 공식 회의를 진행한다. ASEAN 사무총장과 한국 통상장관도 9일 개정협상과 RCEP, 공급망·디지털 연결을 논의했다. 회의 개최와 협상 타결은 구별된다. 시장접근, 원산지, 디지털 규정 가운데 어떤 문안이 진전됐는지는 결과문에서 확인해야 한다. [S031·S032]"
+    },
+    {
+     "label": "연결성 포럼",
+     "text": "10일 서울에서 열리는 ASEAN Connectivity Forum은 디지털 기반시설·데이터와 AI 거버넌스, 공급망, 에너지 연결을 다룬다. 2026~2035 ASEAN Connectivity Strategic Plan의 첫 이행연도에 정책·사업 후보를 논의하는 자리다. 발표와 토론이 신규 공동사업의 예산·계약으로 이어지는지는 별도 판단이 필요하다. [S030]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "FTA 3차 협상 결과문, Connectivity Forum의 사업·예산·담당기관"
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 무역·공급망·에너지",
+   "title": "발표에서 운영으로 넘어가는 세 개의 연결망",
+   "lede": "무역문안, 전력흐름, 도로망은 모두 연결을 말하지만 지금 확인된 단계는 서로 다르다.",
+   "countries": [
+    "VN",
+    "LA",
+    "KH",
+    "TL",
+    "ID"
+   ],
+   "issue_ids": [
+    "us-trade",
+    "la-kh-power-trade",
+    "tl-asean-road"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "베트남-미국 사안은 협상이 끝났다는 발표가 나왔으나 관세표와 발효일이 공개되지 않았다. 라오스-캄보디아 전력거래는 수출 개시 발표까지 갔지만 실제 송전량과 정산가격은 남았다. 동티모르 도로망은 양해각서 단계로, 공사·통관 운영보다 앞선 제도적 연결이다. [S002·S026·S028]"
+    },
+    {
+     "label": null,
+     "text": "공급망의 성과는 연결문서의 수가 아니라 이동비용과 예측가능성에서 드러난다. 베트남 수출업자는 실제 세율과 원산지 규칙, 라오스 발전사는 계통가동과 대금회수, 동티모르 운송업자는 도로 상태와 국경 대기시간을 확인해야 한다. 세 사안을 같은 '통합'으로 묶기보다 각기 다른 병목을 추적하는 편이 정확하다."
+    }
+   ],
+   "table": {
+    "title": "세 연결망의 현재 단계",
+    "columns": [
+     "사안",
+     "확인된 단계",
+     "다음 운영지표"
+    ],
+    "rows": [
+     [
+      "베트남-미국 무역",
+      "협상 완료 발표",
+      "관세표·발효일·통관"
+     ],
+     [
+      "라오스-캄보디아 전력",
+      "수출 개시 발표",
+      "송전량·가동률·정산"
+     ],
+     [
+      "동티모르 ASEAN 도로",
+      "양해각서 서명",
+      "사업·재원·통관시간"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": "공동문안, 전력 운영자료, AH153 사업표"
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "성장률이 높아질수록 드러나는 병목: 베트남·인도네시아·태국의 투자 전환 비용",
+   "lede": "12월 전망 상향은 성과의 종착점이 아니라 투자·수출을 국내기업의 생산성과 일자리로 바꾸는 다음 단계의 출발점이다.",
+   "countries": [
+    "VN",
+    "ID",
+    "TH",
+    "MY"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ADB의 12월 전망에서 베트남의 2026년 성장률은 9.0%, 인도네시아 5.4%, 말레이시아 5.2%, 태국 2.4%로 상향됐다. 동남아 전체 전망도 5.0%로 올라갔다. 이 숫자는 한 해의 생산 증가를 예상하는 전망치다. 산업구조가 개선됐거나 가계가 같은 비율로 소득 증가를 누렸다는 판정은 아니다. 국가별 성장동력과 제약이 다르기 때문에 전망의 방향보다 무엇이 성장을 만들고 어디에서 누수가 생기는지를 나눠 볼 필요가 있다. [S006·S007]"
+    },
+    {
+     "label": null,
+     "text": "베트남은 가장 빠른 성장과 가장 선명한 이중구조를 함께 보여준다. World Bank는 전자 공급망, AI 투자 사이클, 공공 인프라, FDI, 관광을 9.2% 성장 전망의 배경으로 들었다. 같은 보고서는 외국인투자기업의 수출 증가가 국내기업보다 네 배 빨랐고, 새 국내 제조기업의 채용과 실질임금 증가가 과거보다 약해졌다고 지적했다. 수출액이 커져도 설계·핵심부품·금융·연구개발을 해외기업이 맡으면 국내에서 남는 부가가치와 기술학습은 제한될 수 있다. [S004·S005]"
+    },
+    {
+     "label": null,
+     "text": "투자 규모가 커질수록 금융과 기반시설의 흡수 능력도 중요해진다. World Bank는 베트남의 은행 유동성, 부동산 익스포저, 전력과 물류 제약을 중기 성장의 제한요인으로 꼽았다. 대형 공항·산업단지·데이터센터가 동시에 자금을 요구하면 은행대출과 회사채, 공공예산의 만기가 얽힌다. 전력망과 항만·도로가 제때 확충되지 않으면 승인된 투자와 실제 생산 사이의 간격이 길어진다. 성장률 전망이 2027년 8.6%, 2028년 8.2%로 낮아지는 데에는 기저효과뿐 아니라 이런 공급·금융 제약도 반영돼 있다. [S004·S005]"
+    },
+    {
+     "label": null,
+     "text": "인도네시아의 문제는 투자 한 단위가 추가 생산으로 얼마나 이어지는지를 나타내는 ICOR에서 드러난다. 경제조정부는 2025년 전국 ICOR를 6.24로 제시했고 ASEAN 비교군을 3.7~4.6으로 설명했다. 특별경제구역은 약 4라고 주장한다. ICOR는 시차와 산업구성이 섞이는 거친 지표라 국가나 구역의 성과를 단독으로 판정할 수 없다. 그래도 물류비가 GDP의 14.29%라는 정부 수치와 함께 보면, 2027년 6% 목표를 투자허가 확대만으로 달성하기 어렵다는 정책문제는 분명하다. 통관·창고·항만 대기와 지역간 연결이 투자효율을 깎는다. [S022·S023]"
+    },
+    {
+     "label": null,
+     "text": "태국은 투자와 수출의 회복이 가계·관광·재정으로 고르게 번지지 않는 경우다. World Bank는 3분기 2.9% 성장과 13년 만의 높은 민간투자 증가, AI 연계 수출을 확인하면서도 관광 약세와 재고조정, 68.6%까지 높아진 공공부채를 함께 제시했다. 첨단 제조업과 데이터센터 투자만 늘면 숙련인력과 일부 지역에는 수요가 집중되지만, 중소 서비스업과 부채가 많은 가계의 회복은 더딜 수 있다. 'K자형'이라는 표현은 이 격차를 묘사하지만, 어느 집단이 얼마나 달라졌는지는 임금·고용·기업생존 자료로 확인해야 한다. [S033·S034]"
+    },
+    {
+     "label": null,
+     "text": "세 나라에 공통 처방을 얹는 것보다 전환 지표를 따로 두는 편이 낫다. 베트남은 국내기업 수출·채용과 FDI의 현지조달, 인도네시아는 통관시간·물류비·특구 밖 생산성, 태국은 산업별 고용·실질임금과 가계부채가 우선 지표다. 전력망 가동률, 숙련인력 이동, 국내 연구개발과 공급계약도 투자 발표 뒤의 실질 변화를 보여준다. ASEAN은 투자유치 경쟁을 멈추게 할 수는 없지만 원산지·전력거래·데이터·숙련인력의 공통 규칙을 통해 국경을 넘는 비용을 낮출 수 있다. 실제 합의와 집행 자료가 나올 때까지 지역 분업은 정책 제안으로 남는다."
+    },
+    {
+     "label": null,
+     "text": "정책의 시간차도 구별해야 한다. 산업단지 승인과 데이터센터 착공은 당해 투자율을 높일 수 있지만, 현지 공급기업의 품질인증과 기술인력 양성에는 몇 해가 걸린다. 반대로 전력 접속 지연이나 은행의 만기 불일치는 짧은 기간에도 생산계획을 늦춘다. 정부가 발표한 투자액, 실제 집행액, 설비 가동률, 국내 구매액을 한 표에서 분리하면 성장 전망이 어느 단계의 변화를 반영했는지 더 정확히 읽을 수 있다."
+    },
+    {
+     "label": null,
+     "text": "다음 판단 기준은 간단하다. 전망치가 다시 올라갔는지가 아니라 투자가 국내기업 주문, 생산성, 임금과 세수로 옮겨갔는지 확인해야 한다. 2027년 예산·산업계획, 베트남 은행 유동성, 인도네시아 물류개혁 실적, 태국의 고용·가계지표가 그 답을 줄 수 있다."
+    }
+   ],
+   "table": {
+    "title": "성장 전망과 전환 병목",
+    "columns": [
+     "국가",
+     "2026 전망",
+     "주요 동력",
+     "확인할 병목"
+    ],
+    "rows": [
+     [
+      "베트남",
+      "ADB 9.0% / WB 9.2%",
+      "전자·AI 수요, FDI, 공공투자",
+      "국내기업·은행·전력·물류"
+     ],
+     [
+      "인도네시아",
+      "ADB 5.4%",
+      "투자·내수·특구",
+      "ICOR·통관·물류비"
+     ],
+     [
+      "말레이시아",
+      "ADB 5.2%",
+      "수출·투자",
+      "전력·인력·현지 가치"
+     ],
+     [
+      "태국",
+      "ADB 2.4%",
+      "민간투자·AI 연계 수출",
+      "가계·관광·재정·고용"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": "2027년 예산·산업계획, 국내기업 수출·채용, ICOR·통관시간, 고용·실질임금·가계부채"
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": "sara-duterte",
+   "issue": "Sara Duterte 탄핵",
+   "status": "대법원 청원 기각·본안 절차 계속",
+   "events": [
+    {
+     "date": "2026-09-23",
+     "text": "상원 탄핵법원, 유죄 정족수 산정 방식 결정",
+     "note": "14표 기준"
+    },
+    {
+     "date": "2026-11-11",
+     "text": "대법원, 관계기관 의견 제출 명령",
+     "note": "사법심사 개시"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "대법원, 관련 청원 기각",
+     "note": "상세 이유문 대기 [S008]"
+    }
+   ]
+  },
+  {
+   "issue_id": "us-trade",
+   "issue": "베트남-미국 무역협상",
+   "status": "협상 완료 발표·공동문안 대기",
+   "events": [
+    {
+     "date": "2025-04-01",
+     "text": "상호무역 협상 개시",
+     "note": "기술·장관급 협의"
+    },
+    {
+     "date": "2025-10-01",
+     "text": "프레임워크 공동성명",
+     "note": "20% 관세와 일부 예외 가능성"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "베트남 총리, 협상 완료 발표",
+     "note": "공동 결과 공개 전 [S002·S003]"
+    }
+   ]
+  },
+  {
+   "issue_id": "my-ph-lahad-datu",
+   "issue": "Lahad Datu 해상 구금",
+   "status": "구금·양국 수사 중",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "text": "말레이시아군, 필리핀인 7명과 무기 확보",
+     "note": "경찰 2명 포함 [S012]"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "양국 당국 사실확인 착수",
+     "note": "이동 목적·무기 권한 조사 [S013·S014]"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": null,
+   "status": "다가오는 일정",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "text": "태국 불신임 표결",
+     "note": "18명 각료별 결과"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "인도네시아 부통령 선출",
+     "note": "MPR 선택·취임"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Sarawak 본투표",
+     "note": "53개 경쟁석 공식 결과"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "필리핀 탄핵 최종변론",
+     "note": "잠정 일정"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "12월 11일 태국 각료별 불신임 표결 - 찬반표와 연정 이탈",
+  "12월 11일 인도네시아 MPR 부통령 선출 - 합의·비밀투표와 취임 문서",
+  "12월 12일 Sarawak 본투표 - 53개 경쟁석 공식 결과",
+  "12월 13일 전후 Lahad Datu 구금 심리 - 기소·송환·외교조치",
+  "12월 16일 필리핀 탄핵 최종변론 - 대법원 이유문과 증거종결",
+  "베트남-미국 무역합의 공동 발표 - 관세표·서명·발효일",
+  "라오스-캄보디아 150MW 전력거래 - 실제 송전량·정산자료"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "ISEAS - Yusof Ishak Institute",
+   "title": "Daily News on Southeast Asia - 9 December 2026",
+   "date": "2026-12-09",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261209",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "베트남 정부",
+   "title": "Viet Nam, U.S. complete talks on reciprocal trade deal",
+   "date": "2026-12-09",
+   "url": "https://en.baochinhphu.vn/viet-nam-us-complete-talks-on-reciprocal-trade-deal-111261209144330163.htm",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "Reuters",
+   "title": "Vietnam says talks on trade deal with US are completed",
+   "date": "2026-12-09",
+   "url": "https://www.investing.com/news/economy-news/vietnam-says-talks-on-trade-deal-with-us-are-completed-5075489",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "World Bank",
+   "title": "Viet Nam Set for Fastest Growth in Three Decades, Stronger Domestic Growth Engines Key to High-Income Future",
+   "date": "2026-12-09",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/viet-nam-set-for-fastest-growth-in-three-decades-wb",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "World Bank",
+   "title": "Viet Nam Economic Update: Unlocking Domestic Engines of Growth",
+   "date": "2026-12-04",
+   "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099253312042637854",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "베트남 정부",
+   "title": "ADB revises up Viet Nam's growth forecast to 9% in 2026",
+   "date": "2026-12-09",
+   "url": "https://en.baochinhphu.vn/adb-revises-up-viet-nams-growth-forecast-to-9-in-2026-111261209143613784.htm",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "MarketScreener / Reuters",
+   "title": "ADB sees developing Asia growth steady at 5% through 2027 despite risks",
+   "date": "2026-12-09",
+   "url": "https://au.marketscreener.com/news/adb-sees-developing-asia-growth-steady-at-5-through-2027-despite-risks-ce7850dadf8bf524",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "Philippine News Agency",
+   "title": "SC rejects VP Sara, senators' bid vs impeachment voting rules",
+   "date": "2026-12-09",
+   "url": "https://www.pna.gov.ph/article/sc-rejects-vp-sara-senators-bid-vs-impeachment-voting-rules",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "필리핀 대법원",
+   "title": "Press Briefer - December 3, 2026",
+   "date": "2026-12-03",
+   "url": "https://sc.judiciary.gov.ph/press-briefer-december-3-2026/",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "The Nation Thailand",
+   "title": "MP presses Anutin over 147 missing Chinese detainees in Dec 8-9 debate",
+   "date": "2026-12-09",
+   "url": "https://www.nationthailand.com/news/politics/40074442",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "Associated Press",
+   "title": "Thai Prime Minister faces no-confidence vote in Parliament as opposition accuses him of corruption",
+   "date": "2026-12-07",
+   "url": "https://apnews.com/article/4813c9d58ec149f0cf94934b5e0dc6ef",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "Bernama",
+   "title": "Army Arrests Seven Filipinos, Seizes Firearms Off Lahad Datu",
+   "date": "2026-12-09",
+   "url": "https://web26.bernama.com/en/news.php?id=2645686",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "Bernama",
+   "title": "Government Views Lahad Datu Incident Seriously, Investigation Underway - Fahmi",
+   "date": "2026-12-09",
+   "url": "https://web26.bernama.com/en/news.php?id=2645911",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "The Star",
+   "title": "Philippine police confirm two personnel among seven detained in Lahad Datu, seeking their return",
+   "date": "2026-12-09",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/09/philippine-police-confirm-two-personnel-among-seven-detained-in-lahad-datu-seeking-their-return",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "The Star",
+   "title": "Loke resumes duties as Transport Minister, prioritises ECRL, RTS Link",
+   "date": "2026-12-09",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/09/loke-resumes-duties-as-transport-minister-prioritises-ecrl-rts-link",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "Malaysia MADANI",
+   "title": "Agong titah Anthony Loke sambung tugas sebagai Menteri Pengangkutan",
+   "date": "2026-12-02",
+   "url": "https://malaysiamadani.gov.my/2026/12/agong-titah-anthony-loke-sambung-tugas-sebagai-menteri-pengangkutan/",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "Malay Mail / Bernama",
+   "title": "Malaysia moves to lock down official secrets with mandatory encryption policy",
+   "date": "2026-12-09",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/09/malaysia-moves-to-lock-down-official-secrets-with-mandatory-encryption-policy/246512",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "Bernama",
+   "title": "Malaysia, US To Strengthen Cooperation On Sovereign AI Cloud",
+   "date": "2026-11-18",
+   "url": "https://bernama.com/en/region/news.php?id=2636420",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "Associated Press",
+   "title": "Why Indonesia's treason probe shakes the country's political establishment",
+   "date": "2026-12-09",
+   "url": "https://apnews.com/article/indonesia-treason-plot-prabowo-subianto-6edb8250ae5da50145ba8d324e4a9b48",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "인도네시아 국민협의회",
+   "title": "Panitia Ad Hoc MPR Matangkan Aturan Mekanisme Pemilihan Wapres",
+   "date": "2026-12-02",
+   "url": "https://www.mpr.go.id/berita/pah-mpr-matangkan-aturan-mekanisme-pemilihan-wapres",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "인도네시아 국민협의회",
+   "title": "MPR RI Tetapkan Amran dan Sugiono sebagai Calon Wakil Presiden",
+   "date": "2026-12-03",
+   "url": "https://www.mpr.go.id/berita/mpr-ri-tetapkan-amran-sugiono-calon-wakil-presiden",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "인도네시아 경제조정부",
+   "title": "Perkuat Efisiensi Logistik dan Integrasi Manajemen Risiko",
+   "date": "2026-12-08",
+   "url": "https://ekon.go.id/publikasi/detail/7290/perkuat-efisiensi-logistik-dan-integrasi-manajemen-risiko-pemerintah-dorong-daya-saing-investasi-dan-ekonomi-nasional",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "인도네시아 경제조정부",
+   "title": "Wamenko Dradjad Paparkan Empat Mesin Pertumbuhan Ekonomi Menuju 2027",
+   "date": "2026-12-01",
+   "url": "https://ekon.go.id/publikasi/detail/7264/wamenko-dradjad-paparkan-empat-mesin-pertumbuhan-ekonomi-menuju-2027",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "Thai PBS World / AFP",
+   "title": "Senior Myanmar rebel commander detained in Thailand",
+   "date": "2026-12-07",
+   "url": "https://www.thaipbsworld.com/asean/573874",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "미얀마 국민통합정부",
+   "title": "Statement Regarding the Detention of Brigadier General Kyaw Han",
+   "date": "2026-12-08",
+   "url": "https://mofa.nugmyanmar.org/page/5/",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "KPL Lao News Agency",
+   "title": "Laos Begins Renewable Power Exports to Cambodia from 150MW Solar Project",
+   "date": "2026-12-09",
+   "url": "https://kpl.gov.la/en/default.aspx/detail.aspx?id=112244",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "KPL Lao News Agency",
+   "title": "Laos, Myanmar Review Bilateral Cooperation at 13th Joint Commission Meeting",
+   "date": "2026-12-09",
+   "url": "https://kpl.gov.la/en/default.aspx/detail.aspx?id=112131",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "동티모르 정부",
+   "title": "Timor-Leste signs a Memorandum of Understanding on the ASEAN Road Network",
+   "date": "2026-12-09",
+   "url": "https://timor-leste.gov.tl/?lang=en&p=54514",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "동티모르 정부",
+   "title": "Meeting of the Council of Ministers on November 23rd, 2026",
+   "date": "2026-11-23",
+   "url": "https://timor-leste.gov.tl/?lang=en&p=54102",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "ASEAN 사무국",
+   "title": "ASEAN-Korea Centre set to host region's Connectivity Forum",
+   "date": "2026-12-09",
+   "url": "https://asean.org/asean-korea-centre-set-to-host-regions-connectivity-forum/",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "publisher": "ASEAN 사무국",
+   "title": "Secretary-General of ASEAN meets with Minister for Trade of the Republic of Korea",
+   "date": "2026-12-09",
+   "url": "https://asean.org/secretary-general-of-asean-meets-with-minister-for-trade-of-the-republic-of-korea-2/",
+   "text": null
+  },
+  {
+   "id": "S032",
+   "publisher": "대한민국 산업통상부",
+   "title": "Korea and ASEAN Hold Third Official Round of FTA Upgrade Negotiations",
+   "date": "2026-12-07",
+   "url": "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2824/view",
+   "text": null
+  },
+  {
+   "id": "S033",
+   "publisher": "World Bank",
+   "title": "World Bank Group Report Identifies New Engines for Thailand's Next Phase of Growth",
+   "date": "2026-09-03",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/09/03/world-bank-group-report-identifies-new-engines-for-thailand-s-next-phase-of-growth",
+   "text": null
+  },
+  {
+   "id": "S034",
+   "publisher": "World Bank",
+   "title": "Thailand Monthly Economic Monitor - 23 November 2026",
+   "date": "2026-11-23",
+   "url": "https://documents1.worldbank.org/curated/en/099646411232669900/pdf/IDU-14a16ccd-13f4-4b4e-9cdd-091ac8d31347.pdf",
+   "text": null
+  },
+  {
+   "id": "S035",
+   "publisher": "Asian Development Bank",
+   "title": "Asian Development Outlook September 2026",
+   "date": "2026-09-01",
+   "url": "https://www.adb.org/publications/asian-development-outlook-september-2026",
+   "text": null
+  },
+  {
+   "id": "S036",
+   "publisher": "Bernama",
+   "title": "Sarawak Polls: 93.26 Pct of Early Voters Cast Ballots - EC",
+   "date": "2026-12-08",
+   "url": "https://web26.bernama.com/en/region/news.php?id=2645624",
+   "text": null
+  }
+ ]
+}
