@@ -1,0 +1,836 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-11",
+ "weekday": "금",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-11 05:50 KST",
+ "headline": null,
+ "pulse": [
+  "Sarawak은 12일 53개 선거구에서 투표한다. GPS가 후보등록 단계에서 29석을 확보한 만큼 정권 교체 가능성보다 경쟁 의석의 투표율, 야권 잔존 규모, 도시와 Dayak 지역의 표 차이가 더 많은 정보를 줄 선거다. 선거관리위원회는 1,308개 투표소와 2만8,080명의 인력을 배치했다. [S007·S008]",
+  "인도네시아 MPR은 Amran Sulaiman과 Sugiono를 부통령 후보로 확정했고, 태국 의회는 18명 각료를 상대로 한 불신임 토론을 마쳤다. 두 결정은 모두 11일 오전으로 예정돼 이 호의 마감 뒤에 나온다. 후보 확정과 토론 종료를 결과로 바꾸어 쓰지 않았다. [S001·S002·S003]",
+  "싱가포르에서는 Changi Airport 지원용 클라우드 시스템 침해로 약 170만 명의 예약·여권 관련 정보가 영향을 받았다. 공항 측은 은행정보와 핵심 운영시스템은 침해되지 않았고 운항도 정상이라고 밝혔다. 대규모 이용자 정보와 공항 안전운영을 구별해야 하는 사고다. [S006]",
+  "필리핀 상원은 Sara Duterte 탄핵 최종변론을 16일, 표결을 17일로 조정했다. 같은 주 필리핀과 베트남은 군수지원 협력의 틀을 마련했다. 전자는 국내 헌정 절차, 후자는 양자 안보협력으로 각각 독립된 흐름이다. [S004·S005·S015]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "my-sarawak-2026",
+   "issue": "Sarawak 선거",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "투표 전",
+   "delta": "29석 무투표 당선, 53석 경쟁",
+   "next_trigger": "12월 12일 개표",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-vp-succession",
+   "issue": "인도네시아 부통령",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "본회의 전",
+   "delta": "Amran Sulaiman·Sugiono 후보 확정",
+   "next_trigger": "12월 11일 합의·표결",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-no-confidence",
+   "issue": "태국 불신임",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "표결 전",
+   "delta": "18명 각료 토론 종료",
+   "next_trigger": "12월 11일 각료별 표결",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "ph-impeachment",
+   "issue": "필리핀 탄핵",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "상원 심리",
+   "delta": "대법원 문턱 판결 후 일정 조정",
+   "next_trigger": "12월 16~17일",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "sg-changi-cyber",
+   "issue": "Changi 정보유출",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "사고 조사",
+   "delta": "170만 명 지원시스템 정보 노출",
+   "next_trigger": "침입경로·통지 범위",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "mm-icj-compliance",
+   "issue": "미얀마 국제책임",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "결의 채택",
+   "delta": "UNHRC가 ICJ 판결 준수 촉구",
+   "next_trigger": "2년 내 배상·회복 보고",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "ph-vn-logistics",
+   "issue": "PH–VN 방산협력",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "협력 틀",
+   "delta": "상호군수지원 양해각서 서명",
+   "next_trigger": "이행약정·사용 사례",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-data-centre-power",
+   "issue": "말레이시아 데이터센터",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "정책 설계",
+   "delta": "계약전력 대비 실제 사용률 공개",
+   "next_trigger": "회수 기준·점수표",
+   "period": null,
+   "economic_signal": "계약전력 대비 실제사용 58.5%"
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "재무부의 3분기 공공부채 통계에서 명목 부채잔액은 139억7,863만달러였다. 2026년 말 추계 149억8,153만달러와 현재 잔액을 섞어 ‘150억달러 돌파’로 쓰면 시점을 앞당기게 된다. 재무부는 현재가치 기준 부채의 GDP 비율을 19.0%, 정부수입 대비 원리금 상환을 9.3%로 제시했다. [S023]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "분기별 신규 차입 구성과 2027년 예산의 외채 상환액"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "인도네시아",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "MPR은 Amran Sulaiman 농업장관과 Sugiono 외교장관을 부통령 후보로 확정했다. 11일 본회의는 먼저 합의를 시도하고 성립하지 않으면 표결로 넘어간다. 본회의 시작 전인 이 호에서는 어느 후보도 당선자로 쓰지 않는다. [S001·S002]"
+    },
+    {
+     "label": null,
+     "text": "Papua에서는 독립 주민투표를 요구하는 시위가 열렸다. 참가 규모와 요구는 보도됐지만 사상자·실향민 누계에는 출처별 차이가 있어 본문 수치에서 제외했다. 정부의 치안 대응과 시위대 요구를 같은 사실 수준으로 묶지 않았다. [S030]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "MPR 본회의 결과와 취임 시점 · Papua 시위 관련 경찰·인권기구의 별도 사건기록"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "라오스",
+   "title": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Bokeo 경제특구의 온라인 사기 거점 단속에서 라오스 당국은 1,000명 이상을 구금했다고 밝혔다. 일부 보도의 2,106명은 공식 발표에서 재확인되지 않아 채택하지 않았다. 수사 중인 구금과 기소·유죄판결은 서로 다른 단계다. [S019]"
+    },
+    {
+     "label": null,
+     "text": "정부와 세계식량계획은 2027~2031년 학교급식 전략을 준비하고 있다. 현재 프로그램은 약 3,000개 학교의 학생 25만 명을 대상으로 한다. 5세 미만 아동의 발육부진이 약 3분의 1이라는 자료는 급식 확대의 배경이지 사업성과가 아니다. [S020]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "Bokeo 구금자 국적·기소 여부 · 학교급식 전략 승인문과 예산"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "말레이시아",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Sarawak 선거관리 당국은 12일 53개 경쟁 선거구에 1,308개 투표소와 3,125개 투표구를 운영한다. 등록 유권자는 139만2,826명이다. 후보등록 때 GPS가 29석을 무투표로 확보했기 때문에 전체 82석 가운데 실제 투표가 실시되는 범위를 따로 봐야 한다. [S007·S008]"
+    },
+    {
+     "label": null,
+     "text": "연방정부는 고객이 확보되지 않은 데이터센터의 전력 할당을 회수하는 기준을 만들겠다고 밝혔다. 8월 실제 사용은 1,374MW로 계약 2,346MW의 58.5%였다. 이는 개별 사업의 부실을 입증하는 수치가 아니라 계통 예약과 실제 부하의 차이를 나타낸다. 회수 점수표와 적용 시점은 아직 공개되지 않았다. [S026·S027]"
+    },
+    {
+     "label": null,
+     "text": "Sabah 동부 Lahad Datu에서 붙잡힌 필리핀인 7명의 구금기간은 13일까지다. 보안당국은 수사 중이며, 엔진 고장으로 표류했다는 당사자 설명과 범죄 혐의는 확인 단계가 다르다. [S031]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "Sarawak 투표율·53석 결과 · 전력할당 회수 기준 · Lahad Datu 구금 연장 또는 석방"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "유엔 인권이사회는 7일 특별회기에서 미얀마가 11월 19일 국제사법재판소(ICJ) 판결을 포함한 국제법상 의무를 이행하도록 촉구하는 결의를 표결 없이 채택했다. 2년 안에 회복·배상 조치 보고도 요청했다. 이는 국가책임 이행을 다루며 개인의 형사책임을 심리하는 국제형사재판소 절차와는 별개다. 군정의 반발은 결의에 대한 정치적 반응이지 판결의 법적 효력을 바꾸지 않는다. [S013]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "UN 보고서 제출 일정 · ASEAN 특사의 공식 브리핑과 5개항 합의 후속"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "대법원이 Sara Duterte 탄핵 표결 문턱에 관한 재심 요청을 기각한 뒤 상원은 최종변론을 16일, 표결을 17일로 조정했다. 현재 적격 의원을 20명으로 계산하면 가결에 14표가 필요하지만, 상원이 최종 인원과 산식을 17일 표결 전에 제시하기로 해 숫자는 아직 절차의 일부다. [S004·S005]"
+    },
+    {
+     "label": null,
+     "text": "필리핀과 베트남 국방장관은 9일 상호군수지원 양해각서에 서명했다. 필리핀 국방부는 자국이 ASEAN 회원국과 맺은 첫 군수지원 협력 틀이라고 설명했다. 양해각서가 곧바로 상시 배치나 공동작전을 뜻하지는 않으며, 실제 사용은 후속 약정과 요청에 달려 있다. [S015]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "12월 16일 최종변론 · 12월 17일 적격 의원 수·표결 · PH–VN 이행약정"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Changi Airport Group은 지원용 클라우드 시스템 침해로 약 170만 명의 예약·여권 관련 정보가 영향을 받았다고 10일 밝혔다. 침해는 6일 탐지됐다. 은행정보와 핵심 공항 운영시스템은 포함되지 않았고 운항도 정상이라는 것이 회사 설명이다. 사고의 규모는 크지만 여객정보 유출과 관제·보안 운영망 침해를 동일시할 근거는 없다. [S006]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "침입경로·체류기간 · 개인별 통지와 감독기관 조사 결과"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "의회는 10일 18명 각료를 상대로 한 불신임 토론을 마쳤다. 각료별 표결은 11일 오전 10시(현지시간)로 예정됐다. 총리의 방어 발언과 야당의 손실 추정은 정치적 주장이고, 실제 책임 여부는 표결 결과와 감사·수사자료를 별도로 봐야 한다. [S003]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "18명 각료별 찬반 · 연정 이탈 여부와 후속 개각"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-four-layer"
+   ],
+   "paragraphs": [
+    {
+     "label": "1층 · 정치·제도",
+     "text": "국회가 확정한 2027년 국가예산은 세입 3,334조3,380억동, 지출 4,073조9,350억동, 적자 739조5,970억동으로 GDP의 4.5%다. 12월 10일 ISEAS 목록에 다시 등장했지만 의결일은 11월 9일이다. 이번 호에서는 새 사건으로 부풀리지 않고, 2027년 정책 여력의 기준선으로만 사용한다. [S017]"
+    },
+    {
+     "label": "2층 · 경제·통상",
+     "text": "베트남과 미국은 9일 상호관세 협상을 마쳤다고 발표했지만 공동 관세표, 서명문, 발효일은 마감까지 공개되지 않았다. ‘협상 완료’와 ‘협정 발효’ 사이에 법률검토·서명·국내 절차가 남을 수 있다. 기업의 원산지·품목별 부담은 최종 부속서가 나온 뒤 계산해야 한다. [S018]"
+    },
+    {
+     "label": "3층 · 산업·기술",
+     "text": "하노이 방산박람회가 10일 개막해 280개 외국 기업이 참가했다. 미국·러시아·중국·유럽·인도계 업체가 함께 전시하는 장면은 공급자 선택지가 넓다는 뜻이지만 구매계약이나 기술이전을 증명하지는 않는다. 베트남 기업의 부품 공급, 공동생산, 시험인증이 실제 계약서에 얼마나 들어가는지가 산업정책의 다음 측정점이다. [S016]"
+    },
+    {
+     "label": "4층 · 외교·안보",
+     "text": "필리핀과 체결한 군수지원 양해각서는 해양안보·재난대응·군의료 등에서 물자와 서비스를 지원할 틀을 만든다. 남중국해 이해가 겹치는 두 나라가 협력을 제도화했지만, 적용 범위와 비용정산, 기지·항만 사용 조건은 후속 문서가 필요하다. 방산박람회의 다변화와 양자 군수지원은 서로 관련된 외교환경에 놓여 있으나 하나의 패키지로 발표된 것은 아니다. [S015·S016]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN 자체 동향",
+   "title": null,
+   "countries": [],
+   "issue_ids": [
+    "asean-connectivity"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ASEAN 사무총장은 10일 연결성 포럼에서 디지털·AI 기반 스마트시티, 회복력 있는 공급망, 국경간 에너지 협력을 세 축으로 제시했다. 연설은 2027년 이후 협력 의제를 제안한 것이며, 예산·사업자·착공일이 확정된 신규 프로젝트 목록은 아니다. 국가별 데이터센터·전력망 사업을 이 연설만으로 ASEAN 공동사업으로 분류해서는 안 된다. [S024·S025]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 노동·사회정책·소비",
+   "title": null,
+   "countries": [
+    "ID",
+    "LA",
+    "MY"
+   ],
+   "issue_ids": [
+    "friday-economy"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "인도네시아의 2025년 기대수명은 74.46세지만 건강수명은 65.12세로 9.34년 차이가 난다. 보건부는 검진 확대와 2029년까지 514개 시·군 장비 보급을 추진한다. 기대수명 목표와 실제 건강하게 사는 기간은 다른 지표다. [S021·S022]"
+    },
+    {
+     "label": null,
+     "text": "라오스는 약 25만 명에게 제공하는 학교급식을 2027~2031년 전략으로 넓히려 한다. 발육부진·급성영양실조 수치는 정책 필요성을 말해 주지만, 급식이 개선한 몫을 보이려면 출석률·식단·지역별 성장지표를 같은 학생군에서 추적해야 한다. [S020]"
+    },
+    {
+     "label": null,
+     "text": "말레이시아는 15일 National Ageing Blueprint 2045를 공개할 예정이다. 기존 백서는 돌봄인력 5만 명 양성과 34개 전략·125개 사업을 예고했다. 고령화 지출이 2023년 GDP의 4.1%에서 2050년 7.5%로 늘 수 있다는 전망은 예산 확정액이 아니다. [S039]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "문화유산 주간 동향",
+   "title": "동남아시아 문화유산 주간 동향",
+   "countries": [
+    "KH",
+    "LA",
+    "MM",
+    "ID",
+    "TH",
+    "MY"
+   ],
+   "issue_ids": [
+    "heritage-watch"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "UNESCO 무형문화유산보호협약 제21차 정부간위원회가 11월 30일부터 12월 5일까지 열렸고, 10일 공식 정리자료가 나왔다. 동남아에서는 Traditional Khmer Wedding, Lao Larb, Myanmar Thanakha, Indonesian Tempe, Thai Chud Thai가 대표목록에 새로 올랐고 Mak Yong theatre는 말레이시아 단독 등재에서 인도네시아가 참여하는 공동 등재로 확대됐다. [S032·S033·S034·S035·S036·S037·S038]"
+    },
+    {
+     "label": null,
+     "text": "등재는 전승 공동체와 국가의 보존 약속을 국제목록에 올리는 결정이다. 실제 성과는 전승자 보상, 교육, 지역어 기록, 상업화 통제, 정기보고에서 확인해야 한다. 혼례·음식·화장문화·복식처럼 관광상품화가 쉬운 요소일수록 공동체가 표현방식과 수익배분을 결정할 수 있는지가 중요하다."
+    },
+    {
+     "label": null,
+     "text": "Mak Yong의 공동 등재 확대는 국경을 넘는 문화의 소유권 경쟁을 완화할 수 있다. 다만 공동목록이 자동으로 공동 예산이나 이동 가능한 전승자 프로그램을 만들지는 않는다. 인도네시아·말레이시아가 제출한 보존계획의 역할분담과 첫 공동사업이 다음 확인점이다. [S038]"
+    }
+   ],
+   "table": {
+    "columns": [
+     "국가",
+     "요소",
+     "결정"
+    ],
+    "rows": [
+     [
+      "캄보디아",
+      "Traditional Khmer Wedding",
+      "신규"
+     ],
+     [
+      "라오스",
+      "Larb",
+      "신규"
+     ],
+     [
+      "미얀마",
+      "Thanakha",
+      "신규"
+     ],
+     [
+      "인도네시아",
+      "Tempe",
+      "신규"
+     ],
+     [
+      "태국",
+      "Chud Thai",
+      "신규"
+     ],
+     [
+      "인도네시아·말레이시아",
+      "Mak Yong theatre",
+      "공동 등재 확대"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "29석 무투표 뒤의 53석: Sarawak 선거가 묻는 대표성과 연방 협상력",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-sarawak-2026"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Sarawak 선거의 승패는 후보등록일에 상당 부분 기울었다. Gabungan Parti Sarawak(GPS)은 82석 중 29석을 무투표로 확보했다. 12일 유권자가 표를 던지는 곳은 53개 선거구다. 선거관리위원회 집계로 이 지역의 등록 유권자는 139만2,826명, 후보는 139명이다. GPS가 과반에 도달하려면 13석, 3분의 2 의석에는 26석을 더 얻으면 된다. 29개 의석을 이미 가진 GPS가 모든 경쟁지역에서 같은 강도로 선거운동을 할 유인은 없고, 야권은 제한된 조직과 자원을 몇몇 도시·Dayak 다수 지역에 집중하게 된다. [S007·S008]"
+    },
+    {
+     "label": null,
+     "text": "그렇다고 이번 투표를 결과가 정해진 행사로만 보면 놓치는 정보가 많다. 29개 무투표 당선은 정당 조직력과 후보 조정 능력을 보여 주지만, 경쟁이 사라진 선거구에서는 유권자의 선택과 정권 지지도를 측정할 수 없다. 실제 투표율과 득표차는 53개 지역에만 존재한다. 전체 82석의 의석률을 주민 전체의 지지율로 곧바로 바꾸어 읽어서는 안 되는 이유다. 무투표 당선 지역의 유권자는 주정부 구성에는 포함되지만 이번 투표의 참여율·정당별 득표율 통계에는 나타나지 않는다."
+    },
+    {
+     "label": null,
+     "text": "첫 번째 관찰선은 도시 야권의 잔존 규모다. DAP는 연방정부에서 GPS와 협력하지만 Sarawak에서는 주요 도시 의석을 놓고 경쟁한다. PKR·Amanah·BN·PAS가 출마하지 않은 가운데 야권의 제도적 견제는 DAP와 지역 정당, 무소속 후보의 성적에 더 크게 의존한다. 연방 연정의 협력관계가 주 선거의 경쟁을 없애지는 않았지만 선택지는 이전보다 좁아졌다. DAP가 도시 거점을 지키더라도 GPS의 주의회 지배를 뒤집기는 어렵다. 그러나 예산 심사, 토지·개발사업 공개, 공기업 감독에서 질문을 제기할 최소 의석은 선거 이후 제도의 작동 방식과 직결된다. [S008·S009]"
+    },
+    {
+     "label": null,
+     "text": "두 번째는 Dayak 지역의 대표성이다. ISEAS 분석은 장기집권·농촌 개발과 더불어 Dayak 지도력, 토지와 서비스 접근을 경쟁의 중요한 축으로 짚는다. GPS의 10대 공약에는 인프라·소득·교육과 주권한 확대가 함께 들어갔다. 같은 ‘농촌 개발’이라도 도로·통신망처럼 주정부가 직접 배분하는 사업과 토지권·교육처럼 연방 법제와 예산이 얽힌 사안은 집행 경로가 다르다. 선거 뒤에는 공약의 총액보다 어느 기관이 도로·학교·보건시설을 맡고, 어느 지역에 언제 배정하는지를 봐야 한다. [S009·S010]"
+    },
+    {
+     "label": null,
+     "text": "세 번째는 Malaysia Agreement 1963(MA63)을 둘러싼 연방 협상력이다. Anwar Ibrahim 총리는 16개 우선 과제 가운데 12개가 해결됐다고 말했다. Sarawak 주정부의 관리표는 29개 항목 중 16개 완료, 3개 잠정, 10개 진행 중으로 분류한다. 두 수치는 분모와 관리체계가 달라 서로 모순이라고 단정할 수도, 하나로 합쳐 진척률을 계산할 수도 없다. 연방 발표는 Sabah와 Sarawak을 함께 다루는 우선과제를, 주정부 표는 Sarawak이 관리하는 더 넓은 목록을 가리킨다. 전력·가스·항만·세입 권한이 실제 행정과 재정에 옮겨졌는지 항목별 문서를 확인해야 한다. [S011·S012]"
+    },
+    {
+     "label": null,
+     "text": "이번 선거는 18세 선거권과 자동 유권자등록이 전면 적용되는 첫 Sarawak 주 선거다. 18~39세가 경쟁지역 유권자의 거의 절반이라는 분석도 있다. 젊은 유권자의 참여가 낮으면 확대된 명부가 정치적 대표성으로 이어지지 않는다. 선거관리위원회의 60% 투표율 목표는 운영상의 기준일 뿐이다. 장거리 이동이 필요한 농촌 선거구, 대학·직장 때문에 주 밖에 있는 청년, 도시 지역의 투표율을 나눠야 자동등록의 실제 효과를 볼 수 있다. [S009]"
+    },
+    {
+     "label": null,
+     "text": "개표 뒤 볼 것은 GPS의 승리 여부만이 아니다. 53개 경쟁 의석의 투표율, DAP와 지역 야당의 의석수, 도시·농촌 및 Dayak 지역의 득표차, 무투표 당선 지역과 경쟁지역의 정책배분을 나눠 봐야 한다. 압승이 연방정부와의 협상에서 정치적 정당성을 더해 줄 수는 있어도 MA63 권한이 자동 이전되는 것은 아니다. 반대로 야권이 일부 의석을 지킨다고 연방 협상이 약해진다고 단정할 수도 없다. 실제 변화는 이후 MA63 항목별 이행문서, 주·연방 예산 배분, 항만·전력·가스 규제권을 행사하는 행정명령에서 확인될 것이다."
+    }
+   ],
+   "table": {
+    "columns": [
+     "관찰 항목",
+     "12월 12일 확인값",
+     "이후 정책 판단"
+    ],
+    "rows": [
+     [
+      "경쟁의 실제 범위",
+      "53석 투표율·득표차",
+      "무투표 29석과 분리해 대표성 평가"
+     ],
+     [
+      "야권과 지역대표",
+      "DAP·지역정당·무소속 의석",
+      "주의회 견제 및 Dayak 대표성"
+     ],
+     [
+      "연방 협상력",
+      "GPS 의석과 지역별 표차",
+      "MA63 항목별 이행문서·2027 예산"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "theme",
+   "heading": "Bottom Line",
+   "title": null,
+   "countries": [],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "주말의 판단 기준은 세 가지가 아니라 세 개의 서로 다른 결정이다. Sarawak에서는 53개 경쟁 의석의 투표율과 야권 잔존 규모, 인도네시아·태국에서는 11일 본회의·각료별 표결의 실제 결과, 필리핀에서는 17일 표결에 적용할 적격 의원 수가 남았다. Changi 사고는 침입경로와 통지 범위가 나와야 피해의 깊이를 가늠할 수 있다."
+    }
+   ]
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "2026-12-12",
+     "text": "말레이시아 · Sarawak 53개 경쟁 선거구 투표·개표",
+     "note": "확정"
+    },
+    {
+     "date": "2026-12-13",
+     "text": "말레이시아·필리핀 · Lahad Datu 구금 피의자 7명 구금기간 만료",
+     "note": "현 구금명령 기준"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "말레이시아 · National Ageing Blueprint 2045 공개 예정",
+     "note": "정부 발표 일정"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "필리핀 · Sara Duterte 탄핵 최종변론",
+     "note": "상원 조정 일정"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "필리핀 · 탄핵 표결 및 적격 의원 수·산식 제시",
+     "note": "상원 조정 일정"
+    },
+    {
+     "date": "2027-01-05",
+     "text": "미국·동남아 · Section 301 제안조치 의견제출 마감",
+     "note": "Federal Register 일정"
+    }
+   ],
+   "status": "예정 일정"
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "Sarawak 53개 경쟁 의석의 투표율과 결과",
+  "인도네시아 MPR 부통령 선출 결과",
+  "태국 18명 각료별 불신임 표결",
+  "Changi 침입경로·통지 범위",
+  "필리핀 탄핵 적격 의원 수와 17일 표결"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "MPR Tetapkan Amran Sulaiman dan Sugiono sebagai Calon Wakil Presiden",
+   "publisher": "Majelis Permusyawaratan Rakyat Republik Indonesia",
+   "date": "2026-12-09",
+   "url": "https://mpr.go.id/berita/mpr-ri-tetapkan-amran-sugiono-calon-wakil-presiden"
+  },
+  {
+   "id": "S002",
+   "title": "MPR prepares vice presidential election plenary",
+   "publisher": "ANTARA",
+   "date": "2026-12-10",
+   "url": "https://en.antaranews.com/"
+  },
+  {
+   "id": "S003",
+   "title": "No-confidence debate concludes ahead of December 11 vote",
+   "publisher": "The Nation Thailand",
+   "date": "2026-12-10",
+   "url": "https://www.nationthailand.com/news/politics/40074497"
+  },
+  {
+   "id": "S004",
+   "title": "Senate adjusts schedule for Dec. 17 voting on Sara Duterte impeachment",
+   "publisher": "GMA News",
+   "date": "2026-12-10",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012221/senate-adjusts-schedule-for-dec-17-voting-on-sara-duterte-impeachment/story/"
+  },
+  {
+   "id": "S005",
+   "title": "Palace respects SC ruling on Sara impeachment voting threshold",
+   "publisher": "Philippine News Agency",
+   "date": "2026-12-10",
+   "url": "https://www.pna.gov.ph/article/palace-respects-sc-ruling-on-sara-impeachment-voting-threshold"
+  },
+  {
+   "id": "S006",
+   "title": "Changi Airport cyber breach affects 1.7 million passengers",
+   "publisher": "CNA",
+   "date": "2026-12-10",
+   "url": "https://www.channelnewsasia.com/singapore/changi-airport-cybersecurity-data-passport-6688226"
+  },
+  {
+   "id": "S007",
+   "title": "Sarawak polls: 1,308 polling centres to open Dec 12",
+   "publisher": "The Star / Election Commission",
+   "date": "2026-12-10",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/10/sarawak-polls-1308-polling-centre-to-open-dec-12-involving-28080-personnel-says-ec"
+  },
+  {
+   "id": "S008",
+   "title": "Sarawak polls: GPS secures record 29 seats unopposed",
+   "publisher": "Bernama",
+   "date": "2026-11-28",
+   "url": "https://election.bernama.com/prn/sarawak/2026/news/2640875/sarawak-polls-gps-secures-record-29-seats-unopposed-on-nomination-day/"
+  },
+  {
+   "id": "S009",
+   "title": "A Contest with Little Competition: Battlegrounds, Contenders and Key Contests in Sarawak's 2026 State Election",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-09",
+   "url": "https://www.iseas.edu.sg/articles-commentaries/iseas-perspective/2026-86-a-contest-with-little-competition-battlegrounds-contenders-and-key-contests-in-sarawaks-2026-state-election-by-arnold-puyok/"
+  },
+  {
+   "id": "S010",
+   "title": "GPS unveils manifesto outlining 10 transformational agendas",
+   "publisher": "Bernama",
+   "date": "2026-12-03",
+   "url": "https://election.bernama.com/prn/sarawak/2026/news/2643246/s-wak-polls-gps-unveils-manifesto-outlining-10-transformational-agendas/"
+  },
+  {
+   "id": "S011",
+   "title": "Twelve of 16 MA63 matters resolved, says Prime Minister",
+   "publisher": "Bernama",
+   "date": "2026-12-10",
+   "url": "https://web26.bernama.com/en/general/news.php?id=2646382"
+  },
+  {
+   "id": "S012",
+   "title": "MA63 implementation monitoring update",
+   "publisher": "UKAS Sarawak",
+   "date": "2026-12-10",
+   "url": "https://ukas.sarawak.gov.my/web/subpage/news_view/52506"
+  },
+  {
+   "id": "S013",
+   "title": "Human Rights Council calls on Myanmar to comply fully with international law",
+   "publisher": "United Nations Office at Geneva",
+   "date": "2026-12-07",
+   "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/12/human-rights-council-calls-myanmar-fully-comply-international"
+  },
+  {
+   "id": "S014",
+   "title": "ASEAN Leaders' Review and Decision on the Implementation of the Five-Point Consensus",
+   "publisher": "ASEAN",
+   "date": "2026-11-15",
+   "url": "https://asean.org/asean-leaders-review-and-decision-on-the-implementation-of-the-five-point-consensus-4"
+  },
+  {
+   "id": "S015",
+   "title": "Philippines, Vietnam beef up defense ties with logistics support deal",
+   "publisher": "Philippine News Agency",
+   "date": "2026-12-09",
+   "url": "https://www.pna.gov.ph/article/ph-vietnam-beef-up-defense-ties-with-deal-on-logistics-support"
+  },
+  {
+   "id": "S016",
+   "title": "Vietnam defense expo brings rival suppliers to Hanoi",
+   "publisher": "Associated Press",
+   "date": "2026-12-10",
+   "url": "https://apnews.com/"
+  },
+  {
+   "id": "S017",
+   "title": "Quốc hội thông qua Nghị quyết về dự toán ngân sách nhà nước năm 2027",
+   "publisher": "Ministry of Finance of Viet Nam",
+   "date": "2026-11-09",
+   "url": "https://www.mof.gov.vn/tin-tuc-tai-chinh/tin-tuc-su-kien-8/quoc-hoi-thong-qua-nghi-quyet-ve-du-toan-ngan-sach-nha-nuoc-nam-2027"
+  },
+  {
+   "id": "S018",
+   "title": "Viet Nam, US complete talks on reciprocal trade deal",
+   "publisher": "Government News of Viet Nam",
+   "date": "2026-12-09",
+   "url": "https://en.baochinhphu.vn/viet-nam-us-complete-talks-on-reciprocal-trade-deal-111261209144330163.htm"
+  },
+  {
+   "id": "S019",
+   "title": "Over 1,000 detained in Bokeo online scam compound raid",
+   "publisher": "Lao News Agency (KPL)",
+   "date": "2026-12-10",
+   "url": "https://kpl.gov.la/EN/detail.aspx?id=112204"
+  },
+  {
+   "id": "S020",
+   "title": "National School Meals Strategy 2027–2031",
+   "publisher": "Lao News Agency / World Food Programme",
+   "date": "2026-12-10",
+   "url": "https://kpl.gov.la/detail.aspx?id=112239"
+  },
+  {
+   "id": "S021",
+   "title": "Indonesia targets longer, healthier lives through primary-care reform",
+   "publisher": "CNA",
+   "date": "2026-12-10",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-malaysia-life-expectancy-health-reforms-minister-budi-gunadi-sadikin-6642421"
+  },
+  {
+   "id": "S022",
+   "title": "Indonesia's Healthy Life Expectancy",
+   "publisher": "Ministry of Health, Republic of Indonesia",
+   "date": "2026-11-20",
+   "url": "https://www.badankebijakan.kemkes.go.id/en/page/2/?id=31806&p=show_detail"
+  },
+  {
+   "id": "S023",
+   "title": "Cambodia Public Debt Statistical Bulletin, Vol. 22",
+   "publisher": "Ministry of Economy and Finance of Cambodia",
+   "date": "2026-12-10",
+   "url": "https://mef.gov.kh/download-counter/?post=16733"
+  },
+  {
+   "id": "S024",
+   "title": "Secretary-General of ASEAN delivers keynote at 14th ASEAN Connectivity Forum",
+   "publisher": "ASEAN",
+   "date": "2026-12-10",
+   "url": "https://asean.org/secretary-general-of-asean-delivers-keynote-address-at-the-14th-asean-connectivity-forum/"
+  },
+  {
+   "id": "S025",
+   "title": "Keynote Address for the 14th ASEAN Connectivity Forum",
+   "publisher": "ASEAN",
+   "date": "2026-12-10",
+   "url": "https://asean.org/wp-content/uploads/2026/12/SG-Dr.-Kao-Keynote-Address-for-14th-ASEAN-Connectivity-Forum-10-December-2026_As-Delivered.pdf"
+  },
+  {
+   "id": "S026",
+   "title": "Malaysia targets phantom data-centre demand as AI boom strains power grid",
+   "publisher": "Reuters / MarketScreener",
+   "date": "2026-12-10",
+   "url": "https://www.marketscreener.com/news/malaysia-targets-phantom-data-centre-demand-as-ai-boom-strains-power-grid-ce7850dbdf80ff22"
+  },
+  {
+   "id": "S027",
+   "title": "Malaysia to reclaim unused data centre power allocations",
+   "publisher": "The Edge Malaysia",
+   "date": "2026-12-10",
+   "url": "https://theedgemalaysia.com/node/829204"
+  },
+  {
+   "id": "S028",
+   "title": "BP Batam and PLN prepare energy strategy for data-centre investment",
+   "publisher": "BP Batam",
+   "date": "2026-12-09",
+   "url": "https://ptsp.bpbatam.go.id/en/bp-batam-dan-pln-siapkan-strategi-energi-hadapi-lonjakan-investasi-data-center/"
+  },
+  {
+   "id": "S029",
+   "title": "Batam data centres face protests over water and power supply",
+   "publisher": "CNA",
+   "date": "2026-12-08",
+   "url": "https://www.channelnewsasia.com/asia/batam-data-centres-protests-water-power-supply-6627176"
+  },
+  {
+   "id": "S030",
+   "title": "Hundreds of Papuans protest, call for independence referendum",
+   "publisher": "Al Jazeera",
+   "date": "2026-12-10",
+   "url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum"
+  },
+  {
+   "id": "S031",
+   "title": "Lahad Datu arrests: Sabah east coast safe for visits, says minister",
+   "publisher": "The Star",
+   "date": "2026-12-10",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/10/lahad-datu-arrests-sabah-east-coast-safe-for-visits-says-state-tourism-minister"
+  },
+  {
+   "id": "S032",
+   "title": "21COM wrap-up",
+   "publisher": "UNESCO Intangible Cultural Heritage",
+   "date": "2026-12-10",
+   "url": "https://ich.unesco.org/en/news/21com-wrap-up-13625"
+  },
+  {
+   "id": "S033",
+   "title": "Traditional Khmer wedding",
+   "publisher": "UNESCO Intangible Cultural Heritage",
+   "date": "2026-12-05",
+   "url": "https://ich.unesco.org/en/RL/traditional-khmer-wedding-02325"
+  },
+  {
+   "id": "S034",
+   "title": "Larb, a culinary symbol of Lao cultural identity",
+   "publisher": "UNESCO Intangible Cultural Heritage",
+   "date": "2026-12-05",
+   "url": "https://ich.unesco.org/en/RL/larb-a-culinary-symbol-of-lao-cultural-identity-02409"
+  },
+  {
+   "id": "S035",
+   "title": "Practice of Thanakha culture in Myanmar",
+   "publisher": "UNESCO Intangible Cultural Heritage",
+   "date": "2026-12-05",
+   "url": "https://ich.unesco.org/en/RL/practice-of-thanakha-culture-in-myanmar-02377"
+  },
+  {
+   "id": "S036",
+   "title": "Culture of Tempe",
+   "publisher": "UNESCO Intangible Cultural Heritage",
+   "date": "2026-12-05",
+   "url": "https://ich.unesco.org/en/RL/culture-of-tempe-01970"
+  },
+  {
+   "id": "S037",
+   "title": "Chud Thai: knowledge, craftsmanship and practices",
+   "publisher": "UNESCO Intangible Cultural Heritage",
+   "date": "2026-12-05",
+   "url": "https://ich.unesco.org/en/RL/chud-thai-knowledge-craftsmanship-and-practices-of-the-thai-national-costume-02321"
+  },
+  {
+   "id": "S038",
+   "title": "UNESCO endorses Mak Yong theatre as shared intangible heritage",
+   "publisher": "Ministry of Foreign Affairs of Indonesia",
+   "date": "2026-12-05",
+   "url": "https://kemlu.go.id/en/berita/unesco-sahkan-teater-mak-yong-sebagai-warisan-budaya-takbenda?type=publication"
+  },
+  {
+   "id": "S039",
+   "title": "Malaysia prepares National Ageing Blueprint 2045",
+   "publisher": "Bernama",
+   "date": "2026-12-03",
+   "url": "https://www.bernama.com/en/news.php?id=2642802"
+  },
+  {
+   "id": "S040",
+   "title": "Daily News on Southeast Asia, 10 December 2026",
+   "publisher": "ISEAS Library",
+   "date": "2026-12-10",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261210"
+  }
+ ]
+}
