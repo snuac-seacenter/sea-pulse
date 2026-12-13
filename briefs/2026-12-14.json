@@ -1,0 +1,705 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-14",
+ "weekday": "월",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-14 05:50 KST",
+ "headline": null,
+ "pulse": [
+  "주말의 가장 큰 변화는 선거와 의회 절차가 실제 권력 배치로 이어졌다는 점이다. 인도네시아 MPR은 Andi Amran Sulaiman을 부통령으로 선출했고, Sarawak에서는 Gabungan Parti Sarawak(GPS)이 82석 중 77석을 차지했다. 태국 하원도 Anutin Charnvirakul 총리와 17개 장관에게 신임을 유지했다. 세 사건은 모두 결과가 확정됐지만, 후속 인사와 의회 운영은 이제 시작된다. [S001–S006]",
+  "G20 Miami Summit에서는 베트남–미국 상호무역협정 서명이 14일 예정돼 있다. 미국 무역대표의 설명에 따르면 베트남은 미국산 산업재 관세를 전면 철폐하고 농산물 대부분의 관세도 없앨 계획이다. 다만 이 호 마감 시각에는 서명문이 공개되지 않았고, 미국이 베트남산 상품에 적용할 최종 세율도 새 발언에서 제시되지 않았다. [S010·S011·S013]",
+  "캄보디아와 태국은 국경 재개보다 분쟁해결 절차를 두고 먼저 충돌했다. Hun Manet은 유엔해양법협약(UNCLOS) 강제조정과 양자대화를 병행하겠다고 했지만, Anutin은 강제절차를 제외한 직접 협상으로 진전했다고 설명했다. 어느 쪽도 검문소 재개를 논의하지 않았다는 대목은 일치한다. [S007–S009]",
+  "디지털 분야에서는 싱가포르 Punggol Digital District가 공식 개장했다. 입주율 70%를 넘긴 지구를 AI와 스마트시티 기술의 실증 공간으로 쓰겠다는 구상이다. 같은 주 공개된 ASEAN 디지털 연결성 보고서는 소비자 QR 결제와 상인 정산·환불의 연결성을 구별하며, ‘연결됨’과 ‘실제로 거래가 끝까지 처리됨’ 사이의 간격을 짚었다. [S023–S025]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "vn-us-trade",
+   "issue": "베트남–미국 통상",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "서명 전",
+   "delta": "14일 G20 서명 예정",
+   "next_trigger": "원문·미국 세율·발효일",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-vp-succession",
+   "issue": "인도네시아 부통령",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "직위 확정",
+   "delta": "Andi Amran Sulaiman 선출·취임",
+   "next_trigger": "업무분장·농업장관 후임",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-sarawak-2026",
+   "issue": "Sarawak 주정부",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "정부 구성",
+   "delta": "GPS 77석·Premier 취임",
+   "next_trigger": "새 내각 발표",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-no-confidence",
+   "issue": "태국 불신임",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "표결 완료",
+   "delta": "18명 전원 신임 유지",
+   "next_trigger": "연정 재편·입법 표결",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-kh-border",
+   "issue": "캄보디아–태국 국경",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "외교 협의",
+   "delta": "협상 절차에 상반된 설명",
+   "next_trigger": "공동 발표·JBC 조사",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "ph-budget-2027",
+   "issue": "필리핀 2027 예산",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "조정 중",
+   "delta": "양원협의회 14일 재개",
+   "next_trigger": "12월 23일 비준 목표",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "mm-repatriation",
+   "issue": "미얀마 송환",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "이송·귀환",
+   "delta": "말레이시아발 1,450명 도착",
+   "next_trigger": "보호심사·목적지 이동",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-digital-connectivity",
+   "issue": "ASEAN 디지털 연결",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "이행 평가",
+   "delta": "국경 간 무서류·결제 격차 재확인",
+   "next_trigger": "상인 정산·환불·분쟁처리",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Hun Manet 총리는 12일 UNCLOS 강제조정이 끝날 때까지 절차를 계속하겠다고 밝혔다. 태국과의 직접 협상은 병행할 수 있지만 강제조정이나 기존 육상 경계 합의를 중단하는 대체물이 아니라는 설명이다. 공동경계위원회(JBC)의 측량·획정 작업도 이어가겠다고 했다. 같은 날 Hun Sen 상원의장은 국경 폐쇄가 장기화해도 캄보디아가 버틸 수 있다며 태국 지도부의 반복 발언에 강하게 반발했다. [S007·S009]"
+    },
+    {
+     "label": null,
+     "text": "태국 측 설명은 다르다. Anutin 총리는 캄보디아가 강제절차 없이 양자협상에 나서는 쪽으로 움직였다고 말했다. 양측 모두 검문소 재개가 의제가 아니었다고 했으나, 협상의 법적 틀을 놓고 공개 기록이 맞지 않는다. 공동문서가 나오기 전에는 어느 한쪽의 설명을 합의 내용으로 쓰기 어렵다. [S008]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "양국 공동 발표 또는 외교부 문서 · JBC 회의·현장 측량 일정 · 검문소 운영 공지"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "인도네시아",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "MPR은 11일 비공개 협의 끝에 Andi Amran Sulaiman 농업장관을 부통령으로 선출했다. 경쟁 후보였던 Sugiono가 물러난 뒤 합의 방식으로 결정됐고, Amran은 같은 날 오후 4시 의회 단지에서 취임 선서를 했다. 11월 사임한 Gibran Rakabuming Raka의 후임이 한 달 만에 확정된 셈이다. 후보 확정과 본회의 절차를 다뤘던 지난 호에서 한 단계가 실제로 넘어갔다. [S001·S002]"
+    },
+    {
+     "label": null,
+     "text": "13일 West Java Ciwidey에서 훈련 지원 중이던 육군 Bell-412EP 헬기가 추락해 탑승 군인 7명 가운데 6명이 숨지고 1명이 다쳤다. 육군은 초기에는 사망 2명만 확인했으나 구조가 끝난 뒤 최종 인원을 갱신했다. 원인은 조사 중이다. [S021]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "부통령 업무분장과 농업장관 후임 · 헬기 사고조사 결과와 기체 운용 중단 여부"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "말레이시아",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Sarawak 선거의 최종 결과는 GPS 77석, Democratic Action Party(DAP) 3석, Parti Bangsa Malaysia(PBM) 1석, 무소속 1석이다. GPS의 77석은 후보등록 때 무투표로 확정한 29석과 실제 투표에서 이긴 48석을 합한 수치다. 최종 투표율은 51.98%로 집계됐다. 압도적 의석과 절반가량의 투표 참여를 함께 놓고 봐야 한다. [S003]"
+    },
+    {
+     "label": null,
+     "text": "GPS 의장 Abang Johari Tun Openg은 13일 Yang di-Pertua Negeri 앞에서 Premier로 다시 취임했다. 새 주 내각 명단은 아직 확정되지 않았으며 곧 발표하겠다고 밝혔다. 선거 결과는 분명하지만 내각 인선과 Malaysia Agreement 1963(MA63) 협상팀의 변화는 남아 있다. [S004·S005]"
+    },
+    {
+     "label": null,
+     "text": "Sabah Lahad Datu에서 무기와 함께 붙잡힌 필리핀인 7명의 구금은 16일까지 나흘 연장됐다. 경찰은 무기법과 이민법 위반, 안보 위협 가능성을 조사 중이다. 구금 연장은 수사 기간의 연장이지 기소나 유죄 판단이 아니다. [S020]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "Sarawak 새 내각 명단 · 선거구별 득표·무효표 자료 · Lahad Datu 16일 이후 법원 조치"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "말레이시아에서 해상 송환된 미얀마 국적자 1,450명이 12일 Yangon에 도착했다. 말레이시아 내무부 집계로 남성 1,265명, 여성 152명, 13~17세 남아 26명과 여아 7명이 포함됐다. 말레이시아 정부는 이들을 난민이 아닌 이민법 위반자로 분류했고, 미얀마 관영매체는 귀환 지원 조치로 소개했다. [S018·S019]"
+    },
+    {
+     "label": null,
+     "text": "유엔난민기구와 인권단체는 분쟁과 강제징집 위험 때문에 안전한 귀환 조건을 문제 삼고 있다. 도착 사실과 귀환자의 보호 상태는 별개의 질문이다. 특히 Rakhine 출신 일부가 실제 거주지로 이동할 수 있는지, 난민·비호신청 심사가 이뤄졌는지는 공개 자료만으로 확인되지 않는다. [S018]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "귀환자의 목적지 이동과 구금 여부 · 아동 33명의 보호·가족결합 · 추가 항공 송환 규모"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "2027년 7조2천억페소 예산안을 조정하는 양원협의위원회가 13일 밤 회의를 중단하고 14일 오후 재개하기로 했다. 의회 운영비 등 일부 항목에는 합의했지만 전체 조정은 끝나지 않았다. 하원과 상원은 23일 비준을 목표로 하고 있다. 목표 날짜와 의결 완료는 구별해야 한다. [S016·S017]"
+    },
+    {
+     "label": null,
+     "text": "Sara Duterte 부통령 탄핵 절차는 16일 최종변론, 17일 표결 일정이 남아 있다. 예산 조정과 탄핵 심리가 같은 주에 겹치지만 서로 다른 위원회와 헌정 절차다. 예산 협상의 지연을 탄핵 표 계산으로 연결할 직접 근거는 아직 없다."
+    },
+    {
+     "label": "다음 확인점",
+     "text": "14일 양원협의회 재개 결과 · 16~17일 탄핵 변론·표결 · 23일 예산 비준 여부"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Punggol Digital District가 11일 공식 개장했다. 전체 50ha 가운데 21ha가 개발됐고, 사무공간의 70% 이상이 입주했으며 약 8,000명이 일하고 있다. JTC는 2027년 4월 1만 명을 넘길 것으로 예상한다. 이 지구는 기업·Singapore Institute of Technology·정부기관이 AI, 로봇, 스마트빌딩 기술을 같은 공간에서 시험하는 실증지로 설계됐다. [S023·S024]"
+    },
+    {
+     "label": null,
+     "text": "Lawrence Wong 총리는 13~16일 Miami를 방문해 G20 정상회의에 참석한다. 싱가포르는 G20 회원국이 아니지만 초청국으로 참여한다. 이번 회의 의제에는 신기술 혁신과 에너지 공급망이 포함되며, 양자회담 결과는 마감 뒤 확인 대상이다. [S014]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "Punggol 실증사업의 실제 도입·확산 · G20 양자회담 문서와 후속 협력"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "하원은 11일 Anutin Charnvirakul 총리와 Bhumjaithai 몫 장관 17명 모두에게 신임을 유지했다. 총리 표결은 본인이 실수로 누른 찬성표를 철회해 찬성 345, 반대 148, 기권 6으로 정정됐다. 나머지 장관도 찬성 344~346표를 얻었다. United Thai Nation의 연정 이탈 직후에도 큰 표차가 나온 만큼 다음 쟁점은 이 숫자가 예산·법률안 처리에서 반복되는지다. [S006]"
+    },
+    {
+     "label": null,
+     "text": "재난예방경감국은 미세먼지 악화에 대비해 중부·동부 25개 주지사에게 배출원 통제와 주민 경보를 강화하라고 지시했다. Phitsanulok에는 12일 적색 경보 뒤 휴대전화 재난문자가 발송됐다. 차량 배출 관련 추가 조치는 내각 승인 전 단계다. [S022]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "연정 재구성 및 법안별 표결 · 25개 주의 PM2.5 관측치·단속 실적 · 차량대책 내각 결정"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-four-layer"
+   ],
+   "paragraphs": [
+    {
+     "label": "1층 · 정치·제도",
+     "text": "To Lam 당서기장 겸 국가주석은 12~15일 G20 Miami Summit 참석을 위해 미국을 방문했다. 베트남 정부는 이번 방문의 양자 의제로 상호무역협정 서명 추진을 명시했다. 정상 참석과 협정의 법적 효력은 다르다. 14일 서명문, 국내 승인 절차, 발효 조건이 공개돼야 제도 변화의 범위를 알 수 있다. [S013]"
+    },
+    {
+     "label": "2층 · 경제·통상",
+     "text": "미국 무역대표 Jamieson Greer는 베트남이 미국산 산업재 관세를 0%로 낮추고 농산물 대부분의 관세도 철폐한다고 밝혔다. 2025년 공동 프레임워크에는 미국이 베트남산 원산지 상품에 20% 상호관세를 유지하되 일부 품목을 0%로 조정할 수 있다는 문구가 있다. 이번 발언에서는 미국 측 최종 세율과 품목표가 제시되지 않았다. [S010·S011]"
+    },
+    {
+     "label": "3층 · 산업·기술",
+     "text": "기존 프레임워크에는 미국 안전·배출 기준 차량 수용, 의료기기 허가, 의약품 승인, 지식재산권, 디지털 무역, 국영기업, 수출통제 협력이 들어 있다. 관세표와 별개로 베트남 부처의 시행규정이 필요한 조항들이다. 산업재 무관세만으로 자동차·의약품·데이터 서비스의 실제 시장접근이 즉시 바뀐다고 단정할 수 없다. [S011]"
+    },
+    {
+     "label": "4층 · 대외관계·안보",
+     "text": "USTR의 별도 Section 301 절차는 베트남에 최대 35% 추가 관세를 제안하면서, 상호무역협정이 조사 쟁점에 대응할 경우 20% 세율과 약속을 고려할 수 있다고 적었다. 이는 제안·의견수렴 단계이며 아직 시행 관세가 아니다. G20 서명이 Section 301 절차를 자동 종료한다는 문구도 공개되지 않았다. [S012]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN 자체 동향",
+   "title": null,
+   "countries": [],
+   "issue_ids": [
+    "g20-asean",
+    "asean-digital-connectivity"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Indonesia의 Prabowo Subianto, 싱가포르 Lawrence Wong, 베트남 To Lam이 Miami G20에 참석한다. 세 정상은 각각 국가 의제를 들고 간다. 마감 시점에 확인된 공동 ASEAN 문안은 없다. 다만 에너지 공급망·신기술·규제 부담이라는 미국 의장국 의제가 역내 투자와 디지털 규칙에 직접 닿아 있어, 회의 뒤 양자 발표와 ASEAN 차원의 후속 조율을 분리해 볼 필요가 있다. [S013–S015]"
+    },
+    {
+     "label": null,
+     "text": "IDEAS의 ASEAN Integration Report 2026은 인도네시아·말레이시아·필리핀·싱가포르·베트남을 대상으로 디지털 연결의 실제 마찰을 조사했다. 보고서는 2024년 동남아 플랫폼 거래액의 84%가 Shopee·TikTok Shop·Lazada에 집중됐다고 정리한다. 소비자 QR 연결이 있어도 상인 정산, 환불, 분쟁처리가 국경을 넘어 자동으로 이어지는 것은 아니며, 국가별 무서류 무역 수준도 다르다. 이 보고서는 정책평가 자료이지 ASEAN의 새 합의문이 아니다. [S025]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "경제 포커스 · 디지털·AI",
+   "title": null,
+   "countries": [
+    "SG",
+    "ID",
+    "PH",
+    "VN"
+   ],
+   "issue_ids": [
+    "monday-digital-ai"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "월요일 디지털·AI 포커스의 새 사례는 Punggol Digital District다. 이미 8,000명이 일하는 지구에 기업·대학·공공기관을 함께 배치하고, 로봇·AI·스마트빌딩을 실제 생활권에서 시험한 뒤 확산시키는 구조다. 데이터센터 용량이나 AI 투자액을 늘리는 방식과 달리, 수요자와 규제기관이 같은 장소에서 운영 결과를 확인하는 데 초점이 있다. 50ha 전체가 완성된 것은 아니며 현재 개발 면적은 21ha다. [S023·S024]"
+    },
+    {
+     "label": null,
+     "text": "ASEAN 디지털 연결성 보고서의 무서류 무역 지표에서 인도네시아는 국내 절차 96.30%, 국경 간 절차 66.67%였다. 필리핀과 싱가포르의 국경 간 점수는 각각 83.33%로 제시됐다. 지표는 제도 도입 상태를 비교할 뿐 거래액 증가나 처리시간 단축을 직접 측정하지 않는다. 보고서 자체도 양자 전자상거래 통계 부족과 인터뷰 표본의 비대표성을 한계로 적었다. [S025]"
+    },
+    {
+     "label": null,
+     "text": "두 자료를 함께 보면 실증지구의 현장 운영과 국경 간 규칙 정렬은 서로 다른 정책 층이다. Punggol에서 기술이 작동해도 해외 상인이 결제·환불을 끝까지 처리할 수 있다는 보장은 없다. 향후 ASEAN 디지털경제프레임워크협정(DEFA) 이행에서는 소비자용 연결 수보다 상인 정산, 신원확인, 데이터 이전, 분쟁처리 시간이 더 구체적인 성과지표가 될 수 있다."
+    }
+   ],
+   "table": {
+    "columns": [
+     "비교 항목",
+     "점수",
+     "해석 제한"
+    ],
+    "rows": [
+     [
+      "인도네시아 국내 무서류",
+      "96.30%",
+      "제도 도입"
+     ],
+     [
+      "인도네시아 국경 간",
+      "66.67%",
+      "제도 도입"
+     ],
+     [
+      "필리핀·싱가포르 국경 간",
+      "각 83.33%",
+      "거래성과 아님"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "베트남의 무관세 약속 뒤에 남은 두 겹의 미국 관세",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-us-trade"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "14일 G20에서 예정된 베트남–미국 상호무역협정 서명은 시장접근의 방향을 크게 바꿀 수 있다. 미국 무역대표는 베트남이 미국산 산업재 관세를 모두 없애고 농산물 대부분에도 0%를 적용한다고 밝혔다. 베트남 정부도 To Lam의 Miami 방문 목적에 협정 서명을 포함했다. 그러나 이 호 마감 시점에는 서명 원문과 관세표가 공개되지 않았다. ‘서명 예정’과 ‘발효’ 사이에는 문서 공개, 국내 절차, 시행일이라는 단계가 남아 있다. [S010·S013]"
+    },
+    {
+     "label": null,
+     "text": "비대칭은 숫자보다 구조에서 먼저 드러난다. 2025년 양국 공동 프레임워크는 베트남이 미국 상품 거의 전부에 우대 접근을 제공하는 대신, 미국은 베트남산 원산지 상품에 20% 상호관세를 유지한다고 적었다. 일부 품목은 0%가 될 수 있지만 목록은 별도다. 이번 주 Greer의 설명은 베트남의 양허를 구체화했을 뿐 미국 측 최종 세율과 면제품목을 갱신하지 않았다. 베트남의 0%와 미국의 20%를 한 줄에 놓기 전에 원산지, 품목, 기준세율을 확인해야 한다. [S010·S011]"
+    },
+    {
+     "label": null,
+     "text": "여기에 무역법 301조가 별도 층으로 얹혀 있다. USTR는 11월 베트남의 산업계획, 토지·금융 배분, 노동법 집행, 비시장경제권 투자와 수입, 환적 관리를 문제 삼고 최대 35% 추가 관세를 제안했다. 기존 301조 관세를 차감하고 일부 품목을 예외로 두는 방식이며, 상호무역협정이 조사 쟁점에 대응하면 20% 세율과 약속을 고려할 수 있다고 했다. 현재는 2027년 1월 5일까지 의견을 받는 제안이다. G20 서명만으로 새 관세가 없어졌다고 쓸 수 없는 이유다. [S012]"
+    },
+    {
+     "label": null,
+     "text": "협정의 실제 무게는 비관세 조항에서 더 잘 드러날 수 있다. 2025년 프레임워크에는 미국 안전·배출 기준을 충족한 자동차의 수용, 의료기기·의약품 허가 간소화, 지식재산권, 농산물 증명서, 디지털 무역, 국영기업, 수출통제가 열거돼 있다. 이런 약속은 관세처럼 한 날짜에 일괄 적용되기 어렵다. 베트남의 부처별 고시와 검사 기준, 데이터 규정, 통관 절차가 바뀌어야 기업이 실제 혜택을 본다. 최종 문서가 기존 열거를 의무로 바꿨는지, 아니면 추가 협상 항목으로 남겼는지가 첫 판단 기준이다. [S011]"
+    },
+    {
+     "label": null,
+     "text": "베트남의 수출·외국인투자에 미칠 효과도 아직 방향만 말할 수 있다. 미국 측 20%가 유지되는지, 301조가 별도 부과되는지, 어떤 원산지 규정이 적용되는지에 따라 전자·의류·신발 등 업종별 부담은 달라진다. 제3국 부품 사용과 환적 통제가 강화되면 기업의 증빙 비용이 늘 수 있지만, 공장 이전이나 수출 감소를 미리 확정할 자료는 없다. 품목별 세율표와 예외, 통관지침이 나와야 기업별 노출을 계산할 수 있다."
+    },
+    {
+     "label": null,
+     "text": "베트남 국내에서는 수입 개방의 영향도 품목별로 갈린다. 미국산 기계·항공기·에너지 장비의 관세가 내려가면 설비투자 비용을 낮출 여지가 있지만, 농산물과 가공식품은 검역·유통망·가격 경쟁이 함께 작동한다. 명목 관세가 0%가 되어도 부가가치세, 검사비용, 항만 처리, 유통 마진은 남는다. 반대로 미국 수출기업이 실제로 얻는 접근성은 베트남이 어떤 세번에 즉시 0%를 적용하고 어떤 품목에 전환기간을 두는지에 달려 있다. 전체 산업에 같은 효과가 난다는 식의 계산은 아직 이르다."
+    },
+    {
+     "label": null,
+     "text": "외국인투자 판단에는 관세보다 예측 가능성이 더 직접적으로 작용할 수 있다. 기업은 미국 시장 접근뿐 아니라 베트남의 전력 공급, 토지 사용, 현지 조달, 노동 규정, 데이터 이전을 한꺼번에 본다. USTR의 301조 결정문은 바로 이 국내 제도들을 문제 목록에 올렸다. 최종 협정이 해당 분야의 구체적 시한과 협의기구를 만들면 투자자는 이행 경로를 추적할 수 있다. 선언적 협력 문구에 머물면 35% 제안이 남긴 불확실성도 오래간다. 협정 본문의 의무형 표현과 부속 일정표가 투자 발표보다 먼저 확인돼야 한다. [S011·S012]"
+    },
+    {
+     "label": null,
+     "text": "ASEAN 차원의 의미는 공동 대응보다 국가별 협상 조건의 차이에서 먼저 나타난다. USTR는 베트남뿐 아니라 인도네시아·말레이시아·싱가포르·태국에도 서로 다른 301조 세율과 조정 조건을 제안했다. 각국이 별도 상호무역협정으로 약속을 쌓으면 역내 생산망은 같은 부품을 쓰면서도 다른 원산지·환적 증빙을 요구받을 수 있다. 현재 확인된 것은 미국의 국가별 절차다. ASEAN이 공통 원산지 대응이나 정보공유 장치를 만들었다는 증거는 아직 없다. [S012]"
+    },
+    {
+     "label": null,
+     "text": "다음 확인점은 명확하다. 첫째, 14일 실제 서명된 전문과 부속 관세표. 둘째, 미국의 20% 세율과 0% 품목 목록. 셋째, 301조 의견수렴 뒤의 최종 조치와 두 관세의 중복 방식. 넷째, 베트남 국내 시행문서의 담당 기관과 발효일이다. 이 네 가지가 공개되기 전까지 이번 합의는 큰 방향을 제시한 문서이지, 기업이 계산할 수 있는 완결된 관세 체계는 아니다."
+    }
+   ],
+   "table": {
+    "columns": [
+     "확인 층",
+     "현재 상태",
+     "다음 판단 자료"
+    ],
+    "rows": [
+     [
+      "상호무역협정",
+      "14일 서명 예정",
+      "전문·부속 관세표"
+     ],
+     [
+      "미국 상호관세",
+      "기존 프레임워크 20%",
+      "최종 세율·0% 품목"
+     ],
+     [
+      "Section 301",
+      "최대 35% 제안·의견수렴",
+      "최종 조치·중복 방식"
+     ],
+     [
+      "베트남 국내 이행",
+      "부처별 규정 필요",
+      "담당기관·발효일"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "theme",
+   "heading": "Bottom Line",
+   "title": null,
+   "countries": [],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "확정된 것은 인도네시아 부통령, Sarawak 선거 결과, 태국 불신임 표결이다. 아직 열려 있는 것은 G20 무역협정의 실제 문안, 미국 측 관세와 Section 301의 관계, 캄보디아–태국이 어떤 분쟁해결 절차에 합의했는지다. 다음 판단은 서명식 사진보다 전문·부속표·공동문서에서 나와야 한다."
+    }
+   ]
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "12월 15일",
+     "text": "G20 · 정상회의 둘째 날·양자회담 결과",
+     "note": "공식 발표 확인"
+    },
+    {
+     "date": "12월 16일",
+     "text": "말레이시아 · Lahad Datu 구금 연장 기한",
+     "note": "법원 후속"
+    },
+    {
+     "date": "12월 16일",
+     "text": "필리핀 · Sara Duterte 탄핵 최종변론",
+     "note": "예정"
+    },
+    {
+     "date": "12월 17일",
+     "text": "필리핀 · 탄핵 표결",
+     "note": "예정"
+    },
+    {
+     "date": "12월 23일",
+     "text": "필리핀 · 2027 예산 비준 목표",
+     "note": "목표일"
+    },
+    {
+     "date": "2027년 1월 5일",
+     "text": "미국·ASEAN · Section 301 의견제출 마감",
+     "note": "확정 일정"
+    }
+   ],
+   "status": "예정 일정"
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "베트남–미국 협정 전문과 부속 관세표",
+  "Section 301과 미국 20% 관세의 관계",
+  "Sarawak 새 내각",
+  "캄보디아–태국 공동문서",
+  "필리핀 예산·탄핵 일정"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "MPR Tetapkan Andi Amran Sulaiman Wakil Presiden",
+   "publisher": "Majelis Permusyawaratan Rakyat Republik Indonesia",
+   "date": "2026-12-11",
+   "url": "https://mpr.go.id/berita/mpr-tetapkan-andi-amran-sulaiman-wakil-presiden"
+  },
+  {
+   "id": "S002",
+   "title": "Amran Sulaiman Sworn In as Indonesia’s New Vice President",
+   "publisher": "Badan Komunikasi Pemerintah Republik Indonesia",
+   "date": "2026-12-11",
+   "url": "https://bakom.go.id/en/amran-sulaiman-sworn-in-as-indonesias-new-vice-president/"
+  },
+  {
+   "id": "S003",
+   "title": "Sarawak Election 2026 records 51.98pct voter turnout",
+   "publisher": "DayakDaily / Election Commission figures",
+   "date": "2026-12-13",
+   "url": "https://dayakdaily.com/sarawak-election-2026-records-51-98pct-voter-turnout-with-741613-casting-ballots/"
+  },
+  {
+   "id": "S004",
+   "title": "Abang Johari Sworn In As Premier Of Sarawak",
+   "publisher": "Bernama",
+   "date": "2026-12-13",
+   "url": "https://web26.bernama.com/en/general/news.php?id=2647467"
+  },
+  {
+   "id": "S005",
+   "title": "Sarawak Cabinet Line-up Not Finalised Yet",
+   "publisher": "Bernama",
+   "date": "2026-12-13",
+   "url": "https://www.bernama.com/en/region/news.php?id=2647521"
+  },
+  {
+   "id": "S006",
+   "title": "House backs 18 Bhumjaithai ministers with corrected tally",
+   "publisher": "The Nation Thailand",
+   "date": "2026-12-11",
+   "url": "https://www.nationthailand.com/news/politics/40074515"
+  },
+  {
+   "id": "S007",
+   "title": "Cambodia Reaffirms Commitment to UNCLOS Conciliation",
+   "publisher": "Agence Kampuchea Presse",
+   "date": "2026-12-12",
+   "url": "https://www.vps.akp.gov.kh/post/detail/389464"
+  },
+  {
+   "id": "S008",
+   "title": "Anutin rules out border reopening as Thailand and Cambodia pursue bilateral talks",
+   "publisher": "Khaosod English",
+   "date": "2026-12-12",
+   "url": "https://www.khaosodenglish.com/politics/2026/12/12/anutin-rules-out-border-reopening-as-thailand-and-cambodia-pursue-bilateral-talks/amp/"
+  },
+  {
+   "id": "S009",
+   "title": "Hun Sen Says Cambodia Can Withstand Prolonged Border Closure",
+   "publisher": "Agence Kampuchea Presse",
+   "date": "2026-12-12",
+   "url": "https://www.akp.gov.kh/index.php/post/detail/389471"
+  },
+  {
+   "id": "S010",
+   "title": "Vietnam to cut tariffs on US industrial goods to zero",
+   "publisher": "Reuters / StreetInsider",
+   "date": "2026-12-13",
+   "url": "https://new.streetinsider.com/Reuters/Vietnam%2Bto%2Bcut%2Btariffs%2Bon%2BUS%2Bindustrial%2Bgoods%2Bto%2Bzero,%2BUS%2Btrade%2Bchief%2Bsays/27468788.html"
+  },
+  {
+   "id": "S011",
+   "title": "Joint Statement on United States–Viet Nam Framework for Reciprocal Trade",
+   "publisher": "The White House",
+   "date": "2025-10-26",
+   "url": "https://www.whitehouse.gov/briefings-statements/2025/10/joint-statement-on-united-states-vietnam-framework-for-an-agreement-on-reciprocal-fair-and-balanced-trade/"
+  },
+  {
+   "id": "S012",
+   "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations",
+   "publisher": "Office of the United States Trade Representative",
+   "date": "2026-11-25",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+  },
+  {
+   "id": "S013",
+   "title": "To Lam leaves for G20 Miami Summit",
+   "publisher": "Viet Nam Government News",
+   "date": "2026-12-12",
+   "url": "https://en.baochinhphu.vn/to-lam-leaves-for-g20-miami-summit-111261212084511439.htm"
+  },
+  {
+   "id": "S014",
+   "title": "PM Lawrence Wong to Visit the United States of America",
+   "publisher": "Prime Minister’s Office Singapore",
+   "date": "2026-12-13",
+   "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-to-visit-the-united-states-of-america-dec-2026/"
+  },
+  {
+   "id": "S015",
+   "title": "Tiba di Miami, Presiden Prabowo Siap Suarakan Kepentingan Indonesia di G20",
+   "publisher": "Presiden Republik Indonesia",
+   "date": "2026-12-12",
+   "url": "https://presidenri.go.id/siaran-pers/tiba-di-miami-presiden-prabowo-siap-suarakan-kepentingan-indonesia-di-panggung-g20/"
+  },
+  {
+   "id": "S016",
+   "title": "Bicam on budget adjourns, to resume Monday",
+   "publisher": "GMA News",
+   "date": "2026-12-13",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012522/bicam-on-budget-adjourns-to-resume-monday/story/"
+  },
+  {
+   "id": "S017",
+   "title": "House opens bicameral talks on proposed 2027 national budget",
+   "publisher": "House of Representatives of the Philippines",
+   "date": "2026-12-12",
+   "url": "https://www.congress.gov.ph/media/press-releases/10437"
+  },
+  {
+   "id": "S018",
+   "title": "1,450 Myanmar nationals arrive from Malaysia in second sea-based repatriation",
+   "publisher": "Associated Press",
+   "date": "2026-12-12",
+   "url": "https://apnews.com/article/myamar-malaysia-repatriation-yangon-74398300eedadac698a1d4ffcc6c82ff"
+  },
+  {
+   "id": "S019",
+   "title": "13 December 2026 issue: returnees from Malaysia",
+   "publisher": "The Global New Light of Myanmar",
+   "date": "2026-12-13",
+   "url": "https://www.moi.gov.mm/nlm/13-december-2026"
+  },
+  {
+   "id": "S020",
+   "title": "Remand Extended For Seven Filipinos Detained With Weapons",
+   "publisher": "Bernama",
+   "date": "2026-12-13",
+   "url": "https://web26.bernama.com/en/region/news.php?id=2647638"
+  },
+  {
+   "id": "S021",
+   "title": "Six Indonesian soldiers killed in army helicopter crash",
+   "publisher": "ANTARA",
+   "date": "2026-12-13",
+   "url": "https://en.antaranews.com/news/449783/six-indonesian-soldiers-killed-in-army-helicopter-crash-in-west-java"
+  },
+  {
+   "id": "S022",
+   "title": "Thailand orders 25 provinces to tighten controls on PM2.5 pollution",
+   "publisher": "The Nation Thailand",
+   "date": "2026-12-13",
+   "url": "https://www.nationthailand.com/news/policy/40074592"
+  },
+  {
+   "id": "S023",
+   "title": "Punggol Digital District celebrates official opening",
+   "publisher": "JTC",
+   "date": "2026-12-11",
+   "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/press-releases/punggol-digital-district-celebrates-official-opening-as-singapore-district-level-technology-testbed"
+  },
+  {
+   "id": "S024",
+   "title": "PM Lawrence Wong at the Official Opening of Punggol Digital District",
+   "publisher": "Prime Minister’s Office Singapore",
+   "date": "2026-12-11",
+   "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-official-opening-of-the-punggol-digital-district-dec-2026/"
+  },
+  {
+   "id": "S025",
+   "title": "ASEAN Integration Report 2026: The State of Digital Connectivity in ASEAN",
+   "publisher": "Institute for Democracy and Economic Affairs",
+   "date": "2026-12-10",
+   "url": "https://www.ideas.org.my/wp-content/uploadsv2/2026/12/API_2026_Report_Web.pdf"
+  },
+  {
+   "id": "S026",
+   "title": "Daily News on Southeast Asia – 11 December 2026",
+   "publisher": "ISEAS Library",
+   "date": "2026-12-11",
+   "url": "https://iseas.edu.sg/library/blog/daily-news-alerts/261211"
+  }
+ ]
+}
