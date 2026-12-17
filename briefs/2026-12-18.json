@@ -1,0 +1,907 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-18",
+ "weekday": "금",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-18 04:30 KST",
+ "headline": null,
+ "pulse": [
+  "필리핀 상원 탄핵법원은 17일 Sara Duterte 부통령을 15 대 4, 기권 1로 유죄 판단했다. 판결은 파면과 공직 취임 자격박탈을 함께 명시했다. 탄핵의 헌법적 책임 판단은 끝났지만 형사책임을 확정한 재판은 아니다. 다음 절차는 대통령의 후보 지명과 상·하원의 별도 과반 인준이다. [S002–S005]",
+  "정치 충격과 별개로 Bangko Sentral ng Pilipinas는 정책금리를 25bp 올려 5.75%로 정했다. 11월 물가가 7.4%로 목표범위를 웃돈 상황에서 다섯 번째 연속 인상이다. 후임 부통령을 둘러싼 연합 재편과 가계의 차입비용은 다른 경로로 움직이지만, 2027년 예산·사회정책을 함께 압박한다. [S006]",
+  "인도네시아도 Bank Indonesia가 루피아 방어와 기대인플레이션 관리를 이유로 기준금리를 6.25%로 높였다. 정부는 임금보조, 청년 인턴십, 직업훈련, 주택금융을 준비한다. 통화당국이 환율과 물가를 누르는 동안 내각은 피해가 큰 가계·노동시장에 지원을 좁혀 배치하려는 조합이다. [S007·S008]",
+  "ASEAN–Hong Kong Economic and Trade Centre가 17일 문을 열었다. 사무국은 2025년 양자 상품교역 1,545억4천만달러와 홍콩의 대ASEAN 투자 165억달러를 제시했다. 센터의 존재보다 기업 연결, 규제준수 지원, 실제 투자 성사 건수가 성과를 가를 것이다. [S024·S036]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "ph-vp-vacancy",
+   "issue": "필리핀 부통령 공석",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "헌법상 공석",
+   "delta": "탄핵 유죄·즉시 파면",
+   "next_trigger": "지명·양원 별도 인준",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "ph-rates",
+   "issue": "필리핀 물가·금리",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "통화긴축",
+   "delta": "BSP 25bp 인상, 5.75%",
+   "next_trigger": "12월 물가·2027 경로",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-policy-mix",
+   "issue": "인도네시아 정책조합",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "통화·재정 분업",
+   "delta": "BI 25bp 인상·표적 지원 병행",
+   "next_trigger": "환율·물가·집행액",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-coalition",
+   "issue": "말레이시아 연정",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "정치적 주장",
+   "delta": "총리의 전복 시도 주장, 주체 미공개",
+   "next_trigger": "정당 공식결정·의회 지지",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "mm-rakhine",
+   "issue": "미얀마 라카인",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "당사자 성명",
+   "delta": "AA가 군부의 무장해제 요구 거부",
+   "next_trigger": "공습·교전·협상 채널",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-institutions",
+   "issue": "베트남 법제",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "정책 지시",
+   "delta": "총리가 법·집행 전면 개혁 주문",
+   "next_trigger": "2027 프로젝트·하위규정",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-hk-centre",
+   "issue": "ASEAN–홍콩 센터",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "기관 출범",
+   "delta": "홍콩 현지 센터 개소",
+   "next_trigger": "사업·규제지원 실적",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "heritage-watch",
+   "issue": "문화유산 보존",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "집행 단계 혼재",
+   "delta": "반환·디지털 보존·역사교육 사업",
+   "next_trigger": "복원·접근·교육 성과",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "브루나이",
+   "title": null,
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Brunei Darussalam Central Bank(BDCB)는 17일 277차 단기 이슬람채권 발행을 마쳤다. 발행 이후 BDCB I-Bills 누적 발행액은 BND84억, 17일 기준 잔액은 BND9,750만이었다. 단기 유동성 운용 수치이며 재정지출 확대나 실물투자 성과를 뜻하지 않는다. [S027]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "다음 I-Bills 만기·낙찰금리 · 통화·유동성 지표와의 연계"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Hun Manet 총리는 산업전환을 위한 여덟 가지 우선방향으로 국내 공급망, 숙련인력, 시장 다변화와 지속가능 생산을 제시했다. 이는 정부의 정책 방향 발표다. 사업별 예산, 시행령, 기업투자와 생산성 실적은 아직 별도 확인이 필요하다. [S026]"
+    },
+    {
+     "label": null,
+     "text": "문화 분야에서는 개인 소장자가 보유하던 Khmer 유물 네 점이 UNESCO 중재를 거쳐 반환됐다. National Museum에서 복원·보존을 거친 뒤 공개될 예정이다. 소유권 이전과 복원·전시는 서로 다른 단계다. [S030]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "산업정책 2026–2035 확정본·예산 · 반환 유물 복원·전시 일정"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "인도네시아",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Bank Indonesia는 16일 기준금리를 25bp 올려 6.25%로 정했다. 예금·대출창구 금리는 각각 5.50%, 7.00%가 됐다. 2027년 물가 목표 2.5±1%와 루피아 방어가 결정의 근거다. 11월 소비자물가 3.01%, 11월 말 외환보유액 1,479억달러, 16일 JISDOR 환율 18,417루피아는 서로 다른 기준일의 지표다. [S007]"
+    },
+    {
+     "label": null,
+     "text": "내각은 임금보조, 15만 명 규모 인턴십, 30만 명 직업훈련, 5만 명 주택금융 지원을 준비했다. 발표된 대상 수가 실제 수혜자나 집행률은 아니다. 금리 인상이 전면적 긴축이라면 이 조치들은 구매력과 고용 전환에 초점을 둔 표적 완충장치다. [S008]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "월별 루피아·물가 · 지원 예산·법적 근거·실제 수혜자 · BI 2027 금리 경로"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "라오스",
+   "title": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "라오스 당국은 16일 중국인 사이버범죄 혐의자 192명을 Boten 국경에서 중국 경찰에 인계했다. 이들의 체포 시점과 개별 혐의는 공개되지 않았다. 인계 자체와 유죄 판단을 구별해야 한다. [S010]"
+    },
+    {
+     "label": null,
+     "text": "AMRO는 전력 수출국인 라오스가 수송용 정제연료를 거의 전량 수입한다는 구조를 짚었다. 유가 상승은 운송비, 외화수요, 환율과 물가를 거쳐 국내에 전달된다. 발전량이 늘어도 수송 부문의 연료의존이 줄지 않으면 에너지 안보는 자동으로 개선되지 않는다. [S009]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "192명 사건기록·적용법 · 연료수입량·전력수출대금 · 유가의 물가 전가율"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "말레이시아",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Anwar Ibrahim 총리는 17일 최근 정부를 바꾸려는 이른바 ‘뒷문’ 시도가 있었지만 관련 정당의 다수 지지를 얻지 못해 실패했다고 말했다. 정당과 인물을 공개하지 않았고, UMNO·GPS·GRS 지도부는 현 연립정부 지지에 변화가 없다는 취지의 입장을 냈다. 확인된 사실은 총리의 주장과 정당 반응까지다. [S011·S012]"
+    },
+    {
+     "label": null,
+     "text": "Malaysiakini 말레이어판과 The Edge Malaysia의 최신 정치·경제·기업·AI·사회 기사를 각각 검색했다. The Edge가 전한 데이터센터 요건에는 전력사용효율 1.4~1.7, 재생에너지 최소 30%, 물사용효율 상한과 고객 검증이 포함된다. 투자승인액, 최대 전력수요, 실제 부하와 가동률은 같은 수치가 아니다. [S013]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "정당별 공식 의결·의원 서명 · 데이터센터 준수보고서·실제 부하 · Merdeka Center 원자료"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Arakan Army(AA)는 Min Aung Hlaing의 무장투쟁 중단 요구를 거부하고 군의 공습과 민간인 공격 중단이 먼저라고 주장했다. AA의 입장과 피해 주장은 독립 조사 결과가 아니다. 다만 Rakhine에서 무장해제 요구가 협상 진전으로 이어지지 않았다는 점은 두 현지 보도에서 일치한다. [S015·S016]"
+    },
+    {
+     "label": null,
+     "text": "ASEAN의 5개항 합의는 폭력 중단, 대화, 특사 중재와 인도지원을 묶는다. 당사자들의 공개 발언이 더 강경해진 상황에서 실무 관여가 정상화로 넘어가려면 폭력 감소와 특사 접근의 검증자료가 먼저 필요하다. [S017]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "공습·교전 독립 확인 · 특사 면담 대상·접근지역 · AA·군부의 협상 채널"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "상원 탄핵법원은 17일 Sara Duterte를 유죄 판단하고 파면과 공직 취임 자격박탈을 선고했다. 표결은 유죄 15, 무죄 4, 기권 1이었다. 헌법 제11조 3항의 탄핵판결은 형사재판의 유죄 판결을 대신하지 않는다. [S002·S003]"
+    },
+    {
+     "label": null,
+     "text": "헌법 제7조 9항에 따르면 대통령은 현직 상원의원이나 하원의원 가운데 후임을 지명하고, 두 원은 따로 전체 구성원 과반으로 인준한다. 자동 승계나 단독 임명이 아니다. 대통령은 수일 내 지명하겠다고 밝혔지만 후보와 표결 일정은 확정되지 않았다. 같은 날 BSP의 5.75% 금리 결정도 정치절차와 별도로 가계·기업의 금융비용에 반영된다. [S004–S006]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "대통령 지명서 · 상·하원 별도 표결 · 대법원 청원 제기 여부 · 12월 물가"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Lawrence Wong 총리의 Ottawa 방문에서 양국은 경제동반자 프레임워크를 교환했다. 에너지·식량안보, 신기술, 공급망을 포함하며 원자력협력협정과 조세협정 개정은 ‘실질 타결’ 단계다. 서명·비준·발효와는 다르다. Singapore는 2027년 Ottawa에 상주 High Commission을 열 계획이다. [S023]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "원자력협정 최종 서명 · 조세협정 개정문 · 2027 공관 개설"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Thaksin Shinawatra의 사면 신청은 심사소위원회가 기준 미달 의견을 냈다는 보도가 나왔지만, 전체 Committee on Promoting a Peaceful Society의 최종 결정은 공개되지 않았다. 전체 위원회는 20일께 관련 신청을 검토할 예정이었다. 소위원회 권고를 사면 거부의 최종 행정처분으로 쓰기 어렵다. [S028]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "12월 20일 전체위원회 개최·결정문 · 적용 기준·대상 사건 · 본인 측 후속 신청"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "동티모르",
+   "title": null,
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Xanana Gusmão 총리는 홍콩에서 John Lee 행정장관을 만나 투자와 2029년 ASEAN 의장국 준비를 논의했다. ASEAN 사무총장과의 별도 면담에서는 공동체 구축과 대외관계를 협의했다. 회담과 투자계약은 구분된다. [S025·S034·S035]"
+    },
+    {
+     "label": null,
+     "text": "역사교육에서는 국립대학 최초의 History Department 설립, 4만 건이 넘는 기록물 디지털화, 700명 이상 교원 연수가 진행됐다. 첫 학부생은 2027년 1월 입학할 예정이다. [S033]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "홍콩 투자 MOU·계약 · 2029 의장국 준비계획 · 역사학과 입학·아카이브 공개"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-institutions"
+   ],
+   "paragraphs": [
+    {
+     "label": "1층 · 국정·법제",
+     "text": "Le Minh Hung 총리는 17일 법무부문 회의에서 제도와 법 집행의 전면 개혁, 정책심사의 객관성·독립성 강화, 하위 시행규정 지연 방지를 주문했다. 2026년 법률·결의안 74건 처리와 7월 이후 지연문서가 없었다는 수치는 정부 측 집계다. 2027년 세 개 중점 프로젝트는 지시 이후의 설계·예산·공개 여부를 따로 봐야 한다. [S018·S019]"
+    },
+    {
+     "label": "2층 · 산업·기업",
+     "text": "재무부는 상장기업의 ESG 공시를 서술형 보고에서 중요 이슈·위험·영향을 계량하는 방식으로 바꾸는 초안을 제시했다. ‘준수 또는 설명’ 원칙과 2027 회계연도 적용이 거론됐지만, 대체 시행규칙은 아직 최종 공포 전이다. 기업 포럼의 수상·선언과 법적 공시의무를 섞지 않았다. [S020·S021]"
+    },
+    {
+     "label": "3층 · 대외경제",
+     "text": "미국과 베트남은 14일 상호·공정·균형무역 협정의 협상 종결을 담은 공동성명에 서명했다. 협정 본문과 최종 관세표, 원산지 규칙, 발효 통지는 아직 공개되지 않았다. 공동성명은 협정 본서명·비준·시행과 다른 단계이며, 별도 Section 301 제안조치와의 관계도 문서가 필요하다. [S022]"
+    },
+    {
+     "label": "4층 · 사회·지식기반",
+     "text": "베트남 기관들은 UNESCO의 유리건판 보존 훈련에 참여했다. 역내 8개 기관이 약 3만3천 장의 위험 자료를 다루며 세척·목록화·디지털화 기술을 공유한다. 문화기억의 디지털 전환은 장비 구매보다 보존표준, 메타데이터, 장기 저장과 공개 접근이 성과를 가른다. [S031]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN·대외관계",
+   "title": null,
+   "countries": [
+    "MY",
+    "KH",
+    "TL"
+   ],
+   "issue_ids": [
+    "asean-hk-centre"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ASEAN–Hong Kong Economic and Trade Centre가 17일 Hong Kong에서 개소했다. ASEAN 사무총장은 2025년 상품교역 1,545억4천만달러와 홍콩의 대ASEAN 투자 165억달러를 근거로 디지털경제·녹색산업·공급망 협력을 제시했다. 센터는 사무국과 같은 정부간 의사결정기구가 아니라 기업 연결과 시장진입을 돕는 플랫폼이다. 규제지원 건수, 투자 성사액, 회원국별 이용이 공개돼야 제도적 성과를 평가할 수 있다. [S024·S036]"
+    },
+    {
+     "label": null,
+     "text": "말레이시아와 캄보디아 국방장관은 훈련·방산·역량강화 협력을 논의하고 ADMM·ADMM-Plus의 역할을 강조했다. 보도에는 새 국방협력 MOU 서명이 확인되지 않는다. 양자 회담과 ASEAN 차원의 합의는 별도 기록으로 남겨야 한다. [S014]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": null,
+   "countries": [
+    "MY",
+    "VN",
+    "PH"
+   ],
+   "issue_ids": [
+    "ai-controls"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "RSIS 기고는 미국과 중국의 연산·반도체 통제가 동남아 데이터센터의 고객확인, 장비조달, 클라우드 상호운용성에 비용을 더할 수 있다고 전망했다. 이는 분석자의 시나리오이지 투자취소나 ASEAN 공동정책을 확인한 자료는 아니다. 국가별 허가조건과 실제 계약 변경을 확인해야 한다. [S029]"
+    },
+    {
+     "label": null,
+     "text": "말레이시아의 데이터센터 요건은 전력·물·재생에너지 기준과 고객 검증을 한데 묶는다. 전력사용효율 목표를 충족했다고 해서 최종사용자 위험이나 계통부담이 해소되는 것은 아니다. 반대로 미국 규제의 존재만으로 승인된 모든 투자가 좌초했다고 볼 수도 없다. [S013·S029]"
+    },
+    {
+     "label": null,
+     "text": "베트남의 ESG 공시 초안과 법제 개편은 데이터 품질·감사 가능성이라는 공통 과제를 갖지만 서로 다른 정책이다. AI·디지털 투자 확대가 국내 공급자와 노동생산성으로 이어지는지는 기업별 조달, 인력, 전력사용과 부가가치 자료로 검증해야 한다. [S018·S021]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "금요일 경제 포커스 · 노동·사회정책·소비",
+   "title": "금리 인상과 표적 구매력 지원",
+   "countries": [
+    "ID",
+    "PH",
+    "KH"
+   ],
+   "issue_ids": [
+    "id-policy-mix",
+    "ph-rates"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "금요일 경제 포커스는 노동·사회정책·소비에 맞췄다. 인도네시아의 금리 인상은 수입물가와 환율 기대를 겨냥하지만, 주택금융과 기업 차입비용도 높인다. 정부가 내놓은 임금보조·인턴십·직업훈련·주택지원은 부담이 큰 집단을 겨냥한 보완책이다. 계획 인원과 지급 완료 인원은 분리해 추적한다. [S007·S008]"
+    },
+    {
+     "label": null,
+     "text": "필리핀에서는 BSP가 2026년 누적 150bp를 올렸다. 11월 물가 7.4%와 2~4% 목표 사이의 간극이 결정 배경이다. 정치권이 부통령 후임 인준에 집중하더라도 식품·에너지 가격과 고금리가 가계소비를 누르는 경로는 사라지지 않는다. 2027년 예산의 현금지원·임금·고용사업이 실제 구매력을 얼마나 보완하는지가 다음 지표다. [S006]"
+    },
+    {
+     "label": null,
+     "text": "캄보디아의 산업전환 발표는 숙련인력과 국내 공급망을 강조했다. 교육·훈련 예산, 기업의 중간재 현지조달, 물류·에너지 비용이 뒤따르지 않으면 정책 제목만 남을 수 있다. LDC 졸업 준비와 산업고도화가 같은 일정으로 집행되는지도 사업별 문서로 확인해야 한다. [S026]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "문화유산 주간 동향",
+   "title": "반환에서 디지털 보존까지",
+   "countries": [
+    "KH",
+    "ID",
+    "MM",
+    "VN",
+    "TL"
+   ],
+   "issue_ids": [
+    "heritage-watch"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "캄보디아에는 Khmer 유물 네 점이 UNESCO 중재로 돌아왔다. 반환은 완료됐지만 복원과 전시는 다음 단계다. 소장 이력과 보존처리 기록 공개가 provenance 연구의 기반이 된다. [S030]"
+    },
+    {
+     "label": null,
+     "text": "캄보디아·인도네시아·미얀마·베트남 등 8개 기관은 약 3만3천 장의 유리건판 자료를 보존하는 지역 훈련에 참여했다. Yogyakarta의 Museum Sonobudoyo에서는 세척과 디지털화가 진행됐다. 전체 수량은 사업 대상 모수이며 공개 완료 건수가 아니다. [S031]"
+    },
+    {
+     "label": null,
+     "text": "인도네시아 Kasepuhan Gelaralam 공동체는 벼 재배 지식과 의례를 디지털 기록으로 남기는 사업을 진행했다. 공동체 지식의 공개 범위와 데이터 소유권, 청년 전승이 후속 과제다. [S032]"
+    },
+    {
+     "label": null,
+     "text": "동티모르는 국립대학 최초의 역사학과, 4만 건이 넘는 기록 디지털화, 700명 이상 교원 연수를 묶어 역사교육 기반을 넓혔다. 첫 학부생 모집과 아카이브 접근정책이 2027년의 실제 성과를 가를 것이다. [S033]"
+    }
+   ],
+   "table": {
+    "title": "결정과 다음 집행",
+    "columns": [
+     "지역",
+     "확인된 변화",
+     "다음 확인"
+    ],
+    "rows": [
+     [
+      "캄보디아",
+      "유물 4점 반환",
+      "복원·전시"
+     ],
+     [
+      "역내",
+      "유리건판 약 3.3만장 사업",
+      "목록화·공개"
+     ],
+     [
+      "인도네시아",
+      "공동체 지식 기록",
+      "권리·전승"
+     ],
+     [
+      "동티모르",
+      "역사교육 기반 확대",
+      "입학·접근"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "필리핀 부통령 공석, 헌법 절차가 권력 재편의 속도를 정한다",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "ph-vp-vacancy"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Sara Duterte의 탄핵 유죄 판결은 필리핀 정치의 쟁점을 ‘파면될 것인가’에서 ‘누가 어떤 연합으로 공석을 채울 것인가’로 옮겼다. 상원 탄핵법원은 17일 15 대 4, 기권 1로 유죄를 선고하고 파면과 공직 취임 자격박탈을 함께 부과했다. 필요한 14표를 한 표 넘겼다. 판결은 즉시 효력이 발생했다는 상원 측 설명이 나왔지만, 형사사건의 유죄나 재산환수까지 결정한 것은 아니다. [S002·S003]"
+    },
+    {
+     "label": null,
+     "text": "후임은 자동 승계하지 않는다. 1987년 헌법 제7조 9항은 대통령이 현직 상원의원 또는 하원의원 가운데 한 명을 지명하고, 상원과 하원이 각각 전체 구성원 과반으로 확인하도록 한다. 두 원의 합동 과반이 아니며 대통령의 단독 임명도 아니다. 헌법에는 지명과 인준을 마칠 구체적 시한이 적혀 있지 않아, 후보 선택과 의회 일정이 공석 기간을 좌우한다. [S004]"
+    },
+    {
+     "label": null,
+     "text": "이 조항은 실제로 한 차례 작동했다. 2001년 Gloria Macapagal-Arroyo 대통령은 상원의원 Teofisto Guingona Jr.를 지명했고, 상원과 하원이 별도 결의로 확인한 뒤 2월 9일 취임했다. 당시 기록은 대통령 지명, 양원 결의, 취임이 각각 문서로 남았음을 보여준다. 2026년에도 같은 순서를 따르되 정당구도와 표결분모는 새로 계산해야 한다. [S037]"
+    },
+    {
+     "label": null,
+     "text": "이 절차는 대통령에게 첫 수를 주지만 결과를 보장하지 않는다. Ferdinand Marcos Jr.는 후보를 고를 수 있고 여당 연합의 규모도 크다. 그러나 후보가 현직 의원이어야 하므로 어느 원에서 뽑느냐에 따라 의석과 지도부 구성이 달라진다. 상원은 하원보다 개인별 정치기반이 강하고, 두 원은 따로 표결한다. 한쪽의 지지를 얻어도 다른 쪽 과반을 넘지 못하면 취임할 수 없다."
+    },
+    {
+     "label": null,
+     "text": "후보 선택에는 2028년 대선 계산이 따라붙는다. 새 부통령은 남은 임기를 채우며 행정부 안에서 전국적 인지도와 자원을 얻게 된다. 그렇다고 지명 자체가 차기 대선 후보 확정은 아니다. 정당 연합, 후보 개인의 독자 기반, 상·하원 인준 과정에서 붙는 조건이 각기 다르다. 대통령이 ‘국가 건설’에 맞는 인물을 찾겠다고 밝힌 것은 선호의 기준일 뿐 후보 발표나 합의의 증거가 아니다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "상원의원을 지명하면 그 원의 빈자리도 정치비용에 들어간다. 2001년에는 Guingona의 상원의석 공석을 별도 선거로 채우는 절차가 뒤따랐다. 하원의원을 선택할 경우에는 지역구 대표 공백과 보궐 절차가 문제가 된다. 새 부통령 한 명을 정하는 표결이 의회 의석, 위원회 구성, 지역구 대표성에 연쇄효과를 낼 수 있는 이유다. [S037]"
+    },
+    {
+     "label": null,
+     "text": "Duterte 진영의 다음 선택도 별도 경로다. 변호인 측에서는 대법원에 certiorari를 청구할 가능성이 언급됐지만 실제 제기 여부와 구제 범위는 확정되지 않았다. 탄핵판결의 정치적 질문, 상원의 재판권, 표결분모를 둘러싼 쟁점이 법원에서 다뤄질 수 있다. 다만 소송 가능성을 곧바로 파면 효력의 정지로 쓰려면 별도 명령이 필요하다. 현재 확인된 상태는 공석이다. [S002–S005]"
+    },
+    {
+     "label": null,
+     "text": "권력 재편을 평가할 때 이름 맞히기보다 표를 세는 편이 낫다. 대통령 지명서가 제출되면 후보의 원소속, 상원의 전체 구성원 과반, 하원의 전체 구성원 과반을 따로 확인해야 한다. 정당 지도부의 지지 선언과 실제 호명표결도 구분된다. 결원으로 생기는 원소속 의석과 위원회 지도부 변화까지 보면 인준의 거래비용을 더 정확히 읽을 수 있다."
+    },
+    {
+     "label": null,
+     "text": "표결 속도도 정치 신호가 된다. 양원이 지명 직후 빠르게 결의하면 Marcos 연합의 조정력이 확인된다. 한 원에서 청문·표결이 지연되거나 후보가 바뀐다면 연합 내부의 차기 대선 이해가 아직 정리되지 않았다는 뜻에 가깝다. 다만 지연의 이유가 법적 검토, 회기 일정, 후보 검증인지 정당 갈등인지 구체적 기록 없이 단정해서는 안 된다."
+    },
+    {
+     "label": null,
+     "text": "정치 일정 밖에서는 물가와 금리가 새 부통령의 정책 공간을 좁힌다. BSP는 같은 날 기준금리를 5.75%로 올렸고, 11월 물가는 7.4%였다. 후임이 경제팀을 직접 지휘하지 않더라도 2027년 예산, 현금지원, 식품·에너지 가격 대응을 둘러싼 연합 내부 협상에 참여하게 된다. 탄핵 이후의 안정성을 주장하려면 인준 속도뿐 아니라 고금리 아래의 가계 부담에도 답해야 한다. [S006]"
+    },
+    {
+     "label": null,
+     "text": "다음 판단 기준은 네 문서다. 대통령의 공식 지명서, 상원과 하원의 별도 표결기록, 대법원에 제출되는 실제 청원과 임시명령, 새 부통령의 포트폴리오가 그것이다. 이 자료가 나오기 전에는 공석의 장기화나 특정 후보의 대선 승계 구도를 확정하기 어렵다. 17일 판결은 한 정치경력의 제약을 확정했지만, 다음 권력배분은 이제 시작됐다."
+    }
+   ],
+   "table": {
+    "title": "공석 충원 단계",
+    "columns": [
+     "단계",
+     "현재",
+     "다음 자료"
+    ],
+    "rows": [
+     [
+      "판결",
+      "15–4–1",
+      "상원 결정문"
+     ],
+     [
+      "지명",
+      "예고",
+      "공식 지명서"
+     ],
+     [
+      "인준",
+      "미개시",
+      "양원 표결"
+     ],
+     [
+      "사법",
+      "가능성",
+      "실제 청원·명령"
+     ]
+    ]
+   }
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "2026-12-20",
+     "text": "태국 · 사면 관련 전체위원회 검토 예정",
+     "note": "개최·결정문 확인"
+    },
+    {
+     "date": "2026-12-21",
+     "text": "미국·AI · BIS 규정의 운송 중 이전 조항 적용",
+     "note": "적용범위 확인"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "필리핀 · BSP Monetary Policy Report IV 예정",
+     "note": "전망·금리경로"
+    },
+    {
+     "date": "2026-12-25",
+     "text": "캄보디아 · 7-Eleven 영업 종료 예정",
+     "note": "실제 종료·고용"
+    },
+    {
+     "date": "2027-01-05",
+     "text": "미국·동남아 · Section 301 제안조치 의견 마감",
+     "note": "확정 관세 아님"
+    },
+    {
+     "date": "2027-01-08",
+     "text": "캄보디아 · 8 Star Sportswear 폐업 예정",
+     "note": "보상·재취업"
+    },
+    {
+     "date": "2027-01-19",
+     "text": "미국·AI · BIS 원격연산 규정 의견 마감",
+     "note": "최종규정 후속"
+    }
+   ],
+   "status": "예정 일정"
+  }
+ ],
+ "bottom_line": [
+  "필리핀의 다음 고비는 후보 이름보다 양원 별도 과반을 입증하는 표결기록이다. 인도네시아와 필리핀의 금리 인상이 물가를 누르는 동안 표적 지원이 실제 수혜자에게 도달하는지도 함께 봐야 한다. ASEAN–홍콩 센터와 이번 주 문화유산 사업은 출범·반환 자체보다 2027년의 이용·복원·접근 실적이 남아 있다."
+ ],
+ "watch_next": [
+  "필리핀 대통령 지명서와 양원 별도 표결",
+  "인도네시아 지원 예산·실제 수혜자",
+  "말레이시아 정당 공식결정",
+  "ASEAN–홍콩 센터 사업실적",
+  "문화유산 복원·공개 일정"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "Daily News on Southeast Asia – 17 December 2026",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-17",
+   "url": "https://iseas.edu.sg/library/blog/daily-news-alerts/261217"
+  },
+  {
+   "id": "S002",
+   "title": "Senate court convicts VP Sara, bars her from public office",
+   "publisher": "Philippine News Agency",
+   "date": "2026-12-17",
+   "url": "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office"
+  },
+  {
+   "id": "S003",
+   "title": "Sara Duterte found guilty, 15 votes oust VP",
+   "publisher": "GMA News",
+   "date": "2026-12-17",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+  },
+  {
+   "id": "S004",
+   "title": "The Constitution of the Republic of the Philippines",
+   "publisher": "Official Gazette of the Philippines",
+   "date": "1987-02-02",
+   "url": "https://officialgazette.gov.ph/constitutions/1987-constitution/"
+  },
+  {
+   "id": "S005",
+   "title": "Philippine Senate convicts Vice President Sara Duterte in impeachment trial",
+   "publisher": "Associated Press",
+   "date": "2026-12-17",
+   "url": "https://apnews.com/article/3e24aae8219f869dcdb1104a45ee12f8"
+  },
+  {
+   "id": "S006",
+   "title": "BSP tightens policy for fifth straight meeting",
+   "publisher": "GMA News / Bangko Sentral ng Pilipinas",
+   "date": "2026-12-17",
+   "url": "https://www.gmanetwork.com/news/money/economy/1012965/bsp-tightens-policy-for-5th-straight-meeting/story/"
+  },
+  {
+   "id": "S007",
+   "title": "BI-Rate Raised 25bps to 6.25%",
+   "publisher": "Bank Indonesia",
+   "date": "2026-12-16",
+   "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx"
+  },
+  {
+   "id": "S008",
+   "title": "Government prepares wage subsidy, internship and housing incentives",
+   "publisher": "Cabinet Secretariat of Indonesia",
+   "date": "2026-12-08",
+   "url": "https://setkab.go.id/en/govt-prepares-wage-subsidy-internship-and-housing-incentives-to-support-purchasing-power/"
+  },
+  {
+   "id": "S009",
+   "title": "Power Exporter, Fuel Importer: Lao PDR's Energy Security Challenge",
+   "publisher": "AMRO",
+   "date": "2026-12-16",
+   "url": "https://www.amro-asia.org/power-exporter-fuel-importer-lao-pdrs-energy-security-challenge"
+  },
+  {
+   "id": "S010",
+   "title": "Laos hands over 192 cybercrime suspects to China",
+   "publisher": "The Laotian Times",
+   "date": "2026-12-17",
+   "url": "https://laotiantimes.com/2026/12/17/laos-hands-over-192-cybercrime-suspects-to-china-amid-scam-crackdown"
+  },
+  {
+   "id": "S011",
+   "title": "Anwar dedah cubaan tebuk atap gagal",
+   "publisher": "Malaysiakini (Bahasa Melayu)",
+   "date": "2026-12-17",
+   "url": "https://www.malaysiakini.com/my"
+  },
+  {
+   "id": "S012",
+   "title": "Anwar says bid to topple government failed",
+   "publisher": "The Edge Malaysia / Bernama",
+   "date": "2026-12-17",
+   "url": "https://theedgemalaysia.com/"
+  },
+  {
+   "id": "S013",
+   "title": "MITI tightens data-centre requirements and customer verification",
+   "publisher": "The Edge Malaysia",
+   "date": "2026-12-17",
+   "url": "https://theedgemalaysia.com/node/829204"
+  },
+  {
+   "id": "S014",
+   "title": "Malaysia and Cambodia discuss defence cooperation",
+   "publisher": "Bernama",
+   "date": "2026-12-17",
+   "url": "https://www.bernama.com/en/general/news.php?id=2649132"
+  },
+  {
+   "id": "S015",
+   "title": "Arakan Army rejects Myanmar regime boss demand to lay down arms",
+   "publisher": "The Irrawaddy",
+   "date": "2026-12-17",
+   "url": "https://www.irrawaddy.com/news/burma/arakan-army-rejects-myanmar-regime-boss-demand-to-lay-down-arms.html"
+  },
+  {
+   "id": "S016",
+   "title": "Arakan Army response to disarmament demand",
+   "publisher": "Narinjara",
+   "date": "2026-12-17",
+   "url": "https://www.narinjara.com/news/detail/6b22c8563d381afddf65fb53"
+  },
+  {
+   "id": "S017",
+   "title": "Review and Decision on the Implementation of the Five-Point Consensus",
+   "publisher": "ASEAN",
+   "date": "2026-11-15",
+   "url": "https://asean.org/"
+  },
+  {
+   "id": "S018",
+   "title": "PM urges turning institutions into driving force and competitive advantage",
+   "publisher": "VietnamPlus",
+   "date": "2026-12-17",
+   "url": "https://en.vietnamplus.vn/pm-urges-turning-institutions-into-driving-force-resource-national-competitive-advantage-post357353.vnp"
+  },
+  {
+   "id": "S019",
+   "title": "Prime Minister requests comprehensive legal and enforcement reform",
+   "publisher": "Nhan Dan",
+   "date": "2026-12-17",
+   "url": "https://en.nhandan.vn/"
+  },
+  {
+   "id": "S020",
+   "title": "ESG implementation supports long-term competitiveness",
+   "publisher": "Government News of Viet Nam",
+   "date": "2026-12-16",
+   "url": "https://baochinhphu.vn/thuc-hien-esg-tao-dong-luc-nang-cao-nang-luc-canh-tranh-dai-han-102261216170833597.htm"
+  },
+  {
+   "id": "S021",
+   "title": "Draft ESG disclosure approach for the securities market",
+   "publisher": "Ministry of Finance of Viet Nam",
+   "date": "2026-12-11",
+   "url": "https://www.mof.gov.vn/tin-tuc-tai-chinh/thoi-su/thi-truong-chung-khoan-sau-nang-hang-ap-luc-nang-chat-luong-de-don-dong-von-dai-han"
+  },
+  {
+   "id": "S022",
+   "title": "Joint Statement on a U.S.–Viet Nam Agreement on Reciprocal, Fair, and Balanced Trade",
+   "publisher": "White House",
+   "date": "2026-12-14",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
+  },
+  {
+   "id": "S023",
+   "title": "Official Visit of Prime Minister Lawrence Wong to Canada",
+   "publisher": "Ministry of Foreign Affairs Singapore",
+   "date": "2026-12-16",
+   "url": "https://www.mfa.gov.sg/"
+  },
+  {
+   "id": "S024",
+   "title": "Grand Opening of the ASEAN-Hong Kong Economic and Trade Centre",
+   "publisher": "ASEAN Secretariat",
+   "date": "2026-12-17",
+   "url": "https://asean.org/secretary-general-of-asean-delivers-special-remarks-at-the-grand-opening-ceremony-of-the-asean-hong-kong-economic-and-trade-centre/"
+  },
+  {
+   "id": "S025",
+   "title": "Secretary-General meets the Prime Minister of Timor-Leste",
+   "publisher": "ASEAN Secretariat",
+   "date": "2026-12-17",
+   "url": "https://asean.org/secretary-general-of-asean-holds-a-pull-aside-meeting-with-the-prime-minister-of-the-democratic-republic-of-timor-leste/"
+  },
+  {
+   "id": "S026",
+   "title": "PM outlines eight priorities for Cambodia's industrial transformation",
+   "publisher": "Agence Kampuchea Presse",
+   "date": "2026-12-17",
+   "url": "https://www.akp.gov.kh/index.php/post/detail/389936"
+  },
+  {
+   "id": "S027",
+   "title": "Successful issuance of BDCB Islamic Bills 277th Series",
+   "publisher": "Brunei Darussalam Central Bank",
+   "date": "2026-12-17",
+   "url": "https://www.bdcb.gov.bn/publications/details?id=01ma0n9pkm3834jn8vh51vnc4r"
+  },
+  {
+   "id": "S028",
+   "title": "Thaksin amnesty petition may go before full committee around Dec 20",
+   "publisher": "Nation Thailand",
+   "date": "2026-12-07",
+   "url": "https://www.nationthailand.com/news/politics/40074364"
+  },
+  {
+   "id": "S029",
+   "title": "Southeast Asia: The unintended casualty of the US-China AI war",
+   "publisher": "RSIS",
+   "date": "2026-12-17",
+   "url": "https://rsis.edu.sg/rsis-publication/rsis/southeast-asia-the-unintended-casualty-of-the-us-china-ai-war/"
+  },
+  {
+   "id": "S030",
+   "title": "Four Khmer cultural objects return to Cambodia through mediation",
+   "publisher": "UNESCO",
+   "date": "2026-12-14",
+   "url": "https://www.unesco.org/"
+  },
+  {
+   "id": "S031",
+   "title": "Regional training safeguards 33,000 glass-plate negatives",
+   "publisher": "UNESCO",
+   "date": "2026-12-17",
+   "url": "https://www.unesco.org/"
+  },
+  {
+   "id": "S032",
+   "title": "Kasepuhan Gelaralam rice knowledge and digital documentation",
+   "publisher": "UNESCO",
+   "date": "2026-12-14",
+   "url": "https://www.unesco.org/"
+  },
+  {
+   "id": "S033",
+   "title": "Timor-Leste expands history education and digitises national records",
+   "publisher": "UNESCO",
+   "date": "2026-12-14",
+   "url": "https://www.unesco.org/"
+  },
+  {
+   "id": "S034",
+   "title": "Xanana Gusmão meets Hong Kong Chief Executive and discusses ASEAN 2029",
+   "publisher": "TATOLI",
+   "date": "2026-12-17",
+   "url": "https://id.tatoli.tl/2026/12/17/pm-xanana-temui-kepala-eksekutif-hong-kong-soroti-persiapan-asean-2029/"
+  },
+  {
+   "id": "S035",
+   "title": "Chief Executive meets Prime Minister of Timor-Leste",
+   "publisher": "Hong Kong Government",
+   "date": "2026-12-17",
+   "url": "https://www.info.gov.hk/gia/general/202612/17/P2026121700418.htm"
+  },
+  {
+   "id": "S036",
+   "title": "Trade office opens in Hong Kong to deepen ASEAN ties",
+   "publisher": "South China Morning Post",
+   "date": "2026-12-17",
+   "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378507/trade-office-opens-hong-kong-deepen-business-ties-mainland-china-asean"
+  },
+  {
+   "id": "S037",
+   "title": "Senate Resolution No. 82 confirming Teofisto Guingona Jr. as Vice President",
+   "publisher": "Senate of the Philippines Legislative Reference Bureau",
+   "date": "2001-02-07",
+   "url": "https://issuances-library.senate.gov.ph/legislative-issuance/senate-resolution-no-82-s-2001"
+  }
+ ]
+}
