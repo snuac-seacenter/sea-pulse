@@ -1,0 +1,963 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-16",
+ "weekday": "수",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-16 05:50 KST",
+ "headline": null,
+ "pulse": [
+  "Andi Amran Sulaiman 인도네시아 부통령은 취임 뒤 첫 현장 일정으로 14일 Wamena를 찾았고, 15일 오전 5시 농업부 회의에서 3개월치 식량 공급과 Papua Pegunungan·Papua Tengah의 혼합농장 구상을 지시했다. 현장 선택은 식량안보 경력을 부통령 업무로 옮기려는 신호다. 다만 5만ha씩 제시된 농장 면적과 sago 종자 예산은 아직 토지확보·예산배정·환경검토를 거친 사업 실적이 아니다. [S002·S003]",
+  "베트남과 미국은 ‘상호적·공정·균형 무역협정’의 협상을 실질적으로 종결했다는 공동성명에 서명했다. 베트남 정부는 이어 양국이 협정 서명과 발효를 위한 국내 절차를 밟는다고 설명했다. 공동성명, 향후 협정 서명, 발효는 서로 다른 단계다. 미국이 베트남산 상품에 적용할 최종 세율과 품목별 예외는 공개되지 않았다. [S011–S013]",
+  "필리핀에서는 Sara Duterte 부통령 탄핵심판의 최종변론이 오늘 오후 3시로 잡혀 있다. 표결은 17일 오후 1시다. 대법원은 상원이 정한 3분의 2 계산방식에 대한 청원을 기각했지만, 유죄 문턱의 실제 숫자는 표결에 참여할 적격 의원 수가 확정돼야 나온다. [S014–S016]",
+  "데이터센터 투자는 승인 규모만으로 읽기 어렵다. 싱가포르의 AWS 100MW는 조건을 협의하는 양해각서이고, 태국 16개 시설은 739.12MW의 전력계약 가운데 실제 공급이 101.24MW였다. 수요일 금융 포커스는 용량 발표, 전력 약정, 대출한도, 실제 인출·가동을 분리한다. [S017–S020]",
+  "정정 및 보완: 15일호에서 베트남–미국 협정이 서명됐다고 설명했으나, 베트남 산업무역부의 15일 발표는 협상 내용 종결에 관한 공동성명 서명과 향후 협정 서명·실행을 위한 국내 절차를 구분한다. 이 호는 그 차이를 반영한다. 오늘의 정책 분석에는 전날 공개된 전문가 논평도 포함하되, 실제 결정과 제안을 구별한다. [S012]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "sarawak-gas-rights",
+   "issue": "Sarawak 가스 권한",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "법·상업협의 병행",
+   "delta": "77석 승리 뒤 연말 협상 압력 확대",
+   "next_trigger": "PETROS–PETRONAS 문서·법원",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-vice-president",
+   "issue": "인도네시아 부통령",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "지시 단계",
+   "delta": "첫 현장업무·후속 회의",
+   "next_trigger": "예산·토지·조달",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-us-art",
+   "issue": "베트남–미국 ART",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "협정 서명 전",
+   "delta": "협상 종결 공동성명",
+   "next_trigger": "전문·관세표·국내절차",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "ph-impeachment",
+   "issue": "필리핀 탄핵",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "판결 직전",
+   "delta": "최종변론·표결 일정",
+   "next_trigger": "12월 17일 표결",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "sg-aws-100mw",
+   "issue": "싱가포르 AWS",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "조건 협의",
+   "delta": "100MW 제안 배정 MOU",
+   "next_trigger": "전력·물·효율 약정",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-data-centre-screening",
+   "issue": "태국 데이터센터",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "규정 정비",
+   "delta": "7단계 심사안·13.7% 실제공급",
+   "next_trigger": "최종규정·대시보드",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "mm-peace-plan",
+   "issue": "미얀마 평화구상",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "공식화 전",
+   "delta": "비공개 초안 보도",
+   "next_trigger": "참여조건·공세 변화",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "kh-online-scams",
+   "issue": "캄보디아 온라인 사기",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "정부 발표",
+   "delta": "단속 지속 방침·추방 누계 발표",
+   "next_trigger": "기소·피해회복 자료",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "브루나이",
+   "title": null,
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "총리실은 Hassanal Bolkiah 국왕이 14일 London에서 King Charles III와 만날 예정이라고 공지했다. 발행 마감까지 회담 결과문이나 신규 협정은 확인되지 않았다. 20일에는 영국·아일랜드 거주 국민과의 간담회가 예정돼 있다. 일정 공지와 회담 성과를 바꿔 쓰지 않았다. [S025]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "왕실·총리실의 회담 결과문 · 국방·에너지 협력 문서의 실제 서명"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Hun Manet 총리는 15일 온라인 사기 거점이 대형 단지에서 소규모로 흩어지더라도 단속을 이어가겠다고 밝혔다. 이민 당국이 2026년 1~11월 93개 국적 약 6만명을 추방했다는 수치도 함께 제시됐다. 추방 인원은 유죄판결 건수나 피해회복액이 아니며, 거점 해체의 지속 여부는 별도 수사·법원 자료가 필요하다. [S022]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "사건별 기소·유죄판결 · 피해금 환수·송환 후 수사 · 한–캄 공동작업반 공개자료"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "인도네시아",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Amran 부통령의 Wamena 방문은 11일 취임 뒤 첫 지방 일정이었다. 그는 치안만으로 Papua 문제를 다루지 않겠다며 복구·복지·평화를 함께 언급했고, 쌀 재고가 충분하다는 정부 판단을 전달했다. 이 발언은 피해·책임 규명 요구를 대체하지 않는다. 현지 주민의 사법적 요구와 정부의 복구 약속은 따로 추적해야 한다. [S002]"
+    },
+    {
+     "label": null,
+     "text": "다음 날 회의에서는 Bulog와 군 지휘부에 3개월간 식량 공급을 보장하라고 지시하고, Papua Pegunungan과 Papua Tengah에 각각 5만ha 규모의 혼합농장을 검토하도록 했다. coffee, nutmeg, cacao, sweet potato, cassava와 축산을 지역 토양·관습에 맞춘다는 설명도 붙었다. 지시가 사업이 되려면 주정부 협의, 관습토지 동의, 예산과 조달, 도로·저장시설 계획이 뒤따라야 한다. [S003]"
+    },
+    {
+     "label": null,
+     "text": "부통령의 Papua 방문은 단순한 첫 지방 행사로만 볼 수 없다. Jakarta Post의 15일자 보도는 2021년 특별자치법에 따른 부통령의 개발·특별자치 감독 역할과 현지의 책임 규명 요구를 연결했다. 농업부 장관과 기업인으로서 축적한 업무 경험을 지역 개발에 활용할 수 있지만, 치안과 인권에 관한 책임은 별도의 기관과 법적 절차에 달려 있다. 기사에 제시된 피해 규모는 독립적으로 확인하지 못했으므로 인용하지 않는다. [S029]"
+    },
+    {
+     "label": null,
+     "text": "정책적 관건은 식량 공급의 긴급성과 개발사업의 장기성을 어떻게 결합하는가다. 긴급 물자 공급은 수혜자 확인, 운송 경로, 실제 수령 여부를 기준으로 평가할 수 있다. 장기 농장은 토지 권원, 주민 협의, 생계 변화, 생산품의 판매처와 수익 귀속을 따로 검토해야 한다. 단기간 쌀 공급이 개선되더라도 토지 분쟁이나 정치적 불신이 자동으로 해소된다고 볼 수 없다. 반대로 책임 규명과 개발사업을 반드시 선후관계로 놓을 필요도 없다. 두 정책 영역의 담당기관과 이행 기록을 함께 확인하는 것이 부통령의 조정 역할을 평가하는 방법이다."
+    },
+    {
+     "label": null,
+     "text": "경제적 자립을 강조하는 정책이 Papua에서 구체적으로 어떤 의미를 갖는지도 살펴볼 필요가 있다. 중앙정부가 농업 생산량과 공급 안정을 우선한다면 지역 주민은 토지 접근과 실제 고용, 수익 귀속을 중시할 수 있다. 농장 면적 자체보다는 관습적 토지 권리의 처리, 주민 주도의 사업 참여, 지역 내 가공·유통 역량과 예산 집행의 공개가 정책 성과를 판단할 기준이 된다."
+    },
+    {
+     "label": "다음 확인점",
+     "text": "대통령·부통령 업무분장 문서 · Papua 특별예산과 Bulog 운송자료 · 관습토지 동의·환경심사"
+    },
+    {
+     "label": "그림 설명",
+     "text": "그림 1. Amran 부통령 취임 뒤 첫 업무 흐름. 지시와 사업집행을 구별했다. 자료: [S002·S003]."
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "라오스",
+   "title": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Lao People's Revolutionary Party 중앙위원회 제4차 전원회의는 두 개의 결의안 초안을 채택했다고 국영통신이 15일 보도했다. 공개 기사에서 확인되는 것은 초안 채택까지다. 최종 결의문과 예산·담당기관·시행시점이 나오기 전에는 정책 집행으로 기록하지 않는다. 11월 물가상승률 7.7%와 국내세입 확대는 새 결의의 성과가 아니라 별도로 진행 중인 경제 조건이다. [S023]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "결의문 전문·공포 여부 · 2027 예산과 담당부처 · 물가·환율·세입 월별 자료"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "말레이시아",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부 예산연설은 gig 노동자 협의회가 최저소득 산식과 사회보호 기준을 2027년 초까지 정하도록 했다. 15일 보도된 ‘2027년 4월 최소운임 보호’는 협의 목표에 가깝고 시행규칙이나 확정 운임표가 아니다. 정부는 Grab과 RM160m 패키지, BSN·Agrobank의 RM270m 금융을 별도로 제시했지만, 보조금·대출·운임규제의 수혜자와 조건은 다르다. [S027]"
+    },
+    {
+     "label": null,
+     "text": "플랫폼 노동 보호를 평가할 때는 법적 보호의 범위와 노동자의 실제 순소득을 구분해야 한다. 최저운임이 도입되어도 대기시간, 연료비, 보험료, 차량 유지비, 플랫폼 수수료가 어떻게 반영되는지에 따라 효과가 달라진다. 거래 단위 최소운임과 시간당 최저소득은 동일하지 않다. 금융지원도 채무상환 부담을 수반하므로 사회보험이나 소득보전과 구별해야 한다. 2027년 규칙이 공개되면 소득 계산의 분모와 플랫폼의 비용 전가 여부, 이의제기 절차가 핵심이다. [S027]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "협의회 최종 산식·고시 · 플랫폼별 적용범위 · 대출 승인·실제 집행"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Reuters가 확인한 발표자료와 관계자 설명에 따르면 군부 주도의 National Solidarity and Peacemaking Negotiation Committee(NSPNC)는 휴전 경험이 있는 조직과 현재 교전 중인 세력 모두에 여러 대화 경로를 제시하는 방안을 검토 중이다. 군부와 NSPNC는 보도 질의에 답하지 않았다. 공식 채택, 참여 단체, 감시기구가 없는 상태에서 이를 평화협정으로 부를 수 없다. [S026]"
+    },
+    {
+     "label": null,
+     "text": "제안은 정치대화와 군사공세를 병행하는 ‘dual track’으로 설명됐다. 경제적 유인을 제시할 수 있다는 내용도 초안 수준이다. 전투 중단과 민간인 보호, 구금자 문제, 지역통치 권한이 협상 의제에 들어가는지 확인되지 않는다면 기존 접촉의 이름을 바꾼 것에 그칠 수 있다."
+    },
+    {
+     "label": null,
+     "text": "미얀마의 새 평화구상은 ASEAN의 5개항 합의와 구별되는 국내 협상 구상이다. 양자의 관계를 판단하려면 군부의 협상 대상 선정, 인도지원 접근, 민간인 보호, 폭력 중단 조건 및 ASEAN 특사와의 접촉 방식에 관한 문서가 필요하다. 개별 무장조직과의 국지적 합의가 성립해도 전국적 정치대화를 보장하지 않는다. 다수의 협상 경로가 폭력 완화로 연결되는지, 아니면 상대 세력을 분리하는 방식으로 작동하는지 확인해야 한다. 현 단계에서는 어느 쪽도 확정할 근거가 없다. [S026]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "NSPNC 공식 문서·참여조건 · EAO·NUG의 공개 반응 · 공세·공습의 실제 변화"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "상원 탄핵법정은 16일 오후 3시 최종변론을 듣고 17일 오후 1시 Article II에 대한 표결을 진행할 예정이다. 각 senator-judge에게 표결 설명 시간이 주어진다. 대법원은 9일 3분의 2 계산방식에 대한 통합청원을 기각했다. 이 결정은 Sara Duterte의 유·무죄 판단이 아니다. [S014·S015]"
+    },
+    {
+     "label": null,
+     "text": "표결은 적격 의원 수를 먼저 정한 뒤 그 수의 3분의 2를 적용한다. 필요한 표를 미리 14표로 고정하면 구금·제척 등 의원 상태를 반영하지 못한다. 상원 의장이 실제 분모와 문턱을 공개하는 시점이 절차상 첫 확인점이다. [S015·S016]"
+    },
+    {
+     "label": null,
+     "text": "해양안보와 사이버안보의 연결: Philstar의 14일 보도는 보안업체 Apiiro의 12월 2일 조사 결과를 인용해 필리핀 해안경비대가 집중적인 정보수집 대상이었다고 전했다. 조사에서 재구성된 요청 대상과 실제 유출된 자료는 같지 않으며, 중국 연계 판단도 해당 업체의 평가다. 정부의 공식 피해조사나 원본 기술보고서를 이번 보완 과정에서 직접 확보하지 못했다. 따라서 새로운 침해사건의 확정 보도가 아니라 해양기관의 정보보호와 동맹 간 자료공유 관리에 관한 후속 점검 대상으로 다룬다. [S030]"
+    },
+    {
+     "label": null,
+     "text": "이 문제의 핵심은 장비의 성능보다 정보 공유의 제도적 설계에 있다. 여러 기관과 해외 파트너가 공동으로 정보를 사용할 때 접근권한과 보존기간, 자료의 분류, 사고 통지 책임이 명확하지 않으면 정보의 유용성과 기밀성 사이에 충돌이 생긴다. 해상 협력이 늘어날수록 정보보안 협력도 운영 수준에서 함께 발전해야 한다."
+    },
+    {
+     "label": "다음 확인점",
+     "text": "16일 최종변론 기록 · 17일 적격 의원 수·표결 · 판결문·후속 사법절차"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "AWS와 Economic Development Board(EDB)는 100MW의 추가 데이터센터 용량을 제안 배정하기 위한 양해각서를 체결했다. 양측은 배정 조건을 확정 중이다. 회사는 기존 싱가포르 시설의 2025년 PUE 1.3, WUE 1.57L/kWh와 NEWater 냉각을 공개했지만, 이 수치가 새 100MW의 의무조건이라는 발표는 아니다. [S017]"
+    },
+    {
+     "label": null,
+     "text": "정부가 용량과 함께 AI 인력·생태계 협력을 요구하는 방향은 확인된다. 신규 부하의 전력원, 재생·저탄소 전력 비중, 가동 시점과 위치는 아직 공개되지 않았다."
+    },
+    {
+     "label": "다음 확인점",
+     "text": "최종 용량배정 계약 · 전력원·PUE·WUE 조건 · 착공·가동 일정"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "내각이 8일 승인한 초안은 데이터센터를 전력수요에 따라 7단계로 나누고, 신규 사업과 20MW 이상 증설에 경제효과·전력·용수 심사를 적용한다. 9월 기준 전력계약이 확인된 16개 시설의 계약용량은 739.12MW였지만 실제 공급은 101.24MW, 13.7%였다. 계약용량과 가동부하의 차이가 큰 만큼 승인액을 곧바로 전력수요나 매출로 환산할 수 없다. [S018]"
+    },
+    {
+     "label": null,
+     "text": "남부 국경지역 평화협상: RSIS의 Yang Meixi는 14일 논평에서 8일 태국–말레이시아 정상 접촉과 말레이시아의 신임 중재자 지명을 협상 재개 가능성을 보여주는 배경으로 분석했다. 2022년의 협상 원칙은 폭력 완화, 주민 의견수렴, 정치적 해결을 연결했지만 이후 이행에 난항을 겪었다고 설명한다. 이 논평은 새 위원회가 실제 설치됐다는 증거가 아니라 향후 제도 설계에 관한 제안이다. [S031]"
+    },
+    {
+     "label": null,
+     "text": "비교의 초점은 협상 중단 뒤 기존 합의를 보존하는 방식에 있다. Mindanao와 Aceh의 경험은 협상 연속성과 정치적 의제의 중요성을 살펴볼 비교 사례다. 태국의 경우 정부 교체와 안보기관의 권한, BRN 내부의 지지 확보가 서로 연결되어 있다. 폭력 감소를 정치협상의 전제조건으로만 설정하면 정치적 의제를 논의하기 전에 대화가 다시 중단될 위험이 있다. 반대로 검증 가능한 폭력 감소 조치 없이 정치적 합의만 추진할 경우 지역사회의 신뢰를 얻기 어렵다. 과거 약속을 공동 기록으로 남기고 주민 의견이 실제 협상안에 어떻게 반영되는지 확인하는 장치가 중요하다. [S031]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "최종 규정·관보 · TH-DC Dashboard 공개범위 · 사업별 실제 부하·용수"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "동티모르",
+   "title": null,
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국회는 2027년 일반국가예산안을 42표 찬성, 반대 0, 기권 23으로 최종 승인했다. 총액은 US$2.568bn이며 대통령선거, 지방선거 준비와 2029년 ASEAN 의장국 준비를 포함한다. 12월 15일 공개된 부처별 설명은 이미 통과된 예산의 배분 맥락으로 읽어야 하며, 신규 증액 결정은 아니다. [S024]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "대통령 공포·세부 예산서 · 석유기금 인출·비석유수입 · 2029 의장국 준비 집행"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-us-art"
+   ],
+   "paragraphs": [
+    {
+     "label": "1층 · 정치·제도",
+     "text": "To Lam 당서기장 겸 국가주석과 Donald Trump 미국 대통령이 14일 서명한 문서는 ART 협상의 실질적 종결을 확인하는 공동성명이다. 베트남 산업무역부는 두 나라가 협정의 서명·이행을 준비하기 위한 국내 절차를 밟는다고 적었다. 공동성명이 최종 협정의 발효를 뜻하지 않는다. [S011·S012]"
+    },
+    {
+     "label": null,
+     "text": "베트남 산업무역부는 2025년 4월부터 진행된 공식 대면 협상 일곱 차례와 다양한 온라인 협의를 설명했다. 이 과정은 공동성명이 단순 정상 간 의례에 그치지 않았음을 보여주지만, 협상 종료 자체가 국내법상 시행을 의미하지는 않는다. 특히 서명 및 발효에 필요한 절차는 양국의 법적 권한과 조치에 달려 있다. [S012]"
+    },
+    {
+     "label": "2층 · 경제·통상",
+     "text": "미국 백악관은 베트남이 미국 산업·농산품 대부분의 관세를 없애고 비관세장벽을 조정할 것이라고 설명했다. 베트남 정부는 품목별 관세율을 아직 공개하지 않았다. 미국이 베트남산 상품에 적용할 세율도 최종표가 없다. 2025년 프레임워크의 20%와 11월 Section 301 제안 35%를 이번 협정의 확정 세율로 옮겨 적거나 단순 합산하지 않는다. [S011–S013]"
+    },
+    {
+     "label": null,
+     "text": "통상기업의 관점에서는 협정의 일반적 약속보다 실제 관세표, 적용일, 원산지 판단 및 기존 조치의 조정 여부가 중요하다. 신규 협정으로 일부 관세가 조정되더라도 별도 무역법에 따른 조치가 자동 소멸하는 것은 아니다. 향후 문서가 공개되면 기본관세, 추가관세, 예외품목, 원산지 증명 요건을 별도로 비교해야 한다."
+    },
+    {
+     "label": "3층 · 산업·기술",
+     "text": "협정 의제에는 digital trade와 economic security가 포함된다고 베트남 정부가 밝혔다. 그러나 데이터 현지화, 반도체·클라우드 서비스, 원산지 검증의 구체 조항은 전문이 공개돼야 판단할 수 있다. 방산전시회와 Viettel의 해외시장 구상은 별도 산업정책이며, 이번 공동성명만으로 수출계약이 성립한 것은 아니다. [S012]"
+    },
+    {
+     "label": null,
+     "text": "디지털 통상에서 데이터 이전의 자유와 국가의 개인정보·사이버보안 규제 권한이 어떻게 조정되는지도 관찰 대상이다. 협정이 포괄적 의제를 열었다는 사실은 확인되지만 세부 조항이 공개되기 전까지 기존 국내 규제가 폐지되거나 외국 사업자의 진입 조건이 완화됐다고 단정할 수 없다. 국내 시행령과 규제기관의 후속 조치가 협정 효과를 결정한다."
+    },
+    {
+     "label": "4층 · 대외관계·안보",
+     "text": "G20 계기 공동성명은 베트남–미국 포괄적 전략동반자 관계의 경제 축을 넓혔다. 그렇더라도 Section 301 조사, 미국 수출통제, 베트남의 대중 공급망 관계는 각각 다른 법적 장치다. Hanoi가 어느 사안을 국내법 개정과 세관 절차에 반영하는지 확인해야 외교적 선언과 정책 변화를 구별할 수 있다. [S011–S013·S019]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN·대외관계",
+   "title": null,
+   "countries": [
+    "PH",
+    "MY"
+   ],
+   "issue_ids": [
+    "asean-digital-supply-chain"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ADB는 말레이시아계 정밀공학기업 Eng Teknologi International에 US$27m의 지분투자를 결정했다. 자금은 Philippines Laguna 공장의 데이터센터 액체냉각 부품 생산 확대에 쓰이며 최소 500개 일자리를 목표로 한다. 이는 역내 공급망에 대한 프로젝트 금융이지 ASEAN 공동기금이나 회원국 간 산업분업 합의는 아니다. 사업이 실제 regional value chain으로 이어지는지는 고객계약, 현지 조달, 공정이전과 고용 실적으로 확인해야 한다. [S021·S028]"
+    },
+    {
+     "label": null,
+     "text": "핵심광물: 공급선 다변화와 현지 부가가치"
+    },
+    {
+     "label": null,
+     "text": "NBR의 Huda와 Borodyna는 14일 분석에서 동남아 핵심광물 협력을 중국 의존의 단순한 대체가 아니라 투자자·시장·기술의 다변화라는 관점에서 설명한다. 역내 국가들의 가공 및 제조 역량 확대라는 목표와 외부 파트너의 안정적인 원료 확보 목표 사이에 간극이 있다는 지적이다. [S032]"
+    },
+    {
+     "label": null,
+     "text": "이 관점은 인도네시아의 니켈 산업과 말레이시아의 희토류 가공, 필리핀의 광물 공급을 하나의 비교틀 안에 놓을 수 있게 한다. 광산 개발에 관한 양해각서, 정제시설의 자금 조달, 생산량, 현지 조달과 기술 이전은 서로 다른 단계다. 공급처가 늘어난다고 가공 역량까지 자동으로 분산되지는 않는다. ASEAN의 협력은 회원국 투자 경쟁을 없애는 것보다 공통의 환경·사회 기준, 가공산업의 연계, 원산지 및 공급망 정보의 투명성을 높일 수 있는지로 평가할 필요가 있다."
+    },
+    {
+     "label": null,
+     "text": "미·중 정상 접촉을 둘러싼 통상전망도 같은 맥락에서 살펴볼 수 있다. Fulcrum의 Stephen Olson은 14일 회담 전 분석에서 양국 간 관세 차이가 역내 생산 이전의 유인을 바꿀 수 있다고 지적했다. 이는 회담의 실제 결과가 아니라 사전 시나리오다. 동남아의 대응은 상대국의 관세 변화뿐 아니라 생산 공정의 실질적 현지화와 투자 기반을 함께 살펴야 한다. [S033]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": null,
+   "countries": [
+    "SG",
+    "TH",
+    "ID",
+    "MY"
+   ],
+   "issue_ids": [
+    "asean-data-centres",
+    "bis-remote-compute"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "싱가포르의 100MW는 제안 배정 MOU다. 기존 AWS 시설의 PUE·WUE와 NEWater 사용은 회사 공개 실적이지만 새 용량의 의무조건은 아직 정해지지 않았다. [S017]"
+    },
+    {
+     "label": null,
+     "text": "태국은 전력수요에 따라 0.5MW 미만부터 200MW 이상까지 7단계 심사체계를 준비한다. 16개 시설의 실제 공급 101.24MW는 계약 739.12MW의 13.7%였다. 낮은 비율은 과잉투자를 입증하지 않지만, 계약·건설·가동을 분리해 볼 필요를 보여준다. [S018]"
+    },
+    {
+     "label": null,
+     "text": "미국 BIS의 11월 임시규칙은 Indonesia, Malaysia, Singapore, Thailand와 Brazil에 대한 목적지 규제와, 전 세계 데이터센터에서 우려대상 최종사용자에게 대규모 원격연산을 제공하는 경우의 통제를 함께 둔다. 베트남이 5개 목적지 목록에 없다는 사실은 최종사용자 규정의 면제를 뜻하지 않는다. [S019]"
+    },
+    {
+     "label": "그림 설명",
+     "text": "그림 2. 데이터센터 용량의 단계 비교. 계약·실제 공급·제안 배정은 같은 지표가 아니다. 자료: [S017·S018]."
+    },
+    {
+     "label": null,
+     "text": "인도네시아 데이터센터: 물·전력·지역사회"
+    },
+    {
+     "label": null,
+     "text": "ThinkChina의 Farhan Julianto는 14일 Batam의 데이터센터 확대와 물 공급 문제를 연결해 규제 및 인프라의 개선을 제안했다. 특히 Nongsa 지역의 물 부족에 대해 주민 불만이 이어졌다는 보도가 있으나, 데이터센터와 물 부족 사이의 직접적인 인과관계가 확인된 것은 아니라고 지적했다. 사업자 용수량, 저수지 유입량, 가뭄, 가정용 수요, 공급망 누수 등을 함께 살펴야 한다. [S034]"
+    },
+    {
+     "label": null,
+     "text": "지역별로 다른 전력·용수 여건은 일률적인 효율 기준의 한계를 드러낸다. PUE는 시설 전체 전력 사용량을 IT 장비 전력 사용량으로 나눈 값이며, WUE는 물 사용량을 IT 장비 에너지 사용량과 대비하는 지표다. 낮은 PUE만으로 해당 시설의 총전력 사용량이 줄거나 주민의 용수 접근이 보장된다고 할 수 없다. 냉각방식에 따라 전력 절감이 물 사용 증가로 이어질 수도 있다. 신규 시설의 입지 및 부하를 결정하기 전에 지역의 누적 자원 수요와 재이용수 확보, 전력망 증설 비용을 함께 검토할 필요가 있다."
+    },
+    {
+     "label": null,
+     "text": "Boston University Global Development Policy Center의 Cecilia Springer는 9일 분석에서 데이터센터를 녹색 산업화의 수요 기반으로 활용하려면 전력망, 냉각 기술, 제조업과의 연결이 필요하다고 제안했다. 특히 인도네시아에서는 반도체 제조의 장기적 역량 구축과 재생전력·송전망의 단기적 개선을 구별할 필요가 있다고 본다. [S035]"
+    },
+    {
+     "label": null,
+     "text": "디지털 투자에서 중요한 비교 기준은 수입된 서버의 규모가 아니라 현지에서 형성되는 전력·냉각 장비, 유지보수, 데이터 서비스의 부가가치다. 대규모 시설이 국가의 디지털 수요를 충족하는 동시에 지역사회 비용을 외부화하지 않도록, 허가·전력 구매·용수 배정 단계에서 비용과 책임을 명확히 해야 한다. 이는 외국 투자자의 출신국가와 무관하게 적용될 수 있는 정책 평가 기준이다."
+    }
+   ],
+   "table": {
+    "title": "용량 단계 비교",
+    "columns": [
+     "항목",
+     "MW",
+     "단계"
+    ],
+    "rows": [
+     [
+      "태국 16개 시설",
+      "739.12",
+      "전력계약"
+     ],
+     [
+      "태국 16개 시설",
+      "101.24",
+      "실제 공급"
+     ],
+     [
+      "싱가포르 AWS",
+      "100",
+      "제안 배정 MOU"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "theme",
+   "heading": "수요일 경제 포커스 · 금융·시장·은행",
+   "title": "메가와트에서 현금흐름까지",
+   "countries": [
+    "SG",
+    "TH",
+    "MY",
+    "PH"
+   ],
+   "issue_ids": [
+    "data-centre-finance"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "데이터센터 금융에서 첫 숫자는 메가와트지만 은행이 보는 것은 계약의 단계다. Singapore의 AWS 100MW는 EDB와 조건을 협의하는 MOU다. 전력배정, 부지, 건설계약과 대출약정이 뒤따르지 않으면 장기자산이나 실제 전력수요로 잡히지 않는다. [S017]"
+    },
+    {
+     "label": null,
+     "text": "Thailand 자료는 계약용량과 사용량의 간극을 보여준다. 16개 시설의 계약 739.12MW 중 실제 공급은 101.24MW였다. 건설 초기의 ramp-up, 고객 확보, 서버 반입 시차가 원인이 될 수 있어 13.7%를 가동률이나 부실률로 부를 수는 없다. 대출심사에서는 전력계약의 take-or-pay 조건, 고객 선임대, 단계별 인출과 완공보증이 따로 필요하다. [S018]"
+    },
+    {
+     "label": null,
+     "text": "Johor의 DayOne 금융은 7개 금융기관이 추가 US$2.4bn과 RM5.5bn을 마련한 구조다. 회사는 2025년 자금까지 합쳐 플랫폼 금융을 RM30bn으로 설명했다. 금융한도·약정과 실제 인출, 개별 시설에 투입된 공사비는 같은 숫자가 아니다. [S020]"
+    },
+    {
+     "label": null,
+     "text": "ADB의 US$27m은 Engtek 지분투자로, Laguna의 냉각부품 생산을 늘리는 공급망 금융이다. 서버 연산시설 자체보다 부품 제조에 자본을 넣은 사례다. 500개 일자리는 예상치이며, 설비증설·고객인증·채용 실적으로 나눠 추적해야 한다. [S021]"
+    },
+    {
+     "label": null,
+     "text": "금융기관에는 세 단계의 확인이 필요하다. 첫째, 실제 전력공급 계약과 고객 수요를 연결한 현금흐름 전망이다. 둘째, 공사 진행과 장비 조달에 맞춘 자금 인출 조건이다. 셋째, 물·전력 가격과 규제 변경이 사업비에 미치는 영향이다. 한 시설의 자금 조달이 확정돼도 주변 송전망이나 상수도 투자가 동시에 완료되는 것은 아니다. 인프라 비용이 공공부문과 주민에게 이전되는지 여부도 프로젝트 수익률 밖의 중요한 평가 요소다."
+    },
+    {
+     "label": null,
+     "text": "사업 평가를 지역경제 성과로 확장하면 실제 운영인력, 현지 조달, 냉각부품 제조, 서비스 수출 등도 포함된다. 대규모 전력 계약과 대출 약정이 곧 동일 규모의 국내 산업 기반을 의미하지는 않는다. 싱가포르의 배정 협의, 태국의 전력 규정, 말레이시아의 프로젝트 금융, 필리핀의 부품 생산 투자는 같은 데이터센터 산업의 상이한 단계에 해당하므로 단일 투자 규모로 합산하지 않는 편이 적절하다."
+    }
+   ]
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "77석 이후의 실제 협상력: Sarawak의 가스 권한은 어디서 결정되는가",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "sarawak-gas-rights"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Sarawak 주선거에서 Gabungan Parti Sarawak(GPS)이 82석 가운데 77석을 차지한 뒤, Abang Johari Openg 주총리는 Malaysia Agreement 1963(MA63)에 적힌 권리를 지키겠다고 밝혔다. 선거 결과는 주정부의 정치적 기반을 넓혔다. 가스 배분권이 곧바로 넘어온 것은 아니다. 쟁점은 Petroleum Sarawak Berhad(PETROS)의 주내 가스 집계·판매 권한과 Petroliam Nasional Berhad(PETRONAS)의 연방법상 역할이 어디서 맞물리는지에 있다. [S004·S005]"
+    },
+    {
+     "label": null,
+     "text": "의석수에는 중요한 단서가 붙는다. GPS의 77석 중 29석은 후보등록 때 경쟁자 없이 확정됐고 실제 투표는 53개 선거구에서만 열렸다. 경쟁 선거구에서 GPS는 유효표의 약 68.9%와 48석을 얻었다. 전체 의석 비중 93.9%와 경쟁지역 득표율 68.9%는 분모가 다르다. 무투표 선거구의 유권자 선택을 추정해 전체 주의 득표율로 만들 수 없다. [S004·S005]"
+    },
+    {
+     "label": null,
+     "text": "가스 제도의 출발점도 MA63 한 문장으로 정리되지 않는다. Sarawak의 Distribution of Gas Ordinance 2016은 주내 가스 유통의 면허·요금·운영 틀을 두고 있다. 주정부는 이 법에 따라 PETROS를 gas aggregator로 지정했다. 2025년 5월 연방총리와 Sarawak 주총리가 서명한 공동선언은 연방법과 주법을 함께 존중하고, PETROS의 Sarawak 국내시장 집계자 역할을 2025년 3월 1일부터 인정하는 한편 PETRONAS가 Petroleum Development Act 1974에 따른 upstream 활동과 LNG 수출 역할을 계속한다고 적었다. [S007–S009]"
+    },
+    {
+     "label": null,
+     "text": "이 합의는 역할을 완전히 나눈 최종 계약이 아니었다. 어느 물량을 PETROS가 사서 어떤 가격으로 주내 발전·산업 고객에게 공급할지, PETRONAS의 생산·수출 계획과 어떻게 연결할지에는 상업조건이 필요하다. Anwar Ibrahim 총리는 9월에 원칙은 합의됐고 일부 상업 사안이 남았다고 말했다. 협상 완료를 확인하려면 gas sales agreement, 공급량, 가격산식, 기반시설 투자와 수익배분 문서를 봐야 한다. [S007·S010]"
+    },
+    {
+     "label": null,
+     "text": "법적 불확실성도 남아 있다. PETRONAS는 1월 Federal Court에 Sarawak 사업에 적용되는 규제 틀의 명확화를 요청했다. 회사는 Sarawak의 개발 목표나 PETROS 역할에 반대하는 소송이 아니라 연방법·주법상 의무를 확인하려는 절차라고 설명했다. 이는 법원의 최종 판단이 아니다. 재판이 계속되는 동안 영업은 유지된다는 회사 입장도 함께 봐야 한다. [S006]"
+    },
+    {
+     "label": null,
+     "text": "GPS의 압도적 다수는 주의회 법안과 예산을 안정적으로 통과시키고 연방 협상에서 정치적 정당성을 주장할 수 있게 한다. 연방의회에서의 표결력은 별도다. Sarawak 주의회 의석이 늘어도 GPS의 Dewan Rakyat 의석 수가 자동으로 늘지 않는다. Putrajaya에서의 영향력은 연방 연정의 숫자, 예산안과 법안 표결, 양측이 공개한 협상 약속에 의해 결정된다. 주선거 승리를 곧 연방정부의 법적 양보로 환산할 수 없는 이유다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "정치적 대표성도 남는다. DAP가 3석, Parti Bangsa Malaysia가 1석, 무소속이 1석을 얻었다. 이 다섯 의원이 하나의 야권 블록이라는 뜻은 아니다. 29개 무투표 당선과 제한된 야권 의석 아래에서 지역별 가스 수익, 전기요금, 인프라 투자와 원주민 토지 문제가 주의회에서 어떻게 다뤄지는지가 중요해졌다. 위원회 구성, 예산 공개, 기업 공시가 선거 슬로건을 정책으로 바꾸는 통로다. [S004·S005]"
+    },
+    {
+     "label": null,
+     "text": "15일 The Vibes가 전한 ILHAM Centre의 연구자 평가는 일부 사라왁 유권자의 연방정부 임기 유지 선호를 소개했다. 표본 구성과 조사 방법을 직접 확인하지 못했으므로 이를 사라왁 전체 유권자의 정량적 여론으로 일반화할 수는 없다. 다만 주정부 권한 확대 요구와 연방정부의 안정적 유지 선호가 반드시 배타적이지 않다는 분석 질문을 제기한다. [S036]"
+    },
+    {
+     "label": null,
+     "text": "가스 권한을 둘러싼 실제 이해관계는 연방과 주 정부만의 문제가 아니다. 주내 발전사업자와 산업 수요처는 안정적인 공급과 예측 가능한 가격을 필요로 하고, 생산 및 수출 사업자는 장기계약과 투자계획의 연속성을 중시한다. 가스 집계·판매 권한의 변화가 실제 지역 개발에 기여하는지는 이들 계약의 상호 정합성, 주 정부가 확보하는 재정수입과 공공서비스 배분에 달려 있다. Free Malaysia Today에 실린 15일자 Azam Mohd의 기고도 정치적 위임을 실제 공급 및 투자성과와 구별해야 한다는 관점을 제시한다. [S037]"
+    },
+    {
+     "label": null,
+     "text": "향후 가스 정책을 평가하는 세 층위는 다음과 같다. 법적 층위에서는 각 법률과 사법절차의 적용 범위, 상업적 층위에서는 물량·가격·계약상 권리, 재정·사회적 층위에서는 주내 투자와 주민 편익이다. 어느 한 층위의 진전을 다른 층위의 완결로 간주하지 않는 것이 중요하다. 특히 합의 발표 이후에도 개별 계약과 인프라 투자 일정이 공개되지 않는다면 정책 성과의 규모를 추정하기 어렵다."
+    },
+    {
+     "label": null,
+     "text": "다음 판단 기준은 네 가지 문서에 모인다. Federal Court의 절차·결정, PETROS–PETRONAS의 상업 프레임워크, 주내 gas sales agreement와 가격·물량, 연방–주 MA63 협의 기록이다. 그 문서가 공개되면 선거의 정치적 위임이 규제권, 현금흐름, 공공서비스에 실제로 옮겨갔는지 확인할 수 있다. 77석은 협상의 출발조건이지 결과표가 아니다."
+    },
+    {
+     "label": "그림 설명",
+     "text": "그림 3. Sarawak 2026 주선거의 의석과 경쟁지역 득표. 무투표 29석 때문에 전체 의석 비중과 경쟁지역 득표율의 분모가 다르다. 자료: [S004·S005]."
+    },
+    {
+     "label": null,
+     "text": "사회·환경 | 정책의 지역사회 수용성"
+    },
+    {
+     "label": null,
+     "text": "오늘의 Papua 복구, 남부 태국 평화대화, Batam 데이터센터 사례는 각각 다른 분야이지만 정책 대상 주민이 실제 결정 과정에 참여하는지라는 공통 질문을 제기한다. Papua의 경우 피해자 지원과 책임 규명, 태국 남부에서는 주민 의견의 협상안 반영, Batam에서는 자원 사용에 관한 정보 공개와 주민 부담의 측정이 관찰 기준이다. 국가 차원의 정책 발표를 지역 수준의 효과로 평가하려면 주민의 요구와 집행기관의 응답을 별도로 기록해야 한다. [S029·S031·S034]"
+    }
+   ],
+   "table": {
+    "title": "판단 층위",
+    "columns": [
+     "판단 층위",
+     "현재 확인",
+     "다음 자료"
+    ],
+    "rows": [
+     [
+      "정치",
+      "GPS 77석",
+      "주의회 위원회·각료"
+     ],
+     [
+      "규제",
+      "주법·연방법 병존 선언",
+      "Federal Court 결정"
+     ],
+     [
+      "상업",
+      "PETROS 국내 집계 역할",
+      "가격·물량·수익배분"
+     ]
+    ]
+   }
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "2026-12-16",
+     "text": "필리핀 · Sara Duterte 탄핵심판 최종변론",
+     "note": "상원 일정"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "필리핀 · Article II 표결",
+     "note": "오후 1시 예정"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "브루나이 · 영국·아일랜드 거주 국민과 국왕 간담회",
+     "note": "공식 일정"
+    },
+    {
+     "date": "2027-01-05",
+     "text": "미국·동남아 · Section 301 제안조치 의견제출 마감",
+     "note": "USTR 일정"
+    },
+    {
+     "date": "2027-01-19",
+     "text": "미국·동남아 · 고급반도체 원격접속 규정 의견제출 마감",
+     "note": "BIS 일정"
+    },
+    {
+     "date": "2027-02-17",
+     "text": "미국·동남아 · 일부 기존 원격연산 서비스 경과조치 종료",
+     "note": "적용범위 확인 필요"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [
+  "17일 필리핀 표결의 실제 문턱, 베트남–미국 ART 전문과 관세표, PETROS–PETRONAS 상업조건이 다음 판단을 가른다. 데이터센터에서는 발표 용량보다 전력의 실제 공급, 대출 인출과 가동 시점을 확인할 차례다."
+ ],
+ "watch_next": [
+  "PETROS–PETRONAS 문서·법원",
+  "예산·토지·조달",
+  "전문·관세표·국내절차",
+  "12월 17일 표결",
+  "전력·물·효율 약정",
+  "최종규정·대시보드"
+ ],
+ "verification_notes": [
+  "자료 범위: 12월 16일 05:50 KST까지의 관찰 범위를 유지했다. 보완 과정에서 15일 제공 기사 목록 중 관련 분석을 재선별했다. S029–S037 및 S012의 추가 대조는 검색 결과에 제공된 기사·공식 발표 본문에 근거하며 원문 페이지 직접 열람은 확인되지 않았다. 기존 출처는 자동 생성본에서 계승했으며 전수 독립 재검증을 의미하지 않는다. 당일 별도 교차검토 자료는 확보되지 않았다. 원문 접근이 제한된 후보의 수치와 주장은 확정 사실로 추가하지 않았다."
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "Daily News on Southeast Asia – 15 December 2026",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-15",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261215"
+  },
+  {
+   "id": "S002",
+   "title": "Wapres Amran Kunjungi Wamena Pastikan Percepatan Pemulihan dan Kesejahteraan Rakyat",
+   "publisher": "Sekretariat Negara Republik Indonesia",
+   "date": "2026-12-15",
+   "url": "https://www.setneg.go.id/baca/index/wapres_amran_kunjungi_wamena_pastikan_percepatan_pemulihan_dan_kesejahteraan_rakyat"
+  },
+  {
+   "id": "S003",
+   "title": "Rapat Bersama Jajaran Kementan Pukul 05.00 WIB, Wapres Amran Tindak Lanjuti Kunjungan Kerja di Wamena",
+   "publisher": "Sekretariat Wakil Presiden Republik Indonesia",
+   "date": "2026-12-15",
+   "url": "https://wapresri.go.id/rapat-bersama-jajaran-kementan-pukul-05-00-wib-wapres-amran-tindak-lanjuti-kunjungan-kerja-di-wamena/"
+  },
+  {
+   "id": "S004",
+   "title": "Sarawak State Election Results (2026), PRN 13",
+   "publisher": "TVS",
+   "date": "2026-12-13",
+   "url": "https://election.tvsarawak.my/en/keputusan"
+  },
+  {
+   "id": "S005",
+   "title": "GPS' landslide win hands Sarawak greater leverage in Putrajaya talks",
+   "publisher": "Channel NewsAsia",
+   "date": "2026-12-13",
+   "url": "https://www.channelnewsasia.com/asia/sarawak-state-election-gps-landslide-win-putrajaya-6712781"
+  },
+  {
+   "id": "S006",
+   "title": "PETRONAS Seeks Clarity on Petroleum Regulatory Framework in Sarawak",
+   "publisher": "PETRONAS",
+   "date": "2026-01-12",
+   "url": "https://www.petronas.com/media/media-releases/petronas-seeks-clarity-petroleum-regulatory-framework-sarawak"
+  },
+  {
+   "id": "S007",
+   "title": "Written Answer No. 63 on PETRONAS–PETROS gas framework",
+   "publisher": "Parliament of Malaysia",
+   "date": "2025-07-30",
+   "url": "https://www.parlimen.gov.my/files/jindex/pdf/JDR30072025.pdf#page=163"
+  },
+  {
+   "id": "S008",
+   "title": "Distribution of Gas Ordinance, 2016, incorporating amendments to 1 February 2024",
+   "publisher": "Sarawak State Attorney-General's Chambers",
+   "date": "2024-02-01",
+   "url": "https://lawnet.sarawak.gov.my/lawnet_file/Ordinance/ORD_Distribution%20of%20Gas%20LawNet%202024.pdf"
+  },
+  {
+   "id": "S009",
+   "title": "Joint declaration on federal and Sarawak gas framework",
+   "publisher": "Premier's Department Sarawak",
+   "date": "2025-05-21",
+   "url": "https://premierdept.sarawak.gov.my/web/subpage/news_view/18320/UKAS"
+  },
+  {
+   "id": "S010",
+   "title": "PETRONAS–Petros issue close to resolution, commercial aspects remain",
+   "publisher": "UKAS",
+   "date": "2026-09-16",
+   "url": "https://ukas.sarawak.gov.my/web/subpage/news_view/48722"
+  },
+  {
+   "id": "S011",
+   "title": "Joint Statement on an Agreement Between the United States and Viet Nam on Reciprocal, Fair, and Balanced Trade",
+   "publisher": "The White House",
+   "date": "2026-12-14",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
+  },
+  {
+   "id": "S012",
+   "title": "Việt Nam – Hoa Kỳ ký Tuyên bố chung kết thúc đàm phán nội dung Hiệp định ART",
+   "publisher": "Ministry of Industry and Trade of Viet Nam",
+   "date": "2026-12-15",
+   "url": "https://moit.gov.vn/tin-tuc/viet-nam-hoa-ky-ky-tuyen-bo-chung-ket-thuc-dam-phan-noi-dung-hiep-dinh-thuong-mai-doi-ung-cong-bang-va-can-bang-viet-nam.html"
+  },
+  {
+   "id": "S013",
+   "title": "Viet Nam, U.S. to sign new trade deal at the earliest possible opportunity",
+   "publisher": "Viet Nam Government News",
+   "date": "2026-12-15",
+   "url": "https://en.baochinhphu.vn/viet-nam-us-to-sign-trade-deal-at-the-earliest-possible-opportunity-111261215145238788.htm"
+  },
+  {
+   "id": "S014",
+   "title": "Press Briefer – December 9, 2026",
+   "publisher": "Supreme Court of the Philippines",
+   "date": "2026-12-09",
+   "url": "https://sc.judiciary.gov.ph/press-briefer-december-9-2026/"
+  },
+  {
+   "id": "S015",
+   "title": "Senate adjusts schedule for Dec. 17 voting on Sara Duterte impeachment",
+   "publisher": "GMA News",
+   "date": "2026-12-10",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012221/senate-adjusts-schedule-for-dec-17-voting-on-sara-duterte-impeachment/story/"
+  },
+  {
+   "id": "S016",
+   "title": "Explainer: The road to a verdict in VP Sara's impeachment trial",
+   "publisher": "Philippine News Agency",
+   "date": "2026-12-12",
+   "url": "https://www.pna.gov.ph/article/explainer-the-road-to-a-verdict-in-vp-saras-impeachment-trial"
+  },
+  {
+   "id": "S017",
+   "title": "AWS and EDB sign MOU on proposed 100MW of new data centre capacity",
+   "publisher": "JTC Singapore",
+   "date": "2026-12-14",
+   "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/aws-and-edb-sign-mou-on-proposed-100mw-of-new-data-centre-capacity-in-singapore"
+  },
+  {
+   "id": "S018",
+   "title": "Cabinet backs draft seven-tier data centre rules and one-stop investment screening",
+   "publisher": "The Nation Thailand",
+   "date": "2026-12-10",
+   "url": "https://www.nationthailand.com/news/40074482"
+  },
+  {
+   "id": "S019",
+   "title": "Addressing Remote Access to Advanced Semiconductors; Interim Final Rule",
+   "publisher": "U.S. Bureau of Industry and Security",
+   "date": "2026-11-19",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+  },
+  {
+   "id": "S020",
+   "title": "Seven-lender consortium arranges expanded financing for DayOne's Johor data centre development",
+   "publisher": "DBS",
+   "date": "2026-10-14",
+   "url": "https://www.dbs.com/newsroom/7_lender_consortium_arranges_expanded_multi_currency_financing_for_DayOnes_data_centre_development_in_Johor"
+  },
+  {
+   "id": "S021",
+   "title": "ADB Invests $27 Million to Enhance Digital Infrastructure Supply Chain Resilience in Southeast Asia",
+   "publisher": "Asian Development Bank",
+   "date": "2026-12-11",
+   "url": "https://www.adb.org/news/adb-invests-27-million-enhance-digital-infrastructure-supply-chain-resilience-southeast-asia"
+  },
+  {
+   "id": "S022",
+   "title": "Cambodia Vows to Turn Black and Grey Economic Activities into Legitimate Businesses",
+   "publisher": "Agence Kampuchea Presse",
+   "date": "2026-12-15",
+   "url": "https://www.vps.akp.gov.kh/post/detail/389616"
+  },
+  {
+   "id": "S023",
+   "title": "Lao Party Central Committee Adopts Two Draft Resolutions at Fourth Plenary Session",
+   "publisher": "Lao News Agency",
+   "date": "2026-12-15",
+   "url": "https://kpl.gov.la/en/default.aspx/detail.aspx?id=112347"
+  },
+  {
+   "id": "S024",
+   "title": "National Parliament Approves 2027 GSB, Prioritising Economic Diversification and Productive Investment",
+   "publisher": "Government of Timor-Leste",
+   "date": "2026-12-04",
+   "url": "https://timor-leste.gov.tl/?lang=en&p=54491"
+  },
+  {
+   "id": "S025",
+   "title": "His Majesty is to Attend a Meeting with His Majesty The King",
+   "publisher": "Prime Minister's Office Brunei Darussalam",
+   "date": "2026-12-12",
+   "url": "https://www.pmo.gov.bn/his-majesty-is-to-attend-a-meeting-with-his-majesty-the-king-of-the-united-kingdom-of-great-britain-and-northern-ireland/"
+  },
+  {
+   "id": "S026",
+   "title": "Myanmar's military-backed government prepares new peace plan to engage rebels",
+   "publisher": "Reuters via AsiaOne",
+   "date": "2026-12-14",
+   "url": "https://www.asiaone.com/asia/myanmars-military-backed-government-prepares-new-peace-plan-engage-rebels"
+  },
+  {
+   "id": "S027",
+   "title": "The Fifth MADANI Budget 2027",
+   "publisher": "Prime Minister's Office of Malaysia",
+   "date": "2026-10-09",
+   "url": "https://www.pmo.gov.my/en/speeches-en/speech-the-fifth-madani-budget-2027-by-yab-pm/"
+  },
+  {
+   "id": "S028",
+   "title": "Engtek investment project details and expected 500 jobs",
+   "publisher": "Asian Development Bank",
+   "date": "2026-12-11",
+   "url": "https://www.adb.org/news/adb-invests-27-million-enhance-digital-infrastructure-supply-chain-resilience-southeast-asia"
+  },
+  {
+   "id": "S029",
+   "title": "Amran promises recovery as Papuans demand justice",
+   "publisher": "Gembong Hanung, The Jakarta Post",
+   "date": "2026-12-15",
+   "url": "https://www.thejakartapost.com/indonesia/2026/12/15/amran-promises-recovery-as-papuans-demand-justice"
+  },
+  {
+   "id": "S030",
+   "title": "Philippine Coast Guard prime target of China-linked cyberespionage ops",
+   "publisher": "Yvonne T. Chua, Philstar",
+   "date": "2026-12-14",
+   "url": "https://www.philstar.com/headlines/2026/12/14/2576788/philippine-coast-guard-prime-target-china-linked-cyberespionage-ops"
+  },
+  {
+   "id": "S031",
+   "title": "Beyond Renewed Dialogue: Southern Thailand’s Peace Process in 2027",
+   "publisher": "Yang Meixi, RSIS",
+   "date": "2026-12-14",
+   "url": "https://rsis.edu.sg/rsis-publication/rsis/beyond-renewed-dialogue-southern-thailands-peace-process-in-2027/"
+  },
+  {
+   "id": "S032",
+   "title": "Diversify, Don’t Decouple: Southeast Asia’s Critical Minerals Ambitions",
+   "publisher": "Mirza Sadaqat Huda and Olena Borodyna, NBR",
+   "date": "2026-12-14",
+   "url": "https://www.nbr.org/publication/diversify-dont-decouple-southeast-asias-critical-minerals-ambitions/"
+  },
+  {
+   "id": "S033",
+   "title": "What’s at Stake for Southeast Asia in Mar-a-Lago?",
+   "publisher": "Stephen Olson, Fulcrum",
+   "date": "2026-12-14",
+   "url": "https://fulcrum.sg/article/commentaries/whats-at-stake-for-southeast-asia-in-mar-a-lago/"
+  },
+  {
+   "id": "S034",
+   "title": "Greening data centres is a must for Indonesia",
+   "publisher": "Farhan Julianto, ThinkChina",
+   "date": "2026-12-14",
+   "url": "https://www.thinkchina.sg/technology/greening-data-centres-must-indonesia"
+  },
+  {
+   "id": "S035",
+   "title": "How to Make Data Centers Good for Green Growth in the Global South",
+   "publisher": "Cecilia Springer, BU Global Development Policy Center",
+   "date": "2026-12-09",
+   "url": "https://www.bu.edu/gdp/2026/12/09/how-to-make-data-centers-good-for-green-growth-in-the-global-south/"
+  },
+  {
+   "id": "S036",
+   "title": "Sarawak voters want Anwar government to serve full term, says ILHAM Centre",
+   "publisher": "Alfian Z.M. Tahir, The Vibes",
+   "date": "2026-12-15",
+   "url": "https://www.thevibes.com/articles/news/130771/sarawak-voters-want-anwar-government-to-serve-full-term-says-ilham-centre"
+  },
+  {
+   "id": "S037",
+   "title": "Sarawak’s gas mandate: from seats won to gas delivered",
+   "publisher": "Azam Mohd, Free Malaysia Today",
+   "date": "2026-12-15",
+   "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/15/sarawak-s-gas-mandate-from-seats-won-to-gas-delivered"
+  }
+ ]
+}
