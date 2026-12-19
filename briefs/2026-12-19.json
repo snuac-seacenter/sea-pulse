@@ -1,0 +1,1064 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-19",
+ "weekday": "토",
+ "title": "동남아 위클리 브리프",
+ "edition": "SERIES Public Weekly 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-18 23:59 KST",
+ "headline": "사라왁에서는 주정부의 압도적 의석이 확정됐고, 필리핀에서는 탄핵이 부통령 공석으로 이어졌다. 마이애미 G20에서 베트남과 인도네시아가 미국과 서로 다른 통상 문서를 채택한 가운데, 역내 두 중앙은행은 금리를 인상했다.",
+ "pulse": [
+  "관찰기간: 2026년 12월 12일~18일 (KST). 12일 사라왁 투표부터 17일 필리핀 상원 판결까지, 선거·탄핵·통상 협상의 결과가 확인됐다. 사라왁의 연방과의 권한 협의, 필리핀 후임 인준, 베트남 협정의 정식 서명은 아직 남아 있다. 싱가포르의 추가 데이터센터 용량 제안은 투자 발표와 실제 가동을 구분해야 하는 사례다. [S01·S02·S03·S04·S05·S06·S07·S08·S09·S10]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "말레이시아 정치",
+   "status": "UP",
+   "status_label": "ORANGE",
+   "level": "orange",
+   "stage": null,
+   "delta": "GPS 77석 확정, 연방권한 협상 미결",
+   "next_trigger": "연방·주 공식 합의",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "sara-duterte",
+   "issue": "필리핀 부통령",
+   "status": "UP",
+   "status_label": "RED",
+   "level": "red",
+   "stage": null,
+   "delta": "17일 파면·자격박탈",
+   "next_trigger": "지명·양원 인준",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "us-trade",
+   "issue": "미국 통상",
+   "status": "UP",
+   "status_label": "ORANGE",
+   "level": "orange",
+   "stage": null,
+   "delta": "베트남 공동성명, 인도네시아 개정안",
+   "next_trigger": "협정 전문·발효",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-kh-border",
+   "issue": "태국–캄보디아",
+   "status": "UP",
+   "status_label": "ORANGE",
+   "level": "orange",
+   "stage": null,
+   "delta": "협상 방식에 상반된 설명",
+   "next_trigger": "공동문서·JBC",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "myanmar-normalisation",
+   "issue": "미얀마–ASEAN",
+   "status": "WATCH",
+   "status_label": "WHITE",
+   "level": null,
+   "stage": null,
+   "delta": "AA의 무장투쟁 중단 요구 거부 보도, ASEAN 결정 변화 미확인",
+   "next_trigger": "특사 접근·5PC 이행",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "scs",
+   "issue": "남중국해 COC",
+   "status": "WATCH",
+   "status_label": "WHITE",
+   "level": null,
+   "stage": null,
+   "delta": "이번 실행의 독립 원문 확인 제한",
+   "next_trigger": "협상 일정·문서",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "1. 사라왁의 77석, 연방과의 협상은 이제부터",
+   "lede": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "malaysia-politics",
+    "my-state-elections-2026"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "12일 주의회 투표의 마지막 선거구 결과가 13일 확정됐다. 말레이시아 선거관리위원회는 사라왁정당연합(GPS) 77석, 민주행동당(DAP) 3석, 말레이시아국민당(PBM)과 무소속 각 1석을 발표했다. GPS가 확보한 의석 가운데 29석은 11월 28일 후보등록 때 무투표로 결정됐다. 남은 53개 경쟁 선거구에서 48석을 얻었다. 전체 의석률 93.9%를 전체 유권자의 지지율로 해석할 수 없는 이유다."
+    },
+    {
+     "label": null,
+     "text": "아방 조하리 주총리의 정치적 기반은 강화됐으나 1963년 말레이시아 협정(MA63)을 둘러싼 연방–주 권한 문제는 선거가 자동으로 해결하지 않는다. 가스 유통과 규제, PETROS와 PETRONAS의 상업적 관계는 관련 법률과 계약의 문제이기도 하다. 연방 통합정부에서 GPS가 어떤 협력을 선택할지 역시 주의회 의석과 별도로 판단해야 한다. 16일 페낭 UMNO가 PH와의 단절 보도를 부인했다는 공개 Daily 기록도 지역별 연합 관계의 차이를 보여준다. 향후 연방·주 공동 발표와 가스 사업 관련 공식 문서, 각료 구성에 주목할 필요가 있다."
+    },
+    {
+     "label": null,
+     "text": "야권에서도 연합과 구성 정당의 관계가 쟁점이다. 17일 Utusan은 PN 최고위원인 완 사이풀의 설명을 인용해, 지난 금요일(11일) 최고위원회에서 Bersatu에 대한 징계 절차의 개시를 결정했다고 보도했다. 이 경우 회의는 관찰기간 이전이고 공개 보도는 이번 주에 속한다. 통지와 소명, 최종 제재는 아직 별개이며 이 발언만으로 정당의 제명이나 연방정부 지지 의석의 변화를 확정할 수 없다. [S26]"
+    },
+    {
+     "label": null,
+     "text": "출처: [S01] 말레이시아 선관위 12/13; [S02] Bernama 11/28; [S31·S32·S33·S34] 공개 Daily."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "2. 필리핀 탄핵, 의회가 부통령 공석을 채우는 단계로",
+   "lede": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "sara-duterte"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "17일 상원 탄핵법정은 사라 두테르테 부통령의 재산 관련 탄핵 제2조를 유죄 15표, 무죄 4표, 기권 1표로 의결했다. 법정은 참여할 수 없는 의원 네 명을 제외해 20명을 분모로 삼았고, 필요한 찬성표를 14표로 정했다. 전체 24명을 분모로 해야 한다는 이견도 제기됐다. 결정은 파면과 공직 취임 자격박탈을 명시했다. 탄핵 판결이 별도의 형사재판 유죄 판결을 대신하는 것은 아니다."
+    },
+    {
+     "label": null,
+     "text": "마르코스와 두테르테 진영은 2022년 공동선거 이후 갈라졌다. 이번 표결은 그 대립의 맥락에서 이해할 수 있으나 개별 의원의 판단 동기를 일률적으로 설명하지는 못한다. 헌법 제7조 제9항상 공석은 대통령이 현직 상·하원의원 가운데 후임을 지명하고 양원이 각각 전체 구성원 과반으로 인준하는 절차를 통해 충원된다. 18일 대통령실 대변인은 후임 후보 압축 명단이 아직 없다고 밝혔다. 대통령의 지명 발표와 두 원의 실제 표결이 다음 관찰 대상이다. [S22·S23] 18일 전 부통령의 판결 수용 발언도 추가 소송의 가능성이나 법적 효력을 확정하지 않는다."
+    },
+    {
+     "label": null,
+     "text": "출처: [S03·S04·S05] PNA·GMA·The Star; [S22·S23] 필리핀 선관위·GMA; [S34] 공개 Daily."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "3. 마이애미의 두 통상 문서, 베트남과 인도네시아의 다른 위치",
+   "lede": null,
+   "countries": [
+    "VN",
+    "ID"
+   ],
+   "issue_ids": [
+    "us-trade"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "14일 미국과 베트남 정상은 상호적·공정·균형 무역협정(ART)의 협상이 실질적으로 종결됐다는 공동성명에 서명했다. 미국 백악관은 협정이 완결되면 베트남이 미국산 산업재와 농산물 대부분에 대한 관세를 철폐할 것이라고 설명했다. 그러나 공동성명 자체는 협정의 서명과 발효를 준비하기 위한 각국 내부 절차가 남았다고 명시한다. 베트남 산업무역부 역시 15일 같은 구분을 확인했다."
+    },
+    {
+     "label": null,
+     "text": "인도네시아 경제조정부는 미국과 기존 ART의 개정안에 15일 서명했다고 16일 발표했다. 미국의 무역법 301조 관련 조치에 대응해 시장 접근의 불확실성을 줄이려는 것이다. 새 협정의 준비와 기존 협정 개정은 제도적으로 다른 단계다. 어느 쪽도 이번에 확인된 보도자료만으로 품목별 최종 관세나 개정 발효일을 산정할 수 없다. 섬유·신발·전자제품 등에서 실제 비용 변화는 공개되는 관세표와 원산지 조건, 세관 집행에 달려 있다."
+    },
+    {
+     "label": null,
+     "text": "출처: [S06·S07·S08·S09] 백악관·베트남 산업무역부·인도네시아 경제조정부."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "4. 금리 인상의 공통점과 차이: 인도네시아·필리핀",
+   "lede": null,
+   "countries": [
+    "ID",
+    "PH"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "16일 인도네시아 중앙은행(BI)은 기준금리를 6.00%에서 6.25%로 올렸다. 같은 날짜 필리핀 중앙은행(BSP)의 공식 보도자료도 역환매조건부 정책금리를 25bp 인상해 5.75%로 정했다고 명시한다. BSP는 에너지와 식품 가격 상승이 다른 상품·서비스로 번진 상황을 지적했다."
+    },
+    {
+     "label": null,
+     "text": "두 중앙은행의 정책 방향은 같지만 물가·환율의 제약과 금융시장의 전달 경로는 다르다. 루피아의 안정과 수입물가 관리, 필리핀의 높은 근원물가와 가계 구매력 문제를 각각 살펴야 한다. 인도네시아의 생활지원 및 일자리 정책이나 필리핀의 예산 협의는 통화긴축과 다른 수단이다. 금리 발표 뒤 실제 대출금리·환율·물가가 움직이는 시점도 다르므로 단기 성장 결과를 단정하기 어렵다."
+    },
+    {
+     "label": null,
+     "text": "출처: [S10] BI 기준금리 시계열; [S11] BSP 12/16 정책 발표; [S34] 공개 Daily."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "5. 캄보디아–태국, 대화의 재개와 절차 합의 사이",
+   "lede": null,
+   "countries": [
+    "KH",
+    "TH"
+   ],
+   "issue_ids": [
+    "th-kh-border"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "12일 훈 마넷 캄보디아 총리는 11월 28일 하노이에서의 비공식 정상 대화를 설명하면서 유엔해양법협약(UNCLOS) 강제조정이 종료될 때까지 계속 참여할 뜻을 밝혔다. 직접적인 양자 협의는 강제조정 및 기존 육상경계 합의의 이행과 병행할 경우 가능하다는 입장이다. 태국 총리 아누틴은 같은 날 직접 협상을 중심으로 진전이 있었다고 설명했다. 양측의 설명은 강제절차의 지위에서 일치하지 않는다."
+    },
+    {
+     "label": null,
+     "text": "강제조정은 중재판정과 달리 당사자들이 합의할 수 있도록 조정위원회가 돕는 절차다. 양자 대화의 시작이 그 절차의 중단을 뜻하는지는 별도의 공동문서로 확인해야 한다. 양국 모두 이번 대화에서 국경검문소 재개를 논의하지 않았다는 점을 밝혔다. 해양 경계, 육상 공동경계위원회(JBC)의 측량·획정, 주민의 통행은 각각 다른 문제다. 다음 변화는 정상 발언이 아니라 실제 협의 개최와 공동 문서, 현장 조사의 진행 및 국경 운영 공지로 판단할 수 있다."
+    },
+    {
+     "label": null,
+     "text": "출처: [S12·S13·S14] AKP·캄보디아 국영 라디오·Thai PBS World."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "브루나이",
+   "lede": null,
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "17일 중앙은행 28일물 I-Bills BND 5천만 발행"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "만기 1/14, 후속 발행"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "캄보디아",
+   "lede": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "해양 강제조정 지속 입장; UNESCO 유물 반환 발표"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "양자 협의 및 유물 보존"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "lede": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "11일 취임한 새 부통령의 업무 시작; ART 개정 서명·BI 인상"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "농업·식량 지시 집행, 발효문"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "라오스",
+   "lede": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "AMRO의 12월 연례협의 및 연료 수입 취약성 분석 [S24]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "외화채무·연료 수입, 세입 실적"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "lede": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "사라왁 77석; 연정 관련 여러 당사자 발언"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "MA63·가스 계약·정당 공식 결정"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "lede": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "16일 AA의 무장투쟁 중단 요구 거부가 18일 보도됨 [S28]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "폭력 감소·특사 접근·보호 조치"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "lede": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "17일 부통령 파면; 16일 BSP 인상"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "대통령 지명·양원 인준"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "싱가포르",
+   "lede": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "EDB–AWS 100MW 추가 용량 배정 제안 MOU"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "최종 용량·전력·입지 조건"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "lede": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "캄보디아와 협의 절차 설명 불일치; 연정 이탈 결의 보도"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "공동문서·장관 및 의원 행동"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "동티모르",
+   "lede": null,
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "17일 ASEAN 사무총장과 총리 면담 [S25]; 해양보호 관련 Daily 보도"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "관리계획·교육·자료 접근"
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남",
+   "lede": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "미국 ART 협상 종결 공동성명"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "협정 전문·관세표·발효일"
+  },
+  {
+   "type": "asean",
+   "heading": "경제·통상 흐름",
+   "title": "경제·통상 흐름",
+   "lede": null,
+   "countries": [],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "17일 ASEAN–홍콩 경제무역센터가 개소했다. ASEAN 사무국이 제시한 2025년 양자 상품교역은 1,545억4천만 달러, 홍콩발 대ASEAN 투자는 165억 달러다. 이는 이전 연도의 규모이지 신설 센터의 성과가 아니다. 기업 연결, 규제지원과 실제 투자 프로젝트가 개소 이후 평가 기준이다. [S15] 브루나이 중앙은행의 17일 단기 이슬람채권 발행도 재정사업 확대가 아닌 유동성 운용으로 읽어야 한다. [S16]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "asean",
+   "heading": "정치·외교·안보 흐름",
+   "title": "정치·외교·안보 흐름",
+   "lede": null,
+   "countries": [],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "인도네시아 부통령 선출·취임은 관찰기간 전인 11일 발생했다. 이번 주의 의미는 식량정책 등 실제 업무로 이어지는지에 있다. 14일 와메나 방문과 15일 향후 3개월 식량 공급 지시는 신규 정책 집행의 결과가 아니라 정부 내 우선순위를 확인하는 자료다. [S27] 미얀마에 관한 ASEAN의 실무 접촉과 고위급 대표성은 별도의 층위이며, 라카인에서 AA가 군부의 무장투쟁 중단 요구를 거부한 사실은 대화와 무장해제의 조건이 여전히 엇갈림을 보여준다. 당사자의 주장만으로 현장 피해나 무력충돌 감소를 확정할 수 없다. [S28]"
+    },
+    {
+     "label": null,
+     "text": "태국에서는 15일 쁘라차찻(Prachachat) 집행위원회가 12 대 5, 기권 4로 집권연합 이탈을 결의했다는 16일 보도가 나왔다. 당 지도부가 반대 의원들을 제명하지 않겠다고 밝힌 만큼 당 차원의 결의와 개별 의원의 실제 의회 표결은 구별해야 한다. 연정의 과반이나 장관직 변동은 공식 인사·의회 기록에서 확인할 사항이다. [S29]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 동향",
+   "title": "디지털·AI 동향",
+   "lede": null,
+   "countries": [],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "14일 AWS와 싱가포르 경제개발청(EDB)은 100MW의 추가 데이터센터 용량을 배정하는 방안을 담은 양해각서를 체결했다. 양측이 배정 조건을 협의 중이므로 현재 가동되는 설비의 용량이나 확정 투자액으로 읽어서는 안 된다. Eco-Business는 Sea의 40MW 사업과 AWS의 제안이 서로 다른 배정 경로를 갖는다고 지적했다. 전력 및 냉각 설비, 운영효율과 전력원, 고객 수요에 대한 사업별 정보가 실물 투자 평가에 필요하다. [S17·S18]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "문화유산 주간 동향",
+   "title": "문화유산 주간 동향",
+   "lede": null,
+   "countries": [],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "UNESCO는 14일 파리에서 개인 소장자가 경매업체의 지원을 받아 크메르 문화재 네 점을 캄보디아에 반환하기로 한 사실을 발표했다. 물리적 인도 완료와 복원·전시를 이 보도만으로 확정할 수 없으므로 박물관 인수 기록과 소장 이력 공개를 확인해야 한다. 공개 Daily는 지역 유리건판 보존 훈련과 동티모르 역사교육 사업도 소개했다. 문화유산 정책의 의미를 판단할 때 반환 수량뿐 아니라 보존 처리와 공공 접근까지 살펴야 한다. [S19·S34]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "special",
+   "heading": "주간 특별 분석",
+   "title": "무역협상 종료가 곧 관세 인하인가: 베트남·인도네시아의 비교",
+   "lede": null,
+   "countries": [
+    "VN",
+    "ID"
+   ],
+   "issue_ids": [
+    "us-trade"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "마이애미 G20 기간 두 동남아 국가가 미국과 무역 관련 문서를 채택했다. 정상회의의 발표만 놓고 보면 양국이 미국 시장에 대한 접근을 재확인했다는 공통점이 있다. 그러나 수출업체의 입장에서 가장 중요한 것은 행사에서 협정의 이름이 언급됐는지가 아니라 언제 어떤 상품을 어떤 세율로 통관할 수 있느냐이다. 이번 주 확인된 공식 문서의 법적 단계는 두 나라가 서로 다른 위치에 있음을 보여준다. 베트남은 새 ART 협상의 실질적 종결을 선언했고, 인도네시아는 이미 존재하는 ART의 개정안에 서명했다고 밝혔다. 이를 동일한 관세 인하 성과로 분류하면 무엇이 확정됐는지 알기 어렵다."
+    },
+    {
+     "label": null,
+     "text": "베트남의 공동성명은 2000년 양자 무역협정과 2007년 무역투자기본협정의 연속성을 강조한다. 이는 정상 간 협상이 갑자기 시작된 거래가 아니라 이미 존재하는 양자 경제관계에 새로운 조건을 더하는 과정이라는 점을 보여준다. 백악관의 별도 설명은 미국 산업재와 농산물의 베트남 시장 접근 확대, 차량 규격 및 재제조품 등 비관세 장벽 조정을 제시했다. 반면 정작 미국으로 수출되는 베트남 제품의 최종 관세표는 이번 공동성명에 없다. 수입시장 개방에 관한 설명과 수출시장 접근의 법적 보장을 한 문서로 읽을 수 없는 이유다. 협상 타결은 당국 간 추가 협의의 불확실성을 줄이는 신호지만 아직 통관 업무를 변경하는 명령은 아니다."
+    },
+    {
+     "label": null,
+     "text": "인도네시아는 기존 협정을 수정하는 방식으로 미국의 무역법 301조 관련 위험에 대응했다. 경제조정부는 수출 접근성 및 산업 경쟁력을 보호하는 것이 목적이라고 설명한다. 이미 있는 협정을 개정할 때에도 적용 범위, 기존 조항과의 충돌 여부, 발효 조건을 확인할 필요가 있다. 미국의 국내법에 따른 별도 조치가 양자 협정의 조건과 어떻게 연결되는지도 중요하다. 개정 문서에 서명했다는 사실만으로 별도 관세조치의 철회 또는 면제를 입증하지 못한다. 미국 측 공고 및 개정 협정 전문이 공개되기 전까지는 개별 기업이 예상하는 비용 변화에 상당한 범위가 남는다."
+    },
+    {
+     "label": null,
+     "text": "양국의 산업구조를 고려하면 같은 관세 변화도 파급 효과가 다르다. 베트남은 전자·기계 조립과 의류·신발처럼 여러 국가의 중간재를 쓰는 제조업의 비중이 크다. 원산지 판정이나 비관세 기준의 변경은 수출품의 가격뿐 아니라 조달 방식과 공급망 재구성에 영향을 줄 수 있다. 인도네시아는 자원 가공, 노동집약적 제조업 및 국내 소비시장 등 산업의 구성이 다양하다. 일부 업종의 관세 부담 완화가 수출 주문과 고용을 지킬 수 있지만 원자재 수출 및 국내 가공 투자에는 별도의 계약과 정책이 작용한다. 따라서 품목별 실효관세와 수출업체의 중간재 조달 구조를 확인하지 않고 두 나라 가운데 어느 쪽이 더 큰 이익을 얻었는지 비교하는 것은 이르다."
+    },
+    {
+     "label": null,
+     "text": "또한 동남아 공급망의 재편은 미국과의 양자 협상뿐 아니라 미국–중국 관계의 변화에 영향을 받는다. 14일 ISEAS의 Fulcrum에 실린 Stephen Olson의 논평은 미국과 중국의 무역 휴전 및 첨단 기술통제가 동남아 생산 이전의 유인을 바꿀 가능성을 제기했다. 이는 G20 회담 전에 작성된 전망이며 이후 정상들의 합의 내용을 증명하는 자료는 아니다. 다만 중국과 동남아 국가의 대미 관세 차이가 작아질 경우 단순히 관세를 피하기 위한 생산 이전의 경제성이 줄어들 수 있다는 분석적 질문은 유용하다. 반대로 양자 협정만으로 중국산 중간재 사용이나 현지 부가가치 인정 기준이 해결되는 것은 아니다. 기업이 새로운 생산거점을 선택할 때 관세 외에도 전력·물류·숙련노동·규제 준수 비용을 함께 계산해야 한다."
+    },
+    {
+     "label": null,
+     "text": "정책 평가에는 최소 세 가지 자료가 필요하다. 첫째, 협정 전문과 관세표를 통해 상품별 기본세율, 추가세율 및 적용 예외를 구별해야 한다. 둘째, 발효 이후 세관 지침과 원산지 증빙을 확인해야 한다. 같은 세율이 선언됐더라도 수출자가 필요한 서류를 준비하지 못하거나 판정이 지연되면 기대한 혜택이 실현되지 않을 수 있다. 셋째, 시행 이후 실제 수출액과 물량, 신규 주문, 노동시장 자료를 함께 관찰해야 한다. 수출액만 늘어도 가격 상승이나 환율 변동으로 설명될 수 있으므로 물량과 고용의 변화를 별도로 볼 필요가 있다. 계약의 내용과 기업 활동을 연결하는 자료가 쌓여야만 협상의 경제적 효과를 평가할 수 있다."
+    },
+    {
+     "label": null,
+     "text": "이와 함께 무역협정의 조항별 이행을 담당하는 기관의 역할도 구분해야 한다. 정상은 협상의 방향과 정치적 합의를 발표하지만, 통상 담당 부처가 협정문을 정리하고 관세당국이 시행 시점과 신고 기준을 구체화한다. 기업의 주문이나 신규 공장 투자에는 그 이후에도 시간이 걸린다. 중소기업이 원산지 증명을 준비하는 비용과 수출 계약 가격을 재조정하는 능력은 대기업과 다를 수 있다. 산업별 지원정책의 필요성 역시 실제 법적 적용과 기업 부담을 확인한 뒤 판단해야 한다. 이러한 절차는 협상의 성패를 미리 예단하기보다 어떤 자료를 확보할지에 관한 평가 기준이다."
+    },
+    {
+     "label": null,
+     "text": "이번 주 두 나라의 차이는 결국 협정 체결 과정의 어디까지 왔느냐에 있다. 베트남은 협정 서명 전 내부 절차를, 인도네시아는 개정안의 발효와 집행 조건을 확인하는 것이 우선이다. 양국 모두 미국 시장과의 관계를 안정시키려는 의도를 밝혔다. 앞으로의 판단은 정상회의의 수사보다 공개된 법문과 통관 실적을 중심으로 이루어져야 한다. [S06·S07·S08·S09·S20]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "주요 비교지표 및 시각자료",
+   "title": "비교 1. 사라왁 의석 구성 (12월 13일 확정, 단위: 석)",
+   "lede": null,
+   "countries": [],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "출처: [S01·S02]. 의석과 득표율은 다른 지표다."
+    }
+   ],
+   "table": {
+    "title": "비교 1. 사라왁 의석 구성 (12월 13일 확정, 단위: 석)",
+    "columns": [
+     "구분",
+     "의석",
+     "의미"
+    ],
+    "rows": [
+     [
+      "GPS 무투표",
+      "29",
+      "11월 28일 확정"
+     ],
+     [
+      "GPS 경쟁 승리",
+      "48",
+      "77-29, 경쟁 53석 기준"
+     ],
+     [
+      "비GPS",
+      "5",
+      "DAP 3, PBM 1, 무소속 1"
+     ],
+     [
+      "합계",
+      "82",
+      "주의회 전체"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "주요 비교지표 및 시각자료",
+   "title": "비교 2. 중앙은행 정책금리 (12월 16일 결정, 단위: %)",
+   "lede": null,
+   "countries": [],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "출처: [S10·S11]. 서로 다른 통화정책 수단의 명목금리이며 실질금리나 대출금리가 아니다."
+    }
+   ],
+   "table": {
+    "title": "비교 2. 중앙은행 정책금리 (12월 16일 결정, 단위: %)",
+    "columns": [
+     "중앙은행",
+     "직전",
+     "결정 후",
+     "변동"
+    ],
+    "rows": [
+     [
+      "BI",
+      "6.00",
+      "6.25",
+      "+25bp"
+     ],
+     [
+      "BSP",
+      "5.50",
+      "5.75",
+      "+25bp"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "주요 비교지표 및 시각자료",
+   "title": "비교 3. 미국 통상 문서의 진행 단계 (12월 18일 기준)",
+   "lede": null,
+   "countries": [],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "출처: [S06·S07·S08·S09]. 세율 인하 또는 집행 효과 비교가 아니다."
+    }
+   ],
+   "table": {
+    "title": "비교 3. 미국 통상 문서의 진행 단계 (12월 18일 기준)",
+    "columns": [
+     "상대국",
+     "확인된 단계",
+     "남은 확인"
+    ],
+    "rows": [
+     [
+      "베트남",
+      "협상 종결 공동성명 서명",
+      "협정 서명·발효·관세표"
+     ],
+     [
+      "인도네시아",
+      "기존 협정 개정안 서명 발표",
+      "개정 전문·발효·세관 적용"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "이번 주 키워드",
+   "title": "이번 주 키워드",
+   "lede": null,
+   "countries": [],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Sarawak · MA63 · Sara Duterte · ART · Section 301 · BI-Rate · BSP · UNCLOS · AHKETC · AWS 100MW"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "status": null,
+   "events": [
+    {
+     "date": "2026-12-12",
+     "text": "사라왁 투표; 캄보디아·태국 정상 발언",
+     "note": "선거·절차 입장"
+    },
+    {
+     "date": "2026-12-13",
+     "text": "사라왁 최종 결과 공표",
+     "note": "확정"
+    },
+    {
+     "date": "2026-12-14",
+     "text": "베트남–미국 공동성명; AWS–EDB MOU; UNESCO 발표",
+     "note": "협상 종료·제안·반환 발표"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "인도네시아–미국 개정안 서명(현지일)",
+     "note": "서명 발표"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "BI·BSP 정책금리 인상",
+     "note": "정책 결정"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "필리핀 탄핵 판결; ASEAN–홍콩 센터 개소",
+     "note": "판결·기관 출범"
+    },
+    {
+     "date": "2026-12-18",
+     "text": "전 필리핀 부통령 판결 관련 입장 보도",
+     "note": "당사자 발언"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "필리핀 대통령의 후임 후보 지명과 상·하원 인준 일정",
+  "베트남 및 인도네시아 ART 원문과 미국 세관 안내",
+  "사라왁 연방·주 협의 및 내각 구성",
+  "태국–캄보디아 공동문서와 JBC 일정",
+  "AWS 용량 배정 조건",
+  "캄보디아 유물 인수·보존 기록. 예정과 확정 일정을 구분한다"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S01",
+   "publisher": "말레이시아 선관위",
+   "title": "최종 사라왁 선거 결과",
+   "date": "2026-12-13",
+   "url": "https://spr.gov.my/wp-content/uploads/2026/12/KM-BIL-72-2026-KEPUTUSAN-PENUH-PENGUNDIAN-PRU-DUN-SARAWAK-YANG-KE-13.pdf",
+   "text": null
+  },
+  {
+   "id": "S02",
+   "publisher": "Bernama",
+   "title": "후보등록·무투표 29석",
+   "date": "2026-11-28",
+   "url": "https://www.bernama.com/en/news.php?id=2640727",
+   "text": null
+  },
+  {
+   "id": "S03",
+   "publisher": "PNA",
+   "title": "상원 탄핵 판결",
+   "date": "2026-12-17",
+   "url": "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office",
+   "text": null
+  },
+  {
+   "id": "S04",
+   "publisher": "GMA",
+   "title": "표결 및 판결",
+   "date": "2026-12-17",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/",
+   "text": null
+  },
+  {
+   "id": "S05",
+   "publisher": "The Star",
+   "title": "12/18 역내 뉴스 및 당사자 발언 보도",
+   "date": null,
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/asean-news-headlines-at-10pm-on-friday-dec-18-2026",
+   "text": null
+  },
+  {
+   "id": "S06",
+   "publisher": "White House",
+   "title": "베트남 ART 공동성명",
+   "date": "2026-12-14",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
+   "text": null
+  },
+  {
+   "id": "S07",
+   "publisher": "베트남 산업무역부",
+   "title": "공동성명 설명",
+   "date": "2026-12-15",
+   "url": "https://moit.gov.vn/en/news/viet-nam-and-us-sign-joint-statement-concluding-negotiations-on-the-viet-nam-us-agreement-on-reciprocal-fair-and-balance.html",
+   "text": null
+  },
+  {
+   "id": "S08",
+   "publisher": "White House",
+   "title": "베트남 ART 설명자료",
+   "date": "2026-12-14",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
+   "text": null
+  },
+  {
+   "id": "S09",
+   "publisher": "인도네시아 경제조정부",
+   "title": "ART 개정안 서명 발표",
+   "date": "2026-12-16",
+   "url": "https://www.ekon.go.id/publikasi/detail/7308/indonesia-dan-amerika-serikat-tandatangani-amandemen-perjanjian-perdagangan-perkuat-kepastian-pasar-bagi-ekspor-indonesia",
+   "text": null
+  },
+  {
+   "id": "S10",
+   "publisher": "Bank Indonesia",
+   "title": "BI-Rate",
+   "date": null,
+   "url": "https://www.bi.go.id/en/statistik/indikator/BI-Rate.aspx",
+   "text": null
+  },
+  {
+   "id": "S11",
+   "publisher": "BSP",
+   "title": "정책금리 결정",
+   "date": "2026-12-16",
+   "url": "https://www.bsp.gov.ph/SitePages/MediaAndResearch/MediaDisp.aspx?ItemId=8195",
+   "text": null
+  },
+  {
+   "id": "S12",
+   "publisher": "AKP",
+   "title": "강제조정 관련 입장",
+   "date": "2026-12-12",
+   "url": "https://akp.gov.kh/index.php/post/detail/389464",
+   "text": null
+  },
+  {
+   "id": "S13",
+   "publisher": "캄보디아 국영 라디오",
+   "title": "총리 성명",
+   "date": null,
+   "url": "https://rnk.gov.kh/article/79473",
+   "text": null
+  },
+  {
+   "id": "S14",
+   "publisher": "Thai PBS World",
+   "title": "태국 총리 설명",
+   "date": "2026-12-12",
+   "url": "https://www.thaipbsworld.com/asean/574130",
+   "text": null
+  },
+  {
+   "id": "S15",
+   "publisher": "ASEAN 사무국",
+   "title": "AHKETC 개소",
+   "date": "2026-12-17",
+   "url": "https://asean.org/secretary-general-of-asean-delivers-special-remarks-at-the-grand-opening-ceremony-of-the-asean-hong-kong-economic-and-trade-centre/",
+   "text": null
+  },
+  {
+   "id": "S16",
+   "publisher": "BDCB",
+   "title": "277차 I-Bills",
+   "date": "2026-12-17",
+   "url": "https://www.bdcb.gov.bn/index.php/publications/details?id=01ma0n9pkm3834jn8vh51vnc4r",
+   "text": null
+  },
+  {
+   "id": "S17",
+   "publisher": "AWS",
+   "title": "EDB 100MW MOU",
+   "date": "2026-12-14",
+   "url": "https://press.aboutamazon.com/aws/2026/12/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+   "text": null
+  },
+  {
+   "id": "S18",
+   "publisher": "Eco-Business",
+   "title": "데이터센터 용량 비교",
+   "date": "2026-12-15",
+   "url": "https://www.eco-business.com/news/singapore-to-allocate-140-mw-of-data-centre-capacity-to-sea-and-aws/",
+   "text": null
+  },
+  {
+   "id": "S19",
+   "publisher": "UNESCO",
+   "title": "크메르 유물 반환 발표",
+   "date": "2026-12-14",
+   "url": "https://www.unesco.org/en/articles/unesco-facilitates-amicable-return-four-cultural-objects-cambodia",
+   "text": null
+  },
+  {
+   "id": "S20",
+   "publisher": "Stephen Olson",
+   "title": "Fulcrum",
+   "date": "2026-12-14",
+   "url": "https://fulcrum.sg/article/commentaries/whats-at-stake-for-southeast-asia-in-mar-a-lago/",
+   "text": null
+  },
+  {
+   "id": "S21",
+   "publisher": "ISEAS",
+   "title": "Daily News on Southeast Asia",
+   "date": "2026-12-17",
+   "url": "https://iseas.edu.sg/library/blog/daily-news-alerts/261217",
+   "text": null
+  },
+  {
+   "id": "S22",
+   "publisher": "필리핀 선관위",
+   "title": "1987년 헌법 제7조 제9항",
+   "date": null,
+   "url": "https://www.comelec.gov.ph/?r=References%2FRelatedLaws%2FConstitution%2F1987Constitution%2FArticle7",
+   "text": null
+  },
+  {
+   "id": "S23",
+   "publisher": "GMA",
+   "title": "후보 압축 명단 미확정",
+   "date": "2026-12-18",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013045/palace-no-shortlist-yet-for-sara-duterte-replacement/story/",
+   "text": null
+  },
+  {
+   "id": "S24",
+   "publisher": "AMRO",
+   "title": "라오스 에너지 안보",
+   "date": "2026-12-16",
+   "url": "https://www.amro-asia.org/power-exporter-fuel-importer-lao-pdrs-energy-security-challenge",
+   "text": null
+  },
+  {
+   "id": "S25",
+   "publisher": "ASEAN 사무국",
+   "title": "동티모르 총리 면담",
+   "date": "2026-12-17",
+   "url": "https://asean.org/secretary-general-of-asean-holds-a-pull-aside-meeting-with-the-prime-minister-of-the-democratic-republic-of-timor-leste/",
+   "text": null
+  },
+  {
+   "id": "S26",
+   "publisher": "Utusan",
+   "title": "PN 징계 절차 개시 관련 완 사이풀 설명",
+   "date": "2026-12-17",
+   "url": "https://www.utusan.com.my/berita/2026/12/pn-setuju-mula-tindakan-disiplin-terhadap-bersatu/",
+   "text": null
+  },
+  {
+   "id": "S27",
+   "publisher": "ANTARA",
+   "title": "와메나 식량 공급 지시",
+   "date": "2026-12-15",
+   "url": "https://www.antaranews.com/berita/5921369/rapat-subuh-di-kementan-wapres-minta-pangan-wamena-terjamin-3-bulan",
+   "text": null
+  },
+  {
+   "id": "S28",
+   "publisher": "Burma News International/Narinjara",
+   "title": "AA의 무장해제 요구 거부",
+   "date": "2026-12-18",
+   "url": "https://www.bnionline.net/en/news/arakan-army-rejects-myanmar-junta-leaders-call-disarm",
+   "text": null
+  },
+  {
+   "id": "S29",
+   "publisher": "Thai PBS World",
+   "title": "쁘라차찻 연정 이탈 결의",
+   "date": "2026-12-16",
+   "url": "https://www.thaipbsworld.com/world/574327",
+   "text": null
+  },
+  {
+   "id": "S30",
+   "publisher": "SEA Pulse",
+   "title": "공개 Daily 구독자판 (12월 14일)",
+   "date": "2026-12-14",
+   "url": null,
+   "text": null
+  },
+  {
+   "id": "S31",
+   "publisher": "SEA Pulse",
+   "title": "공개 Daily 구독자판 (12월 15일)",
+   "date": "2026-12-15",
+   "url": null,
+   "text": null
+  },
+  {
+   "id": "S32",
+   "publisher": "SEA Pulse",
+   "title": "공개 Daily 구독자판 (12월 16일)",
+   "date": "2026-12-16",
+   "url": null,
+   "text": null
+  },
+  {
+   "id": "S33",
+   "publisher": "SEA Pulse",
+   "title": "공개 Daily 구독자판 (12월 17일)",
+   "date": "2026-12-17",
+   "url": null,
+   "text": null
+  },
+  {
+   "id": "S34",
+   "publisher": "SEA Pulse",
+   "title": "공개 Daily 구독자판 (12월 18일)",
+   "date": "2026-12-18",
+   "url": null,
+   "text": null
+  }
+ ]
+}
