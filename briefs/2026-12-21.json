@@ -1,0 +1,1164 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-21",
+ "weekday": "월",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-20 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "오늘은 ASEAN의 다음 의장국이 ‘통합’을 어떤 사업으로 옮길지에 초점을 맞췄다. Lawrence Wong 총리는 Ottawa에서 동남아 언어 자원, 개방형 모델, 데이터 기반을 묶은 AI Commons를 제시했다. 11월에 서명된 디지털경제기본협정(DEFA), 국경 간 결제, ASEAN Single Window가 그 토대지만, 공통 규칙이 국내 인허가와 실제 기업 이용으로 이어지는 과정은 이제 시작이다. [S003–S009]",
+  "필리핀에서는 12월 17일의 탄핵판결 이후 권력 공백을 메우는 절차가 앞에 놓였다. 대통령은 현직 의원 가운데 후임을 지명해야 하고 상·하원이 각각 과반으로 확인한다. 20일 보도된 후보 발표 일정은 공식 지명서와 같지 않다. [S011–S013]",
+  "주말 신규 보도는 Indonesia의 Papua 복구예산과 Malaysia의 연정 관련 부인 발언에 집중됐다. 전자는 정부 발표액이 실제 사업·조달로 나뉘는지, 후자는 정당 지도부의 말이 의회 지지선과 후보 조정으로 이어지는지를 따로 확인해야 한다. [S014–S019]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "asean-integration-2027",
+   "issue": "ASEAN 통합",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "정책구상",
+   "delta": "AI Commons와 2027 의장국 우선순위 공개",
+   "next_trigger": "사업계획·예산·참여국",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-defa",
+   "issue": "DEFA",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "발효 전",
+   "delta": "11월 서명 뒤 이행 설명자료 공개",
+   "next_trigger": "발효통지·국내법 정비",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-power-grid",
+   "issue": "ASEAN Power Grid",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "협력틀",
+   "delta": "강화 MoU 발효",
+   "next_trigger": "개별 연결사업 금융종결",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "ph-vp-vacancy",
+   "issue": "필리핀 부통령",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "공석",
+   "delta": "파면 뒤 후임 지명 예고",
+   "next_trigger": "지명서·양원 표결",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-papua-recovery",
+   "issue": "Papua 복구",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "배정",
+   "delta": "5개 주 복구비 1.2조 rupiah 발표",
+   "next_trigger": "사업목록·집행액",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-coalition",
+   "issue": "Malaysia 연정",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "정치발언",
+   "delta": "CSA·주정부 교체설 부인",
+   "next_trigger": "정당 공식결정·의석",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "브루나이",
+   "title": null,
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Royal Customs and Excise Department는 Malaysia 세관과 12월 10일 네 번째 국경세관위원회를 열고 무역 원활화, 단속 공조, 통제소 운영을 논의했다. 16일 공개된 자료에는 새 협정이나 통관시간 목표가 제시되지 않았다. 2027년 Malaysia 개최 예정인 다음 회의에서 전자문서·위험관리의 구체적 과제가 나오는지가 남았다. [S025·S028]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "2027년 5차 회의 의제 · 통관시간·단속 실적"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Thailand와의 국경·해양 현안은 대화 재개의 조건을 놓고 움직이고 있다. Anutin Charnvirakul 총리는 12일 양자 협의 진전을 말했지만 국경검문소 재개는 의제에 넣지 않았다고 밝혔다. 이후 기술적 협의 보도가 나왔어도 경계선 합의나 통행 정상화로 읽을 단계는 아니다. 주민 이동, 교역, 공동측량은 각각 다른 결정이 필요하다. [S022]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "JBC 공식 회의일 · 공동측량 재개 · 검문소 운영 공지"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "인도네시아",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Andi Amran Sulaiman 부통령은 19일 Papua 5개 주 병원·학교·주택 복구에 1.2조 rupiah를 배정했다고 밝혔다. 이 발표액은 도로·지역경제 지원으로 거론된 다른 금액과 사업 범위가 다르므로 합산하지 않았다. 사업별 예산·조달·중앙-지방 분담표는 아직 확인되지 않았다. [S014]"
+    },
+    {
+     "label": null,
+     "text": "ISEAS 목록의 Amran-재벌 관계 및 대중국 연결 분석은 인사·정책 네트워크의 해석으로 보존하되 공식 지분·이해충돌 자료와 구분했다. 단일 논평만으로 부통령의 정치경제적 기반이나 대중국 정책이 확정됐다고 판단할 수 없다. Danantara의 2025년 감사 연결재무 발표는 4~12월 영업수익 Rp2,385.2조, 순이익 Rp203.4조를 제시한다. 이 숫자는 공기업·국가자산을 묶은 기관의 연결 회계기간 수치이므로 국가재정으로 바로 환산하지 않고, 자산이전·부채·배당·투자수익의 구성과 정부의 재정위험 부담을 따로 추적해야 한다. [S030]"
+    },
+    {
+     "label": null,
+     "text": "무료급식 예산은 12월 17일 국가영양청 성명 보도에 따라 Rp20.35조(약 US$1.1bn) 추가 삭감이 확인됐다. 2026년 예산은 최초 Rp335조에서 Rp209.4조로 낮아졌다. 이는 프로그램 폐지나 실제 급식량 감소를 곧바로 뜻하지 않으며, 수혜자·주방·단가 변화와 예산집행액을 분리해야 한다. ISEAS 목록에 실린 Reuters 원문은 검색 도구에서 직접 열리지 않았지만 Reuters 보도를 재전송한 복수 보도와 기관 성명 인용을 대조해 반영했다. [S031·S032]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "Papua 세부 사업·조달표 · 무료급식 수혜자와 집행액 · Danantara 감사보고서의 부채·배당·정부보증"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "ISEAS의 정치경제 논평은 Prabowo가 기존 기업집단을 해체하기보다 국가 접근권과 자본 네트워크를 재배치할 수 있다는 엘리트 재편 가설을 제시한다. 이는 분석적 주장이지 확정된 이해충돌 사실이 아니다. Amran의 사업 이해관계, 정책 결정과 공공계약을 연결하는 지분·수혜자료가 공개돼야 검증할 수 있다. 대중국 연결도 개인 인맥으로 정책 노선을 단정하지 않고 투자·조달·정부 결정 기록으로 확인해야 한다. [S041·S042]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "12월 17일 국회가 아체 거버넌스법 개정안을 통과시켰다는 보도는 특별자치 재정과 재난 대응을 연결한다. 일반배분기금(DAU) 비율은 2027년 2%, 2028년부터 매년 2.25%로 보도됐다. Otsus 특별자치기금 및 2027–2046 연장계획과 구분해 법률 조문·시행 규칙을 확인해야 한다. 재원 증가의 성과는 지방 집행률, 재난 복구와 피해가구 지원, 이전금 산식의 예측 가능성으로 평가한다. [S043·S044]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "니켈 배터리 하류화는 전기차뿐 아니라 전기선박과 도서지역 저장장치로 쓰임을 넓히자는 제안이다. ANTARA가 전한 6개 연계사업 US$5.717bn과 Karawang 공장 초기 설계능력 6.9GWh는 발표·설계 수치로 실제 생산이 아니다. 국내 기술자·공급자·선박용 인증, 가동률, 환경·폐배터리 처리와 지역사회 효과를 봐야 산업 다변화의 질을 판단할 수 있다. [S045]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "NBR의 인도네시아 사이버 연구는 BSSN·부처별 사고대응체계에도 포괄법 부재로 권한이 분산되고 대형 사고 책임이 불명확하다고 본다. 2024년 PDNS-2 랜섬웨어는 구조적 조정 문제를 드러낸 사례다. [S075]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "라오스",
+   "title": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Lao PDR는 11월 24일 LDC 범주를 졸업했다. UNCTAD는 졸업이 소득·건강·교육 기준의 진전을 반영하지만 높은 공공부채, 낮은 민간부문 역량, 인적자본 격차가 남는다고 평가했다. 자원·외국투자를 국내 공급자, 중소기업 금융, 수출기준 충족과 연결하지 못하면 광물·인프라 투자가 생산 다변화로 이어지지 않을 수 있다. 졸업은 특혜와 지원이 한 번에 사라지는 사건도 아니다. 국가별 전환기간과 원산지·금융지원 변화를 추적해야 한다. [S033]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "시장별 특혜 전환 일정 · 세입·외화채무 · 국내 공급자 참여와 비자원 수출"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "말레이시아",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "20일 Malaysiakini 말레이어판 최신 아카이브에서는 Perak·Pahang 주정부 교체설, 신뢰·공급협약(CSA), BN–PN 선거협력 가능성이 나란히 다뤄졌다. PAS Pahang은 PH와 정부 구성을 협의하지 않았다고 했고, PN 지도부도 연방정부와 CSA를 논의하지 않았다고 부인했다. 부인은 현 상태의 확인 가능한 입장일 뿐 차기 주선거의 후보 배분 합의가 아니다. [S017·S018]"
+    },
+    {
+     "label": null,
+     "text": "The Edge Malaysia가 전한 정부 답변에 따르면 데이터센터 60개 승인사업 가운데 4개 가동, 13개 공사, 43개 계획 단계다. 승인액·전력예약·실제 부하·최종 고객은 서로 다른 지표다. 태국은 UNCTAD의 12월 분석에서 2026년 예상 투자 가운데 디지털 인프라 비중이 크지만, 이를 제외하면 그린필드 투자가 전년 대비 21% 감소할 수 있다는 경고가 나왔다. 말레이시아와 태국 모두 데이터센터 투자액을 산업다변화 성과로 곧바로 읽기 어렵다. 전력·물·인재의 사용, 국내기업 조달·기술이전, 비디지털 제조업 투자와 고용을 함께 비교해야 한다. [S019·S034]"
+    },
+    {
+     "label": null,
+     "text": "ISEAS가 재수록한 IDEAS의 2012–24년 자료는 주정부의 연방이전 추정액과 실제 수령액이 160개 관측 중 36%만 10% 이내로 일치했고, 일부 주는 큰 부족·초과를 경험했다고 보고한다. 주정부 세입 추정의 차이도 원인으로 제시돼 단순히 연방정부의 배분 변동만으로 설명할 수 없다. 이전의 예측가능성은 MA63 이행, Sabah·Sarawak의 재정관계, 지방 공공서비스의 계획 능력과 연결된다. [S035]"
+    },
+    {
+     "label": null,
+     "text": "Anwar 총리는 Sabah·Sarawak 의석과 전체 의회 내 비중을 높이겠다고 밝혔지만 정확한 3분의 1 비중은 협의 사안이며, 헌법 개정에는 의회 3분의 2 찬성이 필요하다고 설명했다. 이는 확정된 의석 배분이나 MA63 재정 합의가 아니다. 40% 수입권 관련 RM15억 지급도 총리 발언상 잠정 지급으로, 최종 정산으로 표현하지 않았다. [S036]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "BN·PN·PH의 주별 후보·의석 협상 · Sabah/Sarawak 의석 헌법개정안과 표결 · 연방이전 산식·실적 · 데이터센터별 전력·고객·지역공급망"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "BN–PN 협력 시 Pahang·Perak에서 PH가 불리해질 수 있다는 보도는 선거 시나리오다. Terengganu의 PAS–UMNO 조정위원회는 주 단위 협력의 구체 사례지만 전국 연합 복원이나 후보 배분 확정은 아니다. 청년 지지·UMNO 대표성 논평은 당사자·필자 해석으로 두고 여론조사와 구분한다. [S046·S047]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "BERSIH는 PH가 GE15 개혁안 15개 중 14개를 전면 약속하고 1개를 부분 약속했으며 대다수가 미완료라고 평가한다. 의회서비스법 시행을 한 진전으로 꼽지만, 총리 임기 제한·검찰 기능 분리·정치자금법 등은 법안·통과·시행을 별도로 추적해야 한다. [S048·S051]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "GPS는 현 임기 종료까지 연방정부 지지를 유지하겠다고 하면서 반도 말레이시아의 정치 블록에는 묶이지 않겠다는 입장을 보였다. 이는 연방 의석수 협상의 지렛대이지만 MA63 이행 성과 자체는 아니다. Sabah·Sarawak 대표성, 재정 이전과 행정권 이전의 문서·예산·시행을 따로 봐야 한다. [S049·S050]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "Rafizi의 PH 지도력 공백 경고와 AirAsia 노선 감축 우려는 각각 당내 승계와 관광목표의 정책 긴장을 보여주는 논평·보도다. 후보 결정이나 관광 수요 변화로 확정하지 않고 정당 인사, 실제 노선·좌석 및 도착자 자료를 확인한다. [S052·S053]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "Johor 데이터센터 승인액과 컴퓨팅 수요 과잉 우려를 함께 봐야 한다. 60개 승인사업 중 가동 4·공사 13·계획 43이라는 단계 분포는 투자실적과 다르다. 전력·물·가동률·고객계약·지역조달을 확인해야 한다. [S019·S054]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "JS-SEZ 의료서비스 통합은 MediSave의 말레이시아 외래 진단검사 적용을 2027년 중반 추진하는 단계다. 현재 참여병원은 Johor·Melaka 2곳이며 Johor에서는 인력 부족과 높은 병상 점유 우려가 제기됐다. 환자 접근성뿐 아니라 현지 환자 대기와 보건인력 유출을 함께 측정해야 한다. [S055]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "군부가 2027년 2월 Union Peace Conference를 준비한다는 보도가 나왔다. 그러나 주요 무장조직의 참가 합의, 휴전, 의제 설정의 독립성, 구속력 있는 권한 배분은 확인되지 않았다. ISEAS 목록의 별도 평화구상 논평은 원문 전문에 직접 접근하지 못해 논점을 본문 사실로 채택하지 않았다. 회의 개최 계획을 평화협상이나 정치적 정상화로 기록하지 않는다. [S020]"
+    },
+    {
+     "label": null,
+     "text": "ASEAN의 2026년 11월 결정은 의미 있는 Five-Point Consensus 이행 전까지 정상회의·외교장관회의의 미얀마 대표를 비정치 인사로 유지하고, 분야별 장관회의 참여는 제한하지 않는다고 명시했다. 따라서 외교 재관여의 문턱과 제도 참여 범위가 동일하지 않다. 북부 샨에서 MNDAA가 행사하는 통치와 로힝야의 안전·귀환 문제도 군부 회의의 대표성만으로 해결된 것으로 간주할 수 없다. [S038]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "초청 명단과 참여조건 · 휴전·인도지원 · 권한배분 문서 · ASEAN 5PC 이행평가와 Rohingya 참여·귀환 조건"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "ISEAS 목록의 ‘더 많은 문, 같은 문지기?’ 평화계획 논평은 군부가 의제와 참가 자격을 계속 통제할 경우 회의 개방이 권력분점으로 이어지는지 질문한다. 전문을 직접 확인하지 못해 세부 주장은 옮기지 않고, 2027 회의 계획과 5PC 이행 조건을 분리한다. 별도 보도는 Min Aung Hlaing의 외교 재관여와 Rohingya 귀환 장애를 함께 다룬다. 외교 접촉을 안전한 귀환·시민권·이동의 개선으로 간주하지 않는다. [S056·S057·S038]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Senate impeachment court는 17일 Sara Duterte를 15 대 4, 기권 1로 유죄 판단해 파면과 공직취임 자격박탈을 부과했다. Ferdinand Marcos Jr. 대통령은 현직 의원 중 후임을 지명하겠다고 밝혔다. 20일 언론은 21일 발표 가능성을 전했지만, Palace의 공식 지명서와 후보 수락은 마감 시각까지 확인되지 않았다. 지명 뒤에도 상원과 하원이 각각 전체 과반으로 확인해야 한다. [S011–S013]"
+    },
+    {
+     "label": null,
+     "text": "탄핵판결은 형사 유죄나 재산환수 결정이 아니다. Ombudsman 수사, 당사자 소송, 새 부통령 인준은 별도 절차로 움직인다. 같은 사건을 하나의 ‘정치적 종결’로 묶기보다 문서별 효력과 표결 일정을 추적할 필요가 있다."
+    },
+    {
+     "label": "다음 확인점",
+     "text": "대통령 공식 지명서 · 상·하원 별도 표결 · 실제 사법청원·명령"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "ISEAS의 Aries Arugay 해설은 판결이 2028 경쟁에서 Duterte 진영의 주 후보를 제거하고 Marcos의 후임 지명 영향력을 키울 수 있다고 본다. 이는 전문가 해석이다. 9월 Pulse Asia 조사에서 Sara Duterte 50%, Leni Robredo 26%, Raffy Tulfo 12%였다는 과거치와 판결 후 지지율을 혼합하지 않는다. 후임 후보와 엘리트 연합, Mindanao 동원, 여론조사를 별개로 관찰한다. [S058]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "2027 예산 bicam에 대한 Rappler 논평은 지역사업·예산조정의 책임성을 문제 삼는다. 비판적 수사는 위법 사실 판정이 아니다. 대통령 제출안, 양원 의결안, 조정본과 사업별 배분·집행을 대조해야 한다. [S059]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Lawrence Wong 총리는 17일 Canada 방문 중 2027 ASEAN 의장국 의제로 경제통합과 AI Commons를 제시했다. 동남아 언어 데이터, 개방형 모델, 중소기업 접근성을 공통 기반으로 만들고 이후 외부 파트너 참여를 넓히겠다는 구상이다. PMO 연설은 정책 방향을 확인하지만 운영기관, 기금, 참여조건은 아직 제시하지 않았다. [S003·S009]"
+    },
+    {
+     "label": null,
+     "text": "MAS의 12월 민간전문가 설문은 2027년 성장률 중앙값을 3.8%로 보면서 AI 거품 붕괴를 가장 많이 꼽힌 하방위험으로 기록했다. 공식 전망이 아니라 20명 응답자의 분포다. AI 활용 확대와 금융시장 조정 위험을 같은 확정 경로로 보지 않았다. [S026]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "AI Commons 운영안 · ASEAN 회원국 참여 · MAS 2027 실제 지표"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부·민간 협의체의 ‘Reinvent Thailand’ 수치는 목표이며 집행 실적이 아니다. 여기에 UNCTAD가 제시한 투자구성 경고를 함께 보면, 데이터센터·AI 인프라가 2026년 Board of Investment 예상 투자액의 약 75%를 차지하고 디지털 인프라를 제외할 때 전통 그린필드 투자는 21% 감소할 수 있다. 이는 추정·전망치이지 확정 FDI 유입액이 아니다. 쟁점은 데이터센터 유치 여부 자체보다 전력·물·부지·기술인력이 기존 제조업과 충돌하는지, 현지 연구개발·기술이전·공급자 연결을 만드는지다. [S021·S034]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "부처·Cabinet의 투자·사이버 정책 집행문서 · BOI 프로젝트별 실제 투자와 유틸리티 사용 · 국내 제조업 투자·고용 · 국경 통행 공지"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "NBR 사례연구는 태국의 사이버 기관·위원회가 의제 조정에 기여하지만 권한 중첩으로 실행이 중복될 수 있다고 분석한다. 디지털 산업정책과 사이버안보의 연계는 법·담당기관·사고신고·중소기업 지원·복구훈련 예산으로 평가해야 한다. [S060]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "Thaksin 사면 청원 보도는 심사 소위원회 판단과 최종 법적 결정의 단계를 구분한다. Prachachat 지도부의 단결 발언도 당사자 입장이지 분열 여부의 독립 확인이 아니다. [S061]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "동티모르",
+   "title": null,
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "World Bank의 12월 보고서는 2027년 중앙정부 지출 25.7억달러, Petroleum Fund 인출 18.9억달러 계획을 제시하며 재정의 지속가능성과 사회서비스 성과를 함께 점검했다. 2026년 1~9월 수입 증가와 소비 주도 성장 속에서 국내생산·수출은 더디다. ASEAN 가입의 상징성과 별개로 예산집행 효율, 부가가치세 도입, 기술·일자리 기반이 경제전환의 제약으로 남는다. [S024]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "2027 예산 집행률 · Petroleum Fund 실제 인출 · VAT 법제·시행"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "ISEAS가 재수록한 SCMP 보도는 Bayu-Undan 가스전 가동 종료와 중국 투자 감소가 함께 나타났다고 전한다. 중국발 투자 흐름은 2024년 US$37.6m에서 다음 해 US$22.2m로 줄었다는 자료다. 인과는 분석가 설명으로 귀속하고 모든 중국 금융·도급을 합산하지 않는다. Petroleum Fund의 지속성, 2027 인출, 비자원 수출·고용을 함께 추적한다. [S068]"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-value-chain"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부는 2027년 두 자릿수 성장 목표와 국내기업 역량 강화를 함께 제시하고 있다. 목표 발언과 법령·예산을 분리해 봐야 한다. Long Thanh 공항 개항 시점, 공공부문 직위체계, 투자승인 절차처럼 병목이 되는 제도는 시행문서가 공개될 때까지 정책방향으로만 기록했다. [S027]"
+    },
+    {
+     "label": null,
+     "text": "ADB의 94쪽 기업 가치사슬 진단은 외국계 기업이 수출을 주도하는 반면 국내기업은 기술·금융·물류·경영역량 제약으로 높은 부가가치를 얻기 어렵다고 평가한다. 디지털화와 혁신생태계는 처방이지만, 기업별 조달계약·연구개발·생산성 자료가 있어야 성과를 판단할 수 있다. [S023]"
+    },
+    {
+     "label": null,
+     "text": "상호무역협정 관련 논평은 관세비용을 피하는 전략과 국내개혁의 필요성을 강조했다. 공동성명, 최종 협정문, 관세표, 원산지 규칙, 발효통지는 서로 다른 단계다. 투자계획이나 특정 부동산사업이 통상양보의 대가였다는 인과는 공식 문서로 확인되지 않았다. [S001·S023]"
+    },
+    {
+     "label": null,
+     "text": "Philippines와 12월 9일 체결한 상호군수지원 MOU는 양국 군대의 물자·서비스 지원 틀을 넓히지만, 자동개입이나 공동작전 의무를 만든 것으로 확인되지는 않았다. Lowy의 비교는 Manila와 Hanoi가 China에 대응하는 위험감수 수준이 다르다고 설명한다. 서명 사건의 후속 분석으로 활용하되 새 협정처럼 재보도하지 않았다. [S010]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "VietnamPlus는 12월 15일 ART 협상 종결 공동성명을 국내 기업 개혁·경쟁력 강화의 계기로 해석한 전문가·기업 의견을 전했다. 이는 논평이며 협정의 서명·발효와 다른 층위다. 원산지·관세·국내 이행과 기업의 실제 준수 비용을 추적한다. [S069]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "Da Nang의 VSAP Lab 1단계는 12월 15일 개소했다. 공식통신 보도 기준 사업비 VND1.8조, 연 1천만 제품 설계능력은 연구·개발·시험용 목표로 양산실적이 아니다. 고객계약, IP, 장비·소재 조달, 수율과 기술인력 양성을 봐야 국내기업 가치사슬 편입을 판단할 수 있다. [S070]"
+    },
+    {
+     "label": "ISEAS review",
+     "text": "국방전시와 현대화 보도는 역량 강화와 방산 수출의 방향을 보여주지만 전시품은 운용·수출 실적이 아니다. Four Nos 원칙, 실제 조달과 국방협력 문서를 나눠 추적한다. 필리핀과의 군수협력은 자동개입·동맹 의무와 구별되고 Lowy 분석은 양국의 대중국 위험감수 수준이 다르다고 설명한다. [S010·S071]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN·대외관계",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "asean-integration-2027"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Singapore의 2027 의장국 주제는 ‘Deeper Integration, Wider Partnerships’다. 11월 14일 서명된 DEFA는 디지털무역, 결제, 디지털 신원, 데이터, 온라인 안전과 신기술을 18개 장과 60개가 넘는 조항으로 묶는다. ASEAN Single Window는 이미 원산지증명과 세관신고 문서를 교환하지만, 전자선하증권·기업식별·데이터 이전까지 확장하려면 각국 법과 인증체계가 맞물려야 한다. [S004–S007]"
+    },
+    {
+     "label": null,
+     "text": "ASEAN Power Grid의 강화 MoU는 11월 15일 서명 완료와 함께 발효됐다. 다만 자발적·단계적 참여, 국내법 존중을 전제로 한다. 송전선·해저케이블·전력구매계약의 금융종결과 건설은 프로젝트별 결정이다. AI Commons, DEFA, 전력망을 ‘ASEAN 4.0’이라는 하나의 공식 프로그램으로 부르지 않았다. ASEAN 4.0은 Chan Heng Chee가 제시한 시대구분이자 정책 제안이다. [S002·S008]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": "AI Commons와 DEFA 이행",
+   "countries": [
+    "SG",
+    "MY"
+   ],
+   "issue_ids": [
+    "ai-commons",
+    "asean-defa"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "AI Commons 구상은 데이터, 개방형 모델, 동남아 언어 자원을 공통 기반으로 삼아 중소기업과 공공서비스의 접근비용을 낮추려는 방향이다. 국가별 개인정보법, 클라우드 조달, 모델평가, 지식재산 기준을 어떻게 연결할지는 아직 설계되지 않았다. 선행 참여국과 추후 개방이라는 구상도 회원국 합의문이나 사업자 선정으로 확정된 상태가 아니다. [S003·S009]"
+    },
+    {
+     "label": null,
+     "text": "DEFA는 디지털 신원·결제·데이터 흐름의 상호운용성을 다루지만 국내 규제 목적과 예외를 남긴다. COMPASS 결제규제 대시보드는 차이를 보이게 만드는 도구일 뿐 차이를 자동 제거하지 않는다. 기업이 실제로 한 번의 인증과 문서 제출로 여러 시장에 진입하는지, 거래비용과 처리시간이 줄었는지가 다음 성과지표다. [S006·S007]"
+    },
+    {
+     "label": null,
+     "text": "Malaysia의 데이터센터 심사는 승인 총액보다 전력예약, 최종고객, 실제 부하를 확인하는 방향으로 움직이고 있다. AI Commons의 접근 확대와 곧바로 충돌한다고 단정할 수 없다. 연산수요를 넓히는 지역정책과 제한된 전력·물·반도체의 사용자를 심사하는 국내정책은 서로 다른 층위에서 함께 진행될 수 있다. [S019]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "월요일 경제 포커스 · 거시·기업 구조",
+   "title": "제도적 이정표 뒤의 재정·기업 제약",
+   "countries": [
+    "LA",
+    "TL",
+    "VN",
+    "SG"
+   ],
+   "issue_ids": [
+    "monday-economy"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "월요일 경제 포커스는 지난주 말 나온 구조자료를 새 사건과 분리해 읽었다. Lao PDR의 LDC 졸업 뒤에는 세입기반, 채무, 수출특혜 전환이 남는다. Timor-Leste는 Petroleum Fund가 큰 사회지출을 떠받치지만 국내세입이 지출을 충분히 감당하지 못한다. 두 나라는 ‘졸업’과 ‘가입’이라는 제도적 이정표가 재정여력을 곧바로 늘리지 않는다는 점에서 닮았으나 정책수단과 일정은 다르다. [S016·S024]"
+    },
+    {
+     "label": null,
+     "text": "Viet Nam의 기업 가치사슬 진단은 수출 증가와 국내기업의 가치획득을 구분한다. 외국계 조립·수출이 늘어도 국내 공급자의 기술·금융·물류 제약이 남으면 임금과 생산성의 확산은 제한된다. ADB의 권고를 정부 확정정책으로 쓰지 않았고, 기업별 조달·연구개발·숙련인력 지표를 후속 기준으로 삼았다. [S023]"
+    },
+    {
+     "label": null,
+     "text": "Singapore의 민간전문가 설문은 AI 기술주기의 상승과 조정 가능성을 모두 경제전망의 상·하방으로 꼽는다. 조사응답은 투자실적이 아니다. 데이터센터 승인, 전력계약, 반도체 수입, 클라우드 매출처럼 같은 기준으로 비교할 수 있는 실물지표가 쌓여야 역내 AI 투자의 순효과를 판단할 수 있다. [S019·S026]"
+    }
+   ],
+   "table": {
+    "title": "이정표와 제약",
+    "columns": [
+     "국가",
+     "이정표",
+     "남은 제약"
+    ],
+    "rows": [
+     [
+      "라오스",
+      "LDC 졸업",
+      "특혜·금융·부채"
+     ],
+     [
+      "동티모르",
+      "ASEAN 회원국",
+      "재정·지출효율"
+     ],
+     [
+      "베트남",
+      "수출 확대",
+      "국내기업 역량"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "ASEAN 4.0의 조건: 위기의 상시화에서 지역통합의 실행으로",
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "asean-integration-2027",
+    "ai-commons",
+    "asean-defa"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "‘ASEAN 4.0’은 Chan Heng Chee의 분석적 시대구분이자 정책 제안이며 ASEAN이 공식 채택한 명칭은 아니다. 기고의 계보에서 ASEAN 1.0은 인도네시아·말레이시아·필리핀·싱가포르·태국의 창설과 초기 정체, 캄보디아 사태가 만든 협력 동력이다. ASEAN 2.0은 캄푸치아 문제의 유엔 외교를 거쳐 회원 확대, ASEAN Charter, 세 공동체 기둥과 상품무역 통합으로 이어진 단계다. ASEAN 3.0은 탈냉전 이후 단극에서 비대칭 다극으로 이동하는 환경, 우크라이나 전쟁 이후 심화한 진영경쟁 속에서 회원국들이 양쪽과 협력하려 한 시기다. 이 구분은 저자의 서사이지 조직이 합의한 공식 연혁은 아니다. [S002]"
+    },
+    {
+     "label": null,
+     "text": "저자가 말하는 4.0의 핵심은 위기가 특별한 예외가 아니라 겹쳐서 반복되는 환경이라는 점이다. 관세와 공급망, 디지털 침투·허위정보, 반도체·희토류 통제, 대리전과 지역분쟁, 기후·감염병 위험이 동시에 누적된다. 그러므로 전략적 자율성은 어느 편에도 서지 않는 선언만으로 유지되지 않는다. ASEAN이 공동으로 위험을 진단하고, 회원국이 각자 선택한 파트너와 협력하면서도 공급망·통신·에너지 위기에 최소한의 공동 대응을 실행할 수 있는가가 집단 역량의 시험이다. [S002]"
+    },
+    {
+     "label": null,
+     "text": "2027년 싱가포르 의장국의 ‘Deeper Integration, Wider Partnerships’는 이 두 방향을 함께 둔다. 통합 쪽에서는 DEFA 이행, 준비된 회원국 간 디지털 결제, 기업등록부와 연결되는 디지털 신원, ASEAN Single Window의 무역문서 확장을 추진한다. 싱가포르 총리 발언은 DEFA 이행계획으로 회원국의 준수 격차를 확인하고 역량 구축을 지원하겠다고 밝혔다. 확장된 파트너십 쪽에서는 기존·신규 FTA의 검토와 협상, ASEAN Outlook on the Indo-Pacific 사업, 미국·EU·캐나다와의 50주년 및 ASEAN Plus Three 30주년을 활용한 협력 확대를 제시했다. [S003·S004]"
+    },
+    {
+     "label": null,
+     "text": "이 의제들을 하나의 사업으로 합쳐선 안 된다. AI Commons는 동남아 언어자료, 개방형 모델, 중소기업과 공공서비스의 AI 접근을 위한 제안이다. 운영기관, 공통 데이터 권리, 모델평가, 예산, 회원국의 의결권과 참여 조건은 아직 공개된 실행체계로 확인되지 않았다. DEFA는 서명된 협정으로, 발효와 국내 이행은 별도 절차다. 결제 연계는 준비된 참여국부터 시작한다는 선행참여 방식이고, ASEAN Single Window는 기존 전자문서 교환을 제3국 문서까지 확대하려는 사업이다. Power Grid는 전력거래·송전·예비력을 위한 별도 물리·규제 사업이다. 각각의 제도와 책임 주체가 다르다. [S003·S005–S009]"
+    },
+    {
+     "label": null,
+     "text": "선행 참여는 속도를 높이지만 제도적 분화를 고착할 수 있다. 디지털 신원과 지급결제의 초기 참여국이 인증·보안 표준을 정하면, 후발국은 비용을 들여 이를 받아들여야 한다. 공통 AI 기반도 데이터와 연산 인프라가 집중된 국가의 규칙이 사실상 표준이 될 수 있다. 완충 조건은 개방된 가입 경로, 상호운용 가능한 표준, 후발국의 전환비용 지원, 운영기구의 공동감독과 정기적인 차별영향 평가다. ‘준비된 국가 우선’이 영구적인 내부·외부 구분으로 굳어지지 않는지 의장국은 회원국별 참여·미참여 사유와 이행 지원을 공개해야 한다."
+    },
+    {
+     "label": null,
+     "text": "사이버 규범은 통합의 경제적 바닥을 보여준다. ASEAN은 UN의 책임 있는 국가행동 규범을 지지하고 Norms Implementation Checklist와 디지털무역 정책을 연결해 왔다. 분석의 핵심은 안전하고 상호운용 가능한 사이버공간이 디지털경제의 전제라는 점이다. 그러나 선언만으로 기업의 보안 역량, 사고 신고, 공급망 관리, 개인정보·전자거래 법제의 차이가 줄지 않는다. 중소기업 지원, 인증 상호인정, 사고대응 연락망, 침해 통보와 복구 훈련에 예산과 담당기관이 붙어야 한다. 사이버 규범의 경제적 이행은 비용이자 디지털 거래의 신뢰 기반이다. [S040]"
+    },
+    {
+     "label": null,
+     "text": "Wider Partnerships는 외부 시장·기술·자본을 넓히면서 역내 조정 부담도 키운다. 파트너별 데이터 규칙, 반도체 수출통제, 원산지 기준이 달라지면 회원국 기업은 여러 규제 체계에 맞춰야 한다. 외부협정 수를 늘리는 것과 내부 규칙을 정합화하는 것을 별개의 성과로 세면 안 된다. ASEAN 차원의 규제 영향평가, 협정 간 규칙 비교, 회원국 기업의 이용률과 처리비용을 통해 외부 협력이 역내 통합을 돕는지 확인할 수 있다. [S002–S004]"
+    },
+    {
+     "label": null,
+     "text": "에너지 연결은 디지털 경제의 물리적 조건이다. 강화된 ASEAN Power Grid MoU는 협력틀이며 개별 송전선·해저케이블·전력구매계약의 금융종결이나 건설이 아니다. 데이터센터 투자가 늘어나는 말레이시아 Johor와 태국은 전력·물·부지 수요 및 전통 제조업 투자의 기회비용을 함께 점검해야 한다. AI Commons의 연산 접근과 전력망 통합을 연결하되, 공통 구호로 묶기보다 실제 수요, 발전원, 지역 간 가격, 계통 안정성과 부담 분담을 각각 계량해야 한다. [S008·S019·S034]"
+    },
+    {
+     "label": null,
+     "text": "2027년의 공개 성과표는 최소한 다음을 포함해야 한다. DEFA는 발효 통지, 장별 이행계획, 국내법·감독지침 채택률, 최초 실제 거래와 국경 간 처리시간·비용을 기록한다. 결제와 디지털 신원은 참여국, 상호운용 서비스 수, 실패·분쟁 처리, 중소기업 이용률을 공개한다. Single Window는 새로 교환한 문서 종류, 이용국, 오류·처리시간을 집계한다. AI Commons는 운영기관, 예산 출처, 데이터 권리·안전 기준, 회원국별 참여·이용, 현지 언어와 중소기업 접근성을 보고한다. Power Grid는 우선사업별 계약, 금융종결, 건설, 실제 송전량, 가격·공급안정성과 비용분담을 구분한다. 사이버 규범은 국가별 체크리스트 이행, 기업 지원, 사고 통보와 복구 실적을 본다."
+    },
+    {
+     "label": null,
+     "text": "따라서 ASEAN 4.0의 검증 질문은 위기 언어의 설득력이 아니라 실행의 분배다. 회원국이 규칙을 함께 만들고, 뒤늦게 참여하는 국가의 비용을 낮추며, 외부 파트너와의 확대를 역내 상호운용성으로 되돌릴 수 있는가. 합의문이나 사업 수가 늘어도 국가별 이행 간극과 실제 이용이 공개되지 않으면 집단 대응력은 확인되지 않는다. 싱가포르 의장국이 이행 주체·예산·일정·측정치를 국가별로 공개할 때에만 기고자의 시대 구분을 정책 성과와 대조할 수 있다. [S002–S009·S040]"
+    }
+   ],
+   "table": {
+    "title": "합의에서 성과까지",
+    "columns": [
+     "영역",
+     "확인된 제도",
+     "다음 자료"
+    ],
+    "rows": [
+     [
+      "디지털",
+      "DEFA 서명",
+      "발효·국내법"
+     ],
+     [
+      "AI",
+      "Commons 구상",
+      "운영·예산"
+     ],
+     [
+      "에너지",
+      "APG 강화 MoU",
+      "계약·금융종결"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "theme",
+   "heading": "Research Signal",
+   "title": "국내 정착의 시간차와 비용 배분",
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "asean-integration-2027"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "2027년 ASEAN 통합을 연구할 때는 합의문의 수보다 국내 정착의 시간차를 자료화할 필요가 있다. DEFA 각 장에 대응하는 회원국 법령·감독지침·기술표준의 공포일, 실제 적용일, 첫 거래일을 나눠 기록하면 선언과 이용 사이의 지연을 비교할 수 있다. [S005–S007]"
+    },
+    {
+     "label": null,
+     "text": "AI Commons와 Power Grid는 공통 기반을 표방하지만 비용과 편익의 분배방식이 다르다. 전자는 언어자료·모델·연산 접근, 후자는 송전투자·계통안정·전력가격이 쟁점이다. 두 사업을 하나의 통합지수로 합치기보다 참여국, 재원, 위험부담, 실제 이용자를 각각 추적하는 편이 설명력이 높다. [S003·S008·S009]"
+    }
+   ]
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "2026-12-21",
+     "text": "필리핀 · 후임 부통령 후보 발표 가능성 보도",
+     "note": "공식 지명서 확인"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "필리핀 · 의회 연말 일정",
+     "note": "양원 인준 여부"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "ASEAN · Singapore 의장국 개시",
+     "note": "연간 우선사업표"
+    },
+    {
+     "date": "2027-02-12",
+     "text": "미얀마 · Union Peace Conference 목표일",
+     "note": "참가·휴전 확인"
+    }
+   ],
+   "status": "예정 일정"
+  }
+ ],
+ "bottom_line": [
+  "다음 판단은 선언의 강도보다 문서와 이용실적에 달려 있다. DEFA 발효통지와 국가별 이행표, AI Commons의 운영·예산, 전력망 사업의 계약이 공개되는지 보자. 필리핀에서는 후보 이름보다 대통령 지명서와 양원 별도 표결기록이 먼저다."
+ ],
+ "watch_next": [
+  "DEFA 발효통지와 국가별 이행표",
+  "AI Commons 운영기관·예산",
+  "ASEAN Power Grid 프로젝트 계약",
+  "필리핀 후임 지명서·양원 표결"
+ ],
+ "verification_notes": [
+  "Correction reissue dated 2026-12-21; observation cutoff remains 2026-12-20 23:59 KST.",
+  "ISEAS 60-item index was reviewed item by item; duplicate coverage is distinguished from added analysis.",
+  "ASEAN 4.0 is Chan Heng Chee’s analytical concept, not an official ASEAN policy label.",
+  "Article text, indexed headlines, official documents, commentary, and forecasts are labelled separately; inaccessible full texts are not inferred.",
+  "Further additions include Indonesian fiscal and cyber governance, Malaysian coalition/reform/JS-SEZ healthcare, Myanmar Rohingya and ethnic governance, Philippine 2028 succession and budget oversight, Thai cyber institutions, Laos rail, Vietnam packaging/trade/defence, and ASEAN energy/hydropolitics."
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "Daily News on Southeast Asia – 18 December 2026",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-18",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261218"
+  },
+  {
+   "id": "S002",
+   "title": "ASEAN 4.0: Confronting a world of normalised disruption",
+   "publisher": "The Straits Times",
+   "date": "2026-12-19",
+   "url": "https://www.straitstimes.com/opinion/asean-4-0-confronting-a-world-of-normalised-disruption"
+  },
+  {
+   "id": "S003",
+   "title": "PM Lawrence Wong at the Fireside Chat with Canada PM Mark Carney",
+   "publisher": "Prime Minister's Office Singapore",
+   "date": "2026-12-17",
+   "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-fireside-chat-with-canada-pm-mark-carney-dec-2026/"
+  },
+  {
+   "id": "S004",
+   "title": "PM Lawrence Wong at the Closing Ceremony of the 49th ASEAN Summit",
+   "publisher": "Prime Minister's Office Singapore",
+   "date": "2026-11-17",
+   "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-closing-ceremony-of-the-49th-asean-summit-and-related-summits/"
+  },
+  {
+   "id": "S005",
+   "title": "Signing Ceremony of the ASEAN Digital Economy Framework Agreement",
+   "publisher": "ASEAN Secretariat",
+   "date": "2026-11-14",
+   "url": "https://asean.org/secretary-general-of-asean-attends-the-signing-ceremony-of-the-asean-digital-economic-framework-agreement-defa/"
+  },
+  {
+   "id": "S006",
+   "title": "ASEAN Digital Economy Framework Agreement: one-page brief",
+   "publisher": "ASEAN Secretariat",
+   "date": "2026-12-18",
+   "url": "https://asean.org/wp-content/uploads/2026/12/ASEAN-DEFA-one-page-brief_final-v4.pdf"
+  },
+  {
+   "id": "S007",
+   "title": "ASEAN launches dashboard on payment regulations",
+   "publisher": "ASEAN Secretariat",
+   "date": "2026-11-26",
+   "url": "https://asean.org/asean-launches-dashboard-on-payment-regulations-across-the-region/"
+  },
+  {
+   "id": "S008",
+   "title": "All member states sign Enhanced MOU on the ASEAN Power Grid",
+   "publisher": "ASEAN Secretariat",
+   "date": "2026-11-15",
+   "url": "https://asean.org/asean-advances-regional-power-connectivity-as-all-member-states-sign-enhanced-mou-on-the-power-grid-ahead-of-philippine-chairships-conclusion"
+  },
+  {
+   "id": "S009",
+   "title": "AI Commons, economic integration among Singapore's ASEAN chair priorities",
+   "publisher": "Channel NewsAsia",
+   "date": "2026-12-18",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-canada-ai-commons-lawrence-wong-6724516"
+  },
+  {
+   "id": "S010",
+   "title": "Philippines and Vietnam move closer on defence, but not in step",
+   "publisher": "Lowy Institute",
+   "date": "2026-12-18",
+   "url": "https://www.lowyinstitute.org/the-interpreter/philippines-and-vietnam-move-closer-on-defence-but-not-in-step"
+  },
+  {
+   "id": "S011",
+   "title": "Senate court convicts VP Sara, bars her from public office",
+   "publisher": "Philippine News Agency",
+   "date": "2026-12-17",
+   "url": "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office"
+  },
+  {
+   "id": "S012",
+   "title": "Statement of President Ferdinand R. Marcos Jr.",
+   "publisher": "Presidential Communications Office Philippines",
+   "date": "2026-12-17",
+   "url": "https://pco.gov.ph/wp-content/uploads/2026/12/20261217-Statement-of-President-Ferdinand-R.-Marcos-Jr.pdf"
+  },
+  {
+   "id": "S013",
+   "title": "Marcos to announce new vice president on Dec. 21",
+   "publisher": "GMA News",
+   "date": "2026-12-20",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013219/marcos-to-announce-new-vice-president-on-dec-21/story/"
+  },
+  {
+   "id": "S014",
+   "title": "Recovery budget in five Papua provinces reaches Rp1.2 trillion",
+   "publisher": "ANTARA",
+   "date": "2026-12-20",
+   "url": "https://en.antaranews.com/news/450815/recovery-budget-in-five-papua-provinces-reaches-rp12-trillion-vp"
+  },
+  {
+   "id": "S015",
+   "title": "Vice President asks agencies to stabilize food prices",
+   "publisher": "Office of the Vice President of Indonesia",
+   "date": "2026-12-19",
+   "url": "https://wapresri.go.id/jelang-natal-dan-tahun-baru-wapres-amran-tekankan-stabilitas-harga-pangan-dan-kesejahteraan-peternak/"
+  },
+  {
+   "id": "S016",
+   "title": "Post-LDC graduation support dialogue",
+   "publisher": "United Nations in Lao PDR",
+   "date": "2026-12-16",
+   "url": "https://laopdr.un.org/en/327553-post-ldc-graduation-support-lao-pdr-unct-and-development-partners%E2%80%99-dialogue-un-committee"
+  },
+  {
+   "id": "S017",
+   "title": "Arkib dan liputan politik 20 Disember 2026",
+   "publisher": "Malaysiakini Bahasa Melayu",
+   "date": "2026-12-20",
+   "url": "https://www.malaysiakini.com/my/archive/2026/12/20"
+  },
+  {
+   "id": "S018",
+   "title": "PAS Pahang tak cadang bincang dengan PH",
+   "publisher": "Malaysiakini Bahasa Melayu",
+   "date": "2026-12-20",
+   "url": "https://www.malaysiakini.com/news/916859-pas-pahang-tak-cadang-bincang-dengan-ph-tumpu-penyatuan-ummah"
+  },
+  {
+   "id": "S019",
+   "title": "Screw tightens on data-centre buildouts",
+   "publisher": "The Edge Malaysia",
+   "date": "2026-12-14",
+   "url": "https://theedgemalaysia.com/node/829545"
+  },
+  {
+   "id": "S020",
+   "title": "Myanmar's new peace plan and Union Peace Conference preparations",
+   "publisher": "The Irrawaddy / Reuters",
+   "date": "2026-12-17",
+   "url": "https://www.irrawaddy.com/news/politics/myanmar-regime-maps-out-national-peace-conference-amid-ongoing-atrocities.html"
+  },
+  {
+   "id": "S021",
+   "title": "Thailand moves to drive economy under Reinvent Thailand",
+   "publisher": "Thailand Government PRD",
+   "date": "2026-12-14",
+   "url": "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/568743"
+  },
+  {
+   "id": "S022",
+   "title": "Thailand rules out border reopening while pursuing bilateral talks",
+   "publisher": "Khaosod English",
+   "date": "2026-12-12",
+   "url": "https://www.khaosodenglish.com/politics/2026/12/12/anutin-rules-out-border-reopening-as-thailand-and-cambodia-pursue-bilateral-talks/"
+  },
+  {
+   "id": "S023",
+   "title": "Advancing Viet Nam's Enterprises in Regional and Global Value Chains",
+   "publisher": "Asian Development Bank",
+   "date": "2026-12-10",
+   "url": "https://www.adb.org/publications/viet-nam-enterprises-country-diagnostic-study"
+  },
+  {
+   "id": "S024",
+   "title": "Timor-Leste Economic Report: People First",
+   "publisher": "World Bank",
+   "date": "2026-12-18",
+   "url": "https://thedocs.worldbank.org/en/doc/45573a1f7082409d47aaff1732fd5190-0070062026/original/Full-Report-December-2026-TLER.pdf"
+  },
+  {
+   "id": "S025",
+   "title": "Customs Local Border Committee meeting with Malaysia",
+   "publisher": "Royal Customs and Excise Department Brunei",
+   "date": "2026-12-16",
+   "url": "https://www.customs.gov.bn/mesyuarat-customs-local-border-committee-clbc/"
+  },
+  {
+   "id": "S026",
+   "title": "Survey of Professional Forecasters: December 2026",
+   "publisher": "Monetary Authority of Singapore",
+   "date": "2026-12-15",
+   "url": "https://www.mas.gov.sg/-/media/mas-media-library/monetary-policy/mas-survey-of-professional-forecasters/2026/survey-writeup-dec-2026-web.pdf"
+  },
+  {
+   "id": "S027",
+   "title": "Mobilising resources for growth and strengthening domestic enterprises",
+   "publisher": "Government News of Viet Nam",
+   "date": "2026-12-20",
+   "url": "https://en.baochinhphu.vn/"
+  },
+  {
+   "id": "S028",
+   "title": "Royal customs border coordination with Malaysia",
+   "publisher": "Ministry of Finance Brunei",
+   "date": "2026-12-19",
+   "url": "https://www.mof.gov.bn/2026/?lang=en"
+  },
+  {
+   "id": "S030",
+   "title": "Danantara Posts Rp203.4 Trillion Net Profit in 2025",
+   "publisher": "Danantara Indonesia",
+   "date": "2026-11-25",
+   "url": "https://www.danantaraindonesia.co.id/media-center/press-releases/danantara-net-profit-2025"
+  },
+  {
+   "id": "S031",
+   "title": "Indonesia cuts free meals budget by another $1.1b to ease fiscal pressures",
+   "publisher": "The Jakarta Post",
+   "date": "2026-12-18",
+   "url": "https://www.thejakartapost.com/business/2026/12/18/indonesia-cuts-free-meals-budget-by-another-11b-to-ease-fiscal-pressures"
+  },
+  {
+   "id": "S032",
+   "title": "Indonesia cuts free meals budget by another $1.1 billion to ease fiscal pressures",
+   "publisher": "Reuters (syndicated via MarketScreener)",
+   "date": "2026-12-18",
+   "url": "https://uk.marketscreener.com/news/indonesia-cuts-free-meals-budget-by-another-1-1-billion-to-ease-fiscal-pressures-ce7850dddf8ff427"
+  },
+  {
+   "id": "S033",
+   "title": "Lao PDR’s graduation from least developed country status: What comes next?",
+   "publisher": "UN Trade and Development",
+   "date": "2026-12-01",
+   "url": "https://unctad.org/news/lao-pdrs-graduation-least-developed-country-status-what-comes-next"
+  },
+  {
+   "id": "S034",
+   "title": "Data Centre Boom Masks 21% Drop in Core Thai Greenfield Projects: UNCTAD",
+   "publisher": "The Nation Thailand",
+   "date": "2026-12-17",
+   "url": "https://www.nationthailand.com/business/economy/40074758"
+  },
+  {
+   "id": "S035",
+   "title": "Policy Ideas No. 101: Shortfalls and Windfalls of Fiscal Transfers in 2012–2024",
+   "publisher": "IDEAS Malaysia",
+   "date": "2026-12-15",
+   "url": "https://www.ideas.org.my/publications/policy-ideas-no-101-shortfalls-and-windfalls-of-fiscal-transfers-in-2012-2024-lessons-to-improve-transfer-predictability-and-budget-management-in-malaysia/"
+  },
+  {
+   "id": "S036",
+   "title": "Sabah, Sarawak To Get Higher Parliamentary Representation, Says Anwar",
+   "publisher": "Bernama",
+   "date": "2026-12-17",
+   "url": "https://www.bernama.com/en/news.php?id=2649420"
+  },
+  {
+   "id": "S038",
+   "title": "ASEAN Leaders’ Review and Decision on the Implementation of the Five-Point Consensus",
+   "publisher": "ASEAN Secretariat",
+   "date": "2026-11-15",
+   "url": "https://asean.org/wp-content/uploads/2026/11/FINAL-ASEAN-Leaders-Review-and-Decision-on-the-Implementation-of-the-Five-Point-Consensus-15-November-2026.pdf"
+  },
+  {
+   "id": "S039",
+   "title": "The Economic Imperatives Behind the Implementation of Cyber Norms in ASEAN",
+   "publisher": "National Bureau of Asian Research",
+   "date": "2026-12-17",
+   "url": "https://www.nbr.org/publication/the-economic-imperatives-behind-the-implementation-of-cyber-norms-in-asean/"
+  },
+  {
+   "id": "S041",
+   "title": "Prabowo and Amran: Oligarchy reorganization by oligarchs",
+   "publisher": "The Jakarta Post",
+   "date": "2026-12-18",
+   "url": "https://www.thejakartapost.com/opinion/2026/12/18/prabowo-and-amran-oligarchy-reorganization-by-oligarchs"
+  },
+  {
+   "id": "S042",
+   "title": "Indonesia’s new vice president and his ties to China",
+   "publisher": "Asia Times",
+   "date": "2026-12-18",
+   "url": "https://asiatimes.com/2026/12/indonesias-new-vice-president-and-his-ties-to-china/"
+  },
+  {
+   "id": "S043",
+   "title": "Govt boosts Aceh autonomy funds amid disaster grievances",
+   "publisher": "The Jakarta Post",
+   "date": "2026-12-18",
+   "url": "https://www.thejakartapost.com/indonesia/2026/12/18/govt-boosts-aceh-autonomy-funds-amid-disaster-grievances"
+  },
+  {
+   "id": "S044",
+   "title": "Pemulihan dan Penguatan Aceh Disorot Usai Revisi UU Disahkan",
+   "publisher": "DPR RI",
+   "date": "2026-12-17",
+   "url": "https://www.dpr.go.id/kegiatan-dpr/berita/Pemulihan-dan-Penguatan-Aceh-Disorot-Usai-Revisi-UU-Disahkan-71897"
+  },
+  {
+   "id": "S045",
+   "title": "Nickel downstreaming offers new power for Indonesia’s maritime sector",
+   "publisher": "ANTARA",
+   "date": "2026-12-17",
+   "url": "https://en.antaranews.com/news/450437/nickel-downstreaming-offers-new-power-for-indonesias-maritime-sector"
+  },
+  {
+   "id": "S046",
+   "title": "PH position at risk in Pahang and Perak if BN-PN cooperate",
+   "publisher": "Berita Harian",
+   "date": "2026-12-18",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1765434/kedudukan-ph-tergugat-di-prn-pahang-perak-jika-bn-pn-berpakat"
+  },
+  {
+   "id": "S047",
+   "title": "Kerjasama PAS–UMNO Terengganu: Like newlyweds, it must last",
+   "publisher": "Sinar Harian",
+   "date": "2026-12-15",
+   "url": "https://www.sinarharian.com.my/article/808815/berita/politik/kerjasama-pas-umno-terengganu-macam-orang-baru-nikah-mesti-nak-berkekalan---wan-sukairi"
+  },
+  {
+   "id": "S048",
+   "title": "BERSIH: Deliver GE15 promises before seeking fresh mandate",
+   "publisher": "theVibes",
+   "date": "2026-12-18",
+   "url": "https://omega.thevibes.com/articles/news/130908/bersih-deliver-ge15-promises-before-seeking-fresh-mandate"
+  },
+  {
+   "id": "S049",
+   "title": "GPS maintains support for Federal Unity Government until current term ends",
+   "publisher": "Sarawak Tribune",
+   "date": "2026-12-17",
+   "url": "https://www.sarawaktribune.com/gps-maintains-support-for-federal-unity-government-until-current-term-ends/"
+  },
+  {
+   "id": "S050",
+   "title": "GPS and GRS remain with Federal Unity Government, Anwar says",
+   "publisher": "Astro Awani",
+   "date": "2026-12-17",
+   "url": "https://www.astroawani.com/berita-politik/kerjasama-rakan-gabungan-kukuh-gps-dan-grs-kekal-bersama-kerajaan-perpaduan-pm-anwar"
+  },
+  {
+   "id": "S051",
+   "title": "Fulfil past election pledges before seeking fresh mandate, Bersih tells parties",
+   "publisher": "Free Malaysia Today",
+   "date": "2026-12-18",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/fulfil-past-election-pledges-before-seeking-fresh-mandate"
+  },
+  {
+   "id": "S052",
+   "title": "Rafizi warns of post-GE16 Harapan leadership vacuum",
+   "publisher": "Malaysiakini",
+   "date": "2026-12-17",
+   "url": "https://www.malaysiakini.com/news/916707-once-touted-as-anwars-successor-rafizi-warns-of-post-ge16-harapan-leadership-vacuum"
+  },
+  {
+   "id": "S053",
+   "title": "Can AirAsia cut flights even as Malaysia targets higher tourism arrivals?",
+   "publisher": "South China Morning Post",
+   "date": "2026-12-17",
+   "url": "https://www.scmp.com/week-asia/economics/article/3378475/can-airasia-cut-flights-even-malaysia-targets-higher-tourism-arrivals"
+  },
+  {
+   "id": "S054",
+   "title": "Amid US-China tech rivalry, could Malaysia’s data centre boom leave Johor with excess computing capacity?",
+   "publisher": "Lianhe Zaobao",
+   "date": "2026-12-16",
+   "url": "https://www.zaobao.com.sg/en/news/sea/amid-us-china-tech-rivalry-could-malaysias-data-centre-boom-leave-johor-excess-computing-capacity"
+  },
+  {
+   "id": "S055",
+   "title": "Wider MediSave use in Malaysia: A boon for Singaporean patients, a test for Johor’s hospitals",
+   "publisher": "Channel NewsAsia",
+   "date": "2026-12-18",
+   "url": "https://www.channelnewsasia.com/asia/medisave-use-singapore-patients-malaysia-hospitals-6719901"
+  },
+  {
+   "id": "S056",
+   "title": "Strangers in their own land: Northern Shan under MNDAA rule",
+   "publisher": "Frontier Myanmar",
+   "date": "2026-12-17",
+   "url": "https://www.frontiermyanmar.net/en/strangers-in-their-own-land-northern-shan-under-mndaa-rule/"
+  },
+  {
+   "id": "S057",
+   "title": "Myanmar’s Min Aung Hlaing breaks diplomatic ice, yet Rohingya refugees face obstacles to returning home",
+   "publisher": "Lianhe Zaobao",
+   "date": "2026-12-17",
+   "url": "https://www.zaobao.com.sg/news/sea/story20261217-10167225"
+  },
+  {
+   "id": "S058",
+   "title": "Philippine V-P Sara Duterte ousted in impeachment trial, upending 2028 presidential race",
+   "publisher": "The Straits Times",
+   "date": "2026-12-17",
+   "url": "https://www.straitstimes.com/asia/philippine-v-p-duterte-ousted-in-impeachment-trial-upending-2028-presidential-race/"
+  },
+  {
+   "id": "S059",
+   "title": "2027 budget: Judases in the bicam",
+   "publisher": "Rappler",
+   "date": "2026-12-16",
+   "url": "https://www.rappler.com/voices/thought-leaders/in-this-economy-2027-budget-judases-bicameral-conference/"
+  },
+  {
+   "id": "S060",
+   "title": "Cybersecurity Policymaking in Thailand",
+   "publisher": "National Bureau of Asian Research",
+   "date": "2026-12-17",
+   "url": "https://www.nbr.org/publication/cybersecurity-policymaking-in-thailand/"
+  },
+  {
+   "id": "S061",
+   "title": "Screening panel rejects Thaksin’s amnesty petition",
+   "publisher": "Bangkok Post",
+   "date": "2026-12-17",
+   "url": "https://www.bangkokpost.com/thailand/politics/3374184/screening-panel-rejects-thaksins-amnesty-petition"
+  },
+  {
+   "id": "S062",
+   "title": "Laos, China and Thailand Target 2030 for New Railway Bridge",
+   "publisher": "Lao News Agency (KPL)",
+   "date": "2026-12-14",
+   "url": "https://kpl.gov.la/En/detail.aspx/detail.aspx?id=112326"
+  },
+  {
+   "id": "S063",
+   "title": "What Indonesia should ask of the ASEAN Power Grid",
+   "publisher": "The Jakarta Post",
+   "date": "2026-12-18",
+   "url": "https://www.thejakartapost.com/opinion/2026/12/18/what-indonesia-should-ask-of-the-asean-power-grid"
+  },
+  {
+   "id": "S064",
+   "title": "Southeast Asia quarterly economic review: A stronger growth pulse, an uneven recovery",
+   "publisher": "McKinsey & Company",
+   "date": "2026-12-15",
+   "url": "https://www.mckinsey.com/featured-insights/future-of-asia/southeast-asia-quarterly-economic-review"
+  },
+  {
+   "id": "S065",
+   "title": "Asia Small and Medium-Sized Enterprise Monitor 2026: Global Trade Fragmentation and its Impact on Private Business in Asia and the Pacific",
+   "publisher": "Asian Development Bank",
+   "date": "2026-12-12",
+   "url": "https://www.adb.org/publications/asia-sme-monitor-2026"
+  },
+  {
+   "id": "S066",
+   "title": "Is Asia heading for an AI-induced financial crisis in 2027?",
+   "publisher": "South China Morning Post",
+   "date": "2026-12-18",
+   "url": "https://www.scmp.com/opinion/asia-opinion/article/3378429/asia-heading-ai-induced-financial-crisis-2027"
+  },
+  {
+   "id": "S067",
+   "title": "Asia’s pragmatic approach to energy transition post-Hormuz",
+   "publisher": "East Asia Forum",
+   "date": "2026-12-17",
+   "url": "https://eastasiaforum.org/2026/12/17/asias-pragmatic-approach-to-energy-transition-post-hormuz/"
+  },
+  {
+   "id": "S068",
+   "title": "Chinese investment in East Timor declines after offshore field runs out of gas: analysts",
+   "publisher": "South China Morning Post",
+   "date": "2026-12-17",
+   "url": "https://www.scmp.com/economy/global-economy/article/3378471/chinese-investment-east-timor-declines-after-offshore-field-runs-out-gas-analysts"
+  },
+  {
+   "id": "S069",
+   "title": "Reciprocal trade deal creates new impetus for reform",
+   "publisher": "VietnamPlus",
+   "date": "2026-12-17",
+   "url": "https://en.vietnamplus.vn/reciprocal-trade-deal-creates-new-impetus-for-reform-post357366.vnp"
+  },
+  {
+   "id": "S070",
+   "title": "Afternoon briefing on December 15: Vietnam Semiconductor Advanced Packaging Laboratory",
+   "publisher": "VietnamPlus",
+   "date": "2026-12-15",
+   "url": "https://en.vietnamplus.vn/afternoon-briefing-on-december-15-post357248.vnp"
+  },
+  {
+   "id": "S071",
+   "title": "Vietnam flexes defence muscle as military spending rises, says its build-up threatens no one",
+   "publisher": "The Straits Times",
+   "date": "2026-12-17",
+   "url": "https://www.straitstimes.com/asia/se-asia/vietnam-flexes-defence-muscle-as-military-spending-rises-says-its-build-up-threatens-no-one/"
+  },
+  {
+   "id": "S073",
+   "title": "Behind China’s renewed push to turn geopolitical turmoil into yuan gains",
+   "publisher": "Reuters via Investing.com",
+   "date": "2026-12-18",
+   "url": "https://www.investing.com/news/economy-news/behind-chinas-renewed-push-turn-geopolitical-turmoil-into-yuan-gains-5093869"
+  },
+  {
+   "id": "S074",
+   "title": "Strategic Voices Ep. 9: Upstream Power, Downstream Choices: Hydropolitics of the Third Pole",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-18",
+   "url": "https://iseas.edu.sg/media/latest-news/iseas-in-the-news-strategic-voices-ep-9-upstream-power-downstream-choices-hydropolitics-of-the-third-pole/"
+  },
+  {
+   "id": "S075",
+   "title": "Indonesia’s Approach to Cybersecurity",
+   "publisher": "National Bureau of Asian Research",
+   "date": "2026-12-17",
+   "url": "https://www.nbr.org/publication/indonesias-approach-to-cybersecurity/"
+  }
+ ]
+}
