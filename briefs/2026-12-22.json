@@ -1,0 +1,767 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-22",
+ "weekday": "화",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-21 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "Malaysia의 Barisan Nasional(BN)은 21일 연방정부에 대한 지지를 철회하고 소속 각료·차관의 사임을 결정했다. Anwar Ibrahim 총리는 정부가 하원 다수를 유지한다고 밝혔고, Bersatu는 기존 신임·공급협약(CSA)을 바탕으로 정부를 지지할 준비가 있다고 했다. 정당의 연정 이탈, 개별 의원의 신임표, 실제 각료 재직은 같은 시점에 자동으로 바뀌지 않는다. [S002–S006]",
+  "Philippines에서는 Ferdinand Marcos Jr. 대통령이 Senate President Vicente C. Sotto III를 부통령 후보로 지명했다. 상원과 하원이 따로 전체 과반을 얻어야 하며 23일 표결이 추진되고 있다. 지명은 확정됐지만 취임은 아직 아니다. [S007–S009]",
+  "경제·기술 쪽에서는 Indonesia와 Hong Kong이 rupiah와 역외 renminbi를 달러 없이 직접 환전·결제하는 틀을 21일부터 시행했다. Viet Nam 정부는 제조·수출의 총량보다 국내 부가가치, 현지 공급기업과 기술 습득을 함께 재라고 주문했다. 두 조치 모두 발표 단계가 아니라 운영 틀과 평가기준의 변화지만, 실제 거래량과 기업별 성과는 앞으로 확인해야 한다. [S010–S013]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "my-coalition-2026",
+   "issue": "Malaysia 연방정부",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "정당 결정",
+   "delta": "BN 지지 철회·각료 사임 결정",
+   "next_trigger": "의원별 신임·사임 효력",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-cabinet",
+   "issue": "Malaysia 내각",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "취임 예정",
+   "delta": "총리가 새 DPM·재무장관 인선 발표",
+   "next_trigger": "왕실 선서·관보·실제 직무",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "ph-vp-vacancy",
+   "issue": "필리핀 부통령",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "양원 인준 전",
+   "delta": "Sotto 후보 공식 지명",
+   "next_trigger": "12월 23일 별도 표결",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "idr-cnh",
+   "issue": "IDR–CNH 결제",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "운영 개시",
+   "delta": "직접 환전·결제 틀 시행",
+   "next_trigger": "은행별 거래량·스프레드",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-domestic-value",
+   "issue": "베트남 산업정책",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "정책지시",
+   "delta": "국내 부가가치 평가 주문",
+   "next_trigger": "산식·부문별 목표",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "sai-kok-pollution",
+   "issue": "Sai·Kok 오염",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "외교 요청",
+   "delta": "태국이 중국에 50개 광산 조사 요청",
+   "next_trigger": "중국 조사·공동 채수",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "브루나이",
+   "title": null,
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "21일 마감까지 새 정책결정은 확인되지 않았다. Department of Economic Planning and Statistics(DEPS)의 2026년 발표일정상 4분기 외국인직접투자 통계는 22일, 3분기 무역물가지수는 28일, 3분기 GDP 속보는 31일 예정돼 있다. 수치가 나오기 전 왕실 해외일정이나 연말 소비행사를 경제성과로 대신하지 않았다. [S026·S028]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "12월 22일 FDI · 12월 28일 무역지수 · 12월 31일 GDP"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국방부 발표에 따르면 Cambodian Liaison Group은 21일 Pailin의 국경표지 64번 현장에 ASEAN Observer Team의 방문을 주선했다. 관찰단의 현장 확인과 Cambodia가 밝힌 법적 입장은 확인됐지만, Thailand와의 경계획정 합의나 검문소 재개는 아니다. 표지 63번에 대한 별도 방문 발표도 있어 표지 번호와 위치를 한 사건으로 합치지 않았다. [S014]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "관찰단 자체 보고서 · JBC 공동기록 · 검문소 운영 공지"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "인도네시아",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Bank Indonesia(BI)와 Hong Kong Monetary Authority(HKMA)는 21일 rupiah와 offshore renminbi(CNH)를 직접 환전·결제하는 Bilateral Transaction Framework를 시행했다. Hong Kong 19개, Indonesia 17개 은행이 지정됐다. 6월 11일의 양해각서는 협력 약속이었고, 이번 변화는 실제 이용 창구가 열린 것이다. 무역대금의 달러 의존 감소 효과는 거래량·가격차·기업 이용자료가 공개된 뒤 판단할 수 있다. [S010·S011]"
+    },
+    {
+     "label": null,
+     "text": "CATL과 Indonesia 파트너가 9일 Karawang의 1단계 배터리 셀 공장을 개장한 사실도 원문으로 재확인했다. 연산 6.9GWh의 셀·모듈 생산시설은 가동 단계지만, East Halmahera의 HPAL·소재공장은 같은 날 착공 단계였다. ISEAS 후보 #49의 ‘투자’ 표현을 공급망 전체 완공으로 넓히지 않았다. [S022]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "IDR–CNH 월간 거래량 · 지정은행 가격차 · 배터리 실제 생산·판매"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "라오스",
+   "title": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Lao News Agency는 21일 Laos와 Thailand가 운송·교역·관광 협력을 논의했다고 보도했다. 별도로 Attapeu의 태양광·배터리 사업은 타당성 검토 양해각서 단계다. 국경 물류 협의와 발전소 투자승인·금융종결을 한 사업처럼 묶지 않았다. [S015]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "공동회의 합의문 · 태양광 타당성 결과 · 투자승인·PPA"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "말레이시아",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "UMNO는 21일 BN이 연방정부 지지를 철회하고 소속 각료·차관이 사임한다고 발표했다. Anwar 총리는 하원 다수가 유지된다고 답했고, 새 부총리로 Khaled Nordin, 재무장관으로 Johan Mahmood Merican을 지명하는 내각 조정을 제시했다. UMNO가 모든 내각직을 받지 않겠다고 한 뒤 기존 BN 각료의 유임을 전제로 한 발표가 나와, 정당 결정과 왕실 선서·관보·실제 직무를 분리해 추적해야 한다. [S002–S006]"
+    },
+    {
+     "label": null,
+     "text": "Bersatu의 Muhyiddin Yassin은 10월 체결된 CSA를 바탕으로 정부를 지지할 준비가 있다고 밝혔다. 공개된 산술은 CSA 적용 의원과 무소속을 포함하면 정부 지지 126명, 이 13명을 빼도 113명으로 과반 기준 110명을 넘는다. 숫자는 실제 표결에서 확인돼야 하며, 정당 탈퇴 발표만으로 자동 불신임이 성립하지 않는다. Malaysiakini 말레이어판과 The Edge Malaysia의 정치·경제·기업·기술 최신면을 따로 검색해 공식 발표와 교차했다. [S003·S005·S006]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "각료 사임서·왕실 선서 · 하원 신임표 · CSA 이행·조건 · 주정부 연정 변화"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "21일 마감까지 Maw Chi 공습 사망자 수를 독립된 두 출처로 확인하지 못해 본문 확정사실에서 제외했다. 다만 Sai·Kok 강 오염과 관련해 Thailand가 중국에 Myanmar 내 50개 광산의 투자자·구매자를 조사하고 광물 추적체계를 지원해 달라고 요청한 사실은 Thai PBS와 정부 대변인 인용 보도로 교차했다. 이는 중국의 조사 착수나 광산별 인과 입증이 아니다. [S017·S018]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "중국 측 조사결정 · 공동 채수자료 · 광산별 투자·구매 기록"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Marcos 대통령은 21일 Sotto 상원의장을 부통령 후보로 지명했다. 헌법상 상원과 하원이 각각 전체 의원 과반으로 확인해야 하며 의회 지도부는 23일 표결을 추진하고 있다. Rodrigo Duterte의 ICC 사건이나 Sara Duterte 탄핵 후속 소송과는 별도 절차다. [S007–S009]"
+    },
+    {
+     "label": null,
+     "text": "에너지부는 10월 말 재생에너지 설비가 약 12,735MW이고 태양광이 전체 설치용량의 26%라고 설명했다. CREA는 1~9월 태양광 발전 비중이 7.2%에서 12.1%로 올랐다고 추산했다. 설치용량과 실제 발전량, 공식 계통통계와 옥상·독립형 추정을 섞지 않았다. [S019·S020]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "12월 23일 양원 표결 · 후보 수락·선서 · 분산형 태양광 공식 집계"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "21일 마감까지 정부의 새 대형 정책결정은 확인되지 않았다. 2027 ASEAN 의장국 공식 페이지와 1월 20~26일 고위경제관리회의 일정은 유지됐다. 전일 특별 분석의 ‘ASEAN 4.0’ 기고를 새 사건처럼 반복하지 않았다. Singapore의 역할은 이번 호에서 Indonesia–Hong Kong 결제 틀과 Timor-Leste의 DEFA 준비가 ASEAN 공통 인프라와 어떻게 연결되는지 후속 확인 대상으로 남겼다. [S016·S027]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "1월 SEOM 의제 · DEFA 비준·이행표 · 국경간 결제 연결"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Chavalit Yongchaiyudh 전 총리가 21일 사망했다는 발표는 정치사적 의미가 크지만 현 정부의 정책변화는 아니다. 별도로 정부는 중국에 Sai·Kok 강 유역 Myanmar 광산 50곳을 조사해 달라고 요청했다. 8월 Sai 강 한 지점의 비소 0.284mg/L는 Thailand 표층수 기준의 약 28배였고, 11월 측정치는 0.018~0.019mg/L였다. 날짜·지점이 다른 값을 하나의 현재 농도로 쓰지 않았다. [S017·S018]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "중국 조사 회신 · 12개 지점 공동 채수 · 오염통제구역 관보"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "동티모르",
+   "title": null,
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부는 14~15일 Singapore에서 열린 2027 ASEAN Senior Economic Officials’ Meeting(SEOM) Retreat 참가 결과를 16일 공개했다. Timor-Leste는 DEFA 비준·이행 준비, 공인경제운영자 제도, ASEAN Framework Agreement on Services의 27개 의정서 가입을 보고했다. 참가와 준비보고는 국내 비준 완료나 기업 이용 개시가 아니다. [S016]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "DEFA 국내 비준 · AEO 시행지침 · AFAS 의정서 가입서"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-domestic-value"
+   ],
+   "paragraphs": [
+    {
+     "label": "1층 · 국정·법제",
+     "text": "Prime Minister Le Minh Hung은 21일 Wang Huning 중국 전국정협 주석을 만나 표준궤 철도, 스마트 국경게이트, 국경경제구역 협력을 논의했다. 정상급 회동과 협력요청은 사업승인·차관계약·착공이 아니다. 노선별 투자결정과 재원 문서가 뒤따르는지 확인해야 한다. [S012]"
+    },
+    {
+     "label": "2층 · 산업·기업",
+     "text": "총리는 Industry and Trade 부문에 생산·수출 총량뿐 아니라 국내 부가가치, Vietnamese 기업 참여, 기술 습득과 생산성을 함께 평가하라고 지시했다. 기존의 ‘수출 증가=산업 고도화’ 산식에서 벗어난 평가기준이지만, 부문별 산식과 공시의무는 아직 공개되지 않았다. 섬유·전자·기계 업종에서 현지 조달률과 연구개발 인력이 실제 지표로 채택되는지가 다음 단계다. [S013]"
+    },
+    {
+     "label": "3층 · 대외경제",
+     "text": "중국 측과 시장 접근, 균형무역, 농산물 수입, 전력수출을 논의했다. 합의된 관세표나 구매계약이 공개된 것은 아니다. 기존 미국 통상협상과도 별개다. 어느 한 회동을 ‘편을 들지 않는 성장’의 성과로 포장하지 않고, 수입허가·검역·철도·전력계약별 문서를 나눠 본다. [S012·S013]"
+    },
+    {
+     "label": "4층 · 안보·사회",
+     "text": "3월의 Decision 502/QD-TTg는 공공안전·교통 카메라의 영상·메타데이터를 국가인구데이터베이스와 연계하는 3단계 방안을 승인했다. RFA는 Hanoi의 기존 1,837대와 추가 조달계획을 토대로 전국 확대와 인권 우려를 제기했다. 법적 연결계획, 실제 카메라 운영, 얼굴인식 사용범위, 기사 분석을 구분했다. 데이터 접근권·보존기간·독립감독 문서가 공개돼야 권리 영향을 더 정확히 평가할 수 있다. [S023·S024]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN·대외관계",
+   "title": null,
+   "countries": [
+    "KH",
+    "TL"
+   ],
+   "issue_ids": [
+    "asean-implementation"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "12월 21일 ISEAS 목록에는 역내 무역, 세금분쟁, Indonesia–Singapore 외교, 연무와 외국 AI 시스템 규제에 관한 제안·논평이 다수 포함됐다. 새 ASEAN 결정으로 확인된 것은 아니다. Chan Heng Chee의 ‘ASEAN 4.0’은 12월 21일호 특별 분석에서 이미 다뤘으므로 #42를 중복 처리했다. [S001]"
+    },
+    {
+     "label": null,
+     "text": "이번 호의 실제 이행 신호는 Timor-Leste가 DEFA 비준, 공인경제운영자, AFAS 의정서 가입 준비를 SEOM에 보고한 데 있다. Cambodia–Thailand 국경에서는 ASEAN 관찰단이 현장을 봤지만, 관찰과 분쟁해결 권한은 다르다. 지역기구의 역할은 공통 규칙을 만드는 일과 회원국의 국내 절차·양자 협상을 보조하는 일로 나뉜다. [S014·S016]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": "연결 인프라와 데이터 거버넌스",
+   "countries": [
+    "PH",
+    "VN",
+    "ID"
+   ],
+   "issue_ids": [
+    "cyber-ai",
+    "vn-camera",
+    "idr-cnh"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Cisco의 Relentless Defense 연구는 세계 30개 시장의 보안·IT 종사자 8,000명을 조사했다. Philippines 언론이 전한 ‘AI가 증폭한 공격이 거의 절반’이라는 수치는 해당 국가 응답자의 자기보고다. 국가 전체 사고통계나 침해사고 신고자료로 일반화하지 않았다. 조사에서 조직 내부 장벽을 가장 큰 제약으로 본 응답이 많았다는 점은 방어도구보다 책임·정보공유 설계가 함께 필요하다는 근거로 쓸 수 있다. [S025]"
+    },
+    {
+     "label": null,
+     "text": "Viet Nam의 카메라 연계계획은 기술도입과 데이터 거버넌스가 한 문서 안에서 만나는 사례다. AI 칩이 달린 카메라, 인구데이터베이스 연결, 도시관제센터 공유는 각각 조달·연계·이용권한의 문제다. ‘AI 카메라 운영’이라는 한 문장으로 합치면 시범, 전국 확대, 얼굴인식의 실제 사용범위를 구별할 수 없다. [S023·S024]"
+    },
+    {
+     "label": null,
+     "text": "Indonesia–Hong Kong 결제 틀은 생성형 AI와 직접 관련 없지만 디지털 경제의 기반인 결제 상호운용성 사례다. 지정은행 36곳이 실제 거래를 시작했고 환전단계를 줄였다는 점은 확인됐다. 수수료 절감과 중소기업 이용 증가는 거래자료가 있어야 입증된다. [S010·S011]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "화요일 경제 포커스 · 투자·산업·예산",
+   "title": "승인·가동·성과를 분리해 보기",
+   "countries": [
+    "ID",
+    "PH",
+    "VN"
+   ],
+   "issue_ids": [
+    "tuesday-economy"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "화요일 경제 포커스는 투자승인과 실제 운영을 분리했다. Indonesia의 CATL 배터리 셀 공장은 1단계 생산시설이 개장했지만 광산–소재–셀 공급망의 다른 설비는 착공·건설 단계가 섞여 있다. Philippines의 가스경매는 ERC의 가격상한·연료비 정산규칙이 승인됐어도 신규발전소 경매 일정이 미뤄진 적이 있다. 규칙 확정과 입찰·계약·발전을 차례로 확인해야 한다. [S021·S022]"
+    },
+    {
+     "label": null,
+     "text": "Philippines 태양광은 설치용량 비중 26%, 1~9월 발전비중 12.1%라는 서로 다른 분모를 가진다. CREA가 본 소비자 주도 옥상태양광의 확산은 전력비 절감 가능성을 시사하지만, 수입패널을 설치량으로 환산한 부분과 계통 밖 설비를 포함하는 추정에는 불확실성이 남는다. DOE의 분산형 설비 등록이 보완돼야 한다. [S019·S020]"
+    },
+    {
+     "label": null,
+     "text": "Viet Nam의 국내 부가가치 지시는 투자유치액보다 기업 간 거래와 기술이전을 보겠다는 변화다. 공개지표가 현지 조달률, Vietnamese 기업의 1·2차 공급계약, 연구개발 인력과 생산성까지 내려가야 정책효과를 비교할 수 있다. 수출액이 늘었다는 사실만으로 국내기업의 몫이 커졌다고 쓰지 않았다. [S013]"
+    }
+   ],
+   "table": {
+    "title": "정책 단계",
+    "columns": [
+     "사안",
+     "현재 단계",
+     "다음 자료"
+    ],
+    "rows": [
+     [
+      "ID–HK 결제",
+      "운영 개시",
+      "거래량"
+     ],
+     [
+      "배터리",
+      "셀 공장 개장",
+      "생산·현지조달"
+     ],
+     [
+      "태양광",
+      "설비·발전 증가",
+      "분산형 집계"
+     ],
+     [
+      "베트남 산업",
+      "평가지시",
+      "산식·기업성과"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "BN 이탈 뒤에도 Anwar 정부가 남는 이유: 의석수와 연방–주 연합의 정치",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-coalition-2026"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Barisan Nasional(BN)의 12월 21일 지지 철회는 Anwar Ibrahim 연정에 큰 정치적 손실이다. 그러나 정당의 연정 탈퇴가 곧 총리 불신임이나 내각의 즉시 종료를 뜻하지는 않는다. Malaysia 연방헌법에서 총리의 지위는 Dewan Rakyat 다수의 신임에 달려 있고, 실제 판단은 의원별 지지와 의회 표결, 또는 국왕이 확인하는 다른 명백한 증거를 통해 이뤄진다. UMNO의 발표와 Anwar의 ‘다수 유지’ 주장은 이 서로 다른 층위에서 나왔다. [S002·S003]"
+    },
+    {
+     "label": null,
+     "text": "BN은 2022년 총선 뒤 Pakatan Harapan(PH), GPS, GRS 등과 연방정부를 구성했다. 이 구조는 단일 연합의 과반이 아니라 반도 말레이시아 정당과 Sabah·Sarawak 지역정당의 합의에 기대었다. 이번 철회는 연립정부의 한 축이 빠진 사건이지만, GPS와 GRS가 같은 결정을 내렸다는 공식 발표는 마감까지 없었다. ‘BN 이탈=정부 붕괴’라는 도식이 맞지 않는 첫 이유다. [S002·S003·S006]"
+    },
+    {
+     "label": null,
+     "text": "공개된 의석 산술도 같은 방향을 가리킨다. Bersatu가 제안한 CSA 지지 13명을 포함하면 정부 측은 126명, 이를 빼면 113명으로 계산된다. 현재 공석을 감안한 222석 하원의 과반선은 110명이다. 113은 여유가 좁지만 여전히 과반이다. 다만 정당 지도부가 제시한 숫자는 실제 표결명부가 아니다. 의원의 탈당, 결석, 징계와 반당이동법 적용에 따라 달라질 수 있다. 다음의 가장 강한 증거는 신임안·예산안 같은 기록표결이다. [S003·S005]"
+    },
+    {
+     "label": null,
+     "text": "Bersatu의 입장은 또 다른 변수를 만든다. CSA는 야당이 내각에 들어가지 않고 신임·예산 표결에서 정부를 지지하는 방식이다. Muhyiddin Yassin을 포함한 의원들과 무소속 의원들이 10월 말 체결한 협약은 의석 산술의 근거가 되지만, 21일의 새 정치상황에서 모든 서명자가 같은 선택을 할지는 실제 표결로 확인해야 한다. Anwar는 BN 없이도 정부를 유지할 경로를 갖고, Bersatu는 조기 총선을 피하면서 제도개혁·지역구 배분 조건을 지렛대로 쓸 수 있다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "내각 인선은 의석수보다 더 복잡하다. Anwar는 Khaled Nordin을 부총리로, Johan Mahmood Merican을 재무장관으로 제시하고 자신은 내무장관을 맡는 조정을 발표했다. 한편 UMNO는 BN 인사의 내각직 수락을 거부했다. 국왕의 동의, 당사자의 수락, 선서와 관보, 실제 업무 인계가 모두 일치해야 새 내각이 확정된다. 특히 기존 BN 각료의 ‘유임’ 보도와 당의 사임 결정이 충돌하는 동안에는 어느 쪽도 실행사실로 단정할 수 없다. [S002·S004·S006]"
+    },
+    {
+     "label": null,
+     "text": "연방의 재편은 주정부마다 다르게 번진다. PH와 BN이 함께 집권한 주에서는 주헌법, 의석분포, Menteri Besar 또는 Chief Minister의 신임이 따로 작동한다. 연방에서 지지를 철회했다고 모든 주의 연합이 자동 해체되는 것은 아니다. 반대로 후보 배분과 주 집행위원 인선은 다음 총선을 앞둔 협상에 바로 영향을 줄 수 있다. Malaysiakini 말레이어판의 현장 정치 보도와 The Edge Malaysia의 기업·투자 보도를 함께 보는 이유는 인사 변화가 주 개발공사와 프로젝트 결정에 미치는 연결고리를 확인하기 위해서다. 연결이 입증되지 않은 사업을 정치보복으로 규정하지는 않았다. [S005·S006]"
+    },
+    {
+     "label": null,
+     "text": "앞으로 볼 문서는 네 종류다. 첫째, BN 각료의 사임서와 왕실 선서·관보다. 둘째, CSA가 체결된다면 공개된 조건과 서명 의원이다. 셋째, 하원 신임·예산 표결의 의원별 기록이다. 넷째, PH–BN 공동정부가 있는 주의 공식 연정결정이다. Anwar 정부는 21일 밤 기준으로 사라지지 않았지만, 더 좁은 과반과 더 많은 교섭 상대를 안게 됐다. 정부 존속과 정책집행의 안정성은 별개의 질문이다."
+    }
+   ],
+   "table": {
+    "title": "정당 결정에서 실제 정부 변화까지",
+    "columns": [
+     "영역",
+     "현재 확인",
+     "다음 증거"
+    ],
+    "rows": [
+     [
+      "정당",
+      "BN 지지 철회",
+      "의원별 표결"
+     ],
+     [
+      "정부",
+      "다수 유지 주장",
+      "신임·예산안"
+     ],
+     [
+      "내각",
+      "인선 발표",
+      "선서·관보"
+     ],
+     [
+      "주정부",
+      "자동변경 아님",
+      "주별 공식결정"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "theme",
+   "heading": "Research Signal",
+   "title": "정당 블록과 실제 신임의 시간차",
+   "countries": [
+    "MY",
+    "ID",
+    "PH",
+    "VN"
+   ],
+   "issue_ids": [
+    "my-coalition-2026"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Malaysia 연정 연구에서는 정당의 연정결정, 의원별 신임, 각료직, 주정부 연합을 서로 다른 시계열로 코딩할 필요가 있다. 같은 날 발표가 엇갈린 이번 사례는 ‘정당 블록’만으로 정부 안정성을 측정할 때 생기는 오차를 보여준다. [S002–S006]"
+    },
+    {
+     "label": null,
+     "text": "산업정책 평가는 승인금액·설비용량·실제 생산·국내 가치획득을 분리해야 한다. CATL의 6.9GWh 셀 공장 개장, Philippines의 태양광 발전비중, Viet Nam의 국내 부가가치 지시는 서로 다른 단계지만 동일한 분류표에서 비교할 수 있다. [S013·S019·S022]"
+    }
+   ]
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "2026-12-22",
+     "text": "말레이시아 · 내각 선서·직무 인계 예정",
+     "note": "왕실·관보 확인"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "브루나이 · 4분기 FDI 통계 예정",
+     "note": "DEPS 공표"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "필리핀 · Sotto 부통령 후보 양원 표결 목표",
+     "note": "별도 과반"
+    },
+    {
+     "date": "2026-12-28",
+     "text": "브루나이 · 3분기 무역물가지수 예정",
+     "note": "DEPS 공표"
+    },
+    {
+     "date": "2027-01-20",
+     "text": "ASEAN · SEOM 1/58 회의주간 시작",
+     "note": "Singapore 일정"
+    }
+   ],
+   "status": "예정 일정"
+  }
+ ],
+ "bottom_line": [
+  "Malaysia에서는 새 내각의 이름보다 사임서·선서·하원 표결이 먼저다. Philippines는 23일 양원 표결, Indonesia–Hong Kong 결제는 첫 거래량, Viet Nam은 국내 부가가치 산식 공개가 다음 판단 기준이다."
+ ],
+ "watch_next": [
+  "Malaysia 각료 선서·하원 표결",
+  "Philippines 양원 인준",
+  "IDR–CNH 첫 거래자료",
+  "Viet Nam 국내 부가가치 산식"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "Daily News on Southeast Asia – 21 December 2026",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-21",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261221"
+  },
+  {
+   "id": "S002",
+   "title": "UMNO/BN tarik sokongan Kerajaan Perpaduan",
+   "publisher": "UMNO",
+   "date": "2026-12-21",
+   "url": "https://umno-online.my/2026/12/21/umno-bn-tarik-sokongan-kerajaan-perpaduan-hilang-kepercayaan-terhadap-pm/"
+  },
+  {
+   "id": "S003",
+   "title": "Govt still commands comfortable majority despite BN withdrawal",
+   "publisher": "BERNAMA",
+   "date": "2026-12-21",
+   "url": "https://www.bernama.com/en/news.php?id=2650513"
+  },
+  {
+   "id": "S004",
+   "title": "New DPM and ministers to be sworn in",
+   "publisher": "BERNAMA",
+   "date": "2026-12-21",
+   "url": "https://www.bernama.com/en/news.php?id=2650559"
+  },
+  {
+   "id": "S005",
+   "title": "Bersatu ready to back Anwar as BN exits unity government",
+   "publisher": "The Edge Malaysia",
+   "date": "2026-12-21",
+   "url": "https://theedgemalaysia.com/node/830488"
+  },
+  {
+   "id": "S006",
+   "title": "Liputan penarikan sokongan BN dan tindak balas parti",
+   "publisher": "Malaysiakini Bahasa Melayu",
+   "date": "2026-12-21",
+   "url": "https://www.malaysiakini.com/my/archive/2026/12/21"
+  },
+  {
+   "id": "S007",
+   "title": "President Marcos nominates Senator Vicente Sotto III for Vice President",
+   "publisher": "Philippine Information Agency",
+   "date": "2026-12-21",
+   "url": "https://pia.gov.ph/news/president-marcos-nominates-senator-vicente-sotto-iii-for-vp-emphasizes-shared-mission-of-serving-the-filipino-people/"
+  },
+  {
+   "id": "S008",
+   "title": "Senate targets Wednesday confirmation of Sotto as Vice President",
+   "publisher": "Philippine News Agency",
+   "date": "2026-12-21",
+   "url": "https://www.pna.gov.ph/article/senate-targets-wednesday-confirmation-of-sotto-as-vp"
+  },
+  {
+   "id": "S009",
+   "title": "Philippine president names senator ally to replace ousted vice president",
+   "publisher": "Associated Press",
+   "date": "2026-12-21",
+   "url": "https://apnews.com/article/7154c9a45aa3f0826cc4eaba2c3d4905"
+  },
+  {
+   "id": "S010",
+   "title": "Implementation of the IDR–CNH Bilateral Transaction Framework",
+   "publisher": "Bank Indonesia",
+   "date": "2026-12-21",
+   "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827426.aspx"
+  },
+  {
+   "id": "S011",
+   "title": "HKMA and Bank Indonesia launch IDR–offshore RMB direct settlement framework",
+   "publisher": "Hong Kong Monetary Authority",
+   "date": "2026-12-21",
+   "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-5/"
+  },
+  {
+   "id": "S012",
+   "title": "Prime Minister Le Minh Hung hosts Wang Huning",
+   "publisher": "Viet Nam Government News",
+   "date": "2026-12-21",
+   "url": "https://en.baochinhphu.vn/prime-minister-le-minh-hung-hosts-wang-huning-111261221142030671.htm"
+  },
+  {
+   "id": "S013",
+   "title": "Prime Minister urges industry and trade sector to focus on self-reliance",
+   "publisher": "Vietnam News Agency",
+   "date": "2026-12-21",
+   "url": "https://en.vietnamplus.vn/pm-urges-industry-and-trade-sector-to-focus-on-energy-supply-chain-market-self-reliance-post357611.vnp"
+  },
+  {
+   "id": "S014",
+   "title": "Cambodia facilitates ASEAN observers’ visit to border pillar No. 64",
+   "publisher": "Agence Kampuchea Presse",
+   "date": "2026-12-21",
+   "url": "https://www.akp.gov.kh/index.php/post/detail/390192"
+  },
+  {
+   "id": "S015",
+   "title": "Laos and Thailand discuss transport, trade and tourism cooperation",
+   "publisher": "Lao News Agency",
+   "date": "2026-12-21",
+   "url": "https://kpl.gov.la/En/detail.aspx?id=96675"
+  },
+  {
+   "id": "S016",
+   "title": "Timor-Leste joins preparation of ASEAN economic priorities for 2027",
+   "publisher": "Government of Timor-Leste",
+   "date": "2026-12-16",
+   "url": "https://timor-leste.gov.tl/?lang=en&p=54731"
+  },
+  {
+   "id": "S017",
+   "title": "China asked to probe 50 Myanmar mines suspected of contaminating Sai and Kok rivers",
+   "publisher": "Thai PBS World",
+   "date": "2026-12-18",
+   "url": "https://www.thaipbsworld.com/pollution/574444"
+  },
+  {
+   "id": "S018",
+   "title": "Thailand seeks China’s cooperation in probing five priority Myanmar mines",
+   "publisher": "The Nation Thailand",
+   "date": "2026-12-19",
+   "url": "https://www.nationthailand.com/news/general/40074817"
+  },
+  {
+   "id": "S019",
+   "title": "The Unexpected Solar Champions of 2026",
+   "publisher": "Centre for Research on Energy and Clean Air",
+   "date": "2026-12-19",
+   "url": "https://energyandcleanair.org/unexpected-solar-champions-of-2026/"
+  },
+  {
+   "id": "S020",
+   "title": "DOE eyes more residential solar power",
+   "publisher": "Philippine News Agency",
+   "date": "2026-12-21",
+   "url": "https://www.pna.gov.ph/article/doe-eyes-more-solar-power-among-residential-customers"
+  },
+  {
+   "id": "S021",
+   "title": "ERC approves Gas Auction Implementing Rules",
+   "publisher": "Energy Regulatory Commission Philippines",
+   "date": "2026-11-06",
+   "url": "https://erc.gov.ph/Press-Singular/85361"
+  },
+  {
+   "id": "S022",
+   "title": "CATL and partners inaugurate Indonesia battery cell plant",
+   "publisher": "CATL",
+   "date": "2026-12-09",
+   "url": "https://www.catl.com/en/news/7101.html"
+  },
+  {
+   "id": "S023",
+   "title": "Decision 502/QD-TTg on linking public-security camera systems with the population database",
+   "publisher": "Viet Nam Government Portal",
+   "date": "2026-03-28",
+   "url": "https://baochinhphu.vn/phuong-an-ket-noi-he-thong-camera-giam-sat-an-ninh-trat-tu-voi-co-so-du-lieu-quoc-gia-102260328185638932.htm"
+  },
+  {
+   "id": "S024",
+   "title": "Vietnam expands AI camera network",
+   "publisher": "Radio Free Asia",
+   "date": "2026-12-18",
+   "url": "https://www.rfa.org/english/vietnam/2026/12/18/vietnam-ai-cameras-china/"
+  },
+  {
+   "id": "S025",
+   "title": "Relentless Defense Report 2026",
+   "publisher": "Cisco",
+   "date": "2026-10-01",
+   "url": "https://www.cisco.com/c/m/en_us/solutions/security/cybersecurity-reports/relentless-defense-report.html"
+  },
+  {
+   "id": "S026",
+   "title": "Advance Release Calendar 2026",
+   "publisher": "Department of Economic Planning and Statistics Brunei",
+   "date": "2026-01-01",
+   "url": "https://www.deps.gov.bn/wp-content/uploads/2026/01/Advance-Release-Calendar-2026.pdf"
+  },
+  {
+   "id": "S027",
+   "title": "Welcome to ASEAN Singapore 2027",
+   "publisher": "Ministry of Foreign Affairs Singapore",
+   "date": "2026-12-09",
+   "url": "https://www.mfa.gov.sg/newsroom/announcements-and-highlights/welcome-to-asean-singapore-2027-/"
+  },
+  {
+   "id": "S028",
+   "title": "Official visit and public engagement in the United Kingdom",
+   "publisher": "Prime Minister's Office Brunei Darussalam",
+   "date": "2026-12-20",
+   "url": "https://www.pmo.gov.bn/category/news/"
+  }
+ ]
+}
