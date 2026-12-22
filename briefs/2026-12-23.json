@@ -1,0 +1,824 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-23",
+ "weekday": "수",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-22 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "Malaysia에서는 22일 Johan Mahmood Merican이 재무장관, Amirudin Shari가 총리실 장관으로 선서했다. Khaled Nordin은 부총리 선서식에 나오지 않았고, Anwar Ibrahim 총리는 BN 소속 각료의 사직서가 정리될 때까지 추가 개편을 미뤘다. 전날의 인선 발표 가운데 실제로 직무 단계로 넘어간 자리는 두 곳뿐이다. [S009–S012]",
+  "Indonesia의 국방부는 2027년까지 자원 예비전력 Komponen Cadangan(Komcad)을 10만명으로 늘리려 한다. 11월 기준 5만6000여명에서 큰 폭의 확대지만 지원은 자발적이며, 동원은 대통령 결정과 의회 동의를 거쳐야 한다. 목표 인원과 실제 훈련·동원 가능 인력을 같은 수치로 보기는 어렵다. [S002–S004]",
+  "경제·에너지 자료는 Indonesia 니켈 산업의 내재된 석탄 의존을 드러냈다. IEA는 2025년 7100만t으로 추정한 니켈 관련 석탄 소비가 2031년 1억500만t까지 늘 수 있다고 전망했다. IEEFA는 신규 가스발전 10.3GW 대신 태양광과 저장장치를 조합하는 편이 특정 가정에서 싸다고 계산했다. 두 분석은 각각 산업 공정과 계통계획을 다루므로 하나의 대안으로 곧바로 합치지 않았다. [S005·S006]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "my-cabinet",
+   "issue": "Malaysia 내각",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "일부 취임",
+   "delta": "재무·총리실 장관 선서",
+   "next_trigger": "BN 사직서·DPM 선서",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-komcad",
+   "issue": "Indonesia Komcad",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "모집 목표",
+   "delta": "2027년 10만명 목표",
+   "next_trigger": "예산·훈련 정원",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "ph-vp-vacancy",
+   "issue": "Philippines 부통령",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "양원 인준 전",
+   "delta": "Sotto 공식 지명",
+   "next_trigger": "12월 23일 표결",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-nickel-energy",
+   "issue": "Indonesia 니켈전력",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "전망",
+   "delta": "IEA 석탄수요 전망 상향",
+   "next_trigger": "공정별 전환 투자",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-art-2026",
+   "issue": "Viet Nam ART",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "서명·발효 전",
+   "delta": "협상 종결 공동성명",
+   "next_trigger": "국내 절차·정식 협정",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "mm-airstrikes",
+   "issue": "Myanmar 공습",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "단일 출처",
+   "delta": "18명 사망 현지보도",
+   "next_trigger": "독립 피해 확인",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "브루나이",
+   "title": null,
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "22일 마감까지 새 정책결정은 확인되지 않았다. Asian Development Bank(ADB)는 12월 전망에서 2026년 Brunei 성장 전망을 낮췄지만 원인은 탄화수소 생산 둔화라는 지역 비교 수준에 머문다. 실제 연간 생산·GDP는 Department of Economic Planning and Statistics의 4분기 자료가 나온 뒤 판단할 사안이다. 원유·LNG 생산과 비석유 서비스가 서로 다른 방향으로 움직일 수 있어 총성장률만으로 산업구조 변화를 판단하지 않았다. [S028]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "4분기 탄화수소 생산 · 연간 GDP 속보 · 재정수입"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Cambodia와 Viet Nam은 22일 연간 양자교역 200억달러 목표와 국경안보 협력을 재확인했다. 목표는 공동 의지이고, 품목별 통관·검역 완화나 신규 인프라 계약은 공개되지 않았다. 목표액보다 실제 교역액과 국경 통과시간이 먼저 확인돼야 한다. 농산물·의류·연료처럼 국경 절차의 영향을 다르게 받는 품목을 나눠 보지 않으면 목표 달성의 경로도 알 수 없다. [S027]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "공동문서 · 품목별 통계 · 국경절차 변경"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "인도네시아",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국방부는 Komcad를 2027년 10만명으로 확대할 계획이다. 18~35세가 자원해 3개월 기본군사훈련을 받으며, 평시에는 민간인 신분으로 본업에 돌아간다. 법률상 동원은 대통령이 의회 동의를 얻어 결정한다. 국방부는 11월까지 5만6000명 이상을 양성했다고 밝혔지만 내년 모집 정원·예산·훈련시설 증설안은 아직 구체화하지 않았다. [S002–S004]"
+    },
+    {
+     "label": null,
+     "text": "15일 서명된 미국과의 ART 개정 의정서는 추가관세 상한을 18%로 두었다고 Indonesia 정부가 발표했다. 11월 USTR 제안에 대응한 양자 합의지만, 품목표·예외와 미국 국내 시행문서가 모두 확인돼야 실제 통관세율을 확정할 수 있다. [S007]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "Komcad 예산·연차모집 · ART 미국 시행문서 · 품목별 예외"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "라오스",
+   "title": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부가 국영기업 개혁전략 2026–2035 초안을 최종 협의했다. 비전략 기업의 보조금을 2030년까지 없애고, 2028년부터 전략기업에 독립감사와 재무공시를 요구하는 구상이다. 현재는 초안 단계다. 2024년 말 재무곤란 기업 74곳의 부채가 93억달러였다는 정부 집계도 감사된 기업별 명세가 뒤따라야 한다. 전력·연료·항공처럼 공공서비스 의무가 있는 기업은 상업손실과 정책비용을 분리해 계약으로 보전하겠다는 구상도 들어갔다. 분리회계 기준이 공개돼야 실제 보조금 감축을 측정할 수 있다. [S023]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "전략 채택본 · 기업 분류표 · 2028 감사·공시 규정"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "말레이시아",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Johan Mahmood Merican과 Amirudin Shari가 22일 Istana Negara에서 각각 재무장관과 총리실 장관으로 선서했다. Johan은 같은 날 상원의원으로도 취임했다. 전날 부총리로 발표된 Khaled Nordin은 불참했고, Amirudin의 연방 직무는 Selangor Menteri Besar 후임이 정해진 뒤 효력이 생긴다. [S009–S011]"
+    },
+    {
+     "label": null,
+     "text": "Anwar 총리는 BN 각료 일부가 계속 근무할 뜻을 국왕에게 전했다고 밝히며 추가 개편을 사직서가 정리될 때까지 미뤘다. GPS는 정부 지지를 유지했다. 총리가 제시한 126명은 공개된 지지 합산이며 신임표 결과는 아니다. Malaysiakini 말레이어판과 The Edge Malaysia 최신면을 별도로 확인한 결과, 22일 밤까지 공개 사직서는 일부에 그쳤다. [S010–S012]"
+    },
+    {
+     "label": null,
+     "text": "FMT가 22일 인용한 분석가들은 이번 위기를 Anwar가 총리와 재무장관을 겸해 온 데 대한 비판을 덜고, 재무 포트폴리오를 Johan에게 넘기는 계기로 삼을 수 있다고 봤다. Anwar가 내무장관직을 맡으면 치안·공공질서 문제에 대한 책임도 직접 지게 된다. 이 선택이 지지율을 높일지는 아직 결과가 아니라 분석가들의 전망이다. [S029]"
+    },
+    {
+     "label": null,
+     "text": "The Vibes의 논설은 Zahid의 결정에 당내 지도력과 개인적 생존 계산이 작용했을 가능성을 제기했지만, 기사도 이를 추측이라고 명시했다. 반면 Lianhe Zaobao는 BN 각료들이 실제로 남을지 불분명한 가운데 UMNO가 정부 자원과 연정 협상력을 잃을 위험, Khaled Nordin의 부총리 임명이 당내 분화를 낳을 가능성, 동말레이시아 정당의 협상력이 커질 수 있다는 분석가들의 평가를 전했다. 따라서 현재 확인되는 쟁점은 Zahid의 동기를 확정하는 일이 아니라, UMNO 지도부의 이탈 선언이 각료의 행동과 의회 지지로 이어지는지, 그리고 GPS·GRS가 MA63·재정·개발 의제를 어떻게 협상하는지다. [S030·S031]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "BN 각료 사직서 · UMNO 지도부와 각료의 실제 이탈 여부 · Khaled 선서 여부 · Selangor 후임 MB · 하원 기록표결"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Myanmar Now는 20일 Karenni와 Rakhine의 공습으로 최소 18명이 숨졌다고 현지 주민과 저항세력 자료를 인용해 보도했다. 군 당국의 설명과 독립 피해조사가 확보되지 않아 사망자 수를 확정치로 쓰지 않았다. 유엔 조사기구는 이달 초 민간지역 공습 자료 수집을 계속한다고 밝혔다. 선거 준비와 공습을 하나의 인과관계로 묶을 근거는 없다. [S021·S022]"
+    },
+    {
+     "label": null,
+     "text": "Myanmar Now의 별도 심층보도는 쿠데타 뒤 무장저항에 참여하고 싶어 했던 일부 청년이 탄압, 불투명한 미래, 생계 압박 때문에 무장투쟁에서 멀어지는 모습을 전한다. 이 기사는 구독이 필요한 제한 접근 보도이며, 공개된 리드만으로는 인터뷰 지역·표본을 확인할 수 없다. 따라서 이를 Z세대 전체의 태도 변화로 일반화하지 않고, 전쟁 지속 속에서 청년의 생계와 참여 경로가 좁아지는 사례로만 읽는다. [S034]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "병원·지방당국 피해명부 · 위성·현장 검증 · 군 당국 설명"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Ferdinand Marcos Jr. 대통령이 Vicente C. Sotto III 상원의원을 부통령 후보로 지명했고, 의회 지도부는 23일 상원과 하원이 각각 표결하는 일정을 추진했다. 헌법상 두 원 모두 전체 의원 과반으로 확인해야 한다. 후보 수락은 끝났지만 취임과 상원의석 공석은 인준 뒤에 발생한다. [S014–S016]"
+    },
+    {
+     "label": null,
+     "text": "South China Morning Post가 인용한 분석가들은 Sotto의 지명을 단순한 공석 충원이 아니라 2028년 대선을 앞둔 연합정치의 선택으로 해석했다. Sotto는 오랜 정치 경험과 협상·연합 구축 능력을 갖췄고, 78세인 만큼 차기 대선의 잠재적 경쟁자로 부상할 가능성이 낮아 Marcos에게 부담이 적은 동맹이라는 설명이다. 그의 NPC 인맥이 의회 의제 추진에 보탬이 될 수 있다는 분석도 나왔다. 다만 이는 지명 배경에 관한 전문가 해석이며, 실제로 내각직이나 정책 권한이 주어졌다는 뜻은 아니다. [S033]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "12월 23일 양원 표결 · 선서·취임 · 상원 지도부 재편"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부의 2026 Public Sector Outcomes Review는 2021~2025년 실질 GDP가 연평균 3.9%, 시간당 실질 부가가치가 1.3% 늘었다고 정리했다. 22일 공개됐지만 자료 기준은 10월까지 서로 다르다. 최신 분기 실적처럼 읽지 않고, 2027 ASEAN 의장국의 생산성·투자 기반을 설명하는 배경으로만 사용했다. 외국인직접투자 잔액도 2020년 2조1000억S$에서 2024년 3조1000억S$로 늘었으나 유량이나 국내 고용효과를 뜻하지 않는다. [S025]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "4분기 GDP · 2027 의장국 경제의제 · 본사투자 실적"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "22일 마감까지 의회·내각의 새 대형 결정은 확인되지 않았다. ASEAN이 같은 날 초국경 연무협정 당사국총회 제21차 회의를 게시했지만 결과문 전문과 Thailand의 국내 후속조치는 아직 확인되지 않았다. 회의 개최와 국내 집행을 구분해 다음 호에서 결과문을 확인한다. 연무협정의 공동계획이 발표되더라도 산불예산·농업소각 단속·국경간 자료공유는 각기 다른 집행주체와 일정을 갖는다. [S026]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "COP-21 결과문 · Thai 국내 이행계획 · 2027 연무 전망"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "동티모르",
+   "title": null,
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "12월 4일 의회가 25억6800만달러 규모의 2027년 예산안을 찬성 42, 기권 23으로 최종 의결했다. 새 사건은 아니지만 대통령 공포와 관보 게재가 남아 있어 22일 기준 법적 효력을 다시 확인했다. 3억8050만달러의 신규·확대 사업은 배정액이며 실제 집행액이 아니다. 예산안은 2027~2031년 중기 추계를 함께 제시했지만 석유기금 인출과 비석유 세입의 실제 차이는 집행보고서에서 확인해야 한다. [S024]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "대통령 공포 · 관보 게재 · 분기별 집행률"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-art-2026"
+   ],
+   "paragraphs": [
+    {
+     "label": "1층 · 국정·법제",
+     "text": "정부는 22일 지방별 성장목표를 관리할 부총리 담당지역을 조정하는 Decision 2566/QD-TTg를 발표했다. 2027년 1월 1일 발효되는 행정 배정이며 성장률 자체를 보장하는 조치는 아니다. [S019]"
+    },
+    {
+     "label": "2층 · 산업·기업",
+     "text": "Le Minh Hung 총리는 과학기술부에 전략기술과 핵심기술의 국내 확보를 주문했다. 같은 날 정부는 Hanoi의 2억9600만달러 AI 연구·데이터센터 착공을 소개했다. 정책지시, 착공, 장비·서비스 가동은 서로 다른 단계다. [S019]"
+    },
+    {
+     "label": "3층 · 대외경제",
+     "text": "미국과 Viet Nam은 14일 ART 협상 종결 공동성명에 서명했다. 공식 문구는 양국이 국내 절차를 거쳐 협정의 서명과 이행을 준비한다고 적었다. 관세표의 법적 효력과 통관 적용은 아직 시작되지 않았으며, 22일 전문가의 ‘예측 가능성’ 평가는 기대효과다. [S017·S018]"
+    },
+    {
+     "label": "4층 · 안보·사회",
+     "text": "Decree 401/2026/ND-CP가 22일 발효돼 디지털기술 분야 위반에 기관 최대 2억동, 개인 최대 1억동의 행정벌을 규정했다. 금지행위와 대형 AI 데이터센터 인센티브 신청의 허위자료 제출도 대상이다. 벌칙 상한과 실제 처분 사례는 구별해야 하며 집행지침·첫 제재를 확인할 필요가 있다. [S020] Tường Minh은 The Vietnamese의 분석에서 베트남 디지털 통치를 게시물 삭제나 허위정보 벌금에 한정하지 않는다. 기사에 따르면 법적 콘텐츠 통제와 지역별 인터넷 차단, 실명·전자신분증을 통한 이용자 추적, 온라인 여론을 조직하는 활동이 함께 작동한다. 이는 Decree 401의 행정벌과 별개의 제도·사례를 묶어 설명한 저자의 분석이다. 새 시행령 하나만으로 디지털 통치의 전체 범위를 설명할 수 없으며, 실명확인 규정의 실제 집행과 인터넷 차단 사례는 각각 법령·독립 보도로 확인해야 한다. [S032]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN·대외관계",
+   "title": null,
+   "countries": [],
+   "issue_ids": [
+    "asean-haze-cop21"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ASEAN Secretariat은 22일 초국경 연무협정 당사국총회 제21차 회의 개최를 게시했다. 결과문 전문이 아직 목록에 연결되지 않아 새로운 공동조치나 예산을 단정하지 않았다. Singapore의 2027 의장국 준비와 Timor-Leste의 국내 절차는 계속되지만, 이번 회의의 실제 산출물은 별도 확인이 필요하다. [S026]"
+    },
+    {
+     "label": null,
+     "text": "ISEAS 연구자 Elbinsar Purba는 동남아 11개국 3,706명을 조사한 Southeast Asia Climate Outlook 2026에서 응답자의 77%가 ASEAN의 에너지전환 역할을 지지했다고 소개한다. 그러나 같은 분석은 ASEAN의 2025 재생에너지·에너지집약도 목표가 미달했고, 회원국별 자원과 재정 여건, 합의제, 집행 책임의 분산이 협력을 제약한다고 짚는다. Purba가 제안한 현실적 보완책은 각국 에너지계획에 공동 행동계획을 반영하고 국가별 기여를 명시하며, ASEAN Centre for Energy의 역량과 상호 점검을 강화하는 것이다. 이는 여론조사를 정책 집행의 성과로 읽지 말고, 에너지 안보와 전환의 성과를 회의 횟수보다 실제 이행으로 평가해야 한다는 주장이다. [S035]"
+    },
+    {
+     "label": null,
+     "text": "Cambodia–Viet Nam의 200억달러 교역 목표와 Indonesia의 미국 ART 개정은 서로 다른 양자 틀이다. 이를 ASEAN 공동 통상대응으로 묶을 공식 문서는 확인되지 않았다."
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": "규제목록·벌칙·사업단계",
+   "countries": [
+    "MY",
+    "VN",
+    "PH"
+   ],
+   "issue_ids": [
+    "my-chip-controls",
+    "vn-digital-decree"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Malaysia의 MITI는 11월 미국 Entity List에 오른 7개 법인 가운데 Malaysia 등록 법인 2곳을 확인하고 데이터센터 사업자에게 해당 법인을 호스팅하거나 공간·서비스를 제공하지 말라고 안내하겠다고 밝혔다. 22일 후보 기사에서 언급된 더 넓은 ‘47개’ 범위는 BIS 원문과 대상 정의가 확인되지 않아 채택하지 않았다. [S013]"
+    },
+    {
+     "label": null,
+     "text": "Viet Nam의 Decree 401은 디지털기술 위반에 대한 행정벌을 정했지만, AI 시스템의 성능·위험등급을 직접 규율하는 별도 인증제는 아니다. AI 데이터센터 인센티브 서류의 허위 제출도 처벌 대상이어서 산업지원과 감독이 같은 시행령 안에 들어갔다. [S020]"
+    },
+    {
+     "label": null,
+     "text": "Philippines의 Pax Silica와 미국 반도체 통제 관련 후보는 인물 이탈과 사업 중단을 입증하는 공식 문서가 부족해 본문에서 제외했다. 개인의 퇴장, 법안 통과, 시행규칙 발효를 같은 단계로 취급하지 않았다."
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "수요일 경제 포커스 · 통상·산업·에너지",
+   "title": "효력이 다른 통상문서와 비용모형",
+   "countries": [
+    "ID",
+    "VN"
+   ],
+   "issue_ids": [
+    "id-art-2026",
+    "id-nickel-energy"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "수요일 경제 포커스는 통상·산업·에너지의 법적 단계를 나눴다. Indonesia는 미국과 ART 개정 의정서에 서명했고 18% 추가관세 상한을 발표했다. Viet Nam은 협상 종결 공동성명 뒤 정식 서명·이행 절차가 남았다. 숫자가 비슷해 보여도 두 문서의 효력은 같지 않다. [S007·S017·S018]"
+    },
+    {
+     "label": null,
+     "text": "IEA는 Indonesia 니켈 부문의 석탄 소비가 2019년 1200만t에서 2025년 7100만t으로 늘었다고 추정하고 2031년 1억500만t을 전망했다. 2031년 수요의 93%는 스테인리스강용 RKEF 경로에서 발생할 것으로 봤다. 배터리 공급망 전체가 같은 공정이나 같은 탄소집약도를 갖는 것은 아니다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "IEEFA는 RUPTL 2025–2034의 신규 가스발전 10.3GW를 검토해 태양광 5.6~8.4센트/kWh, 태양광·4시간 저장장치 조합 12.3~15.9센트/kWh, 신규 LNG 복합발전 19센트/kWh를 제시했다. 이용률·가스가격·계통 보강을 둔 모형 결과다. 비용 비교가 즉시 대체 가능한 사업목록을 뜻하지는 않는다. [S006]"
+    }
+   ],
+   "table": {
+    "title": "Indonesia 전력비용 모형",
+    "columns": [
+     "대안",
+     "비용(US cent/kWh)",
+     "성격"
+    ],
+    "rows": [
+     [
+      "태양광",
+      "5.6–8.4",
+      "발전원가"
+     ],
+     [
+      "태양광+4h 저장",
+      "12.3–15.9",
+      "상시공급 조합"
+     ],
+     [
+      "신규 LNG 복합",
+      "19.0",
+      "가정 비용"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "니켈을 더 만들수록 석탄도 늘어나는가: 인도네시아 산업전력의 탈탄소 병목",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-nickel-energy"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Indonesia의 니켈 하류화는 광석 수출을 줄이고 제련·소재 생산을 국내로 끌어들이는 산업정책의 대표 사례다. 그런데 22일 공개된 International Energy Agency(IEA)의 Coal 2026 분석은 국내 부가가치 확대가 전력과 공정열의 석탄 의존을 함께 키웠다는 점을 수치로 드러냈다. 니켈 부문 석탄 소비는 2019년 1200만t에서 2025년 7100만t으로 늘어난 것으로 추정된다. 2031년 전망은 1억500만t이다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "증가분을 ‘전기차 배터리용 니켈’이라는 한 문장으로 설명하기는 어렵다. Indonesia의 제련설비에서 널리 쓰이는 회전로-전기로(RKEF)는 주로 니켈선철과 페로니켈을 만들어 스테인리스강에 공급한다. IEA는 석탄전력 100%를 가정할 때 니켈 1t당 석탄 투입이 RKEF에서 최대 33.2t, 고압산침출(HPAL)에서 7.2t이라고 계산했다. 공정열과 환원제, 전력을 따로 줄이지 않으면 재생전력만 추가해도 배출이 크게 떨어지지 않을 수 있다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "산업단지의 전력구조가 병목을 고착시킨다. IEA에 따르면 2026년 가동 중인 RKEF 설비의 97%가 자가용 석탄발전 전기를 쓴다. 국가계통 밖 산업단지 발전은 PLN의 전원계획과 별도로 투자·운영돼, 공공계통의 재생에너지 비중이 높아져도 제련소 전력은 그대로 남을 수 있다. 2019년 2.4GW였던 니켈 연계 자가석탄 설비는 2026년 16.2GW를 넘었다는 것이 IEA 집계다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "대안의 비용 신호는 공공계통에서 먼저 나타난다. Institute for Energy Economics and Financial Analysis(IEEFA)는 정부 전력계획 RUPTL 2025–2034가 제시한 신규 가스발전 10.3GW를 분석했다. 태양광 발전비용을 5.6~8.4센트/kWh, 태양광과 4시간 저장장치의 상시 공급 조합을 12.3~15.9센트/kWh로 추산해 신규 LNG 복합발전 19센트/kWh보다 낮게 봤다. 특정 이용률과 연료가격을 둔 모형이며, 송전망과 부지·조달 지연까지 자동으로 해결한다는 뜻은 아니다. [S006]"
+    },
+    {
+     "label": null,
+     "text": "니켈 산업단지에는 비용 외의 제약이 더 붙는다. RKEF는 연속 운전과 고온 공정이 필요해 출력 변동을 견디기 어렵고, 공장별 자가발전 계약·채무·석탄 공급망도 이미 형성돼 있다. 태양광과 저장장치가 저녁 첨두수요를 대체하는 논리는 공공계통에서 유효할 수 있지만, 제련소의 24시간 공정열을 그대로 대체하려면 더 긴 저장, 계통연계, 공정 효율화와 연료 전환이 함께 필요하다. IEA와 IEEFA의 두 보고서를 한 비용표로 합칠 수 없는 이유다. [S005·S006]"
+    },
+    {
+     "label": null,
+     "text": "자본의 시간표도 전환을 늦춘다. 자가석탄발전과 제련소는 장기 금융·전력계약을 묶어 건설되는 경우가 많다. 기존 설비를 조기에 폐쇄하면 대출상환과 공급계약을 다시 짜야 하고, 그대로 두면 수출제품의 탄소집약도가 높아진다. 신규 프로젝트의 전력조달 기준과 기존 설비의 감축경로를 같은 규정으로 다루기 어려운 이유가 여기에 있다. 산업단지별 계약 만기와 차환 조건이 공개되지 않으면 전환비용도 정확히 계산할 수 없다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "정책수단도 나눠 봐야 한다. 신규 산업단지에는 저탄소 전력조달 조건과 계통접속 기준을 붙일 수 있다. 기존 자가석탄 설비에는 효율·배출공시, 재생전력 구매, 단계적 감축계획이 필요하다. RKEF와 HPAL, 제련과 소재·셀 제조를 같은 ‘니켈 산업’으로 묶지 않고 공정별 전력·연료 사용을 공개해야 투자자와 구매자가 제품 탄소집약도를 비교할 수 있다. 아직 Indonesia 정부가 이런 통합 규칙을 확정했다는 증거는 없다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "수요 측의 압력도 공정별로 다르다. 스테인리스강 구매자는 가격과 대량공급을 우선할 수 있고, 전기차 배터리 공급망은 완성차 업체의 제품탄소 공개와 원산지 규칙을 더 직접적으로 받는다. 같은 광석에서 출발해도 구매계약의 환경조건이 다르므로 RKEF와 HPAL의 투자 유인을 하나로 묶으면 정책효과를 잘못 읽기 쉽다. 수출시장별 탄소기준과 장기구매계약을 생산설비 자료와 함께 봐야 한다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "청색탄소 시장 준비는 별도의 환경정책이다. 해양수산부는 2027년 거래를 목표로 맹그로브 사업의 측정·보고·검증, 토지 접근권과 편익배분 기준을 정비하고 있다. 이 제도가 니켈 산업의 배출을 상쇄해 준다고 전제할 수는 없다. 감축과 상쇄의 경계, 중복계산 방지, 연안 주민의 사전동의가 먼저 정리돼야 한다. [S008]"
+    },
+    {
+     "label": null,
+     "text": "다음 판단 기준은 설비 하나의 착공보다 공정별 자료다. 니켈 산업단지별 자가발전 용량과 실제 발전량, RKEF·HPAL 제품별 석탄 투입, 재생전력 계약, 가스·저장장치의 실측비용이 공개돼야 한다. 하류화의 성과를 수출액과 제련능력만으로 평가하면 국내에 남는 부가가치와 함께 늘어난 에너지·환경비용을 놓치게 된다."
+    }
+   ],
+   "table": {
+    "title": "니켈 석탄 소비",
+    "columns": [
+     "기준",
+     "Mt",
+     "구분"
+    ],
+    "rows": [
+     [
+      "2019",
+      "12",
+      "추정"
+     ],
+     [
+      "2025",
+      "71",
+      "추정"
+     ],
+     [
+      "2031",
+      "105",
+      "전망"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "theme",
+   "heading": "Research Signal",
+   "title": "공정별 전력과 인물별 직무상태",
+   "countries": [
+    "ID",
+    "MY"
+   ],
+   "issue_ids": [
+    "id-nickel-energy",
+    "my-cabinet"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Indonesia 하류화 연구는 제품 생산량과 국내 부가가치뿐 아니라 공정별 자가발전·석탄 투입을 결합해야 한다. IEA의 RKEF/HPAL 구분은 기업·산업단지 단위 자료를 연결할 수 있는 출발점이다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "Malaysia의 22일 사례는 인선 발표, 왕실 선서, 당의 사임결정, 실제 직무가 하루 안에서도 엇갈릴 수 있음을 보여준다. 정치 사건 데이터는 ‘내각 교체’ 한 항목보다 인물별 상태 전환으로 코딩하는 편이 정확하다. [S009–S012]"
+    }
+   ]
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "2026-12-23",
+     "text": "필리핀 · Sotto 부통령 후보 양원 표결 목표",
+     "note": "잠정 일정"
+    },
+    {
+     "date": "2026-12-23",
+     "text": "말레이시아 · BN 각료 사직서·내각 후속 확인",
+     "note": "진행 중"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "베트남 · Decision 2566/QD-TTg 발효",
+     "note": "확정"
+    },
+    {
+     "date": "2027년",
+     "text": "인도네시아 · Komcad 10만명 목표·청색탄소 거래 준비",
+     "note": "목표"
+    }
+   ],
+   "status": "예정 일정"
+  }
+ ],
+ "bottom_line": [
+  "Malaysia는 선서한 두 장관과 미정인 부총리·BN 각료를 구분해야 한다. Philippines의 23일 표결, Indonesia의 Komcad 예산과 니켈 산업단지별 전력자료, Viet Nam ART의 정식 서명·발효가 다음 판단 기준이다."
+ ],
+ "watch_next": [
+  "Malaysia BN 사직서·DPM 선서",
+  "Philippines 양원 인준",
+  "Indonesia Komcad 예산",
+  "Viet Nam ART 정식 서명"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "Daily News on Southeast Asia – 22 December 2026",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-22",
+   "url": "https://iseas.edu.sg/library/blog/daily-news-alerts/261222"
+  },
+  {
+   "id": "S002",
+   "title": "Why Indonesia is looking to almost double its military reserves",
+   "publisher": "Channel NewsAsia",
+   "date": "2026-12-22",
+   "url": "https://www.channelnewsasia.com/asia/indonesia-military-reserve-komcad-6709961"
+  },
+  {
+   "id": "S003",
+   "title": "Komponen Cadangan official portal and FAQ",
+   "publisher": "Ministry of Defence Indonesia",
+   "date": "2026-12-22",
+   "url": "https://komcad.kemhan.go.id/"
+  },
+  {
+   "id": "S004",
+   "title": "Law No. 23/2019 on Management of National Resources for State Defence",
+   "publisher": "DPR RI",
+   "date": "2019-10-24",
+   "url": "https://jdih.dpr.go.id/setjen/detail-dokumen/tipe/uu/id/1758"
+  },
+  {
+   "id": "S005",
+   "title": "Nickel-linked coal consumption in Indonesia",
+   "publisher": "International Energy Agency",
+   "date": "2026-12-22",
+   "url": "https://www.iea.org/reports/coal-2026/nickel-linked-coal-consumption-in-indonesia"
+  },
+  {
+   "id": "S006",
+   "title": "Solar and storage offer a lower-cost alternative to Indonesia’s planned 10.3GW of new gas-fired power capacity",
+   "publisher": "Institute for Energy Economics and Financial Analysis",
+   "date": "2026-12-21",
+   "url": "https://ieefa.org/articles/solar-and-storage-offer-lower-cost-alternative-indonesias-planned-103gw-new-gas-fired"
+  },
+  {
+   "id": "S007",
+   "title": "Indonesia and United States sign amendment to reciprocal trade agreement",
+   "publisher": "Coordinating Ministry for Economic Affairs Indonesia",
+   "date": "2026-12-16",
+   "url": "https://ekon.go.id/publikasi/detail/7308/indonesia-dan-amerika-serikat-tandatangani-amendemen-perjanjian-perdagangan-perkuat-kepastian-pasar-bagi-ekspor-indonesia"
+  },
+  {
+   "id": "S008",
+   "title": "Blue-carbon project governance for 2027",
+   "publisher": "Ministry of Marine Affairs and Fisheries Indonesia",
+   "date": "2026-12-20",
+   "url": "https://www.kkp.go.id/news/news-detail/perkuat-perlindungan-mangrove-kkp-siapkan-tata-kelola-proyek-karbon-biru-2027-qZxD.html"
+  },
+  {
+   "id": "S009",
+   "title": "Johan Mahmood Merican and Amirudin Shari sworn in as ministers",
+   "publisher": "Istana Negara/Bernama",
+   "date": "2026-12-22",
+   "url": "https://theedgemalaysia.com/node/830661"
+  },
+  {
+   "id": "S010",
+   "title": "Cabinet reshuffle held pending BN resignation letters",
+   "publisher": "Malaysiakini Bahasa Melayu",
+   "date": "2026-12-22",
+   "url": "https://www.malaysiakini.com/news/917003-pm-cabinet-reshuffle-on-hold-some-umno-ministers-agreed-to-continue-service"
+  },
+  {
+   "id": "S011",
+   "title": "A day after BN pull-out, most ministers yet to tender resignations",
+   "publisher": "The Edge Malaysia",
+   "date": "2026-12-22",
+   "url": "https://theedgemalaysia.com/node/830745"
+  },
+  {
+   "id": "S012",
+   "title": "GPS kekal sokong Anwar",
+   "publisher": "Malaysiakini Bahasa Melayu",
+   "date": "2026-12-22",
+   "url": "https://www.malaysiakini.com/news/916967-gps-kekal-sokong-anwar"
+  },
+  {
+   "id": "S013",
+   "title": "The addition of Malaysian entities to the US Entity List",
+   "publisher": "MITI Malaysia",
+   "date": "2026-11-24",
+   "url": "https://www.miti.gov.my/index.php/announcements/view/1001"
+  },
+  {
+   "id": "S014",
+   "title": "President Marcos nominates Vicente Sotto III for Vice President",
+   "publisher": "Philippine Information Agency",
+   "date": "2026-12-21",
+   "url": "https://pia.gov.ph/news/president-marcos-nominates-senator-vicente-sotto-iii-for-vp-emphasizes-shared-mission-of-serving-the-filipino-people/"
+  },
+  {
+   "id": "S015",
+   "title": "Speaker and congressional leaders back Sotto nomination",
+   "publisher": "Philippine News Agency",
+   "date": "2026-12-21",
+   "url": "https://www.pna.gov.ph/article/speaker-dy-fellow-leaders-back-sottos-nomination-as-vp"
+  },
+  {
+   "id": "S016",
+   "title": "Philippine president names senator ally to replace ousted vice president",
+   "publisher": "Associated Press",
+   "date": "2026-12-21",
+   "url": "https://apnews.com/article/7154c9a45aa3f0826cc4eaba2c3d4905"
+  },
+  {
+   "id": "S017",
+   "title": "Joint Statement on the United States–Viet Nam Agreement on Reciprocal, Fair, and Balanced Trade",
+   "publisher": "White House",
+   "date": "2026-12-14",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-the-united-states-viet-nam-agreement-on-reciprocal-fair-and-balanced-trade/"
+  },
+  {
+   "id": "S018",
+   "title": "Joint statement concluding ART negotiations",
+   "publisher": "Ministry of Industry and Trade Viet Nam",
+   "date": "2026-12-15",
+   "url": "https://moit.gov.vn/en/news/viet-nam-and-us-sign-joint-statement-concluding-negotiations-on-the-viet-nam-us-agreement-on-reciprocal-fair-and-balance.html"
+  },
+  {
+   "id": "S019",
+   "title": "Science and technology urged to focus on strategic technologies",
+   "publisher": "Government of Viet Nam",
+   "date": "2026-12-22",
+   "url": "https://en.baochinhphu.vn/economy.htm"
+  },
+  {
+   "id": "S020",
+   "title": "New digital-technology penalties effective 22 December",
+   "publisher": "Government of Viet Nam",
+   "date": "2026-12-01",
+   "url": "https://en.baochinhphu.vn/new-policies-to-take-effect-in-december-2026-111261130151742614.htm"
+  },
+  {
+   "id": "S021",
+   "title": "Four young siblings among 18 killed in Myanmar junta weekend airstrikes",
+   "publisher": "Myanmar Now",
+   "date": "2026-12-22",
+   "url": "https://myanmar-now.org/en/news/four-young-siblings-among-18-killed-in-myanmar-junta-weekend-airstrikes/"
+  },
+  {
+   "id": "S022",
+   "title": "Statement at the 40th Special Session of the Human Rights Council",
+   "publisher": "Independent Investigative Mechanism for Myanmar",
+   "date": "2026-12-07",
+   "url": "https://iimm.un.org/en/statement-40th-special-session-human-rights-council"
+  },
+  {
+   "id": "S023",
+   "title": "Laos targets debt and subsidies in state-enterprise overhaul",
+   "publisher": "Lao Government/Vientiane Times",
+   "date": "2026-12-22",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/laos-targets-debt-subsidies-in-state-enterprise-overhaul"
+  },
+  {
+   "id": "S024",
+   "title": "National Parliament approves 2027 General State Budget",
+   "publisher": "Government of Timor-Leste",
+   "date": "2026-12-04",
+   "url": "https://timor-leste.gov.tl/?lang=en&p=54491"
+  },
+  {
+   "id": "S025",
+   "title": "Business environment and economic performance",
+   "publisher": "Singapore Public Sector Outcomes Review",
+   "date": "2026-12-22",
+   "url": "https://www.spor.gov.sg/business-environment-and-economic-performance/"
+  },
+  {
+   "id": "S026",
+   "title": "Twenty-First Meeting of the Conference of the Parties to the ASEAN Agreement on Transboundary Haze Pollution",
+   "publisher": "ASEAN Secretariat",
+   "date": "2026-12-22",
+   "url": "https://asean.org/news/"
+  },
+  {
+   "id": "S027",
+   "title": "Cambodia and Viet Nam seek US$20 billion in annual trade",
+   "publisher": "Agence Kampuchea Presse",
+   "date": "2026-12-22",
+   "url": "https://www.akp.gov.kh/?p=108845"
+  },
+  {
+   "id": "S028",
+   "title": "Asian Development Outlook December 2026",
+   "publisher": "Asian Development Bank",
+   "date": "2026-12-01",
+   "url": "https://www.adb.org/outlook/"
+  },
+  {
+   "id": "S029",
+   "title": "BN’s withdrawal chance for Anwar to shore up support for GE16, say analysts",
+   "publisher": "Free Malaysia Today",
+   "date": "2026-12-22",
+   "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/22/bn-s-withdrawal-chance-for-anwar-to-shore-up-support-for-ge16-say-analysts"
+  },
+  {
+   "id": "S030",
+   "title": "Zahid’s exit from Madani is more about personal survival than any grand strategy",
+   "publisher": "The Vibes",
+   "date": "2026-12-22",
+   "url": "https://www.thevibes.com/articles/news/131040/zahids-exit-from-madani-is-more-about-personal-survival-than-any-grand-strategy"
+  },
+  {
+   "id": "S031",
+   "title": "Anwar reshuffles Cabinet to stabilise government; UMNO faces dilemma",
+   "publisher": "Lianhe Zaobao",
+   "date": "2026-12-22",
+   "url": "https://www.zaobao.com.sg/news/sea/story20261222-10187876"
+  },
+  {
+   "id": "S032",
+   "title": "Digital Authoritarianism in Việt Nam Goes Beyond Information Control",
+   "publisher": "The Vietnamese Magazine",
+   "date": "2026-12-22",
+   "url": "https://thevietnamese.org/2026/12/digital-authoritarianism-in-viet-nam-goes-beyond-information-control/"
+  },
+  {
+   "id": "S033",
+   "title": "Why Marcos picked comedian-turned-deal maker Sotto as Philippine VP",
+   "publisher": "South China Morning Post",
+   "date": "2026-12-21",
+   "url": "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting"
+  },
+  {
+   "id": "S034",
+   "title": "Poverty and repression push younger Gen Z away from armed resistance",
+   "publisher": "Myanmar Now",
+   "date": "2026-12-21",
+   "url": "https://myanmar-now.org/en/news/poverty-and-repression-push-younger-gen-z-away-from-armed-resistance/"
+  },
+  {
+   "id": "S035",
+   "title": "Turning Public Support into Tangible Progress in ASEAN Energy Cooperation",
+   "publisher": "Fulcrum / ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-16",
+   "url": "https://fulcrum.sg/article/commentaries/turning-public-support-into-tangible-progress-in-asean-energy-cooperation/"
+  }
+ ]
+}
