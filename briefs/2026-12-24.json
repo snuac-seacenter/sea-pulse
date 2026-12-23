@@ -1,0 +1,816 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-24",
+ "weekday": "목",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-23 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "Philippines의 권력 공백은 제도상 한 단계 줄었다. 상원과 하원이 23일 Vicente C. Sotto III를 부통령으로 확인했고 선서는 24일로 잡혔다. 대법원에는 충원 절차를 멈춰 달라는 신청이 남아 있어 의회 확인과 사법심사를 따로 봐야 한다. [S009–S012]",
+  "Malaysia에서는 UMNO 소속 장관 7명과 부장관 5명이 사직서를 냈다. 총리 측은 126석 지지가 유지된다고 밝혔지만 공개 합산과 하원 신임표결은 같은 증거가 아니다. 사직 수리와 후임 인선 전까지 행정부의 실제 공백도 직위별로 다르다. [S005·S006]",
+  "Cambodia 통계당국은 2024년 명목 GDP를 188조7660억 riel에서 217조600억 riel로 다시 계산했다. 경제가 하루아침에 15% 커진 것이 아니라 기준연도·자료원을 바꾼 결과다. 정부부채와 조세부담률의 분모가 커지면서 비율이 낮아졌지만 세입이나 상환능력이 자동으로 개선된 것은 아니다. [S002–S004]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "ph-vp-vacancy",
+   "issue": "Philippines 부통령",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "선서 전",
+   "delta": "양원 확인 완료",
+   "next_trigger": "24일 선서·SC 결정",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-cabinet",
+   "issue": "Malaysia 내각",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "수리·후임 전",
+   "delta": "UMNO 12명 사직서 제출",
+   "next_trigger": "총리 수리·신임 산술",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "kh-gdp-rebase",
+   "issue": "Cambodia GDP",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "통계 개편",
+   "delta": "2024 명목 GDP 15% 재산정",
+   "next_trigger": "NIS 세부표",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "mm-ceasefire",
+   "issue": "Myanmar 휴전",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "일방 발표",
+   "delta": "36시간 휴전 발표",
+   "next_trigger": "현장 준수·회의 참가",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-qris",
+   "issue": "Indonesia QRIS",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "운영",
+   "delta": "이용자·가맹점 확대",
+   "next_trigger": "수수료·역외 연결",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-energy-investment",
+   "issue": "Viet Nam 전력",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "계획",
+   "delta": "2027 투자계획 공개",
+   "next_trigger": "사업별 착공·재원",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "브루나이",
+   "title": null,
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부 매체 Pelita Brunei는 디지털 결제망 Tarus가 약 2만 건, BND240만의 거래를 처리했다고 보도했다. 누적 기간과 활성 이용자 수가 공개되지 않아 보급률로 환산하지 않았다. ASEAN 중소기업 디지털 프로그램은 2027년 5월까지 550개 업체 지원을 목표로 하지만 실제 수료·매출 변화는 별도 지표다. Brunei의 국내시장 규모를 감안하면 거래건수보다 은행·지갑 간 호환성과 소상공인의 반복 사용이 더 유용한 성과지표다. 정부지원 참여업체와 실제 상거래 가맹점을 구별해 볼 필요가 있다. [S028]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "Tarus 집계기간 · 활성이용자 · MSME 수료·성과"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "National Institute of Statistics(NIS)는 국민계정 기준을 바꾸면서 2024년 명목 GDP를 188조7660억 riel에서 217조600억 riel로 15% 높였다. 서비스업 포착 확대가 큰 몫을 했다. 정부부채/GDP는 26.1%에서 22.7%, 조세/GDP는 12.5%에서 10.9%로 낮아졌지만 분모가 바뀐 결과다. 세입·부채 원금이 줄어든 것은 아니다. [S002–S004]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "NIS 세부표 · 산업별 역계열 · 재정준칙 기준 전환"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "인도네시아",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "검찰은 산림 단속·추징으로 확보한 Rp23.97조를 국고에 넘겼다고 발표했다. 행정벌 Rp2.33조, 부패자금 회수 Rp3.18조, 조세 Rp18.45조가 섞인 합계다. 집행된 현금과 확정 전 청구액의 범위를 기업별 문서로 확인해야 한다. [S020]"
+    },
+    {
+     "label": null,
+     "text": "무역부는 2027년 1월부터 수출 모니터링 서비스에 거래액의 0.5%와 건당 Rp250만을 부과할 계획이다. 수출허가세가 아니라 모니터링 서비스료지만, 소액 수출자에게는 고정비 부담이 더 크다. [S021]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "기업별 추징명세 · 수출 서비스료 시행규칙 · 중소 수출자 부담"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "라오스",
+   "title": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ASEAN+3 거시경제조사기구(AMRO)는 연료가격·물가·환율 안정 뒤에도 외화표시 공공부채가 재정의 제약이라고 평가했다. 이는 12월 14일 연례협의 보고서의 분석이며 새 채무조정 합의가 아니다. 환율이 안정돼도 만기구조와 외화수입이 개선되지 않으면 상환 부담은 남는다. 국영기업의 외화부채와 정부 보증을 분리한 표가 있어야 재정위험의 위치를 알 수 있다. 별도로 Laos와 Asia Foundation은 기업의 실용적 AI 도입 지원을 발표했지만 예산·참여기업·성과지표는 공개하지 않았다. [S025·S026]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "AMRO PDF 표 · 외화채무 상환 · AI 사업 예산·참여사"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "말레이시아",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "UMNO 소속 장관 7명과 부장관 5명이 23일 사직서를 제출했다. Mohamed Khaled Nordin은 당 승인 없이 부총리직을 맡지 않겠다고 밝혔다. 사직서 제출은 총리의 수리·관보상 해임과 다르다. 정부 후방의원들은 Anwar Ibrahim 총리가 126석 지지를 유지한다고 주장했으나 기록표결은 없었다. [S005·S006]"
+    },
+    {
+     "label": null,
+     "text": "The Edge Malaysia는 미국의 칩 통제가 Malaysia 데이터센터 투자 파이프라인의 고객심사·조달비용을 높일 수 있다고 분석했다. 2026년 1~9월 승인된 외국인투자 RM2123억은 승인액이지 집행액이 아니다. 취소·지연은 프로젝트별 공시가 있어야 확인된다. [S007·S008]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "사직 수리·관보 · 후임 각료 · 하원 기록표결 · 프로젝트별 집행"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "군부는 25일 오후 6시부터 27일 오전 6시까지 36시간 일방 휴전을 발표하고 2027년 2월 평화회의를 예고했다. 28~30일 지역 예비회의도 계획했다. National Unity Government(NUG)는 군부가 주도하는 틀을 거부했다. 발표와 현장 준수, 참가자 대표성을 따로 확인해야 한다. [S015–S017]"
+    },
+    {
+     "label": null,
+     "text": "Eurasian Economic Union(EAEU)은 22일 Myanmar에 옵서버 지위를 부여했고 결정은 23일 효력을 얻었다. 회원국 가입이나 자유무역협정 체결은 아니다. [S018]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "휴전 위반 보고 · 2월 참가명단 · EAEU 후속협의"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "상원과 하원이 23일 Vicente C. Sotto III를 부통령으로 확인했다. 선서는 24일 예정이며, 취임하면 상원의석은 공석이 된다. 절차를 중지해 달라는 신청은 대법원에 계류 중이다. 양원 확인은 완료됐지만 법원이 쟁점을 판단한 것은 아니다. [S009–S012]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "12월 24일 선서 · 대법원 명령 · 상원의석 처리"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "사이버보안청(Cyber Security Agency of Singapore, CSA)은 23일 주요 정보기반시설 운영자에게 위협 수준 상향과 점검 강화를 요청했다. 구체적 침해사고나 공격 주체는 공개하지 않았다. 경보 상향을 실제 피해 발생으로 읽지 않고, 백업·접근통제·공급망 점검이라는 예방조치로 한정했다. [S013·S014]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "CSA 후속 권고 · 확인된 침해사고 · 운영자 개선기한"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부는 Russia–Ukraine 전쟁에 모집된 Thai 국민을 36명으로 파악했다고 밝혔다. 사망 1명, 실종 1명, 귀국 지원 요청 28명이라는 외교당국 집계다. 앞선 39명 보도보다 공식 수치가 작아 36명으로 수정했다. [S019]"
+    },
+    {
+     "label": null,
+     "text": "Cambodia가 해양경계 문제를 Permanent Court of Arbitration(PCA)에 회부한 절차는 시작됐지만 Koh Kut의 주권이 판정된 것은 아니다. Thailand의 직접협상 방침과 UNCLOS 절차가 병행되는 상태다. [S035]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "귀국지원 결과 · PCA 서면일정 · 양자협상 회의"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "동티모르",
+   "title": null,
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Timor-Leste와 Australia는 2026–2030 Joint Action Plan을 15일 체결했다. 경제·안보·인적교류 세 축을 두고 Pacific Australia Labour Mobility(PALM) 취업을 2027~2028년 1만 명까지 늘리는 목표를 담았다. 목표치와 실제 취업·귀환 노동자는 구분해야 한다. 송출 규모가 커질수록 송금뿐 아니라 국내 숙련인력 공백과 귀환자의 취업경로도 정책 대상이 된다. 양국 문서는 방향을 제시했지만 직종별 할당과 훈련비 분담은 후속 합의가 필요하다. [S027]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "PALM 연차할당 · 취업자 수 · 안보협력 사업"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-energy-investment"
+   ],
+   "paragraphs": [
+    {
+     "label": "1층 · 국정·법제",
+     "text": "Hanoi는 2027년 1월 1일부터 저배출구역을 넓힐 계획이다. 운행제한 대상·면제·단속장비가 시행문서에 구체화돼야 실제 이동권과 물류비 영향을 계산할 수 있다. 차량등록지와 실제 운행지역이 다른 통근자, 영세 배송업체와 대중교통 접근성이 낮은 외곽 주민에게 비용이 다르게 돌아갈 수 있다. [S033]"
+    },
+    {
+     "label": "2층 · 산업·기업",
+     "text": "정부는 Resolution 424/NQ-CP로 소재산업 육성 행동계획을 냈다. 원료·중간재의 국내 공급을 늘리겠다는 방향이며, 기업별 투자승인이나 생산실적은 아니다. EVN은 2027년 VND146.63조 투자와 3150MW 규모 발전·저장 8개 사업을 제시했다. 발전원과 저장장치의 완공시점, 송전망 접속이 맞지 않으면 명목 용량이 공급안정으로 바로 이어지지 않는다. [S029·S031]"
+    },
+    {
+     "label": "3층 · 대외경제",
+     "text": "World Bank는 정책대출 5억달러, REACH1 1억8350만달러와 상업금융 2억920만달러를 승인했다. 민간자본·고용 효과는 사업목표다. 실제 집행·민간 매칭액을 분기별로 확인해야 한다. 개혁조건 이행과 사업대출 집행을 한 덩어리로 계산하면 정부의 제도변화와 기업투자 성과가 섞인다. [S030]"
+    },
+    {
+     "label": "4층 · 안보·사회",
+     "text": "정부의 국가 에너지 비축전략은 석유·가스·석탄·전력설비의 비축 능력을 높이려 한다. 전략 발표와 저장시설 확보는 다른 단계다. 비축량은 수입충격에 대한 완충장치지만 회전재고·저장손실·재원조달 비용도 수반한다. 저배출구역 확대와 전력투자를 하나의 정책 효과로 묶지 않고 각각의 법적·재정 경로를 추적한다. [S032·S033]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN·대외관계",
+   "title": null,
+   "countries": [],
+   "issue_ids": [
+    "asean-defa-payments"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ASEAN Digital Economy Framework Agreement(DEFA)는 11월 14일 서명됐지만 국가별 비준·국내 규칙 정비와 실제 상호운용은 남아 있다. Indonesia QRIS의 사업자 간 호환성은 역내 결제연결의 기술적 참고사례가 될 수 있으나 ASEAN 공통 소매결제 규칙이 이미 완성됐다는 뜻은 아니다. [S022–S024·S034]"
+    },
+    {
+     "label": null,
+     "text": "Myanmar의 EAEU 옵서버 지위와 Timor-Leste–Australia 행동계획은 각각 다른 대외 틀이다. ASEAN의 공동결정으로 묶지 않았다. [S018·S027]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": "사이버 경보·칩 통제·기업 도입",
+   "countries": [
+    "SG",
+    "MY",
+    "LA"
+   ],
+   "issue_ids": [
+    "sg-cyber-alert",
+    "my-dc-controls"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Singapore CSA의 경보 상향은 운영자에게 패치·로그·접근통제·공급망 점검을 요구한 예방조치다. 피해규모나 공격주체가 공개되지 않아 사이버공격 성공으로 쓰지 않았다. [S013·S014]"
+    },
+    {
+     "label": null,
+     "text": "Malaysia 데이터센터 투자는 미국 칩 통제에 따라 고객·최종용도 심사가 강화될 수 있다. 1~9월 승인 외국인투자 RM2123억은 실제 건설·가동액이 아니며, 취소된 프로젝트도 확인되지 않았다. [S007]"
+    },
+    {
+     "label": null,
+     "text": "Laos의 AI 사업은 기업의 실용적 도입을 돕는 협력 발표다. 예산·기업 수·사용 모델이 아직 공개되지 않아 국가 AI 전략의 집행성과로 평가하지 않았다. [S026]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "목요일 경제 포커스 · 통계·재정·인프라",
+   "title": "분모·승인·집행을 구분하는 지표 읽기",
+   "countries": [
+    "KH",
+    "ID",
+    "VN"
+   ],
+   "issue_ids": [
+    "kh-gdp-rebase",
+    "id-qris",
+    "vn-energy-investment"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "목요일 경제 포커스는 통계의 분모와 집행단계를 나눴다. Cambodia의 GDP 기준개편은 부채비율·조세비율을 낮췄지만 현금흐름은 바꾸지 않았다. NIS가 산업별 역계열을 내놓기 전에는 성장률의 장기 비교도 조심해야 한다. 기준개편 전 수치로 세운 재정목표를 새 GDP에 그대로 나누면 달성도가 좋아 보이는 착시도 생긴다. [S002–S004]"
+    },
+    {
+     "label": null,
+     "text": "Indonesia의 QRIS는 단일 QR 표준 아래 여러 결제사업자를 연결했다. 2020년 10월 44개였던 참여 사업자가 2026년 3월 137개로 늘었고, 거래의 약 90%가 서로 다른 사업자 사이에서 처리됐다. 호환성이 경쟁을 없앤 것이 아니라 진입·연결 비용을 낮춘 사례다. 다만 이용자·가맹점 수와 거래점유율, 분쟁처리는 다른 자료다. [S022]"
+    },
+    {
+     "label": null,
+     "text": "Viet Nam EVN의 VND146.63조 투자는 계획액이다. World Bank 금융도 승인액과 실제 인출·민간자본 동원이 다르다. 인프라 투자 규모를 비교할 때 승인, 계약, 착공, 집행을 같은 막대로 놓지 않았다. EVN 사업의 발전용량과 송전선로는 서로 보완관계이므로 어느 한쪽의 지연만으로도 공급효과가 늦어질 수 있다. [S029·S030]"
+    },
+    {
+     "label": null,
+     "text": "세 사례의 공통점은 숫자보다 측정 단위와 법적 단계가 먼저라는 점이다. 재산정된 GDP, 연결된 결제계정, 승인된 투자액은 실제 소득·활성거래·완공설비와 일치하지 않을 수 있다."
+    }
+   ],
+   "table": {
+    "title": "Cambodia 2024 명목 GDP",
+    "columns": [
+     "기준",
+     "조 riel",
+     "성격"
+    ],
+    "rows": [
+     [
+      "기존",
+      "188.766",
+      "기존 기준"
+     ],
+     [
+      "새 기준",
+      "217.060",
+      "기준개편"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "하나의 QR 표준, 여러 사업자: Indonesia QRIS가 만든 경쟁과 연결",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-qris",
+    "asean-defa-payments"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Indonesia의 QRIS는 결제사업자를 하나로 합친 제도가 아니다. Bank Indonesia가 QR 표준과 접속규칙을 정하고 은행·전자지갑·핀테크가 같은 코드를 읽도록 만들었다. 2020년 10월 44개였던 참여 사업자는 2026년 3월 137개로 늘었다. ADB는 같은 시점 거래의 약 90%가 서로 다른 사업자 사이에서 처리됐다고 분석했다. [S022]"
+    },
+    {
+     "label": null,
+     "text": "이 수치는 호환성이 경쟁을 지웠다는 통념과 다르다. 가맹점은 사업자마다 QR 표지를 붙이지 않아도 되고, 소비자는 자신이 쓰는 앱으로 상대 사업자의 가맹점에 결제한다. 사업자는 폐쇄형 가맹점망을 처음부터 만들기보다 가격·신용·회계도구와 같은 부가서비스로 경쟁할 수 있다. 공통 철도 위에서 여러 운송사가 운행하는 구조에 가깝다. [S022·S036]"
+    },
+    {
+     "label": null,
+     "text": "규모도 빠르게 커졌다. 2026년 1분기 ADB가 집계한 이용자는 6200만명, 가맹점은 4400만곳이었다. Bank Indonesia의 10월 집계는 각각 7190만명과 5130만곳으로 늘었고, 가맹점의 96.9%가 영세·중소사업자였다. 두 시점과 정의가 같지 않아 성장률을 정밀 계산하지 않았지만, 현금 중심의 소규모 상점까지 표준이 확장된 흐름은 분명하다. [S022·S023]"
+    },
+    {
+     "label": null,
+     "text": "가입자 수만으로 금융포용을 판단할 수는 없다. 등록 가맹점이 실제로 얼마나 자주 거래하는지, 수수료가 매출규모별로 어떤 부담을 주는지, 정산 실패와 분쟁을 누가 처리하는지가 더 중요하다. 대형 플랫폼은 이용자 데이터와 대출·광고를 결합할 수 있지만 영세 상점은 단순 수납만 사용할 수 있다. 같은 QR을 쓴다고 사업자의 교섭력이 같아지는 것은 아니다. [S022]"
+    },
+    {
+     "label": null,
+     "text": "중앙은행의 역할도 달라졌다. 현금을 발행하고 은행을 감독하는 데서 그치지 않고 민간 사업자가 반드시 지켜야 할 접속규칙을 설계한다. 너무 세밀하면 혁신을 막고, 느슨하면 대형 사업자의 자체 규격이 사실상 시장표준이 될 수 있다. QRIS는 표준을 공공재처럼 제공하되 서비스 경쟁은 민간에 남기는 절충이다. 성패는 규격 자체보다 인증·감사·제재가 예측 가능하게 작동하는지에 달려 있다. [S022·S036]"
+    },
+    {
+     "label": null,
+     "text": "국경을 넘으면 규칙이 한층 복잡해진다. 2026년 7월까지 국경간 QRIS 거래는 2100만건, Rp5.9조로 집계됐다. 환율 산정, 자금세탁방지, 소비자 피해구제와 데이터 이전은 각국 감독기관의 합의가 필요하다. 화면의 QR 모양이 같아도 법적 책임과 정산통화는 국내 결제와 다르다. [S024]"
+    },
+    {
+     "label": null,
+     "text": "관광객의 소액결제만으로 국경간 연결의 성과를 평가하기도 어렵다. 현지통화 결제가 카드망 비용을 줄일 수 있지만 환율 스프레드와 앱별 수수료, 환불 처리시간이 불투명하면 소비자가 체감하는 비용은 달라진다. 사업자별 장애가 다른 나라의 가맹점까지 번질 때 책임을 어느 감독기관이 지는지도 정해져야 한다. 거래건수 다음에 필요한 자료는 평균금액과 실패율, 환불·분쟁 처리다. [S024]"
+    },
+    {
+     "label": null,
+     "text": "ASEAN DEFA는 디지털 무역·데이터·전자결제의 협력 틀을 넓혔지만 서명만으로 모든 국가의 소매결제가 연결되는 것은 아니다. QRIS의 경험이 주는 교훈은 공동 브랜드보다 최소 기술표준, 사업자 인증, 분쟁처리의 순서다. Indonesia의 제도를 그대로 수출하기보다 각국 중앙은행의 감독권과 기존 결제망을 연결하는 접속규칙이 필요하다. [S022·S034]"
+    },
+    {
+     "label": null,
+     "text": "정책의 다음 단계는 시장집중을 감시하는 일이다. 상호운용성이 신규 사업자의 접속비용을 낮춰도, 이용자 데이터·클라우드·자본을 가진 대형 사업자가 가격 이외 영역에서 우위를 넓힐 수 있다. 사업자별 거래점유율, 접속수수료, 장애시간과 분쟁처리 기간이 공개돼야 경쟁의 질을 판단할 수 있다. 현재 공개 자료는 이용자·가맹점 총계에 치우쳐 있다. [S022·S023]"
+    },
+    {
+     "label": null,
+     "text": "QRIS가 지역 결제통합의 완성형은 아니다. 다만 표준화와 경쟁을 양자택일로 보지 않아도 된다는 실증을 제공한다. 앞으로 볼 지표는 참여 사업자 수보다 활성 가맹점 비율, 사업자 간 거래 비중, 국경간 정산비용, 사고 배상과 소상공인의 부가서비스 이용이다. 숫자가 커지는 것과 시장이 더 공정하고 안전해지는지는 별개의 질문이다. [S022–S024]"
+    }
+   ],
+   "table": {
+    "title": "QRIS 규모",
+    "columns": [
+     "시점",
+     "이용자(백만)",
+     "가맹점(백만)"
+    ],
+    "rows": [
+     [
+      "2026 Q1",
+      "62",
+      "44"
+     ],
+     [
+      "2026-10",
+      "71.9",
+      "51.3"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "theme",
+   "heading": "Research Signal",
+   "title": "통계 기준과 상호운용성",
+   "countries": [
+    "KH",
+    "ID"
+   ],
+   "issue_ids": [
+    "kh-gdp-rebase",
+    "id-qris"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Cambodia 국민계정 기준개편은 정책 성과평가의 분모가 바뀌는 사례다. 개편 전후 GDP·부채·세입을 같은 시계열로 쓰려면 NIS 역계열과 산업별 가중치가 필요하다. [S002–S004]"
+    },
+    {
+     "label": null,
+     "text": "QRIS 연구는 참여 사업자 수와 사용자 총계보다 사업자 간 거래비중, 접속비용, 분쟁처리와 가맹점 활성도를 결합해야 한다. ASEAN 결제 연결도 기술표준과 법적 책임을 따로 코딩할 필요가 있다. [S022–S024]"
+    }
+   ]
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "2026-12-24",
+     "text": "필리핀 · Sotto 부통령 선서 예정",
+     "note": "확정 일정"
+    },
+    {
+     "date": "2026-12-25 18:00",
+     "text": "미얀마 · 36시간 일방 휴전 시작",
+     "note": "군부 발표"
+    },
+    {
+     "date": "2026-12-28~30",
+     "text": "미얀마 · 지역 평화 예비회의",
+     "note": "예정"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "인도네시아 · 수출 모니터링 서비스료 시행",
+     "note": "예정"
+    }
+   ],
+   "status": "예정 일정"
+  }
+ ],
+ "bottom_line": [
+  "Philippines는 선서와 대법원 판단, Malaysia는 사직 수리와 후임 인선이 남았다. Cambodia는 NIS 세부 역계열, Myanmar는 36시간 휴전의 현장 준수 여부가 다음 판별점이다."
+ ],
+ "watch_next": [
+  "Philippines 선서·대법원 판단",
+  "Malaysia 사직 수리·후임",
+  "Cambodia NIS 세부표",
+  "Myanmar 휴전 준수"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "Daily News on Southeast Asia – 23 December 2026",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-23",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261223"
+  },
+  {
+   "id": "S002",
+   "title": "Workshop on the rebasing of Cambodia's national accounts",
+   "publisher": "National Institute of Statistics Cambodia",
+   "date": "2026-12-23",
+   "url": "https://www.nis.gov.kh/"
+  },
+  {
+   "id": "S003",
+   "title": "Cambodia's rebased GDP lifts 2024 nominal economy by 15 per cent",
+   "publisher": "Khmer Times",
+   "date": "2026-12-23",
+   "url": "https://www.khmertimeskh.com/"
+  },
+  {
+   "id": "S004",
+   "title": "Cambodia macroeconomic and fiscal data",
+   "publisher": "General Department of National Treasury Cambodia",
+   "date": "2025-04-01",
+   "url": "https://gdnt.gov.kh/"
+  },
+  {
+   "id": "S005",
+   "title": "Tujuh menteri dan lima timbalan menteri UMNO serah surat peletakan jawatan",
+   "publisher": "Malaysiakini Bahasa Melayu",
+   "date": "2026-12-23",
+   "url": "https://www.malaysiakini.com/my"
+  },
+  {
+   "id": "S006",
+   "title": "Government backbenchers say Anwar retains 126-seat support",
+   "publisher": "The Edge Malaysia/Bernama",
+   "date": "2026-12-23",
+   "url": "https://theedgemalaysia.com/"
+  },
+  {
+   "id": "S007",
+   "title": "Malaysia's data-centre investment pipeline faces tighter chip controls",
+   "publisher": "The Edge Malaysia",
+   "date": "2026-12-23",
+   "url": "https://theedgemalaysia.com/"
+  },
+  {
+   "id": "S008",
+   "title": "Malaysia politics and economy latest",
+   "publisher": "The Edge Malaysia",
+   "date": "2026-12-23",
+   "url": "https://theedgemalaysia.com/"
+  },
+  {
+   "id": "S009",
+   "title": "Philippine Congress confirms Vicente Sotto III as vice president",
+   "publisher": "Associated Press",
+   "date": "2026-12-23",
+   "url": "https://apnews.com/"
+  },
+  {
+   "id": "S010",
+   "title": "Senate confirms Vicente Sotto III",
+   "publisher": "Senate of the Philippines",
+   "date": "2026-12-23",
+   "url": "https://legacy.senate.gov.ph/"
+  },
+  {
+   "id": "S011",
+   "title": "House confirms Vicente Sotto III",
+   "publisher": "House of Representatives Philippines",
+   "date": "2026-12-23",
+   "url": "https://www.congress.gov.ph/"
+  },
+  {
+   "id": "S012",
+   "title": "Pending motions concerning the vice-presidential vacancy",
+   "publisher": "Supreme Court of the Philippines",
+   "date": "2026-12-23",
+   "url": "https://sc.judiciary.gov.ph/"
+  },
+  {
+   "id": "S013",
+   "title": "Open letter on heightened cyber threats",
+   "publisher": "Computer Security Agency Singapore",
+   "date": "2026-12-23",
+   "url": "https://www.csa.gov.sg/"
+  },
+  {
+   "id": "S014",
+   "title": "Singapore raises cyber threat alert",
+   "publisher": "Channel NewsAsia",
+   "date": "2026-12-23",
+   "url": "https://www.channelnewsasia.com/singapore"
+  },
+  {
+   "id": "S015",
+   "title": "Statement on a temporary ceasefire and peace conference",
+   "publisher": "State Administration Council Myanmar",
+   "date": "2026-12-23",
+   "url": "https://www.moi.gov.mm/"
+  },
+  {
+   "id": "S016",
+   "title": "Myanmar military announces a 36-hour ceasefire",
+   "publisher": "Associated Press",
+   "date": "2026-12-23",
+   "url": "https://apnews.com/"
+  },
+  {
+   "id": "S017",
+   "title": "Opposition response to the military peace initiative",
+   "publisher": "Myanmar Now",
+   "date": "2026-12-23",
+   "url": "https://myanmar-now.org/"
+  },
+  {
+   "id": "S018",
+   "title": "Myanmar granted observer status in the EAEU",
+   "publisher": "Eurasian Economic Commission",
+   "date": "2026-12-23",
+   "url": "https://eec.eaeunion.org/en/"
+  },
+  {
+   "id": "S019",
+   "title": "Thai nationals recruited into the Russia–Ukraine war",
+   "publisher": "Government of Thailand",
+   "date": "2026-12-23",
+   "url": "https://www.thaigov.go.th/"
+  },
+  {
+   "id": "S020",
+   "title": "Forestry enforcement funds handed to the state",
+   "publisher": "Indonesian Attorney General's Office",
+   "date": "2026-12-23",
+   "url": "https://www.kejaksaan.go.id/"
+  },
+  {
+   "id": "S021",
+   "title": "Export monitoring service fees from 1 January 2027",
+   "publisher": "Directorate General of Foreign Trade Indonesia",
+   "date": "2026-12-23",
+   "url": "https://www.kemendag.go.id/"
+  },
+  {
+   "id": "S022",
+   "title": "Indonesia's QRIS shows how interoperability can expand competition",
+   "publisher": "Asian Development Bank",
+   "date": "2026-12-23",
+   "url": "https://www.adb.org/news/features"
+  },
+  {
+   "id": "S023",
+   "title": "QRIS users and merchants as of October 2026",
+   "publisher": "Bank Indonesia",
+   "date": "2026-12-23",
+   "url": "https://www.bi.go.id/en/default.aspx"
+  },
+  {
+   "id": "S024",
+   "title": "Cross-border QRIS transactions through July 2026",
+   "publisher": "Bank Indonesia",
+   "date": "2026-08-01",
+   "url": "https://www.bi.go.id/en/default.aspx"
+  },
+  {
+   "id": "S025",
+   "title": "Annual Consultation Report: Lao PDR",
+   "publisher": "AMRO",
+   "date": "2026-12-14",
+   "url": "https://amro-asia.org/"
+  },
+  {
+   "id": "S026",
+   "title": "Practical AI adoption partnership",
+   "publisher": "Lao News Agency",
+   "date": "2026-12-23",
+   "url": "https://kpl.gov.la/"
+  },
+  {
+   "id": "S027",
+   "title": "Timor-Leste–Australia Joint Action Plan 2026–2030",
+   "publisher": "Government of Timor-Leste",
+   "date": "2026-12-15",
+   "url": "https://timor-leste.gov.tl/"
+  },
+  {
+   "id": "S028",
+   "title": "Digitalisation and MSME programmes",
+   "publisher": "Pelita Brunei",
+   "date": "2026-12-23",
+   "url": "https://www.pelitabrunei.gov.bn/"
+  },
+  {
+   "id": "S029",
+   "title": "EVN sets 2027 investment plan",
+   "publisher": "EVN",
+   "date": "2026-12-23",
+   "url": "https://en.evn.com.vn/"
+  },
+  {
+   "id": "S030",
+   "title": "New financing supports private investment and resilient growth in Viet Nam",
+   "publisher": "World Bank",
+   "date": "2026-12-23",
+   "url": "https://www.worldbank.org/en/country/vietnam"
+  },
+  {
+   "id": "S031",
+   "title": "Action programme for the materials industry",
+   "publisher": "Government of Viet Nam",
+   "date": "2026-12-23",
+   "url": "https://en.baochinhphu.vn/"
+  },
+  {
+   "id": "S032",
+   "title": "National energy reserve strategy",
+   "publisher": "Government of Viet Nam",
+   "date": "2026-12-23",
+   "url": "https://en.baochinhphu.vn/"
+  },
+  {
+   "id": "S033",
+   "title": "Hanoi low-emission-zone expansion",
+   "publisher": "Government of Viet Nam",
+   "date": "2026-12-23",
+   "url": "https://en.baochinhphu.vn/"
+  },
+  {
+   "id": "S034",
+   "title": "ASEAN Digital Economy Framework Agreement signed",
+   "publisher": "ASEAN Secretariat",
+   "date": "2026-11-14",
+   "url": "https://asean.org/"
+  },
+  {
+   "id": "S035",
+   "title": "Cambodia–Thailand proceedings under UNCLOS",
+   "publisher": "Permanent Court of Arbitration",
+   "date": "2026-12-23",
+   "url": "https://pca-cpa.org/"
+  },
+  {
+   "id": "S036",
+   "title": "Indonesia Payment Systems Report 2026",
+   "publisher": "Bank Indonesia",
+   "date": "2026-12-23",
+   "url": "https://www.bi.go.id/"
+  }
+ ]
+}
