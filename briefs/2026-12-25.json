@@ -1,0 +1,844 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-25",
+ "weekday": "금",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-24 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "Malaysia의 내각 위기는 사직서 제출 다음 단계로 넘어갔다. 국왕은 24일 정부의 안정과 연속성을 들어 장관·부장관 전원에게 유임을 명했지만 UMNO 사무총장은 소속 12명의 사직이 이미 효력을 냈다고 맞섰다. Johari Abdul Ghani는 무역장관직을 계속 수행하겠다고 밝혀 당의 지시와 각료 개인의 선택도 갈라졌다. [S002–S006]",
+  "Philippines에서는 Vicente C. Sotto III가 24일 대법원 청사에서 제16대 부통령으로 선서했다. 양원 확인과 취임은 끝났지만 Sara Duterte 탄핵 유죄표결의 정족수에 관한 재심 신청은 계류 중이며, 대법원은 선서를 막는 임시명령을 내리지 않았다. 취임과 사법심사의 종료를 같은 사건으로 쓰지 않았다. [S007–S009]",
+  "연말 사이버 대응은 국가마다 다른 단계에 있다. Singapore NHG Health는 약 110만 명의 행정정보가 무단 접근됐다고 확인했고, Cambodia는 직접 침해를 발표하지 않은 채 25일부터 2주간 타행 이체와 KHQR 결제 한도를 건당 200만 riel로 낮췄다. Brunei 중앙은행도 금융권의 경계 강화를 요구했다. 하나의 공동 공격으로 연결할 증거는 없다. [S013–S015]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "Malaysia 내각",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "직위 다툼 중",
+   "delta": "국왕 유임 명령과 UMNO의 사직 유효 주장이 충돌",
+   "next_trigger": "1월 9일 UMNO 특별총회",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "ph-vp-succession",
+   "issue": "Philippines 부통령",
+   "status": "IMPLEMENTED",
+   "status_label": null,
+   "level": null,
+   "stage": "취임",
+   "delta": "Sotto 선서·취임 완료",
+   "next_trigger": "SC 재심 신청 판단",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "myanmar-normalisation",
+   "issue": "Myanmar 휴전",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "일방 이행 중",
+   "delta": "36시간 휴전 발효",
+   "next_trigger": "26일 06:00 현지 종료",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "sg-health-data",
+   "issue": "Singapore 정보침해",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "조사 중",
+   "delta": "약 110만 명 행정정보 무단 접근 확인",
+   "next_trigger": "PDPC·CSA 조사와 통지",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "kh-payment-cyber",
+   "issue": "Cambodia 결제제한",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "25일 시행",
+   "delta": "타행·KHQR 건당 200만 riel 한도",
+   "next_trigger": "2주 후 연장·해제",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-psn-land",
+   "issue": "Indonesia 전략사업",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "판결 후속",
+   "delta": "민간 PSN의 특별 토지취득 이용 제한",
+   "next_trigger": "시행지침·기존사업 범위",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "브루나이",
+   "title": null,
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Brunei Darussalam Central Bank(BDCB)는 24일 금융기관에 사이버 경계 강화를 요청했다. 구체적인 침해사고를 공개한 발표가 아니라 접근통제·점검을 강화하라는 예방조치다. 10월 상품교역은 전년 동월보다 63.0% 늘어난 BND28억5360만으로 집계됐고, 수출의 81.1%는 광물연료였다. 한 달의 높은 증가율만으로 다변화가 진전됐다고 보기는 어렵다. [S015·S016]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "BDCB 세부 지침 · 11월 교역 · 비석유 수출 비중"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "National Bank of Cambodia(NBC)는 25일부터 2주 동안 타행 이체와 타기관 KHQR 결제를 건당 200만 riel로 제한한다. 더 큰 금액은 은행 창구에서 처리할 수 있고, 금융기관은 필요하면 타기관 거래를 잠시 중단할 수 있다. NBC는 이 조치를 직접 침해의 확인이 아니라 지역·세계 금융시스템의 위협 고조에 대비한 예방책이라고 설명했다. [S014]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "은행별 적용 · 2주 후 연장 여부 · 실제 장애·피해 공지"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "인도네시아",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Constitutional Court는 국가전략사업(PSN)에 부여된 특별 토지취득 편의를 국영기업과 지방정부 소유기업에 한정했다. 민간 개발사는 앞으로 같은 편의를 이용하지 못하지만 정부는 이미 진행 중인 사업을 중단하지 않고 후속 시행을 판결에 맞추겠다고 밝혔다. 신규 사업의 토지비용과 일정이 바뀔 수 있으나 기존 nickel·food estate 사업이 곧바로 취소된 것은 아니다. [S017·S018]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "판결문 번호·이행규정 · 기존사업 경과조치 · 민간 개발사 공시"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "라오스",
+   "title": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부와 United Nations Population Fund(UNFPA)는 2027–2031년 제8차 국가프로그램을 출범시켰다. 생식보건, 성평등, 인구자료와 인구배당 정책이 세 축이다. 프로그램 문서는 방향을 제시했지만 국내재원과 사업별 예산은 공개 요약에서 확인되지 않았다. 의료 접근과 청년 고용으로 이어지는지를 연차 지표로 살펴야 한다. [S020]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "국가프로그램 원문 · 국내재원 분담 · 모성보건·청년 지표"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "말레이시아",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "malaysia-politics"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "왕궁은 사직 의사를 밝힌 장관·부장관 명단을 전달받은 뒤 전원의 유임을 명했다. UMNO는 헌법 43(5)조와 43A(3)조를 들어 소속 장관 7명과 부장관 5명이 더는 정부에 남을 수 없다고 주장했고, 1월 9일 특별총회를 예고했다. Johari Abdul Ghani는 국왕의 요청에 따라 투자통상산업장관직을 계속 수행한다고 밝혔다. 법원이나 의회의 판단은 아직 없다. [S002–S006]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "각 사직서 처리 · Khaled·Zahid 직위 · 1월 9일 결의 · 하원 기록표결"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-normalisation"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "군부가 발표한 성탄 휴전은 24일 18시부터 26일 06시까지 36시간 적용된다. 성명은 자위권을 유보하고 교통로·거점 공격과 병력 재편을 금지했다. National Unity Government(NUG)는 군부가 주도하는 평화틀을 신뢰하지 않는다고 밝혔고, 독립 보도는 일부 지역 공세가 휴전 전까지 이어졌다고 전했다. 실제 준수 여부는 현장 사건기록으로만 판단할 수 있다. [S010–S012]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "26일 종료 전 공습·교전 · 12월 말 예비회의 참가자 · 2월 회의 의제"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Vicente C. Sotto III가 24일 Senior Associate Justice Marvic M.V.F. Leonen 앞에서 제16대 부통령으로 선서했다. 상·하원 확인을 거쳐 2028년 6월 30일까지 잔여 임기를 맡는다. 대법원은 12월 9일 결정에 대한 재심 신청이 남아 있지만 선서를 막는 temporary restraining order는 없다고 밝혔다. [S007–S009]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "재심 신청 결정 · 부통령실 인선·업무 · 상원의석 처리"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "NHG Health와 Synapxe는 외부 cloud의 customer relationship management 시스템에서 약 110만 명의 이름·연락처·NRIC 번호·나이·만성질환 행정코드가 무단 접근됐다고 밝혔다. 환자 진료기록과 카드·은행정보는 별도 시스템에 있어 접근되지 않았다. 8~9월 세 차례 접근을 12월 22일 로그 점검에서 발견했으며, session key 오용과 공급업체 서비스의 취약점이 조사 대상이다. 공식 발표는 이를 AI 공격으로 확정하지 않았다. [S013]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "침입 원인 · 개별 통지 · PDPC·CSA 조치 · 유출·악용 증거"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "th-kh-border"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Anutin Charnvirakul 총리는 24일 Cambodia와의 국경검문소 조기 재개 가능성을 부인하고 경계획정과 외교관계가 먼저라고 말했다. 전날 Trat 방문에서 접경 주민의 경제적 피해와 귀환 지원을 언급했지만, 이를 재개방 결정으로 읽어서는 안 된다. 해양협상과 육상 경계논의도 별도 절차다. [S022·S023]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "GBC/JBC 회의 · 검문소 행정명령 · Cambodia 측 공식 반응"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "동티모르",
+   "title": null,
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Council of Ministers는 2027년 국가예산 집행절차를 정한 decree-law를 승인했다. 중앙정부, 사회보장제도와 Oé-Cusse 특별행정구역에 적용되며 2027년 1월 1일 발효한다. 예산 재배정·자금 배분·감독 절차의 틀이 마련된 것이지 사업별 지출이 시작됐다는 뜻은 아니다. 정부는 AHKETC와 체결한 Dili 호텔·컨벤션센터 협력 MoU도 별도 심사 중이며, MoU는 건설 승인이나 최종 투자계약이 아니다. [S021·S036]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "decree-law 관보 · 분기별 집행률 · AHKETC MoU 심사결과"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": "1층 · 국정·법제",
+     "text": "To Lam은 24일 반부패·낭비방지 중앙지도위원회 연말회의에서 장기 정체사업과 유휴 공공자산의 처리를 요구했다. 2027년 과제로 입법과 집행 과정의 사익추구를 막을 장치, 국가 반부패 데이터베이스, 행정개편 뒤 사건의 책임기관 명확화를 제시했다. 방향 제시와 법령·사건 종결은 다른 단계다. [S024]"
+    },
+    {
+     "label": "2층 · 산업·기업",
+     "text": "정부는 23일 ‘Digital Literacy for All’ 모델을 전국으로 확대하는 회의를 열었다. 인력기반 확대는 반도체·AI 산업정책의 전제가 되지만 교육행사 참가자 수가 설계·공정·패키징 인력의 공급을 입증하지는 않는다. ISEAS가 소개한 반도체 자립 논평은 인재와 기술이전의 병목을 지적했으나 기업 투자·양산 실적과 구분했다. [S001·S026]"
+    },
+    {
+     "label": "3층 · 대외경제",
+     "text": "Prime Minister Le Minh Hung은 27~28일 China에서 열리는 제5차 Mekong–Lancang Cooperation 정상회의에 참석한다. 총리 취임 뒤 첫 China 방문이라는 외교적 의미와 구체적 사업 합의는 아직 분리돼 있다. 회의 뒤 공동문서에서 물·철도·전력·농산물 시장접근의 신규 사업과 기존 약속을 대조해야 한다. [S025·S033]"
+    },
+    {
+     "label": "4층 · 안보·사회",
+     "text": "반부패 회의는 land, construction, banking, energy와 대형 국책사업을 취약 분야로 지목했고, 주민이 행정개편 때문에 민원을 다시 제출하지 않도록 책임기관을 지정하라고 요구했다. 당 지도부의 지시가 시민의 권리구제 속도를 바꾸려면 사건 이관 규칙과 공개정보가 뒤따라야 한다. 전자 이주파일·온라인 콘텐츠 차단에 관한 24일 기사들은 법령과 운영범위를 독립 확인하지 못해 확정 사실로 쓰지 않았다. [S024]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN·대외관계",
+   "title": null,
+   "countries": [],
+   "issue_ids": [
+    "asean-agenda"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "제5차 Lancang–Mekong Cooperation(LMC) 정상회의는 27~29일 Guilin에서 열린다. China와 Thailand가 공동 주재하고 Cambodia, Laos, Myanmar, Viet Nam 정상이 참석할 예정이다. LMC는 ASEAN 전체의 공식 결정기구가 아니며, 하천오염·수자원·연결성 의제가 실제 공동문서에 어떻게 담기는지 확인해야 한다. [S025·S033]"
+    },
+    {
+     "label": null,
+     "text": "ASEAN 차원의 사이버 공조가 같은 날 새로 합의된 것은 아니다. Singapore의 침해 확인, Cambodia의 결제한도, Brunei의 경계 강화는 국내기관이 각기 취한 조치다. 사건의 기술적 연결고리와 공동 대응 문서가 나오기 전에는 하나의 역내 공격으로 묶지 않는다. [S013–S015]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": "정보침해와 예방조치의 증거수준",
+   "countries": [
+    "SG",
+    "KH",
+    "BN",
+    "MY"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Singapore NHG Health 사건은 침해가 확인된 사례다. 약 110만 명의 행정정보가 접근됐지만 진료기록·은행·카드정보는 별도 시스템에 있었다. 공식 조사문은 session key 오용과 외부 vendor 서비스 취약점을 언급했으며 ‘AI 해킹’으로 확정하지 않았다. [S013]"
+    },
+    {
+     "label": null,
+     "text": "Cambodia의 200만 riel 거래한도와 Brunei의 금융권 경보는 예방조치다. 실제 침해가 확인된 Singapore와 같은 증거수준으로 표시하지 않았다. [S014·S015]"
+    },
+    {
+     "label": null,
+     "text": "Malaysia에서는 2026년 1~9월 데이터센터·cloud 승인투자가 RM1235억으로 집계됐지만 승인액은 가동설비나 지출액이 아니다. 2030년 전력수요 8.39GW와 물수요 전망도 계획 가정이다. 개별 프로젝트의 전력·물 계약, 현지조달과 상시고용이 공개돼야 국내 부가가치를 판단할 수 있다. [S034]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "금요일 경제 포커스 · 노동·사회정책·소비",
+   "title": "고령 노동력과 중산층 소비 압박",
+   "countries": [
+    "MY",
+    "ID"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Malaysia Employers Federation(MEF) 조사에서 284개 응답기업의 58.7%는 고령 노동력을 관리할 구조화된 계획이 없다고 답했다. 완전한 계획이 있다는 기업은 7.6%, 일부 계획 19.3%, 도입 예정 14.4%였다. 응답기업 선정방식이 공개되지 않아 전체 기업으로 일반화하지 않았지만, 12월 15일 발표된 National Ageing Blueprint 2045와 기업 현장 사이의 간격을 보여주는 신호다. [S027]"
+    },
+    {
+     "label": null,
+     "text": "고령인력 문제를 정년 연장 하나로 줄이면 업종 차이가 사라진다. 조사기업이 꼽은 어려움은 기술 적응 50.2%, 의료비 49.1%, 승계·지식이전 48.3%였다. 이미 64.8%가 퇴직자를 다시 고용한 경험이 있었지만 정기적 재고용은 9.0%였다. 유연근무·직무 재설계·건강보험과 훈련비 분담이 함께 설계돼야 한다. [S027]"
+    },
+    {
+     "label": null,
+     "text": "Indonesia CSIS 논평은 중산층이 2024년 4790만 명에서 2025년 4670만 명으로 줄었다는 Mandiri Institute 자료와, 2026년 2분기 가계소비 증가율이 5.06%로 둔화했다는 통계를 함께 놓았다. 원자료 정의를 다시 대조해야 하지만 일자리의 비공식화와 주거·교육비가 계층이동을 압박한다는 연구 질문은 유효하다. 정책효과는 중산층 인구만이 아니라 임금, 정규고용, 가계부채와 필수지출 비중을 함께 봐야 한다. [S019]"
+    },
+    {
+     "label": null,
+     "text": "Malaysia의 3분기 민간소비 증가율은 4.3%로 둔화했고, 현장 보도는 가구가 여러 소매점을 돌며 식료품을 분산 구매하는 사례를 전했다. 사례 한 건을 전국 소비행태로 일반화할 수는 없다. 소득분위별 실질소비와 카드·현금거래, 식품물가를 같은 기간으로 맞추는 작업이 남는다. [S028]"
+    }
+   ],
+   "table": {
+    "title": "Malaysia 기업의 고령 노동력 대응 계획",
+    "columns": [
+     "상태",
+     "응답 비중"
+    ],
+    "rows": [
+     [
+      "계획 없음",
+      "58.7%"
+     ],
+     [
+      "도입 예정",
+      "14.4%"
+     ],
+     [
+      "일부 계획",
+      "19.3%"
+     ],
+     [
+      "완전한 계획",
+      "7.6%"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "theme",
+   "heading": "문화유산 주간 동향",
+   "title": "보존·등재 준비·박물관·전승",
+   "countries": [
+    "KH",
+    "PH",
+    "LA"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": "캄보디아 UNESCO 후보 확대",
+     "text": "문화예술부는 Banteay Chhmar, Angkor Borei, Phnom Da 세 유적의 세계유산 신청과 Maha Sangkran, sugar palm 문화의 무형유산 등재 준비를 국회 위원회에 설명했다. 준비 단계이며 UNESCO의 정식 접수·평가·등재 결정은 아니다. [S029]"
+    },
+    {
+     "label": "Beng Mealea 동쪽 진입로 복원",
+     "text": "APSARA National Authority는 Beng Mealea 사원 동쪽 causeway 2단계 복원을 진행 중이라고 밝혔다. 구조 안정과 주 출입구 복원이 목표다. 공정률·완료일과 방문객 동선 변경은 후속 공지가 필요하다. [S030]"
+    },
+    {
+     "label": "필리핀 Biak-na-Bato 박물관 개관",
+     "text": "Bulacan의 Biak-na-Bato National Park에 고고·생물·역사 자료를 함께 전시하는 박물관이 문을 열었다. protected area 관리기구의 결의로 문화유산 관광망에도 포함됐다. 개관과 유물의 장기 보존·연구접근은 별도 성과다. [S031]"
+    },
+    {
+     "label": "라오스 전통예술 상설화 시도",
+     "text": "국립공연예술단은 전통예술·문학을 보존하면서 야간 문화프로그램으로 연결하는 공연을 21일 열었다. 예술가 고용과 관광수입을 목표로 하지만 정례 편성·예산·지역공동체 배분은 아직 공개되지 않았다. [S032]"
+    }
+   ]
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "유임 명령 뒤에도 끝나지 않은 Malaysia 내각 위기: 사직·왕권·의회 신임의 서로 다른 시간표",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "malaysia-politics"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Malaysia의 정치적 공백은 24일 국왕의 유임 명령으로 사라진 듯 보였다. 왕궁은 Anwar Ibrahim 총리가 전달한 사직 의사 명단을 받아본 뒤, 안정과 행정의 연속성을 위해 모든 장관과 부장관이 남으라고 명했다. 그러나 UMNO는 소속 장관 7명과 부장관 5명의 사직이 헌법상 이미 효력을 냈다고 밝혔다. 같은 날 Johari Abdul Ghani는 투자통상산업장관직을 계속 맡겠다고 했다. 하나의 명령으로 정리된 내각이 아니라, 지위별 처리가 엇갈리는 내각이다. [S002·S004·S006]"
+    },
+    {
+     "label": null,
+     "text": "갈등의 출발점은 BN의 연정 이탈과 UMNO의 각료 철수 결정이다. 당 지도부는 정부에서 빠지겠다는 정치적 결정을 내렸고 소속 각료들에게 사직을 요구했다. Anwar 총리는 별도의 연정 파트너와 일부 야당·무소속 의원을 합쳐 하원 218명 중 126명의 지지를 확보했다고 발표했다. 이 숫자는 정부 존속의 근거로 제시됐지만, 공개된 서명명부나 하원 기록표결과 같은 것은 아니다. [S003·S004]"
+    },
+    {
+     "label": null,
+     "text": "정당의 결정, 장관 개인의 사직, 총리의 인사조정, 국왕의 재가, 하원의 신임은 같은 절차가 아니다. 연방헌법 43조는 국왕이 총리의 조언에 따라 다른 장관을 임명하도록 하고, 총리 이외 장관은 국왕의 뜻에 따라 재직하되 개인이 사직할 수 있다고 규정한다. 어느 문장이 이번 사직서에 어떻게 적용되는지를 두고 UMNO와 왕궁의 설명이 충돌한다. 공개된 법원 판단은 없다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "국왕의 발표가 강조한 것은 법률 논쟁보다 행정의 중단을 막는 일이었다. 예산 집행과 통상협상, 국방·내무 지휘는 장관 자리가 비면 곧바로 대행체계를 필요로 한다. 왕궁은 임기 말까지 정부가 정책과 개발계획을 수행해야 한다고 밝혔다. 내각의 연속성을 당장 확보하는 조치와 사직의 법적 효력을 최종 판단하는 절차는 분리돼 있다. [S002]"
+    },
+    {
+     "label": null,
+     "text": "UMNO도 왕명을 정면 거부한다는 표현은 피했다. 사무총장은 왕명에 감사를 표하면서도 43(5)조와 43A(3)조를 근거로 사직이 끝났다고 주장했고, 1월 9일 특별총회에서 당의 기본입장을 다시 정하겠다고 했다. 시간을 벌면서 당내 이견을 정리하려는 선택이다. Johari의 잔류는 그 이견이 이미 개인의 직위에서 드러났음을 뜻한다. 다른 장관·부장관의 실제 출근과 서명권은 각각 확인해야 한다. [S004·S006]"
+    },
+    {
+     "label": null,
+     "text": "하원 다수 여부는 또 다른 층이다. 총리가 실제로 다수 신임을 잃었다면 헌법 43(4)조가 문제 되지만, 현재 공개된 사실은 총리의 126석 주장과 BN·UMNO의 철수 선언이다. 국왕의 유임 명령이 하원 신임표결을 대신하지는 않는다. 반대로 UMNO 각료의 사직이 정부 전체의 붕괴를 자동으로 뜻하지도 않는다. GPS, GRS, Warisan, MUDA, 일부 Bersatu·무소속 의원의 지지 방식과 지속기간이 중요하다. [S003–S005]"
+    },
+    {
+     "label": null,
+     "text": "경제부처의 연속성은 시장의 단기 불안을 줄일 수 있지만 정책의 지속성을 보장하지는 않는다. Johari가 남더라도 UMNO가 야당 블록에서 정부 법안과 예산에 반대하면 투자·산업정책의 의회 기반은 약해질 수 있다. 반대로 사안별 협조가 이어지면 각료직과 의회투표가 분리되는 느슨한 정부가 가능하다. 기업이 볼 것은 국왕의 메시지뿐 아니라 예산 집행, 규제 서명, 의회 표결과 연방-주 사업 승인이다. [S003·S006]"
+    },
+    {
+     "label": null,
+     "text": "이번 사태는 Malaysia 입헌군주제의 권한이 정치적 교착에서 얼마나 가시화되는지를 다시 드러냈다. 왕궁은 정당 간 협상의 결과를 대신 만들기보다 행정부가 멈추지 않도록 시간을 제공했다. 그 시간이 정당 재협상으로 이어질지, 사직의 유효성을 둘러싼 법률 분쟁으로 번질지는 아직 열려 있다. 왕의 중재가 당내 규율과 의원 개인의 선택을 없애지는 못한다. [S002·S005]"
+    },
+    {
+     "label": null,
+     "text": "다음 판단 기준은 구체적이다. 먼저 12명의 사직서가 총리실·관보·부처 인사기록에서 어떻게 처리되는지, 각 부처에서 누가 법적 서명권을 행사하는지 확인해야 한다. 1월 9일 UMNO 특별총회의 결의와 하원에서의 첫 기록표결도 중요하다. 126석 주장에 포함된 의원이 실제 표결에서 같은 선택을 하는지가 확인돼야 정부의 수명이 숫자가 아니라 제도로 입증된다. [S003·S004]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "Research Signal",
+   "title": "연정의 법적 단계와 고령 노동시장",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "malaysia-politics"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Malaysia 사례는 연정 이탈, 각료 사직, 왕실 중재와 하원 신임을 하나의 ‘정권교체’ 변수로 코딩하면 제도적 순서가 사라진다는 점을 보여준다. 직위별 법적 상태와 실제 표결을 분리한 사건자료가 필요하다. [S002–S006]"
+    },
+    {
+     "label": null,
+     "text": "고령화 노동시장 연구는 정년 연장 찬반보다 재고용 빈도, 직무 재설계, 의료비, 훈련과 지식이전 비용을 기업규모·업종별로 비교할 필요가 있다. MEF 조사는 표본추출 방식이 공개되지 않아 대표성 검증이 먼저다. [S027]"
+    }
+   ]
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "2026-12-26 06:00",
+     "text": "미얀마 · 36시간 휴전 종료",
+     "note": "군부 발표·현지시각"
+    },
+    {
+     "date": "2026-12-27~29",
+     "text": "메콩 6개국 · 제5차 LMC 정상회의",
+     "note": "확정 일정"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "동티모르 · 2027 예산 집행 decree-law 발효",
+     "note": "승인"
+    },
+    {
+     "date": "2027-01-09",
+     "text": "말레이시아 · UMNO 특별총회",
+     "note": "예정"
+    }
+   ],
+   "status": "예정 일정"
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "Malaysia 12명 사직서 처리와 1월 9일 UMNO 결의",
+  "Myanmar 휴전 종료 전 현장 준수",
+  "Singapore NHG Health 침입 원인·통지·규제조치",
+  "Cambodia 결제한도 2주 후 연장·해제"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "Daily News on Southeast Asia – 24 December 2026",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-24",
+   "url": "https://iseas.edu.sg/library/blog/daily-news-alerts/261224",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "title": "Agong titah semua menteri, timbalan menteri kekal dalam Kerajaan Persekutuan",
+   "publisher": "Royal Press Office / RTM",
+   "date": "2026-12-24",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/agong-titah-semua-menteri-timbalan-menteri-kekal-dalam-kerajaan-persekutuan/",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "title": "Kenyataan Media YAB Perdana Menteri",
+   "publisher": "Prime Minister's Office Malaysia",
+   "date": "2026-12-22",
+   "url": "https://www.pmo.gov.my/ms/kenyataan-media/kenyataan-media-yab-perdana-menteri-3/",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "title": "Agong titah kekal, Umno bertegas menteri dan timbalan tetap undur",
+   "publisher": "Malaysiakini Bahasa Melayu",
+   "date": "2026-12-24",
+   "url": "https://www.malaysiakini.com/news/917142-agong-titah-kekal-umno-bertegas-menteri-dan-timbalan-undur",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "title": "Perlembagaan Persekutuan, Perkara 43",
+   "publisher": "Government of Malaysia",
+   "date": "2006-01-01",
+   "url": "https://www.jkm.gov.my/images/phocadownload/akta-berkaitan/bidang-kuasa-jabatan/Perlembagaan_persekutuan.pdf",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "title": "Johari to remain in cabinet until end of term",
+   "publisher": "Malaysiakini",
+   "date": "2026-12-24",
+   "url": "https://www.malaysiakini.com/news/917131-johari-to-remain-in-cabinet-until-end-of-term",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "title": "VP Sotto takes oath as 16th Philippine vice president",
+   "publisher": "Philippine News Agency",
+   "date": "2026-12-24",
+   "url": "https://www.pna.gov.ph/",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "title": "Tito Sotto sworn in as 16th Philippine vice president",
+   "publisher": "GMA News",
+   "date": "2026-12-24",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013585/tito-sotto-sworn-in-as-16th-philippine-vice-president/story/",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "title": "Motions on the December 9 ruling remain pending; no TRO issued",
+   "publisher": "Supreme Court of the Philippines / PNA",
+   "date": "2026-12-23",
+   "url": "https://www.pna.gov.ph/article/vp-sotto-to-take-his-oath-before-justice-leonen-dec-24-sc",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "title": "Statement on Temporary Ceasefire",
+   "publisher": "Office of the Commander-in-Chief of Defence Services Myanmar",
+   "date": "2026-12-23",
+   "url": "https://www.moi.gov.mm/nlm/file-download/download/public/5736",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+   "publisher": "Al Jazeera",
+   "date": "2026-12-23",
+   "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "title": "Myanmar ceasefire and peace-process follow-up",
+   "publisher": "The Irrawaddy",
+   "date": "2026-12-24",
+   "url": "https://www.irrawaddy.com/news/burma/min-aung-hlaing-to-visit-china-again-for-mekong-summit.html",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "title": "Cybersecurity Incident Involving Customer Relationship Management System",
+   "publisher": "NHG Health and Synapxe",
+   "date": "2026-12-24",
+   "url": "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "title": "National Bank of Cambodia Imposes Two-Week Emergency Limits on Digital Transfers",
+   "publisher": "National Bank of Cambodia / AKP",
+   "date": "2026-12-24",
+   "url": "https://www.akp.gov.kh/index.php/post/detail/390445",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "title": "Brunei Darussalam Central Bank Reinforces Cybersecurity Vigilance Across the Financial Sector",
+   "publisher": "Brunei Darussalam Central Bank",
+   "date": "2026-12-24",
+   "url": "https://www.bdcb.gov.bn/publications",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "title": "Jumlah perdagangan barangan catat peningkatan",
+   "publisher": "Department of Economic Planning and Statistics / Pelita Brunei",
+   "date": "2026-12-24",
+   "url": "https://pelitabrunei.gov.bn/berita/nasional/jumlah-perdagangan-barangan-catat-peningkatan",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "title": "Putusan MK Batasi Swasta, Pemerintah Pastikan Proyek PSN Tetap Berjalan",
+   "publisher": "Constitutional Court of Indonesia / Bisnis Indonesia",
+   "date": "2026-12-23",
+   "url": "https://ekonomi.bisnis.com/read/20261223/257/2031904/putusan-mk-batasi-swasta-pemerintah-pastikan-proyek-psn-tetap-berjalan",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "title": "Govt to keep existing strategic projects running despite top court ruling",
+   "publisher": "The Jakarta Post",
+   "date": "2026-12-24",
+   "url": "https://www.thejakartapost.com/business/2026/12/24/govt-to-keep-existing-strategic-projects-running-despite-top-court-ruling",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "title": "Krisis Mobilitas Kelas Menengah dan Urgensi Reformasi Struktural",
+   "publisher": "CSIS Indonesia",
+   "date": "2026-12-23",
+   "url": "https://s3-csis-web.s3.ap-southeast-1.amazonaws.com/doc/CSISCOM2426.pdf?download=1",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "title": "Laos and UNFPA Launch Five-Year Cooperation Programme for 2027–2031",
+   "publisher": "Lao News Agency",
+   "date": "2026-12-22",
+   "url": "https://kpl.gov.la/fr/detail.aspx?id=112500",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "title": "Govt approves decree-law setting out rules for implementing 2027 General State Budget",
+   "publisher": "Government of Timor-Leste / TATOLI",
+   "date": "2026-12-23",
+   "url": "https://en.tatoli.tl/2026/12/23/govt-approves-decree-law-setting-out-rules-for-implementing-2027-general-state-budget/15/",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "title": "Anutin rules out early reopening of Thai-Cambodian border checkpoints",
+   "publisher": "The Nation Thailand",
+   "date": "2026-12-24",
+   "url": "https://www.nationthailand.com/news/politics/40075020",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "title": "Anutin says Koh Kood is Thai, border residents' views key to reopening",
+   "publisher": "Khaosod English",
+   "date": "2026-12-23",
+   "url": "https://www.khaosodenglish.com/featured/2026/12/23/anutin-says-koh-kood-is-thai-border-residents-views-key-to-reopening/",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "title": "Top leader urges resolution of long-standing problems, prevention of new wastefulness",
+   "publisher": "VietnamPlus / VNA",
+   "date": "2026-12-24",
+   "url": "https://en.vietnamplus.vn/top-leader-urges-resolution-of-long-standing-problems-prevention-of-new-wastefulness-post357813.vnp",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "title": "Prime Minister Le Minh Hung to attend 5th Mekong-Lancang Cooperation Leaders' Meeting",
+   "publisher": "Government of Viet Nam",
+   "date": "2026-12-23",
+   "url": "https://en.baochinhphu.vn/prime-minister-le-minh-hung-to-attend-5th-mekong-lancang-cooperation-leaders-meeting-111261223172401694.htm",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "title": "National conference expands Digital Literacy for All model",
+   "publisher": "VietnamPlus / VNA",
+   "date": "2026-12-23",
+   "url": "https://en.vietnamplus.vn/afternoon-briefing-on-december-23-post357745.vnp",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "title": "More than half of surveyed firms lack plan for ageing workforce – MEF",
+   "publisher": "Malaysiakini",
+   "date": "2026-12-23",
+   "url": "https://www.malaysiakini.com/news/917079-more-than-half-of-surveyed-firms-lack-plan-for-ageing-workforce-mef",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "title": "Malaysia's economy grew 5.5 per cent – why are families budgeting week by week?",
+   "publisher": "South China Morning Post",
+   "date": "2026-12-24",
+   "url": "https://www.scmp.com/week-asia/economics/article/3379152/malaysias-economy-grew-55-cent-why-are-families-budgeting-week-week",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "title": "Cambodia Prepares UNESCO Nominations for Three Heritage Sites, Two Cultural Traditions",
+   "publisher": "Ministry of Culture and Fine Arts Cambodia / Kampuchea Thmey",
+   "date": "2026-12-24",
+   "url": "https://en.kampucheathmey.com/national/1154114/",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "title": "Phase II Restoration of Beng Mealea Temple's Eastern Causeway Progresses",
+   "publisher": "APSARA National Authority",
+   "date": "2026-12-23",
+   "url": "https://apsaraauthority.gov.kh/events-and-news/",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "title": "Biak-na-Bato museum brings the park's heritage closer to visitors",
+   "publisher": "Philippine Information Agency",
+   "date": "2026-12-23",
+   "url": "https://punto.com.ph/biak-na-bato-museum-brings-the-parks-heritage-closer-to-visitors/",
+   "text": null
+  },
+  {
+   "id": "S032",
+   "title": "Lao Traditional Arts and Literature Showcased in New Evening Cultural Programme",
+   "publisher": "Lao News Agency",
+   "date": "2026-12-22",
+   "url": "https://kpl.gov.la/EN/detail.aspx?id=112495",
+   "text": null
+  },
+  {
+   "id": "S033",
+   "title": "5th Lancang-Mekong Cooperation Leaders' Meeting announcement",
+   "publisher": "Ministry of Foreign Affairs of China",
+   "date": "2026-12-23",
+   "url": "https://www.fmprc.gov.cn/eng/",
+   "text": null
+  },
+  {
+   "id": "S034",
+   "title": "Opinion: The cloud has a footprint: Malaysia's data centre choice",
+   "publisher": "The Edge Malaysia",
+   "date": "2026-12-24",
+   "url": "https://theedgemalaysia.com/node/830958",
+   "text": null
+  },
+  {
+   "id": "S035",
+   "title": "Morning digest on December 24",
+   "publisher": "VietnamPlus / VNA",
+   "date": "2026-12-24",
+   "url": "https://en.vietnamplus.vn/morning-digest-on-december-24-post357768.vnp",
+   "text": null
+  },
+  {
+   "id": "S036",
+   "title": "Govt to review Hong Kong MoU amid fraud questions over AHKETC co-founder",
+   "publisher": "Government of Timor-Leste / TATOLI",
+   "date": "2026-12-21",
+   "url": "https://en.tatoli.tl/2026/12/21/govt-to-review-hong-kong-mou-amid-fraud-questions-over-ahketc-co-founder/22/",
+   "text": null
+  }
+ ]
+}
