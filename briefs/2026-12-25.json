@@ -104,7 +104,10 @@
      "label": "다음 확인점",
      "text": "BDCB 세부 지침 · 11월 교역 · 비석유 수출 비중"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "country",
@@ -119,13 +122,20 @@
    "paragraphs": [
     {
      "label": null,
+     "text": "Khmer Times는 중국 공산당 중앙정치국 상무위원 Wang Huning의 캄보디아 방문에서 Hun Manet 총리와의 회담 및 무역·인프라·안보·국방 협력 의제를 전했다. 방문으로 양국의 포괄적 전략동반자 관계를 재확인했지만, 보도된 회담 의제만으로 신규 사업이나 재정 약정이 체결됐다고 볼 수는 없다. 후속 공동성명과 사업별 계약이 구체적 이행을 판단할 근거다. [S048]"
+    },
+    {
+     "label": null,
      "text": "National Bank of Cambodia(NBC)는 25일부터 2주 동안 타행 이체와 타기관 KHQR 결제를 건당 200만 riel로 제한한다. 더 큰 금액은 은행 창구에서 처리할 수 있고, 금융기관은 필요하면 타기관 거래를 잠시 중단할 수 있다. NBC는 이 조치를 직접 침해의 확인이 아니라 지역·세계 금융시스템의 위협 고조에 대비한 예방책이라고 설명했다. [S014]"
     },
     {
      "label": "다음 확인점",
      "text": "은행별 적용 · 2주 후 연장 여부 · 실제 장애·피해 공지"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "country",
@@ -138,13 +148,32 @@
    "paragraphs": [
     {
      "label": null,
+     "text": "The Jakarta Post가 정리한 Lowy 지표에서는 인도네시아의 종합 영향력 점수가 2025년 22.5에서 2026년 21.7로, 외교적 영향력은 67.2에서 61.7로 낮아졌다. 이는 인구·영토 규모가 곧바로 지역 영향력으로 전환되지 않는다는 분석이다. 대외 원조, 외교의 일관성, 경제 동력의 약화가 점수 해석의 쟁점으로 제시됐다. 지표는 실제 협상성과를 직접 측정하지 않으므로 외교적 영향력의 변화와 개별 ASEAN 협상 결과를 함께 볼 필요가 있다. [S037]"
+    },
+    {
+     "label": null,
+     "text": "연료보조금 조정을 다룬 SCMP 보도는 Ramadan 전 휘발유·경유 가격 인상 가능성을 전했지만, 기사 시점에 정부의 최종 결정은 없었다. 당국은 보조금 산식을 재검토 중이라고 밝혔다. 가격 조정은 재정 부담을 낮출 수 있지만 물가와 가계 부담을 키울 수 있고, 무상급식·산업정책 등 다른 지출과의 우선순위에도 영향을 준다. 제안과 시행을 구분하고, 보조금 예산·가격 고시·보상조치를 확인해야 한다. [S038]"
+    },
+    {
+     "label": null,
+     "text": "Reuters가 보도한 실제 수출 검증 수수료 기사는 DSI 제도에 대한 업계의 재검토 요구를 다룬다. 해당 링크의 제목은 ISEAS 목록 표기와 달랐으며, 이 사안은 PSN 토지취득 판결과 별개다. 2027년 1월부터 팜유·석탄·합금철 수출에 계약당 수수료와 신고액 연동 수수료를 부과하려는 계획이 확정·시행되는지, 예외와 산정 방식이 어떻게 정해지는지에 따라 수출업체 비용과 원자재 공급망 영향을 판단할 수 있다. [S039]"
+    },
+    {
+     "label": null,
+     "text": "Reuters는 가뭄으로 2027년 쌀 수입이 필요해질 수 있다고 보도했다. 이는 전망이며 수입 허가나 조달 결정이 아니다. 생산·재고·수확 전망과 정부의 수급표가 확인되기 전에는 수입량을 확정치로 제시하지 않는다. [S040]"
+    },
+    {
+     "label": null,
      "text": "Constitutional Court는 국가전략사업(PSN)에 부여된 특별 토지취득 편의를 국영기업과 지방정부 소유기업에 한정했다. 민간 개발사는 앞으로 같은 편의를 이용하지 못하지만 정부는 이미 진행 중인 사업을 중단하지 않고 후속 시행을 판결에 맞추겠다고 밝혔다. 신규 사업의 토지비용과 일정이 바뀔 수 있으나 기존 nickel·food estate 사업이 곧바로 취소된 것은 아니다. [S017·S018]"
     },
     {
      "label": "다음 확인점",
      "text": "판결문 번호·이행규정 · 기존사업 경과조치 · 민간 개발사 공시"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "country",
@@ -163,7 +192,10 @@
      "label": "다음 확인점",
      "text": "국가프로그램 원문 · 국내재원 분담 · 모성보건·청년 지표"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "country",
@@ -184,7 +216,10 @@
      "label": "다음 확인점",
      "text": "각 사직서 처리 · Khaled·Zahid 직위 · 1월 9일 결의 · 하원 기록표결"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "country",
@@ -205,7 +240,10 @@
      "label": "다음 확인점",
      "text": "26일 종료 전 공습·교전 · 12월 말 예비회의 참가자 · 2월 회의 의제"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "country",
@@ -218,13 +256,20 @@
    "paragraphs": [
     {
      "label": null,
+     "text": "Rappler의 JC Punongbayan이 쓴 2027년 예산 분석은 예산 편성과 집행이 2028년 선거정치에 미칠 영향을 문제 삼는다. 이는 논평의 평가이며 예산 전체가 선거 목적이라는 확정 판정은 아니다. 부통령 공석 이후의 권력 재편과 맞물려 보더라도, 예산안·의회 수정·사업별 배정 및 조달·집행률을 통해 정치적 책임성을 따져야 한다. [S041]"
+    },
+    {
+     "label": null,
      "text": "Vicente C. Sotto III가 24일 Senior Associate Justice Marvic M.V.F. Leonen 앞에서 제16대 부통령으로 선서했다. 상·하원 확인을 거쳐 2028년 6월 30일까지 잔여 임기를 맡는다. 대법원은 12월 9일 결정에 대한 재심 신청이 남아 있지만 선서를 막는 temporary restraining order는 없다고 밝혔다. [S007–S009]"
     },
     {
      "label": "다음 확인점",
      "text": "재심 신청 결정 · 부통령실 인선·업무 · 상원의석 처리"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "country",
@@ -245,7 +290,10 @@
      "label": "다음 확인점",
      "text": "침입 원인 · 개별 통지 · PDPC·CSA 조치 · 유출·악용 증거"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "country",
@@ -266,7 +314,10 @@
      "label": "다음 확인점",
      "text": "GBC/JBC 회의 · 검문소 행정명령 · Cambodia 측 공식 반응"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "country",
@@ -285,7 +336,10 @@
      "label": "다음 확인점",
      "text": "decree-law 관보 · 분기별 집행률 · AHKETC MoU 심사결과"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "deep_dive",
@@ -301,6 +355,10 @@
      "text": "To Lam은 24일 반부패·낭비방지 중앙지도위원회 연말회의에서 장기 정체사업과 유휴 공공자산의 처리를 요구했다. 2027년 과제로 입법과 집행 과정의 사익추구를 막을 장치, 국가 반부패 데이터베이스, 행정개편 뒤 사건의 책임기관 명확화를 제시했다. 방향 제시와 법령·사건 종결은 다른 단계다. [S024]"
     },
     {
+     "label": null,
+     "text": "VietNamNet의 Jonathan London은 GDP 성장률만으로 경제의 질을 평가하기 어렵다고 주장하며 2027년 점검 기준을 제안했다. 현지 공급업체의 역량, 투자 인센티브의 공개와 사후 검증, 기술·훈련 투자, 신뢰할 수 있는 전력 공급, 제조업 금융 접근을 함께 추적하자는 내용이다. 이는 정부가 채택한 공식 성과지표가 아니라 논평의 제안이다. 기존 반도체 인력·기술이전 논의와 연결하면 투자 유치액보다 국내 기업의 가치사슬 편입과 생산성 향상을 확인할 수 있다. [S042]"
+    },
+    {
      "label": "2층 · 산업·기업",
      "text": "정부는 23일 ‘Digital Literacy for All’ 모델을 전국으로 확대하는 회의를 열었다. 인력기반 확대는 반도체·AI 산업정책의 전제가 되지만 교육행사 참가자 수가 설계·공정·패키징 인력의 공급을 입증하지는 않는다. ISEAS가 소개한 반도체 자립 논평은 인재와 기술이전의 병목을 지적했으나 기업 투자·양산 실적과 구분했다. [S001·S026]"
     },
@@ -312,7 +370,10 @@
      "label": "4층 · 안보·사회",
      "text": "반부패 회의는 land, construction, banking, energy와 대형 국책사업을 취약 분야로 지목했고, 주민이 행정개편 때문에 민원을 다시 제출하지 않도록 책임기관을 지정하라고 요구했다. 당 지도부의 지시가 시민의 권리구제 속도를 바꾸려면 사건 이관 규칙과 공개정보가 뒤따라야 한다. 전자 이주파일·온라인 콘텐츠 차단에 관한 24일 기사들은 법령과 운영범위를 독립 확인하지 못해 확정 사실로 쓰지 않았다. [S024]"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "asean",
@@ -330,8 +391,23 @@
     {
      "label": null,
      "text": "ASEAN 차원의 사이버 공조가 같은 날 새로 합의된 것은 아니다. Singapore의 침해 확인, Cambodia의 결제한도, Brunei의 경계 강화는 국내기관이 각기 취한 조치다. 사건의 기술적 연결고리와 공동 대응 문서가 나오기 전에는 하나의 역내 공격으로 묶지 않는다. [S013–S015]"
+    },
+    {
+     "label": null,
+     "text": "Dialogue Earth의 분석은 에너지 안보를 수입 연료의 가격 위험에 대한 대응으로만 다루지 않고, 재생에너지·저장장치·국경 간 전력거래를 함께 확충하는 선택으로 제시한다. ASEAN Power Grid가 실질적인 대안이 되려면 송전망 연결뿐 아니라 전력 구매계약, 계통 안정성, 비용 분담과 지역사회 영향에 관한 합의가 필요하다. 제안된 방향과 이미 가동 중인 역내 전력거래를 구분해 볼 필요가 있다. [S043]"
+    },
+    {
+     "label": null,
+     "text": "ISEAS Fulcrum의 탄소가격 분석은 탄소세·배출권 제도의 설계가 대중의 지지를 앞서갈 경우 이행이 흔들릴 수 있다고 지적한다. 탄소가격을 도입했다는 사실만으로 감축 효과가 생기는 것은 아니다. 가계 에너지 비용, 수입의 사용처, 취약계층 보완, 측정·보고·검증 역량을 공개해야 제도가 지속될 수 있다. [S044]"
+    },
+    {
+     "label": null,
+     "text": "미국과 중국은 부산 합의에 따른 무역 휴전을 6개월 연장해 2027년 7월 10일까지 유지하기로 발표했다. 이는 양국 간 조치이며 ASEAN에 적용되는 관세협정은 아니다. 다만 반도체와 핵심광물 공급망을 둘러싼 불확실성을 낮출지, 기업의 투자·조달 결정을 실제로 바꿀지는 후속 집행과 양국의 규제 조치에 달려 있다. [S045]"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "theme",
@@ -358,8 +434,19 @@
     {
      "label": null,
      "text": "Malaysia에서는 2026년 1~9월 데이터센터·cloud 승인투자가 RM1235억으로 집계됐지만 승인액은 가동설비나 지출액이 아니다. 2030년 전력수요 8.39GW와 물수요 전망도 계획 가정이다. 개별 프로젝트의 전력·물 계약, 현지조달과 상시고용이 공개돼야 국내 부가가치를 판단할 수 있다. [S034]"
+    },
+    {
+     "label": null,
+     "text": "Brookings의 AI 사고 보고 비교는 국가별 신고 제도에서 사고 정의, 보고 대상, 신고 시점, 민감정보 보호가 서로 다를 수 있음을 보여준다. ASEAN이 국경을 넘는 AI 서비스에 대응하려면 공통 사건 분류와 최소 신고 기준, 기업의 사고 대응·시정 공개, 개인정보 보호를 함께 설계해야 한다. 해당 글은 비교 연구이지 ASEAN이 채택한 규범은 아니다. Singapore의 보건정보 침해와 같은 사건도 AI 사고로 자동 분류할 수는 없다. [S046]"
+    },
+    {
+     "label": null,
+     "text": "Straits Times는 미국의 수출통제 대상이 데이터센터 공급망의 2차 기업으로 확대될 가능성을 보도했다. 이 보도만으로 특정 ASEAN 데이터센터가 이미 장비를 조달하지 못했다고 단정할 수는 없다. 프로젝트별 GPU·서버 공급자, 최종사용자 심사, 대체조달 비용을 확인해야 Malaysia와 Singapore의 승인투자 및 전력 수요 전망에 대한 실제 영향을 가늠할 수 있다. [S047]"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "theme",
@@ -412,7 +499,10 @@
       "7.6%"
      ]
     ]
-   }
+   },
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "theme",
@@ -441,7 +531,10 @@
      "label": "라오스 전통예술 상설화 시도",
      "text": "국립공연예술단은 전통예술·문학을 보존하면서 야간 문화프로그램으로 연결하는 공연을 21일 열었다. 예술가 고용과 관광수입을 목표로 하지만 정례 편성·예산·지역공동체 배분은 아직 공개되지 않았다. [S032]"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "special",
@@ -490,7 +583,10 @@
      "label": null,
      "text": "다음 판단 기준은 구체적이다. 먼저 12명의 사직서가 총리실·관보·부처 인사기록에서 어떻게 처리되는지, 각 부처에서 누가 법적 서명권을 행사하는지 확인해야 한다. 1월 9일 UMNO 특별총회의 결의와 하원에서의 첫 기록표결도 중요하다. 126석 주장에 포함된 의원이 실제 표결에서 같은 선택을 하는지가 확인돼야 정부의 수명이 숫자가 아니라 제도로 입증된다. [S003·S004]"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   },
   {
    "type": "theme",
@@ -511,7 +607,10 @@
      "label": null,
      "text": "고령화 노동시장 연구는 정년 연장 찬반보다 재고용 빈도, 직무 재설계, 의료비, 훈련과 지식이전 비용을 기업규모·업종별로 비교할 필요가 있다. MEF 조사는 표본추출 방식이 공개되지 않아 대표성 검증이 먼저다. [S027]"
     }
-   ]
+   ],
+   "lede": null,
+   "point": null,
+   "next_check": null
   }
  ],
  "chronology": [
@@ -554,290 +653,386 @@
  "sources": [
   {
    "id": "S001",
-   "title": "Daily News on Southeast Asia – 24 December 2026",
    "publisher": "ISEAS – Yusof Ishak Institute",
+   "title": "Daily News on Southeast Asia – 24 December 2026",
    "date": "2026-12-24",
    "url": "https://iseas.edu.sg/library/blog/daily-news-alerts/261224",
    "text": null
   },
   {
    "id": "S002",
-   "title": "Agong titah semua menteri, timbalan menteri kekal dalam Kerajaan Persekutuan",
    "publisher": "Royal Press Office / RTM",
+   "title": "Agong titah semua menteri, timbalan menteri kekal dalam Kerajaan Persekutuan",
    "date": "2026-12-24",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/agong-titah-semua-menteri-timbalan-menteri-kekal-dalam-kerajaan-persekutuan/",
    "text": null
   },
   {
    "id": "S003",
-   "title": "Kenyataan Media YAB Perdana Menteri",
    "publisher": "Prime Minister's Office Malaysia",
+   "title": "Kenyataan Media YAB Perdana Menteri",
    "date": "2026-12-22",
    "url": "https://www.pmo.gov.my/ms/kenyataan-media/kenyataan-media-yab-perdana-menteri-3/",
    "text": null
   },
   {
    "id": "S004",
-   "title": "Agong titah kekal, Umno bertegas menteri dan timbalan tetap undur",
    "publisher": "Malaysiakini Bahasa Melayu",
+   "title": "Agong titah kekal, Umno bertegas menteri dan timbalan tetap undur",
    "date": "2026-12-24",
    "url": "https://www.malaysiakini.com/news/917142-agong-titah-kekal-umno-bertegas-menteri-dan-timbalan-undur",
    "text": null
   },
   {
    "id": "S005",
-   "title": "Perlembagaan Persekutuan, Perkara 43",
    "publisher": "Government of Malaysia",
+   "title": "Perlembagaan Persekutuan, Perkara 43",
    "date": "2006-01-01",
    "url": "https://www.jkm.gov.my/images/phocadownload/akta-berkaitan/bidang-kuasa-jabatan/Perlembagaan_persekutuan.pdf",
    "text": null
   },
   {
    "id": "S006",
-   "title": "Johari to remain in cabinet until end of term",
    "publisher": "Malaysiakini",
+   "title": "Johari to remain in cabinet until end of term",
    "date": "2026-12-24",
    "url": "https://www.malaysiakini.com/news/917131-johari-to-remain-in-cabinet-until-end-of-term",
    "text": null
   },
   {
    "id": "S007",
-   "title": "VP Sotto takes oath as 16th Philippine vice president",
    "publisher": "Philippine News Agency",
+   "title": "VP Sotto takes oath as 16th Philippine vice president",
    "date": "2026-12-24",
    "url": "https://www.pna.gov.ph/",
    "text": null
   },
   {
    "id": "S008",
-   "title": "Tito Sotto sworn in as 16th Philippine vice president",
    "publisher": "GMA News",
+   "title": "Tito Sotto sworn in as 16th Philippine vice president",
    "date": "2026-12-24",
    "url": "https://www.gmanetwork.com/news/topstories/nation/1013585/tito-sotto-sworn-in-as-16th-philippine-vice-president/story/",
    "text": null
   },
   {
    "id": "S009",
-   "title": "Motions on the December 9 ruling remain pending; no TRO issued",
    "publisher": "Supreme Court of the Philippines / PNA",
+   "title": "Motions on the December 9 ruling remain pending; no TRO issued",
    "date": "2026-12-23",
    "url": "https://www.pna.gov.ph/article/vp-sotto-to-take-his-oath-before-justice-leonen-dec-24-sc",
    "text": null
   },
   {
    "id": "S010",
-   "title": "Statement on Temporary Ceasefire",
    "publisher": "Office of the Commander-in-Chief of Defence Services Myanmar",
+   "title": "Statement on Temporary Ceasefire",
    "date": "2026-12-23",
    "url": "https://www.moi.gov.mm/nlm/file-download/download/public/5736",
    "text": null
   },
   {
    "id": "S011",
-   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
    "publisher": "Al Jazeera",
+   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
    "date": "2026-12-23",
    "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue",
    "text": null
   },
   {
    "id": "S012",
-   "title": "Myanmar ceasefire and peace-process follow-up",
    "publisher": "The Irrawaddy",
+   "title": "Myanmar ceasefire and peace-process follow-up",
    "date": "2026-12-24",
    "url": "https://www.irrawaddy.com/news/burma/min-aung-hlaing-to-visit-china-again-for-mekong-summit.html",
    "text": null
   },
   {
    "id": "S013",
-   "title": "Cybersecurity Incident Involving Customer Relationship Management System",
    "publisher": "NHG Health and Synapxe",
+   "title": "Cybersecurity Incident Involving Customer Relationship Management System",
    "date": "2026-12-24",
    "url": "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem",
    "text": null
   },
   {
    "id": "S014",
-   "title": "National Bank of Cambodia Imposes Two-Week Emergency Limits on Digital Transfers",
    "publisher": "National Bank of Cambodia / AKP",
+   "title": "National Bank of Cambodia Imposes Two-Week Emergency Limits on Digital Transfers",
    "date": "2026-12-24",
    "url": "https://www.akp.gov.kh/index.php/post/detail/390445",
    "text": null
   },
   {
    "id": "S015",
-   "title": "Brunei Darussalam Central Bank Reinforces Cybersecurity Vigilance Across the Financial Sector",
    "publisher": "Brunei Darussalam Central Bank",
+   "title": "Brunei Darussalam Central Bank Reinforces Cybersecurity Vigilance Across the Financial Sector",
    "date": "2026-12-24",
    "url": "https://www.bdcb.gov.bn/publications",
    "text": null
   },
   {
    "id": "S016",
-   "title": "Jumlah perdagangan barangan catat peningkatan",
    "publisher": "Department of Economic Planning and Statistics / Pelita Brunei",
+   "title": "Jumlah perdagangan barangan catat peningkatan",
    "date": "2026-12-24",
    "url": "https://pelitabrunei.gov.bn/berita/nasional/jumlah-perdagangan-barangan-catat-peningkatan",
    "text": null
   },
   {
    "id": "S017",
-   "title": "Putusan MK Batasi Swasta, Pemerintah Pastikan Proyek PSN Tetap Berjalan",
    "publisher": "Constitutional Court of Indonesia / Bisnis Indonesia",
+   "title": "Putusan MK Batasi Swasta, Pemerintah Pastikan Proyek PSN Tetap Berjalan",
    "date": "2026-12-23",
    "url": "https://ekonomi.bisnis.com/read/20261223/257/2031904/putusan-mk-batasi-swasta-pemerintah-pastikan-proyek-psn-tetap-berjalan",
    "text": null
   },
   {
    "id": "S018",
-   "title": "Govt to keep existing strategic projects running despite top court ruling",
    "publisher": "The Jakarta Post",
+   "title": "Govt to keep existing strategic projects running despite top court ruling",
    "date": "2026-12-24",
    "url": "https://www.thejakartapost.com/business/2026/12/24/govt-to-keep-existing-strategic-projects-running-despite-top-court-ruling",
    "text": null
   },
   {
    "id": "S019",
-   "title": "Krisis Mobilitas Kelas Menengah dan Urgensi Reformasi Struktural",
    "publisher": "CSIS Indonesia",
+   "title": "Krisis Mobilitas Kelas Menengah dan Urgensi Reformasi Struktural",
    "date": "2026-12-23",
    "url": "https://s3-csis-web.s3.ap-southeast-1.amazonaws.com/doc/CSISCOM2426.pdf?download=1",
    "text": null
   },
   {
    "id": "S020",
-   "title": "Laos and UNFPA Launch Five-Year Cooperation Programme for 2027–2031",
    "publisher": "Lao News Agency",
+   "title": "Laos and UNFPA Launch Five-Year Cooperation Programme for 2027–2031",
    "date": "2026-12-22",
    "url": "https://kpl.gov.la/fr/detail.aspx?id=112500",
    "text": null
   },
   {
    "id": "S021",
-   "title": "Govt approves decree-law setting out rules for implementing 2027 General State Budget",
    "publisher": "Government of Timor-Leste / TATOLI",
+   "title": "Govt approves decree-law setting out rules for implementing 2027 General State Budget",
    "date": "2026-12-23",
    "url": "https://en.tatoli.tl/2026/12/23/govt-approves-decree-law-setting-out-rules-for-implementing-2027-general-state-budget/15/",
    "text": null
   },
   {
    "id": "S022",
-   "title": "Anutin rules out early reopening of Thai-Cambodian border checkpoints",
    "publisher": "The Nation Thailand",
+   "title": "Anutin rules out early reopening of Thai-Cambodian border checkpoints",
    "date": "2026-12-24",
    "url": "https://www.nationthailand.com/news/politics/40075020",
    "text": null
   },
   {
    "id": "S023",
-   "title": "Anutin says Koh Kood is Thai, border residents' views key to reopening",
    "publisher": "Khaosod English",
+   "title": "Anutin says Koh Kood is Thai, border residents' views key to reopening",
    "date": "2026-12-23",
    "url": "https://www.khaosodenglish.com/featured/2026/12/23/anutin-says-koh-kood-is-thai-border-residents-views-key-to-reopening/",
    "text": null
   },
   {
    "id": "S024",
-   "title": "Top leader urges resolution of long-standing problems, prevention of new wastefulness",
    "publisher": "VietnamPlus / VNA",
+   "title": "Top leader urges resolution of long-standing problems, prevention of new wastefulness",
    "date": "2026-12-24",
    "url": "https://en.vietnamplus.vn/top-leader-urges-resolution-of-long-standing-problems-prevention-of-new-wastefulness-post357813.vnp",
    "text": null
   },
   {
    "id": "S025",
-   "title": "Prime Minister Le Minh Hung to attend 5th Mekong-Lancang Cooperation Leaders' Meeting",
    "publisher": "Government of Viet Nam",
+   "title": "Prime Minister Le Minh Hung to attend 5th Mekong-Lancang Cooperation Leaders' Meeting",
    "date": "2026-12-23",
    "url": "https://en.baochinhphu.vn/prime-minister-le-minh-hung-to-attend-5th-mekong-lancang-cooperation-leaders-meeting-111261223172401694.htm",
    "text": null
   },
   {
    "id": "S026",
-   "title": "National conference expands Digital Literacy for All model",
    "publisher": "VietnamPlus / VNA",
+   "title": "National conference expands Digital Literacy for All model",
    "date": "2026-12-23",
    "url": "https://en.vietnamplus.vn/afternoon-briefing-on-december-23-post357745.vnp",
    "text": null
   },
   {
    "id": "S027",
-   "title": "More than half of surveyed firms lack plan for ageing workforce – MEF",
    "publisher": "Malaysiakini",
+   "title": "More than half of surveyed firms lack plan for ageing workforce – MEF",
    "date": "2026-12-23",
    "url": "https://www.malaysiakini.com/news/917079-more-than-half-of-surveyed-firms-lack-plan-for-ageing-workforce-mef",
    "text": null
   },
   {
    "id": "S028",
-   "title": "Malaysia's economy grew 5.5 per cent – why are families budgeting week by week?",
    "publisher": "South China Morning Post",
+   "title": "Malaysia's economy grew 5.5 per cent – why are families budgeting week by week?",
    "date": "2026-12-24",
    "url": "https://www.scmp.com/week-asia/economics/article/3379152/malaysias-economy-grew-55-cent-why-are-families-budgeting-week-week",
    "text": null
   },
   {
    "id": "S029",
-   "title": "Cambodia Prepares UNESCO Nominations for Three Heritage Sites, Two Cultural Traditions",
    "publisher": "Ministry of Culture and Fine Arts Cambodia / Kampuchea Thmey",
+   "title": "Cambodia Prepares UNESCO Nominations for Three Heritage Sites, Two Cultural Traditions",
    "date": "2026-12-24",
    "url": "https://en.kampucheathmey.com/national/1154114/",
    "text": null
   },
   {
    "id": "S030",
-   "title": "Phase II Restoration of Beng Mealea Temple's Eastern Causeway Progresses",
    "publisher": "APSARA National Authority",
+   "title": "Phase II Restoration of Beng Mealea Temple's Eastern Causeway Progresses",
    "date": "2026-12-23",
    "url": "https://apsaraauthority.gov.kh/events-and-news/",
    "text": null
   },
   {
    "id": "S031",
-   "title": "Biak-na-Bato museum brings the park's heritage closer to visitors",
    "publisher": "Philippine Information Agency",
+   "title": "Biak-na-Bato museum brings the park's heritage closer to visitors",
    "date": "2026-12-23",
    "url": "https://punto.com.ph/biak-na-bato-museum-brings-the-parks-heritage-closer-to-visitors/",
    "text": null
   },
   {
    "id": "S032",
-   "title": "Lao Traditional Arts and Literature Showcased in New Evening Cultural Programme",
    "publisher": "Lao News Agency",
+   "title": "Lao Traditional Arts and Literature Showcased in New Evening Cultural Programme",
    "date": "2026-12-22",
    "url": "https://kpl.gov.la/EN/detail.aspx?id=112495",
    "text": null
   },
   {
    "id": "S033",
-   "title": "5th Lancang-Mekong Cooperation Leaders' Meeting announcement",
    "publisher": "Ministry of Foreign Affairs of China",
+   "title": "5th Lancang-Mekong Cooperation Leaders' Meeting announcement",
    "date": "2026-12-23",
    "url": "https://www.fmprc.gov.cn/eng/",
    "text": null
   },
   {
    "id": "S034",
-   "title": "Opinion: The cloud has a footprint: Malaysia's data centre choice",
    "publisher": "The Edge Malaysia",
+   "title": "Opinion: The cloud has a footprint: Malaysia's data centre choice",
    "date": "2026-12-24",
    "url": "https://theedgemalaysia.com/node/830958",
    "text": null
   },
   {
    "id": "S035",
-   "title": "Morning digest on December 24",
    "publisher": "VietnamPlus / VNA",
+   "title": "Morning digest on December 24",
    "date": "2026-12-24",
    "url": "https://en.vietnamplus.vn/morning-digest-on-december-24-post357768.vnp",
    "text": null
   },
   {
    "id": "S036",
-   "title": "Govt to review Hong Kong MoU amid fraud questions over AHKETC co-founder",
    "publisher": "Government of Timor-Leste / TATOLI",
+   "title": "Govt to review Hong Kong MoU amid fraud questions over AHKETC co-founder",
    "date": "2026-12-21",
    "url": "https://en.tatoli.tl/2026/12/21/govt-to-review-hong-kong-mou-amid-fraud-questions-over-ahketc-co-founder/22/",
+   "text": null
+  },
+  {
+   "id": "S037",
+   "publisher": "The Jakarta Post",
+   "title": "By the numbers: Size alone isn’t buying Indonesia regional influence",
+   "date": "2026-12-24",
+   "url": "https://www.thejakartapost.com/opinion/2026/12/24/by-the-numbers-size-alone-isnt-buying-indonesia-regional-influence",
+   "text": null
+  },
+  {
+   "id": "S038",
+   "publisher": "South China Morning Post",
+   "title": "Can Prabowo curb Indonesia’s subsidy bill without risking pre-Ramadan backlash?",
+   "date": "2026-12-24",
+   "url": "https://www.scmp.com/week-asia/politics/article/3379160/can-prabowo-curb-indonesias-subsidy-bill-without-risking-pre-ramadan-backlash",
+   "text": null
+  },
+  {
+   "id": "S039",
+   "publisher": "Reuters",
+   "title": "Indonesian industry groups seek review of export verification fees",
+   "date": "2026-12-23",
+   "url": "https://www.reuters.com/markets/commodities/indonesian-industry-groups-seek-review-export-verification-fees-2026-12-23/",
+   "text": null
+  },
+  {
+   "id": "S040",
+   "publisher": "Reuters",
+   "title": "Indonesia may need rice imports in 2027 as drought hits production",
+   "date": "2026-12-23",
+   "url": "https://www.reuters.com/markets/asia/indonesia-may-need-rice-imports-2027-drought-hits-production-2026-12-23/",
+   "text": null
+  },
+  {
+   "id": "S041",
+   "publisher": "Rappler",
+   "title": "Why the 2027 budget is an election budget",
+   "date": "2026-12-23",
+   "url": "https://www.rappler.com/voices/thought-leaders/in-this-economy-why-2027-election-national-budget/",
+   "text": null
+  },
+  {
+   "id": "S042",
+   "publisher": "VietNamNet",
+   "title": "Beyond GDP: Measuring the real strength of Vietnam’s economy",
+   "date": "2026-12-23",
+   "url": "https://vietnamnet.vn/en/beyond-gdp-measuring-the-real-strength-of-vietnam-s-economy-2587827.html",
+   "text": null
+  },
+  {
+   "id": "S043",
+   "publisher": "Dialogue Earth",
+   "title": "Southeast Asia can manufacture its own energy security through renewables",
+   "date": "2026-12-23",
+   "url": "https://dialogue.earth/en/energy/southeast-asia-can-manufacture-its-own-energy-security-through-renewables/",
+   "text": null
+  },
+  {
+   "id": "S044",
+   "publisher": "ISEAS Fulcrum / Reccessary",
+   "title": "Southeast Asia’s carbon pricing ambitions risk outpacing public support",
+   "date": "2026-12-23",
+   "url": "https://fulcrum.sg/article/commentaries/aseans-carbon-pricing-ambitions-on-shaky-ground/",
+   "text": null
+  },
+  {
+   "id": "S045",
+   "publisher": "Reuters",
+   "title": "US, China to extend trade truce for six months despite chip tensions",
+   "date": "2026-12-24",
+   "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+   "text": null
+  },
+  {
+   "id": "S046",
+   "publisher": "Brookings",
+   "title": "Global approaches to AI incident reporting",
+   "date": "2026-12-18",
+   "url": "https://www.brookings.edu/articles/global-approaches-to-ai-incident-reporting/",
+   "text": null
+  },
+  {
+   "id": "S047",
+   "publisher": "The Straits Times",
+   "title": "US chip blacklist widens to second-tier firms, testing Asia’s data centre hubs",
+   "date": "2026-12-24",
+   "url": "https://www.straitstimes.com/asia/us-chip-blacklist-widens-to-second-tier-firms-testing-asias-data-centre-hubs",
+   "text": null
+  },
+  {
+   "id": "S048",
+   "publisher": "Khmer Times",
+   "title": "Strategic outcomes of Wang Huning’s visit to Cambodia",
+   "date": "2026-12-24",
+   "url": "https://www.khmertimeskh.com/502078523/strategic-outcomes-of-wang-hunings-visit-to-cambodia/",
    "text": null
   }
  ]
