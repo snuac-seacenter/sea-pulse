@@ -1,0 +1,1157 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-26",
+ "weekday": "토",
+ "title": "동남아 위클리 브리프",
+ "edition": "SERIES Public Weekly 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-25 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "말레이시아에서는 국민전선(BN)의 연정 이탈과 국왕의 각료 유임 명령이 충돌했고, 필리핀에서는 의회 인준을 거쳐 새 부통령이 취임했다. 연말 사이버 경계 강화와 태국·캄보디아의 실무 접촉은 서비스와 국경의 정상화에 필요한 조건이 무엇인지 보여준다.",
+  "이번 주에는 정치적 결정과 실제 직무 수행의 간격이 특히 중요했다. 말레이시아의 각료 사임 처리, 필리핀 대법원의 재심, 미얀마 휴전 준수는 각각 다른 기관과 증거를 요구한다. 25일 태국·캄보디아 국경 실무회의는 이전의 정상급 발언에서 실제 후속 협의로 나아간 변화다. [S001·S004·S006·S013·S016]",
+  "경제에서는 인도네시아 자원 수출의 검증 수수료와 미국의 수출통제 명단 확대가 기업의 거래 조건을 바꾸고 있다. 반면 태국의 기준금리 동결은 인도네시아·필리핀의 직전 금리 인상과 구별된다. 인공지능(AI)과 디지털 경제에 대한 기대가 커질수록 정보보호, 결제 연속성, 전력 및 규제 준수가 실제 이용의 조건으로 부상한다. [S019·S022·S023·S024·S025]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "말레이시아 정치지형",
+   "status": "UP",
+   "stage": "다툼 중",
+   "delta": "국왕의 유임 명령과 UMNO 사임 주장 [S001·S003]",
+   "next_trigger": "각료별 직무·1월 9일 특별총회",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "sara-duterte",
+   "issue": "필리핀 부통령 승계",
+   "status": "IMPLEMENTED",
+   "stage": "취임 · 재심 계류",
+   "delta": "24일 소토 취임 [S004·S006]",
+   "next_trigger": "대법원 재심",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "econ-digital-resilience",
+   "issue": "사이버·결제 회복력",
+   "status": "UP",
+   "stage": "조사·임시 제한",
+   "delta": "싱가포르 사고 조사, 캄보디아·말레이시아 한도 조정 [S008·S009·S011]",
+   "next_trigger": "조사 및 제한 해제",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "myanmar-normalisation",
+   "issue": "미얀마 재관여",
+   "status": "UP",
+   "stage": "일방 중단 발표",
+   "delta": "성탄절 공세 중단 선언 [S013]",
+   "next_trigger": "휴전 준수·인도지원",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "th-kh-border",
+   "issue": "태국–캄보디아 국경",
+   "status": "UP",
+   "stage": "실무 협의",
+   "delta": "25일 RBC 사무국 회의 [S016]",
+   "next_trigger": "JBC·검문소 공식 공지",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "us-trade",
+   "issue": "미국 대ASEAN 통상",
+   "status": "UP",
+   "stage": "수출통제 발효 · 관세 제안",
+   "delta": "Entity List 47개 추가, 301조 의견수렴 [S022·S035·S036]",
+   "next_trigger": "허가 적용·1월 5일 의견 마감",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "scs",
+   "issue": "남중국해·COC",
+   "status": "WATCH",
+   "stage": "확인 불가",
+   "delta": "행동준칙 협상의 새 단계는 판단 보류.",
+   "next_trigger": "2027년 의장국 협의 일정",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  },
+  {
+   "issue_id": "asean-agenda",
+   "issue": "ASEAN 및 대외관계",
+   "status": "WATCH",
+   "stage": "정상회의 예정",
+   "delta": "구이린 LMC 일정 발표 [S017]",
+   "next_trigger": "회의 결과문",
+   "economic_signal": null,
+   "period": null,
+   "status_label": null,
+   "level": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "1. 말레이시아 — 연정 이탈과 각료직의 처리",
+   "lede": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "malaysia-politics"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "21일 국민전선(BN) 의장 아흐마드 자히드는 통합정부에 대한 지지를 철회한다고 발표했다. 22일 안와르 총리는 내각 인선을 보류하고 현직 하원의원 218명 가운데 126명의 지지를 확보했다고 설명했다. 이 수치는 총리의 공개 설명이며 신임 표결로 확인된 의석수가 아니다. 24일 국왕 술탄 이브라힘은 행정의 안정과 연속성을 이유로 장관과 부장관 전원의 유임을 명했다. [S001·S002]"
+    },
+    {
+     "label": null,
+     "text": "같은 날 통일말레이국민조직(UMNO)은 장관 7명과 부장관 5명이 사임 의사를 밝힌 데 그치지 않고 정식 사직서를 제출했다고 주장했다. 헌법 조항을 근거로 내세웠으며 당을 야권으로 규정했다. 국왕의 명령이 정부의 정책 집행을 안정시키려는 조치라면, UMNO의 입장은 정당의 집단적 선택을 공직 보유에 반영하려는 것이다. [S003]"
+    },
+    {
+     "label": null,
+     "text": "정당의 연정 이탈, 의원들의 신임, 개별 각료직의 법적 처리와 실제 업무는 같은 시점에 확정될 필요가 없다. 내각의 공석 여부를 확인하려면 후임 임명·직무 수행 자료가, 총리의 의회 기반을 평가하려면 의원들의 공식 지지와 실제 표결이 필요하다. UMNO가 예고한 2027년 1월 9일 특별총회는 이탈 이후의 당 노선을 확인할 계기다. [S001·S002·S003]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "2. 필리핀 — 부통령 승계는 완료, 사법 다툼은 계속",
+   "lede": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "sara-duterte"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "17일 탄핵법원의 파면으로 공석이 된 부통령직에 마르코스 대통령은 21일 비센테 소토 상원의원을 지명했다. 23일 상원과 하원이 각각 인준했고 24일 소토는 대법원에서 레오넨 선임대법관이 주재한 선서를 마쳤다. 1987년 헌법 제7조 제9항에 따른 승계가 실제 취임으로 이어졌다. 임기는 2028년 6월 30일까지다. [S004·S005·S006]"
+    },
+    {
+     "label": null,
+     "text": "법적 논쟁이 모두 끝난 것은 아니다. 대법원은 23일 탄핵 유죄 정족수에 관한 12월 9일 결정의 재심 신청이 남아 있으며 선서를 정지할 임시 명령은 없다고 밝혔다. 레오넨 대법관은 해당 결정의 반대 의견을 냈던 재판관이지만 다수 결정의 효력을 존중한다는 입장을 설명했다. 새 부통령의 재임과 재심의 결론은 별도로 다뤄야 한다. [S004]"
+    },
+    {
+     "label": null,
+     "text": "소토는 취임 후 정부와 의회를 잇는 조정 역할을 하겠다고 밝혔다. 실제 역할은 대통령이 부여하는 임무와 의회 관계에 따라 달라진다. 다가오는 대선의 후계 구도도 탄핵의 정치적 파장과 관련되지만, 개별 후보의 지지율이나 출마 여부까지 이번 취임으로 정해진 것은 아니다. [S006]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "3. 사이버 위협 — 의료정보 사고와 결제 통제의 차이",
+   "lede": null,
+   "countries": [
+    "SG",
+    "KH",
+    "MY"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "싱가포르 사이버보안청(CSA)은 23일 기업 책임자들에게 경계 수준 상향을 알렸다. 24일 NHG Health와 Synapxe는 고객관계관리 시스템에서 약 110만 명의 개인정보가 무단 접근됐다고 발표했다. 침해는 8~9월에 발생한 것으로 추정되며 22일 점검에서 탐지됐다. 의료기록·카드·은행정보는 별도 시스템에 있었고 접근되지 않았다는 것이 기관의 초기 조사 결과다. [S007·S008]"
+    },
+    {
+     "label": null,
+     "text": "캄보디아 중앙은행은 23일 지시를 내리고 25일부터 2주간 은행 간 이체와 타기관 KHQR(국가 QR 결제 표준) 결제를 건당 200만 리엘로 제한했다. 공식 공지는 예방 조치라는 점을 강조했으나, 24일 현지 매체가 중앙은행 총재를 인용해 여러 은행의 전산 침해와 자금 이동이 발생했다고 보도했다. 피해 규모는 확정되지 않았다. 말레이시아 PayNet도 일부 서비스에 건당 1만 링깃의 임시 한도를 발표했고 24일 국가 경보 수준이 상향됐다. [S009·S010·S011·S012]"
+    },
+    {
+     "label": null,
+     "text": "세 나라가 연말에 유사한 위험을 경계했지만 하나의 공동 공격에 대응한 것이라고 단정할 수 없다. 금융 피해, 정보 노출, 예방적 한도 조정은 각각 다른 대응이다. 고객 안내·복구 실적, 제한 조치의 해제 여부, 조사 결과를 함께 확인해야 한다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "4. 미얀마 — 성탄절 공세 중단 선언의 범위",
+   "lede": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-normalisation"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "미얀마 군 당국은 23일 성탄절을 전후해 36시간 동안 공세를 중단한다는 성명을 발표했다. 군은 방어적 대응에 관한 예외를 두었다. 같은 발표에서는 평화회의를 준비하는 과정과 기존 전국휴전협정(NCA) 서명·비서명 조직과의 논의를 설명했다. [S013]"
+    },
+    {
+     "label": null,
+     "text": "이번 조치는 당사자들이 공동으로 체결한 휴전협정이 아니다. 독립 언론은 발표 직전에도 공습과 교전이 이어졌고 반대세력이 중단 선언의 신뢰성에 의문을 제기했다고 전했다. 선언 기간 전체의 준수나 민간인 보호 개선을 단정할 근거는 아직 없다. [S014]"
+    },
+    {
+     "label": null,
+     "text": "중국 외교부가 23일 발표한 란창-메콩 정상회의 참석자 명단에는 민 아웅 흘라잉이 포함됐다. 역외 협력체의 초청과 아세안의 고위급 대표권 및 5개 합의사항(5PC)은 다른 제도적 문제다. 휴전 이후 현장 상황과 참여 조직의 공식 의사, 인도적 지원 접근을 각각 관찰해야 한다. [S017]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "5. 태국·캄보디아 — 국경 재개방보다 먼저 진행된 실무 접촉",
+   "lede": null,
+   "countries": [
+    "TH",
+    "KH"
+   ],
+   "issue_ids": [
+    "th-kh-border"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "태국 아누틴 총리는 24일 조기 국경검문소 재개방과 외교관계 복원설에 선을 그었다. 그 전날 뜨랏주 국경 방문을 두고 국경 운영이 곧 바뀔 것이라는 해석이 나왔지만, 총리는 재개방은 뒤에 검토할 일이라고 밝혔다. 고위급 접촉이 진행돼도 주민과 상인의 통행이 자동으로 회복되는 것은 아니다. [S015]"
+    },
+    {
+     "label": null,
+     "text": "25일에는 양국 지역국경위원회(RBC) 사무국이 비공식 회의를 열었다고 캄보디아 국방부가 발표했다. 기존 2025년 12월 27일 일반국경위원회(GBC) 공동성명의 이행과 최근 쟁점 해결을 논의했다. 이는 회의가 실제 개최됐다는 변화이며 검문소의 일반 개방이나 육상경계 획정 합의는 아니다. [S016]"
+    },
+    {
+     "label": null,
+     "text": "27~29일 중국 구이린의 란창-메콩 협력 정상회의에는 두 나라 총리가 참석할 예정으로 발표됐다. 다만 별도의 양자 회담 일정이나 합의문은 아직 확정되지 않았다. 육상 경계의 협의, 해양 경계 절차, 통행 재개를 분리해서 살피는 것이 필요하다. [S017]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "country",
+   "heading": "나라별 빠른 체크",
+   "title": "ASEAN 11개국",
+   "lede": null,
+   "countries": [
+    "BN",
+    "KH",
+    "ID",
+    "LA",
+    "MY",
+    "MM",
+    "PH",
+    "SG",
+    "TH",
+    "TL",
+    "VN"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [],
+   "table": {
+    "title": "이번 주 국가별 주요 변화",
+    "columns": [
+     "국가",
+     "확인된 변화",
+     "다음에 볼 것"
+    ],
+    "rows": [
+     [
+      "브루나이",
+      "10월 상품교역 28억5,360만 브루나이달러, 전년 동월 대비 63.0% 증가. 통계 발표일은 이번 주, 대상 월은 10월이다. [S027]",
+      "11월 통계와 비광물 수출"
+     ],
+     [
+      "캄보디아",
+      "25일 타행·KHQR 결제 제한 시행, 태국과 국경 실무회의 개최. [S009·S016]",
+      "한도 해제·국경 운영 공지"
+     ],
+     [
+      "인도네시아",
+      "헌재의 전략사업 토지 관련 판단, 자원 수출 검증 수수료 공개, 홍콩과 통화 직접거래 틀 시행. [S018·S019·S033]",
+      "1월 수수료 실제 적용·시행지침"
+     ],
+     [
+      "라오스",
+      "22일 보도된 7일물 킵 기준금리 6%는 4일부터 적용된 결정이다. [S026]",
+      "물가·환율·대출금리"
+     ],
+     [
+      "말레이시아",
+      "BN 지지 철회와 국왕의 유임 명령, UMNO의 사임 주장. [S001·S003]",
+      "각료 업무·의회 신임"
+     ],
+     [
+      "미얀마",
+      "36시간 공세 중단 선언. [S013]",
+      "민간인 보호·현장 준수"
+     ],
+     [
+      "필리핀",
+      "소토 부통령 24일 취임, 대법원 재심 계류. [S004·S006]",
+      "재심 일정·직무"
+     ],
+     [
+      "싱가포르",
+      "사이버 경계 상향 공개, NHG Health 개인정보 무단 접근 발표. [S007·S008]",
+      "조사 결과·피해 통지"
+     ],
+     [
+      "태국",
+      "23일 정책금리 1% 동결, 24일 조기 국경 재개방 부인. [S015·S023]",
+      "중소기업 금융·국경 협의"
+     ],
+     [
+      "동티모르",
+      "23일 각료회의가 2027년 국가예산 집행 규정 승인. [S028]",
+      "공포와 1월 집행"
+     ],
+     [
+      "베트남",
+      "21일 레 민 흥 총리와 왕후닝 중국 정협 주석의 회동. [S029]",
+      "철도 등 후속 투자문서"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "경제·통상 흐름",
+   "title": "자원 수출의 검증과 토지권 — 인도네시아",
+   "lede": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국가자산 운용기관 다난타라 산하 DSI는 22일 석탄·팜원유·합금철의 수출계약 검토료를 250만 루피아, 수출 신고액에 연동된 검증료를 0.5%로 제시했다. 2027년 1월 1일 시행을 예고했으며 기업단체들은 비용 부담을 이유로 재검토를 요구했다. 무역장관은 현재 역할이 감시·검증이라는 점을 밝혔다. 수출 거래를 국가기관이 전부 직접 수행하는 독점 체제가 가동됐다고 볼 수 없다. [S019·S020·S021]"
+    },
+    {
+     "label": null,
+     "text": "인도네시아 헌법재판소는 별도로 국가전략사업(PSN)의 특례가 헌법적 토지권·환경보호를 침해해서는 안 된다고 판단했다. 공익 목적의 토지취득에 참여할 수 있는 사업체를 국영·지방공기업으로 해석하도록 제한했다. 민간의 모든 건설 참여를 금지한 판결은 아니다. 이미 승인된 사업의 토지 조달과 보상에 어떤 절차가 적용될지 후속 지침이 중요하다. 헌재 공식 보도는 22일 게시됐으며 정확한 선고일은 판결문으로 확인해야 한다. [S018]"
+    },
+    {
+     "label": null,
+     "text": "21일 홍콩금융관리국과 인도네시아 중앙은행은 루피아와 역외 위안의 양자 거래 체계 시행을 발표했다. 외환거래 경로가 하나 더 생긴 것이지 기업의 달러 결제가 줄었다는 실적은 아니다. 수출 검증은 거래의 적법성과 가격 확인, 직접결제는 환전 경로의 선택이라는 별도의 기능을 갖는다. [S033]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "경제·통상 흐름",
+   "title": "거시지표 — 금리 방향과 교역 구성",
+   "lede": null,
+   "countries": [
+    "TH",
+    "ID",
+    "PH",
+    "LA",
+    "BN"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "태국 중앙은행은 23일 만장일치로 금리를 1.00%에 유지했다. 기술·AI 수요의 경기 지원과 민간소비 회복을 평가하는 한편 중소기업 대출이 계속 줄어드는 점에 주목했다. 지난주 인도네시아와 필리핀이 물가·환율 압력에 각각 대응해 금리를 올린 것과 비교하면 역내의 금융 제약이 동일하지 않다. 라오스의 6% 금리는 현지 매체가 전한 7일물 킵 기준금리로, 정책수단이 서로 다르므로 숫자의 높낮이를 실질 긴축 강도의 순위로 읽지 않는다. [S023·S024·S025·S026]"
+    },
+    {
+     "label": null,
+     "text": "브루나이의 10월 교역 증가율은 수출 47.4%, 수입 93.1%라는 서로 다른 변화를 포함한다. 광물연료가 수출의 81.1%를 차지했다. 교역액 확대만으로 산업 다각화나 실질소득 증가를 설명할 수 없으며, 가격과 물량, 상품 구성을 함께 보아야 한다. [S027]"
+    }
+   ],
+   "table": {
+    "title": "비교 1. 기준금리·7일물 금리 (연 %, 명목)",
+    "columns": [
+     "국가·수단",
+     "직전",
+     "최신",
+     "결정·효력 기준"
+    ],
+    "rows": [
+     [
+      "태국 정책금리",
+      "1.00",
+      "1.00",
+      "12/23 결정 [S023]"
+     ],
+     [
+      "인도네시아 BI-Rate",
+      "6.00",
+      "6.25",
+      "12/16 결정 [S024]"
+     ],
+     [
+      "필리핀 목표 RRP",
+      "5.50",
+      "5.75",
+      "12/16 결정 [S025]"
+     ],
+     [
+      "라오스 7일물 킵",
+      "7.00",
+      "6.00",
+      "12/4 적용, 12/22 보도 [S026]"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "asean",
+   "heading": "정치·외교·안보 흐름",
+   "title": "메콩 외교와 국내 집행",
+   "lede": null,
+   "countries": [
+    "TH",
+    "KH",
+    "MM",
+    "LA",
+    "VN",
+    "TL"
+   ],
+   "issue_ids": [
+    "asean-agenda"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "중국 외교부는 27~29일 구이린에서 제5차 란창-메콩 협력 정상회의가 열린다고 발표했다. 태국과 중국의 공동 주재 아래 메콩 지역 5개국의 지도자가 참석할 예정이다. 물·전력·연결성 문제에 대한 공동 논의의 기회지만, 개별 양자 분쟁의 해결이나 새 ASEAN 결정이 이루어졌다고 미리 해석할 수 없다. [S017]"
+    },
+    {
+     "label": null,
+     "text": "21일 베트남 레 민 흥 총리와 중국 왕후닝 전국정협 주석의 회담도 철도·국경 연결 등 협력 방향을 재확인했다. 사업별 재원과 구체적인 집행 문서가 별도로 필요하다. 동티모르에서는 23일 각료회의가 2027년 예산의 집행 절차를 승인했다. 국영통신은 조달·재정 통제와 ASEAN 활동 관련 배정의 관리 절차가 포함됐다고 전했다. 예산 법률 통과와 실제 부문별 지출은 구별해야 한다. [S028·S029]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 동향",
+   "title": "수출통제 확대와 디지털 경제의 접근 조건",
+   "lede": null,
+   "countries": [
+    "ID",
+    "MY",
+    "SG",
+    "TH"
+   ],
+   "issue_ids": [
+    "us-trade",
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "미국 상무부 산업안보국(BIS)의 새 수출통제 규칙은 18일 발효되고 22일 연방관보에 게재됐다. 전 세계 47개 대상을 Entity List(수출통제 대상 명단)에 추가하고 기존 3개 항목을 수정했다. 인도네시아·말레이시아·싱가포르·태국 소재 업체도 포함됐다. 이는 특정 거래 당사자에 적용되는 허가 규정이지 동남아 전체의 반도체 거래가 중단됐다는 뜻은 아니다. [S022]"
+    },
+    {
+     "label": null,
+     "text": "지난주 싱가포르가 차기 ASEAN 의장국 의제로 제시한 AI Commons(인공지능 공동 기반)는 언어 데이터와 모델 접근성을 확대하려는 구상이다. 이번 주에 보안 문제가 부상하고 기술통제 규칙이 공개된 상황을 고려하면 공동 기반의 이용조건과 공급업체 확인, 데이터 관리책임도 중요하다. 정책 구상이 실행 사업으로 연결되려면 참여국·예산·접근 규칙·보안 책임을 구체화해야 한다. [S034]"
+    },
+    {
+     "label": null,
+     "text": "미 무역대표부의 12월 3일 베트남·태국 과잉생산 관련 무역법 301조 추가관세 제안은 의견수렴 단계에 있다. 2027년 1월 5일 의견 마감과 25일 공청회 일정이 명시됐다. 수출허가 규칙의 발효와 관세 제안의 확정은 다른 행정 절차다. [S035·S036]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "에너지·환경 흐름",
+   "title": "탄소가격의 사회적 수용과 ASEAN 에너지 협력",
+   "lede": null,
+   "countries": [
+    "VN",
+    "ID",
+    "TH",
+    "BN",
+    "SG",
+    "KH",
+    "TL"
+   ],
+   "issue_ids": [
+    "climate-haze"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ISEAS의 Fulcrum에 22일 공개된 리·네오의 분석은 탄소가격 정책이 확대되는 동안 국가 탄소세에 대한 조사 응답자의 지지가 2024년 70.4%에서 2026년 62.0%로 낮아졌다고 보고했다. 2026년에는 탄소세를 모른다는 별도 응답항목이 도입됐다. 따라서 변화폭 전체를 태도 변화로 해석하는 것은 부적절하다. 국가별 에너지 비용·정책 이해도·세수 사용처가 다르다는 분석을 참고할 만하다. [S030]"
+    },
+    {
+     "label": null,
+     "text": "16일 발표된 푸르바의 별도 분석은 11개국 응답자 3,706명 가운데 77%가 ASEAN의 에너지전환 역할을 지지했다고 소개했다. 반면 과거 2025년 목표를 재생에너지 공급 비중과 에너지집약도에서 달성하지 못했다고 지적했다. 지역협력에 대한 기대와 개별 탄소세에 대한 지지는 질문이 다르다. 지역사업이 국내 전력요금과 부담 분담, 실제 발전·송전 실적에 어떻게 반영되는지를 점검해야 한다. [S031]"
+    }
+   ],
+   "table": {
+    "title": "비교 2. SEACO 2026 설문: 국가 탄소세 지지",
+    "columns": [
+     "국가",
+     "지지 응답(%)"
+    ],
+    "rows": [
+     [
+      "베트남",
+      "83.0"
+     ],
+     [
+      "인도네시아",
+      "72.8"
+     ],
+     [
+      "태국",
+      "68.3"
+     ],
+     [
+      "캄보디아",
+      "59.6"
+     ],
+     [
+      "동티모르",
+      "53.5"
+     ],
+     [
+      "브루나이",
+      "23.6"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "문화유산 주간 동향",
+   "title": "캄보디아의 국제 등재 준비",
+   "lede": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "캄보디아 문화예술부는 반테아이 츠마르 사원과 앙코르 보레이·프놈 다 유적의 세계유산 등재 신청, 전통 새해 행사 마하 상크란 및 설탕야자 관련 문화의 무형유산 신청을 준비 중이라고 국회 위원회에 설명했다. 24일 공개된 현지 보도에 따르면 보존·개발 협력위원회의 활동도 계속하고 있다. 국내 신청 준비, 유네스코의 공식 접수, 평가 및 최종 등재는 다른 절차다. [S032]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "special",
+   "heading": "주간 특별 분석",
+   "title": "연결된 디지털 경제는 얼마나 회복력 있는가 — 싱가포르·캄보디아·말레이시아 비교",
+   "lede": null,
+   "countries": [
+    "SG",
+    "KH",
+    "MY"
+   ],
+   "issue_ids": [
+    "econ-digital-resilience"
+   ],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "동남아의 디지털 경제를 설명할 때 QR 결제의 보급률, 온라인 송금량, 데이터센터 투자액처럼 연결의 규모를 보여주는 지표가 자주 쓰인다. 이번 주의 사이버 대응은 같은 연결을 다른 각도에서 살피게 한다. 거래가 빠르게 연결된다는 것은 이용자의 편의와 시장 접근을 확대하지만, 문제가 발생했을 때 어느 기관이 어떤 범위의 서비스를 제한할 수 있는지에 대한 질문도 제기한다. 정보처리와 지급결제는 다른 기능을 갖고 있어, 같은 위협 경보가 같은 조치로 이어져야 할 이유는 없다. 싱가포르, 캄보디아, 말레이시아의 대응은 이 차이를 비교할 수 있는 사례다."
+    },
+    {
+     "label": null,
+     "text": "싱가포르의 사례에서 먼저 주목할 점은 사고 발생과 탐지의 시간차다. NHG Health와 Synapxe가 24일 발표한 초기 조사에서는 8~9월의 비정상적 접근이 12월 22일 점검에서 드러났다. 외부 클라우드에 있는 고객관계관리 시스템의 개인정보와 핵심 의료기록은 시스템상 구분돼 있었다. 기관은 의료기록이나 금융정보에는 접근이 없었다고 설명했다. 따라서 약 110만 명이라는 수치를 의료정보 전체가 유출된 피해 인원으로 표현해서는 안 된다. 다만 행정정보만으로도 신원 도용이나 사칭에 악용될 가능성이 있으므로, 영향받은 사람에 대한 안내와 추가 피해 예방은 중요하다. [S008]"
+    },
+    {
+     "label": null,
+     "text": "여기서 제도적 쟁점은 정보의 외부 처리가 공공서비스의 책임을 어디까지 확장시키는가에 있다. 기관 내부의 핵심 업무 시스템을 보호하더라도 고객과 접촉하는 외부 서비스는 이용자 신원과 연결될 수 있다. 클라우드 업체나 설문 공급업체를 선택할 때 요구되는 보안 기준, 계약상 사고 신고 의무, 기관 자체의 점검 역량이 모두 중요해지는 이유다. 시스템 경계가 사고의 파급을 제한했다면 그 경계가 실제로 어떻게 유지됐는지 확인할 자료도 필요하다. 이는 단순히 보안 제품을 구매했는지보다 운영상의 책임이 분명했는지를 묻는 문제다."
+    },
+    {
+     "label": null,
+     "text": "캄보디아에서는 서비스의 연속성 자체가 정책 선택의 일부가 됐다. 중앙은행의 발표는 서로 다른 금융기관 사이의 결제·이체 한도를 낮추는 방식이었다. 일정 금액 이상의 거래를 전면 금지하지 않고 창구라는 대체 경로를 남겼다. 한편 금융기관이 필요하면 기관 간 서비스를 일시 중단할 수 있게 했다. 이후 보도에서 총재가 실제 은행 침해와 고객자금 이동을 언급했으므로, 사전에 위험을 줄이려는 조치와 사고에 대한 대응이 함께 존재할 수 있다. 공식 발표와 후속 발언이 어느 은행의 어떤 피해에 해당하는지는 공개 조사 자료로 구체화돼야 한다. [S009·S010]"
+    },
+    {
+     "label": null,
+     "text": "말레이시아에서는 국가 경보와 지급결제 운영기관의 조치가 연결됐다. PayNet이 중앙은행 및 업계와 협의해 일부 지급서비스의 건당 한도를 조정했고, 증권위원회는 자본시장 운영이 정상적으로 이루어지는 가운데 참여자의 경계를 높이라고 권고했다. 금융시장의 정상 운영 여부와 특정 결제 기능에 대한 제한을 한꺼번에 판단해서는 안 된다. 캄보디아와의 비교에서 확인할 수 있는 것은 제한의 대상과 해제 조건이 서로 다르다는 점이지, 두 나라의 보안 수준을 한도 금액으로 순위화할 수 있다는 것이 아니다. [S011·S012]"
+    },
+    {
+     "label": null,
+     "text": "정책 효과를 평가하려면 결제 제한에 따른 사회적 비용도 포함해야 한다. 소액 결제가 많은 가계와 영세 상점은 건당 한도에 비교적 적게 영향을 받을 수 있지만, 큰 금액을 거래해야 하는 소규모 사업자는 창구 방문이나 다른 지급수단에 따른 시간과 비용을 부담할 수 있다. 반대로 실제 사고가 확산되는 상황에서는 제한을 지나치게 늦추는 것이 고객과 금융기관에 더 큰 비용을 줄 수 있다. 어느 조치가 적정했는지는 한도 자체뿐 아니라 거래 실패 건수, 대체 창구의 접근성, 피해액과 반환액, 복구 소요시간을 함께 확인해야 판단할 수 있다. 이러한 자료는 국가마다 같은 방식으로 수집된다고 가정할 수 없다."
+    },
+    {
+     "label": null,
+     "text": "국경 간 결제 연계가 확대될수록 국내 기관의 판단이 다른 나라의 서비스에도 파급될 가능성이 있다. 예를 들어 국내 타기관 거래 한도가 바뀌었을 때 해외 결제와 환전 서비스에까지 적용되는지는 운영기관의 구체적인 공지와 양자 연결 규칙에서 따로 확인해야 한다. 한 나라가 발표한 건당 제한을 ASEAN 전체의 공통 한도로 해석하는 것은 오류다. 지역 차원의 협력은 공통 제한을 즉시 도입하기보다 사고 통보, 관련 기관의 책임자 연락, 피해 구제의 절차, 대체 경로와 복구 기준을 서로 이해할 수 있도록 만드는 데서 실질적 진전을 기대할 수 있다."
+    },
+    {
+     "label": null,
+     "text": "이것은 싱가포르의 차기 의장국 구상과도 관련된다. 공동 AI 기반과 디지털 시장은 데이터 접근을 확대하는 동시에 처리기관의 신뢰를 요구한다. 개인정보의 최소 이용, 이용자 동의와 권리, 공급업체의 책임, 국가 간 사고 대응이 서로 호환될 때 기업은 여러 나라에서 서비스를 제공하기 쉬워진다. 다만 공동 AI 구상이 이러한 세부 규칙에 합의했다는 뜻은 아니다. 또한 이번 세 사건의 공통 원인이나 공격자를 단정할 근거도 없다. 협력의 목표를 위험의 공동 책임화라고 표현하기보다 어느 기관이 무엇을 결정하고 공개하는지부터 확인할 필요가 있다. [S034]"
+    },
+    {
+     "label": null,
+     "text": "앞으로 공개되는 사고 조사와 금융기관의 업무 안내는 디지털 경제의 회복력을 측정하는 출발점이 된다. 한도 조치가 언제, 어떤 근거로 해제되는지, 이용자가 피해 신고 이후 얼마나 빨리 답을 받고 손실을 돌려받는지, 동일한 사고의 재발을 막기 위해 계약과 시스템을 어떻게 변경하는지가 그 기준이다. 연결이 많아진다는 사실과 연결을 신뢰할 수 있다는 사실을 구분할 때, 디지털 통합의 성과도 더 정확하게 평가할 수 있다."
+    }
+   ],
+   "table": {
+    "title": "비교 3. 12월 25일 기준 공개된 조치와 적용 범위",
+    "columns": [
+     "국가",
+     "조치",
+     "적용 범위·한계"
+    ],
+    "rows": [
+     [
+      "싱가포르",
+      "약 110만 명 개인정보 무단 접근 조사",
+      "고객관리 시스템; 의료기록 접근은 기관이 부인 [S008]"
+     ],
+     [
+      "캄보디아",
+      "건당 200만 리엘, 2주",
+      "타행·타기관 KHQR; 창구 대체 [S009]"
+     ],
+     [
+      "말레이시아",
+      "건당 1만 링깃, 임시",
+      "선별된 지급서비스; 영구 제한 아님 [S011]"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null
+  },
+  {
+   "type": "theme",
+   "heading": "이번 주 키워드",
+   "title": "정치·경제·디지털",
+   "lede": null,
+   "countries": [
+    "MY",
+    "PH",
+    "ID",
+    "SG",
+    "KH",
+    "TH"
+   ],
+   "issue_ids": [],
+   "update": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "BN · UMNO · 부통령 승계 · Entity List · PSN(국가전략사업) · DSI(자원 수출 검증기관) · KHQR · AI Commons · RBC(지역국경위원회) · 란창-메콩 협력"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "말레이시아 정치",
+   "status": "각료 사임 처리 다툼",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "text": "BN 지지 철회 [S001]",
+     "note": null
+    },
+    {
+     "date": "2026-12-22",
+     "text": "총리 126명 지지 주장 [S002]",
+     "note": null
+    },
+    {
+     "date": "2026-12-24",
+     "text": "유임 명령과 UMNO 사임 주장 [S001·S003]",
+     "note": null
+    }
+   ]
+  },
+  {
+   "issue_id": "sara-duterte",
+   "issue": "필리핀 부통령",
+   "status": "취임 완료·재심 계류",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "text": "탄핵 판결(이전 주) [S005]",
+     "note": null
+    },
+    {
+     "date": "2026-12-21",
+     "text": "대통령 소토 지명 [S005]",
+     "note": null
+    },
+    {
+     "date": "2026-12-23",
+     "text": "양원 인준 [S005]",
+     "note": null
+    },
+    {
+     "date": "2026-12-24",
+     "text": "소토 선서 [S006]",
+     "note": null
+    }
+   ]
+  },
+  {
+   "issue_id": "econ-digital-resilience",
+   "issue": "사이버·결제",
+   "status": "경계·조사·제한",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "text": "PayNet 임시 제한 공지 [S011]",
+     "note": null
+    },
+    {
+     "date": "2026-12-22",
+     "text": "NHG 사고 탐지 [S008]",
+     "note": null
+    },
+    {
+     "date": "2026-12-23",
+     "text": "싱가포르 공개서한, 캄보디아 지시 [S007·S009]",
+     "note": null
+    },
+    {
+     "date": "2026-12-24",
+     "text": "NHG 사고 발표, 말레이시아 경보 상향 [S008·S012]",
+     "note": null
+    },
+    {
+     "date": "2026-12-25",
+     "text": "캄보디아 결제 한도 시행 [S009]",
+     "note": null
+    }
+   ]
+  },
+  {
+   "issue_id": "th-kh-border",
+   "issue": "태국·캄보디아",
+   "status": "실무 접촉",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "text": "태국 총리 조기 개방 부인 [S015]",
+     "note": null
+    },
+    {
+     "date": "2026-12-25",
+     "text": "RBC 사무국 협의 [S016]",
+     "note": null
+    }
+   ]
+  },
+  {
+   "issue_id": "myanmar-normalisation",
+   "issue": "미얀마",
+   "status": "일방적 중단 발표",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "text": "성탄절 중단 선언 [S013]",
+     "note": null
+    }
+   ]
+  },
+  {
+   "issue_id": "us-trade",
+   "issue": "미국 수출통제",
+   "status": "발효 뒤 관보 게재",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "text": "규칙 발효(이전 주) [S022]",
+     "note": null
+    },
+    {
+     "date": "2026-12-22",
+     "text": "연방관보 게재 [S022]",
+     "note": null
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": null,
+   "status": null,
+   "events": [
+    {
+     "date": "2026-12-27~29",
+     "text": "구이린 란창-메콩 정상회의 [S017]",
+     "note": "정상회의 결과문·양자회담"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "인도네시아 DSI 수수료 부과 예정 [S021]",
+     "note": "수수료 실제 부과 및 플랫폼 가동"
+    },
+    {
+     "date": "2027-01-05",
+     "text": "미국 301조 의견 마감 [S035·S036]",
+     "note": "의견서·후속 관세 절차"
+    },
+    {
+     "date": "2027-01-09",
+     "text": "UMNO 특별총회 [S003]",
+     "note": "당의 연정·야권 노선"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "말레이시아 각료별 직무 수행·사직 처리와 하원의 신임 확인.",
+  "필리핀 대법원 재심 및 소토 부통령의 실제 업무.",
+  "구이린 정상회의 결과문과 태국·캄보디아 별도 회담 여부.",
+  "미얀마의 공세 중단 기간 이후 현장 상황과 인도적 접근.",
+  "DSI 수수료의 1월 시행과 캄보디아·말레이시아 결제 제한의 조정.",
+  "미국 301조 의견수렴 및 수출통제 집행 지침."
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "publisher": "Bernama",
+   "title": "King Decrees All Ministers, Deputy Ministers To Remain In Federal Government",
+   "date": "2026-12-24",
+   "url": "https://www.bernama.com/en/news.php?id=2651470",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "publisher": "Bernama",
+   "title": "PM Anwar Postpones Decision On Cabinet Lineup, To Wait For Clarification From BN Ministers, Deputy Ministers",
+   "date": "2026-12-22",
+   "url": "https://www.bernama.com/en/general/news.php?id=2650857",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "publisher": "The Star",
+   "title": "Umno: We have officially resigned, we are now in the opposition",
+   "date": "2026-12-24",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/24/umno-says-12-leaders-submitted-resignation-letters-insists-party-now-in-opposition",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "publisher": "Supreme Court of the Philippines",
+   "title": "Senior Associate Justice Leonen to Administer Oath of Office of Vice President Sotto",
+   "date": "2026-12-23",
+   "url": "https://sc.judiciary.gov.ph/senior-associate-justice-leonen-to-administer-oath-of-office-of-vice-president-sotto/",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "publisher": "Philippine News Agency",
+   "title": "Senate, House confirm Sotto as 16th Philippine vice president",
+   "date": "2026-12-23",
+   "url": "https://www.pna.gov.ph/article/senate-house-confirm-sotto-as-16th-philippine-vice-president",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "publisher": "Philippine News Agency",
+   "title": "VP Sotto eyes ‘consensus builder’ role under PBBM administration",
+   "date": "2026-12-24",
+   "url": "https://www.pna.gov.ph/article/vp-sotto-eyes-consensus-builder-role-under-pbbm-administration",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "publisher": "Cyber Security Agency of Singapore",
+   "title": "Open Letter from the Commissioner of Cybersecurity to Leaders of Organisations in Singapore on the Cyber Threat",
+   "date": "2026-12-23",
+   "url": "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "publisher": "NHG Health / Synapxe",
+   "title": "Cybersecurity Incident Involving Customer Relationship Management System",
+   "date": "2026-12-24",
+   "url": "https://www.synapxe.sg/media-releases/cybersecurity/cybersecurity-incident-involving-customer-relationship-management-system",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "publisher": "AKP",
+   "title": "National Bank of Cambodia Imposes Two-Week Emergency Limits on Digital Transfers",
+   "date": "2026-12-24",
+   "url": "https://akp.gov.kh/index.php/post/detail/390445",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "publisher": "Kampucheathmey Daily",
+   "title": "Cambodia Tightens Bank Transfers After Reported Cyberattacks",
+   "date": "2026-12-24",
+   "url": "https://en.kampucheathmey.com/national/1154126/",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "publisher": "PayNet",
+   "title": "Frequently Asked Questions: Temporary Precautionary Measures Safeguarding Digital Payments",
+   "date": "2026-12-21",
+   "url": "https://paynet.my/about-us/media-centre/press-release/faq-temporary-precautionary-measures-safeguarding-digital-payments.html",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "publisher": "Securities Commission Malaysia",
+   "title": "SC: Stay Vigilant, Observe Good Cybersecurity Practices",
+   "date": "2026-12-24",
+   "url": "https://www.sc.com.my/resources/media/media-release/sc-stay-vigilant-observe-good-cybersecurity-practices",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "publisher": "Myawady",
+   "title": "Government of the Republic of the Union of Myanmar Office of the Commander-in-Chief of Defence Services Statement on Temporary Ceasefire",
+   "date": "2026-12-23",
+   "url": "https://www.myawady.net.mm/government-republic-union-myanmar-office-commander-chief-defence-services-statement-temporary-3",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "publisher": "Al Jazeera",
+   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+   "date": "2026-12-23",
+   "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "publisher": "The Nation",
+   "title": "Anutin rules out early reopening of Thai-Cambodian border checkpoints",
+   "date": "2026-12-24",
+   "url": "https://www.nationthailand.com/news/politics/40075020",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "publisher": "AKP",
+   "title": "Cambodia Reaffirms Commitment to Peace Agreements in Border Talks with Thailand",
+   "date": "2026-12-25",
+   "url": "https://mail.akp.gov.kh/post/detail/390596",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "publisher": "Ministry of Foreign Affairs, China",
+   "title": "Li Qiang to Attend the Fifth Lancang-Mekong Cooperation Leaders’ Meeting",
+   "date": "2026-12-23",
+   "url": "https://www.mfa.gov.cn/mfa_eng/xw/wsrc/202612/t20261223_12084942.html",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "publisher": "Mahkamah Konstitusi RI",
+   "title": "Proyek Strategis Nasional Bukanlah Kewenangan Absolut, Harus Tunduk pada Konstitusi",
+   "date": "2026-12-22",
+   "url": "https://www.mkri.id/berita/proyek-strategis-nasional-bukanlah-kewenangan-absolut,-harus-tunduk-pada-konstitusi-26402",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "publisher": "Reuters / The Jakarta Post",
+   "title": "Indonesia imposes 0.5% additional fee on coal, CPO, nickel exports",
+   "date": "2026-12-22",
+   "url": "https://www.thejakartapost.com/business/2026/12/22/indonesia-imposes-05-additional-fee-on-coal-cpo-nickel-exports",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "publisher": "Reuters / The Jakarta Post",
+   "title": "Businesses seek review of newly set export verification fees",
+   "date": "2026-12-23",
+   "url": "https://www.thejakartapost.com/business/2026/12/23/businesses-seek-review-of-newly-set-export-verification-fees",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "publisher": "The Jakarta Post",
+   "title": "DSI prepares to launch NADI platform, service tariffs focusing on industry needs",
+   "date": "2026-12-23",
+   "url": "https://www.thejakartapost.com/business/2026/12/23/dsi-prepares-to-launch-nadi-platform-service-tariffs-focusing-on-industry-needs",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "publisher": "Federal Register / BIS",
+   "title": "Additions and Revisions to the Entity List",
+   "date": "2026-12-22",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "publisher": "Bank of Thailand",
+   "title": "Monetary Policy Committee’s Decision 6/2026",
+   "date": "2026-12-23",
+   "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261223-cFdhSu6i.html",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "publisher": "Bank Indonesia",
+   "title": "BI-Rate Raised 25 bps to 6.25%: Strengthening Stability, Supporting Economic Growth",
+   "date": "2026-12-16",
+   "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "publisher": "Bangko Sentral ng Pilipinas",
+   "title": "Monetary Board raises Target RRP Rate by 25 basis points",
+   "date": "2026-12-16",
+   "url": "https://www.bsp.gov.ph/SitePages/MediaAndResearch/MediaDisp.aspx?ItemId=8195",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "publisher": "Laotian Times",
+   "title": "Bank of Laos Cuts 7-Day Base Interest Rate to 6 Percent",
+   "date": "2026-12-22",
+   "url": "https://laotiantimes.com/2026/12/22/bank-of-laos-cuts-7-day-base-interest-rate-to-6-percent/",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "publisher": "Pelita Brunei / DEPS",
+   "title": "Jumlah perdagangan barangan catat peningkatan",
+   "date": "2026-12-24",
+   "url": "https://pelitabrunei.gov.bn/berita/nasional/jumlah-perdagangan-barangan-catat-peningkatan",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "publisher": "TATOLI",
+   "title": "Govt approves decree-law setting out rules for implementing 2027 General State Budget",
+   "date": "2026-12-23",
+   "url": "https://en.tatoli.tl/2026/12/23/govt-approves-decree-law-setting-out-rules-for-implementing-2027-general-state-budget/15/",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "publisher": "Viet Nam Government News",
+   "title": "Prime Minister Le Minh Hung hosts Wang Huning",
+   "date": "2026-12-21",
+   "url": "https://en.baochinhphu.vn/prime-minister-le-minh-hung-hosts-wang-huning-111261221142030671.htm",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "publisher": "Jennifer Yunjing Li and Harvey Neo / Fulcrum",
+   "title": "ASEAN’s Carbon Pricing Ambitions on Shaky Ground",
+   "date": "2026-12-22",
+   "url": "https://fulcrum.sg/article/commentaries/aseans-carbon-pricing-ambitions-on-shaky-ground/",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "publisher": "Elbinsar Purba / Fulcrum",
+   "title": "Turning Public Support into Tangible Progress in ASEAN Energy Cooperation",
+   "date": "2026-12-16",
+   "url": "https://fulcrum.sg/article/commentaries/turning-public-support-into-tangible-progress-in-asean-energy-cooperation/",
+   "text": null
+  },
+  {
+   "id": "S032",
+   "publisher": "Kampucheathmey Daily",
+   "title": "Cambodia Prepares UNESCO Nominations for Three Heritage Sites, Two Cultural Traditions",
+   "date": "2026-12-24",
+   "url": "https://en.kampucheathmey.com/national/1154114/",
+   "text": null
+  },
+  {
+   "id": "S033",
+   "publisher": "Hong Kong Monetary Authority",
+   "title": "Hong Kong Monetary Authority and Bank Indonesia hold high-level bilateral meeting and announce implementation of framework for promoting bilateral transactions in Indonesian Rupiah and offshore Chinese Renminbi",
+   "date": "2026-12-21",
+   "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-5/",
+   "text": null
+  },
+  {
+   "id": "S034",
+   "publisher": "Channel NewsAsia",
+   "title": "‘AI Commons’, economic integration among Singapore’s priorities as ASEAN chair: PM Wong",
+   "date": "2026-12-18",
+   "url": "https://www.channelnewsasia.com/singapore/singapore-canada-ai-commons-lawrence-wong-6724516",
+   "text": null
+  },
+  {
+   "id": "S035",
+   "publisher": "USTR / Federal Register",
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Vietnam Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "date": "2026-12-03",
+   "url": "https://www.govinfo.gov/app/details/FR-2026-12-03/2026-24545",
+   "text": null
+  },
+  {
+   "id": "S036",
+   "publisher": "USTR / Federal Register",
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Thailand Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "date": "2026-12-03",
+   "url": "https://www.govinfo.gov/app/details/FR-2026-12-03/2026-24554",
+   "text": null
+  }
+ ]
+}
