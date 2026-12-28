@@ -1,0 +1,879 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-29",
+ "weekday": "화",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-28 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "메콩 6개국은 제5차 Lancang–Mekong Cooperation(LMC) 정상회의에서 Guilin 선언을 포함한 9개 문서를 채택했다. 물관리·세관·농업·AI·인적교류가 한 묶음에 들어갔지만, 당장 달라진 것은 협력 의제와 후속기구의 숙제다. 운영예산과 국가별 시행표는 문서 밖에 남아 있다. [S002–S005]",
+  "연말의 숫자는 성격이 서로 달랐다. Indonesia의 광물·석탄 비세수입 Rp170.49조는 12월 15일까지의 징수 실적이고, Cambodia의 건설 US$6.326bn은 승인액이다. Viet Nam의 10% VAT 복귀는 1월 1일 발생할 법정 세율 변화다. 실적·승인·발효를 같은 경기지표로 읽지 않았다. [S009·S011·S012·S026]",
+  "Malaysia의 국왕은 현 연방정부의 지속과 소폭 개각을 확인했다. Anwar Ibrahim 총리는 29일 명단을 발표하겠다고 밝혔으나 이는 관찰 마감 뒤 일정이다. Singapore에서는 Maybank 침해의 고객·계좌·금액이 공개돼 단순 경보가 실제 피해사건으로 바뀌었다. [S013–S017]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "lmc-summit",
+   "issue": "LMC 2.0",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "정상 합의",
+   "delta": "9개 결과문서 채택",
+   "next_trigger": "담당기구·예산",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-lmc-water",
+   "issue": "Thailand 수질외교",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "양자 제안",
+   "delta": "33개 광산 보고서 전달",
+   "next_trigger": "공동조사 수락",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-minerba-revenue",
+   "issue": "Indonesia 비세수입",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "실적 발표",
+   "delta": "Rp170.49조 징수",
+   "next_trigger": "감사·산식",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-cabinet",
+   "issue": "Malaysia 내각",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "명단 대기",
+   "delta": "현 정부 유지·소폭 개각 동의",
+   "next_trigger": "29일 발표",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "sg-maybank-cyber",
+   "issue": "Singapore 금융보안",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "조사·보상",
+   "delta": "138개 계좌 S$227,000 피해",
+   "next_trigger": "MAS 후속",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-vat-digital",
+   "issue": "Viet Nam VAT",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "발효 예정",
+   "delta": "1월 1일 10% 복귀",
+   "next_trigger": "가격·신고",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "브루나이",
+   "title": null,
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "관찰 기간에 새 공식 결정은 확인되지 않았다. Cyber Security Brunei가 24일 공개한 중대사고 집계와 금융권 경계가 최신 기준선이다. 새 피해기관이나 추가 감독명령은 마감까지 나오지 않았다. [S028]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "사고별 피해범위 · 금융권 후속지침 · 추가 침해 공지"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부 매체는 2026년 승인된 건설사업 3,283건, 투자액 US$6.326bn, 관련 일자리 24만8천 개를 집계했다. 승인액과 실제 집행·고용은 다르다. LMC의 세관·농업·수자원 문서는 Cambodia의 대중국 교역과 국경 운영에 후속과제를 남겼다. [S002·S025·S026]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "사업별 착공액 · 세관 시범사업 · 수자원 담당기관"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "인도네시아",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-minerba-revenue"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Prabowo Subianto 대통령은 광물·석탄 부문 비세수입이 12월 15일까지 Rp170.49조라고 밝혔다. 정부 목표 Rp133.93조의 127.29%이며 전년 동기보다 35.06% 늘었다. 수치는 징수 실적이지만 부패 적발액이나 산업 수익성과 같지 않다. [S011·S012]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "연말 확정치 · 기업별 체납·추징 · 2027 목표와 세율"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "라오스",
+   "title": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "라오스는 Guilin 선언과 8개 부속문서의 당사국이 됐다. 철도·통관·수자원 협력은 기존 중국–라오스 연결망을 활용할 여지가 있지만, 이번 채택만으로 신규 차관이나 공사가 승인된 것은 아니다. [S002–S004·S024]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "국가별 이행계획 · 철도 통관사업 · 수자원 자료공유"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "말레이시아",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-cabinet"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Sultan Ibrahim 국왕은 현 연방정부가 총리의 의회 해산 조언 때까지 유지된다고 확인하고 소폭 개각에 동의했다. 장관·부장관은 업무에 복귀했다. Anwar 총리는 29일 Ipoh에서 명단을 내겠다고 예고했으나, 인선과 직무변경은 실제 발표 뒤 확정된다. [S013–S016]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "개각 명단·관보 · BN·GPS·GRS 인선 · 부처 권한 변경"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "mm-peace-process"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "군부는 28~30일 9개 주·지역 예비 평화회의를 시작한다고 발표했다. Kayah 준비회의 자료에는 일부 지역 정당·단체 참석이 보이지만 전체 참가명단과 발언권은 공개되지 않았다. 2027년 2월 중앙회의의 대표성을 미리 확정하기 어렵다. [S020–S022]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "지역별 참가명단 · 의제 제안권 · 현장 교전·구호 접근"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "ph-nbi-subpoenas"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국가수사국(NBI)은 Marcos 대통령의 건강을 둘러싼 허위 주장 혐의로 6명의 영상 제작자에게 소환장을 보냈다. 출석일은 2027년 1월 5일이다. 소환은 조사 단계이며 기소나 법원 판단이 아니다. 보도된 건강 주장은 독립적으로 확인되지 않았다. [S018·S019]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "1월 5일 출석 · 적용 법조항·기소 여부 · 플랫폼 자료보존"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "sg-maybank-cyber"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Maybank Singapore는 12월 24일 탐지한 사이버 침해로 고객 1,160명이 영향을 받았고, 138개 계좌에서 모두 S$227,000의 무단이체가 발생했다고 밝혔다. 은행은 보상을 약속하고 MAS·CSA·경찰과 조사 중이다. 공격경로와 통제 실패는 아직 공개되지 않았다. [S017]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "고객 보상 완료율 · 침해 원인 · MAS 감독조치"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "th-lmc-water"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Anutin Charnvirakul 총리는 LMC 공동의장으로 9개 문서 채택을 이끌고 중국에 Kok·Sai 강 유역 33개 광산 보고서를 전달했다. 공동 수질검사와 공동실험실은 태국의 제안이다. 중국·미얀마의 조사 수락이나 광산별 책임 확정은 아니다. [S004–S007]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "공동조사 합의 · 33개 광산별 소유·구매자 · 수질 시료 공개"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "동티모르",
+   "title": null,
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "관찰 기간에 새 공식 결정은 확인되지 않았다. 12월 4일 의결된 2027년 국가예산 US$2.568bn은 1월 집행을 앞둔 상태다. ASEAN 관련 배정액도 예산이지 지출 실적이 아니다. [S027]"
+    },
+    {
+     "label": "다음 확인점",
+     "text": "1월 집행지침 · 분기별 집행률 · ASEAN 관련 조달"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-vat-digital"
+   ],
+   "paragraphs": [
+    {
+     "label": "1층 · 국정·법제",
+     "text": "국회 결의에 따라 2025년 7월부터 이어진 2%포인트 VAT 감면이 12월 31일 끝나고, 대부분의 대상 품목은 2027년 1월 1일부터 10%로 돌아간다. 세율 복귀는 확정된 법적 변화다. 기업의 가격표·세금계산서 전환과 감면 제외품목은 시행문서로 다시 확인해야 한다. [S009]"
+    },
+    {
+     "label": "2층 · 산업·디지털",
+     "text": "정부 포럼은 2021~2025년 국가 과학기술·혁신 과제 가운데 기업 참여가 약 12%였다고 집계하고, 2030년 디지털경제의 GDP 비중 약 30%를 목표로 제시했다. 전자는 과거 참여 실적, 후자는 정책 목표다. 기업 발주·공동연구비와 상용화 매출이 연결되는지는 별도 자료가 필요하다. [S010]"
+    },
+    {
+     "label": "3층 · 대외경제",
+     "text": "Le Minh Hung 총리는 Li Qiang과 첫 대면 정상급 회담을 열어 표준궤 철도, 스마트 국경게이트, 2027년 중국시장 수출촉진, APEC 협력을 논의했다. Viet Nam은 차기 LMC 공동의장을 맡는다. 협의·추진 의향과 사업자 선정·금융약정·착공은 아직 같은 단계가 아니다. [S002·S003·S008]"
+    },
+    {
+     "label": "4층 · 사회·안보",
+     "text": "VAT 복귀는 가계가격과 영세사업자의 전산·신고 전환에 바로 닿는다. 디지털기업 육성은 국가 데이터·사이버보안 규칙과 병행돼야 하지만, 28일 포럼은 새 규제의 발효를 선언한 자리가 아니었다. 후속 확인점은 세무당국 안내, 품목별 가격 전가, 기업 참여 과제의 공개 목록이다. [S009·S010]"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "인도네시아 3단 Deep Dive",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-minerba-revenue"
+   ],
+   "paragraphs": [
+    {
+     "label": "정치·제도",
+     "text": "정부는 2027년 1월 1일부터 석탄·원유 팜유·페로알로이 수출계약과 세관신고 초안을 PT Danantara Sumberdaya Indonesia(DSI)의 NADI에서 먼저 대조하도록 했다. DSI는 당분간 구매자가 아니라 문서 검증의 단일 중개자다. 기존 국내공급의무는 수출기업 책임으로 남는다. 통관 전에 국영기업 자회사의 검증을 거치게 한 제도 변화이며, 실제 선적 지연과 오류 정정률은 가동 뒤 확인해야 한다. [S029·S030]"
+    },
+    {
+     "label": "정치경제",
+     "text": "DSI가 예고한 요금은 계약 건당 Rp250만과 수출신고 FOB 금액의 0.5%다. 12월 31일까지 시험기간에는 두 요금을 받지 않았고, 20일 기준 수출기업 337곳과 통관대행업체 36곳이 등록했다. DSI는 수입을 검증·교육·인증 지원에 쓰겠다고 밝혔지만 배분표와 성과지표는 공개되지 않았다. 한편 정부가 11월 제시한 PSN 기준선은 226개 사업·26개 프로그램, 잠재 투자 Rp7,051.9조다. DSI 요금과 PSN·자원 하류화는 모두 산업정책 수단이지만 동일 재원이나 단일 사업으로 묶을 근거는 없다. [S030·S031]"
+    },
+    {
+     "label": "지역 파급·후속 확인",
+     "text": "China는 Indonesia의 최대 교역상대국이자 주요 투자국이다. 2026년 1~9월 양국 교역은 US$132.13bn, Indonesia의 대중 수출은 US$55.47bn, 수입은 US$76.67bn이었다. 같은 기간 양국 통화 직거래는 US$43.89bn 상당으로 늘었다. DSI가 검증하는 석탄·팜유·페로알로이는 이 관계의 일부지만, 새 수수료가 교역량이나 지역 영향력에 미칠 방향은 아직 측정할 수 없다. 1월에는 실제 처리시간, 기업 규모별 비용, 요금수입 공개, PSN별 착공·민간자금, 대중 수출가격과 통화결제 비중을 따로 본다. [S032·S033]"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "말레이시아 3단 Deep Dive",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-cabinet"
+   ],
+   "paragraphs": [
+    {
+     "label": "정치·제도",
+     "text": "Sultan Ibrahim 국왕은 현 연방정부의 지속과 소폭 개각에 동의했고, GPS는 정부 지지를 재확인했다. GPS는 추가 연방 장관직을 제안받으면 수용할 수 있다고 했지만 27일 현재 공식 제안은 없었다. GRS도 22일 Anwar 정부의 임기 완주를 지지했다. BN·UMNO의 정부 참여를 둘러싼 최근 혼선이 사라졌다고 단정할 수 없으며, 실제 의회 기반은 개각 명단과 신임투표·의원별 지지에서 확인해야 한다. [S013–S016·S034–S036]"
+    },
+    {
+     "label": "정치경제",
+     "text": "GPS와 GRS의 연방정치상 비중은 장관 수만이 아니라 Sabah·Sarawak의 재정·규제 권한 협상과 연결된다. 2027 예산안의 연방 배정은 Sabah RM18.7bn, Sarawak RM16.2bn이며 특별교부금의 최신 잠정액은 RM1.5bn이다. 예산 배정과 실제 지출, 잠정 교부금과 헌법 제112D조의 장기 산식은 서로 다른 단계다. 29일 개각에서 경제·재정·지방개발 부처의 지휘선이 바뀌면 기존 사업의 승인·집행 일정부터 달라질 수 있다. [S037·S038]"
+    },
+    {
+     "label": "지역 파급·후속 확인",
+     "text": "연방정부와 Sabah·Sarawak은 MA63에 따른 하원의석 비중 확대에 원칙적으로 합의했지만, 선거구 조정과 법률 개정은 끝나지 않았다. Sarawak 특별교부금의 장기 산식도 재무부와 MA63 기술위원회 협상 중이다. 다음 판단 기준은 29일 개각의 GPS·GRS·UMNO 배치, 의회 다수의 실제 확인, 제112D조 산식 문서, 연방 배정액의 분기 집행, 전력·항만 등 이양 사안의 시행명령이다. 합의 발표와 주정부가 행사할 수 있는 권한을 구분해 추적한다. [S034–S038]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN·대외관계",
+   "title": null,
+   "countries": [],
+   "issue_ids": [
+    "lmc-summit"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "LMC는 China와 Mekong 5개국의 소지역 협력체이며 ASEAN 전체의 의결기구가 아니다. 이번 9개 문서 가운데 스마트 세관, Single Window, AEO 상호인정과 디지털경제 대화 제안은 ASEAN의 기존 통관·디지털 논의와 맞닿는다. 그렇더라도 LMC 문서가 ASEAN 규칙을 자동으로 바꾸지는 않는다. [S002–S005]"
+    },
+    {
+     "label": null,
+     "text": "Singapore가 2027년 ASEAN 국방장관회의 의장국을 맡는다는 분석도 ISEAS 목록에 포함됐지만, 당일 새 공식 결정은 없었다. 대화 보존·국방협력 확대는 연구자 분석과 공식 의장국 의제를 분리해 후속 확인한다. [S001]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": "피해사건과 협력 제안의 증거단계",
+   "countries": [
+    "SG",
+    "VN"
+   ],
+   "issue_ids": [
+    "sg-maybank-cyber",
+    "lmc-summit"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Maybank 사건은 예방 경보가 아니라 실제 고객피해가 확인된 금융 침해다. 고객 1,160명 중 138개 계좌에서 무단이체가 발견됐고 은행은 보상을 약속했다. 계좌 수와 고객 수, 피해액을 구분했다. [S017]"
+    },
+    {
+     "label": null,
+     "text": "LMC Guilin 선언은 디지털경제 장관 대화를 ‘추가 논의를 거쳐 모색’한다고 적었다. 이는 회의체 설치나 예산 확정이 아니다. 스마트 세관·Single Window도 국가별 시스템 연계와 자료보호 규칙이 뒤따라야 한다. [S003·S004]"
+    },
+    {
+     "label": null,
+     "text": "Viet Nam의 디지털경제 30% 목표와 기업 참여 12% 실적은 서로 다른 기간과 분모다. 정책 성과는 기업 연구과제 비중, 조달액, 상용화 매출, 데이터센터 전력과 인력으로 나눠 봐야 한다. [S010]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "화요일 경제 포커스 · 투자·산업정책의 증거단계",
+   "title": "승인·발효·징수실적을 구분한 연말 수치",
+   "countries": [
+    "ID",
+    "KH",
+    "VN"
+   ],
+   "issue_ids": [
+    "id-minerba-revenue",
+    "vn-vat-digital"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Indonesia의 Rp170.49조는 12월 15일까지 광물·석탄 부문에서 실제 걷힌 비세수입이다. 목표 초과분을 곧바로 생산량 증가나 부패 척결 성과로 돌릴 수는 없다. 가격, 로열티율, 환율, 체납 회수의 기여도를 세입 결산에서 분해해야 한다. [S011·S012]"
+    },
+    {
+     "label": null,
+     "text": "Cambodia의 US$6.326bn은 승인된 건설사업 가치다. 투자 집행액·분양·고용과 같은 결과 지표가 아니다. 연말 실적표에서는 승인액을 파이프라인으로, 착공과 자금지출을 운영으로, 완공·고용을 결과로 분리해야 한다. [S026]"
+    },
+    {
+     "label": null,
+     "text": "Viet Nam VAT는 1월 1일 실제 세율이 바뀌는 정책이다. 기업은 세금계산서와 가격표를 즉시 조정해야 하지만 가계물가 전가는 경쟁·재고·품목별 세율에 따라 달라진다. Indonesia의 세입 실적이나 Cambodia 승인액과 한 줄의 ‘경기 호조’로 묶지 않았다. [S009]"
+    },
+    {
+     "label": null,
+     "text": "Malaysia의 개각은 산업정책 자체를 바꾸는 결정이 아니다. 다만 경제·투자·디지털 관련 포트폴리오가 이동하면 이미 승인된 사업의 서명권과 후속 규정 일정이 달라질 수 있다. 29일 명단 뒤에는 인물보다 부처 기능의 이관 여부와 관보상 발효일을 먼저 확인한다. [S013–S016]"
+    }
+   ]
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "문서가 늘어난 LMC 2.0, 실행은 어디서 갈리는가",
+   "countries": [
+    "KH",
+    "LA",
+    "MM",
+    "TH",
+    "VN"
+   ],
+   "issue_ids": [
+    "lmc-summit"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "제5차 Lancang–Mekong Cooperation 정상회의는 Guilin 선언과 8개 부속문서를 채택했다. 10주년을 맞은 협력체는 수자원과 농업뿐 아니라 스마트 세관, AI, 교육·관광, 사이버 사기까지 의제를 넓혔다. 결과물이 많다는 사실보다 중요한 질문은 이 문서들이 어느 국내기관의 예산과 권한으로 움직이느냐다. [S002–S005]"
+    },
+    {
+     "label": null,
+     "text": "LMC는 2016년 출범 뒤 정상회의·외교장관회의와 분야별 작업반을 쌓아왔다. China의 상류 수문자료와 Mekong 5개국의 농업·인프라 수요가 결합된 구조다. 이번 선언은 2026년 11월 Hanoi에서 수문정보 공유 양해각서가 체결됐다고 적었다. 합의의 존재와 자료의 빈도·정확성·공개범위는 다른 문제다. 홍수·가뭄 때 어느 기관이 어느 시간 단위로 데이터를 내는지가 협력의 체감도를 좌우한다. [S003]"
+    },
+    {
+     "label": null,
+     "text": "통관 분야는 비교적 경로가 선명하다. 문서는 Single Window, 수출입안전관리 우수업체(AEO), 스마트 세관을 언급한다. 전자문서가 실제 국경 통과시간을 줄이려면 품목코드, 원산지 증명, 검역, 개인정보와 기업기밀의 처리규칙이 맞아야 한다. 시스템 연결 선언만으로는 서류 중복이나 비공식 비용이 사라지지 않는다. China–ASEAN FTA 3.0이 12월 1일 발효됐다는 선언문 문구도 국가별 세관 적용과 기업 이용률로 검증해야 한다. [S003·S004]"
+    },
+    {
+     "label": null,
+     "text": "수질오염은 제도적 빈틈을 더 적나라하게 드러낸다. Thailand는 Kok·Sai 강 유역 33개 광산 보고서를 China에 전달하고 공동 수질검사와 공동실험실을 제안했다. 국내 조사에서 비소가 표층수 기준의 최대 13.1배로 보고됐지만, 광산별 배출과 하류 시료 사이의 인과가 모두 확정된 것은 아니다. 광산지역의 통제권도 Myanmar 중앙정부, 지역당국, 무장조직으로 나뉜다. LMC가 조사 접근권과 시료관리 절차를 만들 수 있는지가 선언의 첫 실험이 된다. [S005–S007·S023]"
+    },
+    {
+     "label": null,
+     "text": "농업과 식품안전 문서는 교역 확대와 검역을 함께 다룬다. Mekong 국가의 과일·곡물·축산물이 China 시장에 더 빨리 들어가려면 검사기관 인정, 잔류물질 기준, 냉장물류와 통관창구가 연결돼야 한다. 협력문서는 이 방향을 확인했지만 품목별 허용 목록과 검사기간은 국내 당국의 후속 고시에 달려 있다. 수출액이 늘더라도 소농의 인증비용과 계약조건이 개선되는지는 별도로 봐야 한다. [S002–S004]"
+    },
+    {
+     "label": null,
+     "text": "사이버 사기 대응도 비슷하다. 정상들은 범죄정보 공유와 법집행 협력을 약속했지만, 피해자 구제·자금동결·용의자 인도는 각국 형사법과 은행규정에 의존한다. 수사기관 간 연락망이 생겨도 데이터의 증거능력과 인권보호 기준이 맞지 않으면 사건은 국경에서 멈춘다. 압수·송환 건수만으로 성과를 측정하면 사기단지의 이동과 피해자의 강제노동 문제를 놓칠 수 있다. [S003–S005]"
+    },
+    {
+     "label": null,
+     "text": "AI와 디지털경제는 가장 새로운 의제지만 가장 느슨하다. Guilin 선언은 디지털경제 장관 대화를 추가 논의 뒤 모색한다고 적었다. 이미 설치된 회의체나 합의된 규칙이 아니다. 국가별 데이터 국외이전, 클라우드 보안, 경쟁정책이 다른 상황에서 공동사업은 우선 교육·시범조달·세관처럼 범위가 좁은 분야부터 나올 가능성이 크다. 이 문장을 광역 데이터시장 출범으로 읽을 근거는 없다. [S003·S004]"
+    },
+    {
+     "label": null,
+     "text": "회원국 사이의 자원과 협상력도 같지 않다. China는 금융·시장·상류 수문자료를 함께 제공할 수 있고, Mekong 5개국은 각각 철도·전력·농업·관광에서 다른 우선순위를 가진다. 이 비대칭은 사업을 빠르게 만들 수 있지만, 조건과 성과 공개가 약하면 어느 국가의 국내계획이 LMC 이름으로 포장됐는지 가리기 어렵다. 공동사업 목록에는 자금 출처, 차관·보조금 구분, 조달주체와 환경·사회영향평가를 붙여야 한다. [S002·S003]"
+    },
+    {
+     "label": null,
+     "text": "의장국 이양도 실행력을 가른다. Thailand가 제안한 깨끗한 물과 경제 회복력 의제가 Viet Nam의 차기 공동의장 기간에 살아남으려면 후속 작업반과 국가 담당부처가 정해져야 한다. Viet Nam은 표준궤 철도·스마트 국경게이트와 2027년 중국시장 수출촉진을 양자 의제로도 올렸다. 소지역 의제와 양자 프로젝트가 겹칠 때 조달·부채·환경평가를 어느 틀에서 공개할지 확인할 필요가 있다. [S002·S003·S008]"
+    },
+    {
+     "label": null,
+     "text": "다음 판단 기준은 문서 수가 아니다. 2027년 상반기까지 공개되는 담당기관, 예산, 시범지역, 자료공유 주기, 국경 통과시간, 공동 수질검사와 피해구제 절차를 봐야 한다. LMC가 ASEAN을 대체하는지 묻기보다, ASEAN이 다루기 어려운 국경현안을 좁은 회원구성으로 얼마나 투명하게 처리하는지가 더 구체적인 연구 질문이다. [S002–S005]"
+    },
+    {
+     "label": null,
+     "text": "실행표는 분야마다 달라야 한다. 수문자료는 공개 지점·갱신주기·경보 선행시간, 세관은 평균 통과시간과 전자서류 재제출률, 농업은 허용 품목과 검사기간, 사기 대응은 동결자금·피해환급·피해자 보호로 측정할 수 있다. 이 지표를 국가별로 같은 정의로 공개하지 않으면 공동성명은 늘어도 성과를 비교하기 어렵다. 2027년 첫 고위급회의가 이런 운영자료를 요구하는지가 LMC 2.0의 방향을 가를 것이다. [S002–S005]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "Research Signal",
+   "title": "소지역 협력의 실행력을 측정하는 단위",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "lmc-summit",
+    "th-lmc-water"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "LMC의 실행력을 문서 채택 건수로 코딩하기보다 분야별 담당기관·예산·시범사업·공개데이터·확인된 결과로 나눌 필요가 있다. 스마트 세관은 국경 통과시간, 수자원은 자료주기와 공동시료, 사기 대응은 자금동결·피해구제로 측정할 수 있다. [S002–S005]"
+    },
+    {
+     "label": null,
+     "text": "Thailand의 오염 대응은 위성·수질자료, 광산 소유·구매망, 현장 통제권이 만나는 사례다. 광산 위치와 오염 인과, 중국 자본 연계, 법적 책임을 각각 다른 증거단계로 기록해야 한다. [S006·S007·S023]"
+    }
+   ]
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "2026-12-30",
+     "text": "미얀마 · 9개 주·지역 예비 평화회의 종료 예정",
+     "note": "군부 발표"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "베트남 · 대상 품목 VAT 10% 복귀",
+     "note": "법정 발효"
+    },
+    {
+     "date": "2027-01-05",
+     "text": "필리핀 · NBI 소환 대상 6명 출석 예정",
+     "note": "조사 단계"
+    },
+    {
+     "date": "2027-02-05~09",
+     "text": "미얀마 · Union Peace Conference",
+     "note": "군부 발표"
+    }
+   ],
+   "status": "예정 일정"
+  }
+ ],
+ "bottom_line": [
+  "LMC의 평가는 담당기관·예산·공동 수질조사에서 갈린다. Malaysia는 29일 개각 명단, Singapore는 Maybank 침해 원인과 보상, Indonesia는 연말 세입 결산의 가격·징수 요인을 확인해야 한다."
+ ],
+ "watch_next": [
+  "LMC 담당기관·예산",
+  "Thailand–China 공동 수질조사",
+  "Malaysia 개각 명단",
+  "Maybank 보상·원인",
+  "Indonesia 연말 세입 결산"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "Daily News on Southeast Asia – 28 December 2026",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-28",
+   "url": "https://iseas.edu.sg/library/blog/daily-news-alerts/261228",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "title": "List of Outcomes of the Fifth Lancang-Mekong Cooperation Leaders’ Meeting",
+   "publisher": "Ministry of Foreign Affairs of China",
+   "date": "2026-12-28",
+   "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261228_12087557.html",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "title": "Guilin Declaration of the Fifth Lancang-Mekong Cooperation Leaders’ Meeting",
+   "publisher": "Ministry of Foreign Affairs of China",
+   "date": "2026-12-28",
+   "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261228_12087430.html",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "title": "MLC 2.0 leaders adopt nine documents",
+   "publisher": "Royal Thai Government",
+   "date": "2026-12-28",
+   "url": "https://www.thaigov.go.th/th/news/172668",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "title": "Thailand proposes clean water, anti-scam and economic resilience initiatives",
+   "publisher": "Royal Thai Government",
+   "date": "2026-12-28",
+   "url": "https://www.thaigov.go.th/th/news/172667",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "title": "Government traces cross-border pollution and mining supply chains",
+   "publisher": "Royal Thai Government",
+   "date": "2026-12-28",
+   "url": "https://www.thaigov.go.th/th/news/172150",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "title": "Anutin hands Li Qiang report on 33 mines linked to river pollution",
+   "publisher": "Nation Thailand",
+   "date": "2026-12-28",
+   "url": "https://www.nationthailand.com/news/asean/40075174",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "title": "PM Le Minh Hung holds first in-person summit meeting with Chinese Premier Li Qiang",
+   "publisher": "Government of Viet Nam",
+   "date": "2026-12-28",
+   "url": "https://en.baochinhphu.vn/pm-le-minh-hung-holds-first-in-person-summit-meeting-with-chinese-premier-li-qiang-in-guangxi-111261228194403603.htm",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "title": "Viet Nam to resume 10% VAT rate from January 1, 2027",
+   "publisher": "Government of Viet Nam",
+   "date": "2026-12-28",
+   "url": "https://en.baochinhphu.vn/viet-nam-to-resume-10-vat-rate-from-january-1-2027-111261228154027774.htm",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "title": "Digital technology enterprises urged to lead national development",
+   "publisher": "Government of Viet Nam",
+   "date": "2026-12-28",
+   "url": "https://baochinhphu.vn/doanh-nghiep-cong-nghe-so-phai-tro-thanh-luc-luong-tien-phong-kien-tao-tuong-lai-dat-nuoc-102261228112053601.htm",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "title": "Prabowo says mineral, coal revenue tops target",
+   "publisher": "ANTARA",
+   "date": "2026-12-28",
+   "url": "https://en.antaranews.com/news/451778/prabowo-says-mineral-coal-revenue-tops-target-vows-graft-crackdown",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "title": "Mineral and coal non-tax revenue reaches Rp170.49 trillion",
+   "publisher": "CNBC Indonesia",
+   "date": "2026-12-28",
+   "url": "https://www.cnbcindonesia.com/news/20261228163207-4-797824/prabowo-dapat-laporan-dari-bahlil-setoran-batu-bara-cs-lewati-target",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "title": "King says federal government status quo remains, consents to minor reshuffle",
+   "publisher": "Bernama",
+   "date": "2026-12-28",
+   "url": "https://www.bernama.com/en/news.php?id=2652591",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "title": "Anwar to announce minor Cabinet reshuffle on December 29",
+   "publisher": "Bernama",
+   "date": "2026-12-28",
+   "url": "https://www.bernama.com/en/general/news.php?id=2652661",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "title": "Status quo kerajaan Persekutuan kekal, Agong beri amaran tolak lobi politik",
+   "publisher": "Malaysiakini Bahasa Melayu",
+   "date": "2026-12-28",
+   "url": "https://www.malaysiakini.com/news/917306-status-quo-kerajaan-persekutuan-kekal-agong-beri-amaran-tolak-lobi-politik",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "title": "Anwar to announce minor Cabinet reshuffle in Ipoh",
+   "publisher": "The Edge Malaysia",
+   "date": "2026-12-28",
+   "url": "https://theedgemalaysia.com/node/831169",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "title": "Maybank cyber breach affected 1,160 customers",
+   "publisher": "Channel NewsAsia",
+   "date": "2026-12-28",
+   "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "title": "NBI to subpoena six vloggers over false claims on Marcos health",
+   "publisher": "ABS-CBN News",
+   "date": "2026-12-28",
+   "url": "https://www.abs-cbn.com/news/nation/2026/12/28/nbi-to-subpoena-6-vloggers-over-fake-news-on-marcos-health-1441",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "title": "Six vloggers subpoenaed over alleged false health claims",
+   "publisher": "GMA News",
+   "date": "2026-12-28",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1013946/6-vloggers-subpoenaed-over-alleged-fake-news-about-marcos-health-nbi/story/",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "title": "Peace conference preliminary meetings scheduled for nine states and regions",
+   "publisher": "Myanmar Digital News",
+   "date": "2026-12-24",
+   "url": "https://mdn.gov.mm/en/52/2026-12-24t1026220630",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "title": "Kayah preparations for regional peace conference",
+   "publisher": "Myanmar Digital News",
+   "date": "2026-12-28",
+   "url": "https://mdn.gov.mm/index.php/en/52/2026-12-28t1154280630",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "title": "Military plans peace talks as fighting continues",
+   "publisher": "Myanmar Peace Monitor",
+   "date": "2026-12-27",
+   "url": "https://mmpeacemonitor.org/en/en-news/myanmar-military-plans-peace-talks-as-fighting-continues-in-arakan/",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "title": "Thailand turns to military channels to tackle Kok River pollution",
+   "publisher": "Khaosod English",
+   "date": "2026-12-15",
+   "url": "https://www.khaosodenglish.com/news/2026/12/15/thailand-turns-to-military-channels-to-tackle-kok-river-pollution/",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "title": "Lao Prime Minister attends fifth LMC leaders’ meeting",
+   "publisher": "Lao News Agency",
+   "date": "2026-12-28",
+   "url": "https://kpl.gov.la/EN/detail.aspx?id=112572",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "title": "Cambodia joins fifth LMC leaders’ meeting",
+   "publisher": "Agence Kampuchea Presse",
+   "date": "2026-12-28",
+   "url": "https://www.akp.gov.kh/post/detail/390696",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "title": "Cambodia reports 2026 construction approvals",
+   "publisher": "Agence Kampuchea Presse",
+   "date": "2026-12-28",
+   "url": "https://www.akp.gov.kh/",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "title": "National Parliament approves 2027 General State Budget",
+   "publisher": "Government of Timor-Leste",
+   "date": "2026-12-04",
+   "url": "https://timor-leste.gov.tl/?lang=en&p=54491",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "title": "Major cyber incident update and national risk guidance",
+   "publisher": "Cyber Security Brunei",
+   "date": "2026-12-24",
+   "url": "https://www.csb.gov.bn/",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "title": "Indonesia's Danantara unit to vet coal, palm oil exports from 2027",
+   "publisher": "ANTARA",
+   "date": "2026-12-22",
+   "url": "https://en.antaranews.com/news/451085/indonesias-danantara-unit-to-vet-coal-palm-oil-exports-from-2027",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "title": "Expert urges DSI disclosure of funds collected through NADI",
+   "publisher": "ANTARA",
+   "date": "2026-12-28",
+   "url": "https://www.antaranews.com/berita/5939915/pakar-mendukung-dsi-buka-besaran-dana-terkumpul-melalui-nadi",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "title": "PSN and special economic zones as investment instruments",
+   "publisher": "Coordinating Ministry for Economic Affairs of Indonesia",
+   "date": "2026-11-17",
+   "url": "https://www.ekon.go.id/publikasi/detail/7229/kemenko-perekonomian-perluas-wawasan-mahasiswa-unair-mengenai-strategi-pembangunan-ekonomi-dan-tantangan-global",
+   "text": null
+  },
+  {
+   "id": "S032",
+   "title": "Prabowo–Xi meeting strengthens Indonesia–China economic relations",
+   "publisher": "Ministry of Trade of Indonesia",
+   "date": "2026-11-20",
+   "url": "https://www.kemendag.go.id/berita/pojok-media/mendag-pertemuan-prabowo-xi-perkuat-hubungan-ekonomi-ri-china",
+   "text": null
+  },
+  {
+   "id": "S033",
+   "title": "RMB clearing bank strengthens Indonesia's economic resilience",
+   "publisher": "Bank Indonesia",
+   "date": "2026-12-16",
+   "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824726.aspx",
+   "text": null
+  },
+  {
+   "id": "S034",
+   "title": "GPS willing to take more ministerial posts, no offer yet",
+   "publisher": "Malaysiakini",
+   "date": "2026-12-27",
+   "url": "https://www.malaysiakini.com/news/917259-gps-willing-to-take-more-ministerial-posts-no-offer-yet",
+   "text": null
+  },
+  {
+   "id": "S035",
+   "title": "GPS yet to discuss preparing for GE16",
+   "publisher": "The Edge Malaysia",
+   "date": "2026-12-28",
+   "url": "https://theedgemalaysia.com/node/831189",
+   "text": null
+  },
+  {
+   "id": "S036",
+   "title": "Sabah backs Anwar, wants the MA63 agenda fulfilled",
+   "publisher": "Daily Express Malaysia",
+   "date": "2026-12-22",
+   "url": "https://www.dailyexpress.com.my/news/293662/sabah-backs-anwar-wants-the-ma63-agenda-fulfilled",
+   "text": null
+  },
+  {
+   "id": "S037",
+   "title": "Dewan Rakyat Hansard on MA63 representation and Article 112D grant formula",
+   "publisher": "Parliament of Malaysia",
+   "date": "2026-11-18",
+   "url": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-18",
+   "text": null
+  },
+  {
+   "id": "S038",
+   "title": "Sarawak receives RM16.2 billion allocation under Budget 2027",
+   "publisher": "Unit Komunikasi Awam Sarawak",
+   "date": "2026-10-09",
+   "url": "https://ukas.sarawak.gov.my/web/subpage/news_view/50361",
+   "text": null
+  }
+ ]
+}
