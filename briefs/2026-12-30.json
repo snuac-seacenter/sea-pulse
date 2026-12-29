@@ -1,0 +1,769 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-30",
+ "weekday": "수",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-29 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "Malaysia의 29일 개각은 연정 해체보다 인사권 재배치에 가까웠다. Ahmad Zahid Hamidi는 부총리직에서 물러났고, Anwar Ibrahim 총리는 그에게 총리실 장관직을 제안했다. 제안 수락 여부와 UMNO 장관들의 잔류 선택은 31일 이후에 드러난다. GPS 인사는 확대됐고, GRS는 정부 임기 완주 지지를 유지했다. [S002–S008]",
+  "Indonesia에서는 국회의 선거법안 초안 작업과 헌법재판소의 군사재판법 개정 명령이 같은 날 진행됐다. 둘 다 법제 변화를 예고하지만 단계는 다르다. 선거법안은 아직 국회 발의 전 초안이고, 군사재판 판결은 2년 시한을 둔 구속력 있는 헌법재판소 명령이다. [S012·S013]",
+  "Thailand 대법원은 상원의원 선거 사건의 본안 심리를 시작하며 현직 25명의 직무를 정지했다. Singapore 검찰은 Nvidia 칩 서버 576대와 관련해 Megaspeed를 기소했다. 두 사안 모두 법원 절차가 시작됐을 뿐, 선거 조작이나 불법 최종사용이 확정된 것은 아니다. [S019·S020]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "my-cabinet-ma63",
+   "issue": "Malaysia 내각",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "개각 발표",
+   "delta": "Zahid 부총리 해제·Fadillah 단독 DPM",
+   "next_trigger": "31일 장관 선택",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "id-military-justice",
+   "issue": "Indonesia 군사사법",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "헌재 판결",
+   "delta": "군사재판법 2년 내 개정 명령",
+   "next_trigger": "입법안·관할",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-senate-case",
+   "issue": "Thailand 상원",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "본안 전 단계",
+   "delta": "77명 사건 수리·25명 직무정지",
+   "next_trigger": "1월 18일",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "sg-megaspeed",
+   "issue": "Singapore 칩 통제",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "기소",
+   "delta": "Megaspeed 기소·서버 576대 특정",
+   "next_trigger": "증거개시·심리",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "la-minimum-wage",
+   "issue": "Laos 임금",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "발효 예정",
+   "delta": "월 최저 3.4m kip",
+   "next_trigger": "1월 1일",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "lmc-summit",
+   "issue": "Mekong 협력",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "정상합의",
+   "delta": "Viet Nam 차기 공동의장",
+   "next_trigger": "부처별 이행계획",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "브루나이",
+   "title": null,
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [
+    "bn-cyber"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Cyber Security Brunei는 국가 위협태세를 4단계 ‘높음’으로 올리고 10~12월 주요 사고 14건을 집계했다. 이 가운데 11건은 정보유출, 1건은 랜섬웨어, 1건은 침입이며 1건은 조사 중이다. 중앙은행은 은행과 결제사업자에 연말 거래량 대응과 이상거래 감시를 강화하라고 요구했다. 공개 수치는 신고된 주요 사고의 구성이지 모든 침해의 발생률은 아니다. [S031·S032]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [
+    "kh-th-ceasefire"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "China·Cambodia·Thailand 외교장관은 Guilin에서 휴전 공고화, 지뢰 제거와 국경 주민 귀환을 논의했다. 발표문은 정치적 합의의 방향을 담았지만 현장 배치·불발탄 제거·통행 재개 수치를 제시하지 않았다. 실제 안정화는 공동 연락체계와 귀환 지역의 안전 확인에서 판단할 수 있다. [S030]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "라오스",
+   "title": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [
+    "la-minimum-wage"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부는 2027년 1월 1일부터 월 최저임금을 250만 kip에서 340만 kip으로 올린다. 200만 kip의 기본급과 140만 kip의 생활비 수당으로 구성된다. 명목 인상률은 36%지만 물가·환율과 기업의 실제 지급률이 구매력을 좌우한다. LMC 정상회의에서 채택한 물류·농업 문서는 별도 국가 이행계획을 기다리고 있다. [S028·S029]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "mm-remittance"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "해외 독립취업자의 공식 송금 증빙을 28개월치 요구한다는 보도 뒤 노동부는 기준이 1년이라고 정정했다. 기존 통지는 임금의 25%를 공식 금융경로로 보내도록 규정한다. 노동자가 부담할 은행수수료와 환율 차이는 남아 있지만, 28개월 의무를 확정 규정으로 볼 근거는 사라졌다. [S016·S017]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "ph-grid-plan"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "국가전력망공사(NGCP)는 2036년까지 송전망 투자와 계통운영을 바꿔 전기요금의 절반 수준을 목표로 하는 10년 계획을 제안했다. 이는 에너지규제위원회(ERC)의 사업별 승인, 조달과 건설, 발전·배전 부문의 비용변화가 뒤따라야 하는 기업 계획이다. 2036년 요금은 확정된 경로가 아니라 여러 기관의 조치에 의존한 목표치다. [S018]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "sg-megaspeed"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Singapore Police Force는 Megaspeed International을 범죄수익법 위반 공모 혐의로 기소했다. 검찰은 Nvidia 칩이 탑재된 서버 576대, 미화 약 1억6,184만 달러어치가 Superphi로 이전됐다고 주장한다. 회사와 관련자들의 유죄, 서버의 최종 목적지, 미국 수출통제 위반 여부는 별도 심리와 조사에서 다뤄진다. [S019]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "th-senate-case"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "대법원은 2024년 상원의원 선거와 관련한 선거관리위원회 청원을 받아들여 77명에 대한 사건을 열고, 현직 25명의 직무를 정지했다. 첫 예비심리는 2027년 1월 18일이다. 정지는 유죄 판단이 아니며 상원은 현 단계에서 의결정족수를 유지한다. 정부의 2028~2031 중기재정계획과 전자상거래 수입관세 개편은 별도 정책선에서 진행된다. [S020–S022]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "동티모르",
+   "title": null,
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [
+    "tl-cuba-response"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부는 28일 Cuba에 대한 미국의 군사행동을 규탄하고 국제법과 유엔헌장 원칙을 강조했다. Havana 대사관은 현지 Timor-Leste 시민 56명이 안전하다고 보고했다. Cuba가 의사 양성과 의료인력에서 맡아온 역할이 Dili의 신속한 공개 입장을 설명하지만, 양국 보건협력의 운영 변경은 발표되지 않았다. [S033·S034]"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-lmc-electric-mobility"
+   ],
+   "paragraphs": [
+    {
+     "label": "1층 · 국정·법제",
+     "text": "Guilin 정상회의에서 Viet Nam은 2027~2028년 Lancang–Mekong Cooperation(LMC) 공동의장국을 맡았다. 정상합의는 부처별 행동계획을 만들라는 정치적 위임이며, 국내 예산과 담당기관은 후속 문서에서 정해진다. [S025–S027]"
+    },
+    {
+     "label": "2층 · 산업·전환",
+     "text": "정부는 전기이륜차 수출 생산에 쓰는 배터리 부품의 수입관세를 2027년 2월부터 2029년 말까지 0%로 낮춘다. 수출용 생산 인센티브는 확정됐지만 국내 이륜차 전환 속도는 충전망, 등록규정과 소비자 가격에 달려 있다. 부품 면세를 전체 차량 전동화의 달성으로 읽을 수는 없다. [S023]"
+    },
+    {
+     "label": "3층 · 대외경제",
+     "text": "1~11월 Viet Nam–Thailand 교역은 266억5천만 달러로 집계됐다. Viet Nam의 수출은 103억7천만 달러, 수입은 162억8천만 달러여서 59억1천만 달러 적자다. 양국의 공급망 연결은 큰 규모를 보이지만 원산지와 국내 부가가치까지 설명하는 수치는 아니다. [S024]"
+    },
+    {
+     "label": "4층 · 지역·사회",
+     "text": "Viet Nam은 LMC에서 농업 공급망과 수자원 협력을 제안했다. Guilin 선언은 농업·통관 협력을 담았으나 농민 소득, 검역 단축이나 특정 공동사업을 확정하지 않았다. 공동의장 기간의 성과는 국가별 검역 절차, 시범 물류망과 수자원 자료 공개에서 확인될 것이다. [S025–S027]"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "인도네시아 3단 Deep Dive",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [
+    "id-ikn-justice"
+   ],
+   "paragraphs": [
+    {
+     "label": "정치·제도",
+     "text": "국회 실무진은 선거법 개정안 초안이 약 80% 완성됐다고 밝혔다. 1~2월 본회의에서 국회 발의 법안으로 채택하는 절차가 남아 있어, 선거제 변화는 아직 의결되지 않았다. 반면 헌법재판소는 군사재판법을 2년 안에 개정하라고 명령했다. 군인의 일반범죄를 어느 법원이 다룰지는 국회의 조문 설계가 결정한다. [S012·S013]"
+    },
+    {
+     "label": "정치경제",
+     "text": "Nusantara 2단계 개발은 입법·사법기관 시설을 중심으로 이어진다. 정부가 제시한 2022~2026년 누적 국가예산 배정은 Rp101.17조이며, 2026년 Rp21.18조와 2027년 Rp22.52조가 포함됐다. 2028년 정치수도 기능을 갖추겠다는 목표와 실제 기관 이전은 대통령 결정, 공정률과 민간·민관협력 자금에 달려 있다. DSI 수출검증 수수료와 PSN은 산업비용을 바꾸는 별도 수단이므로 신수도 재원과 합산하지 않았다. [S010·S011]"
+    },
+    {
+     "label": "지역 파급·확인 기준",
+     "text": "ERIA는 47개 디젤발전소, 총 3,217MW를 가스와 재생에너지로 전환하는 시나리오를 제시했다. LNG 물류와 약 8억~9억 달러의 설비비는 연구의 추정치이지 정부가 승인한 투자예산이 아니다. 한국과의 기술협력에 관한 CSIS 연구도 투자액보다 현지기업의 학습과 공급자 책임을 보라고 제안한다. 2027년에는 발전소별 사업승인, Nusantara 기관 이전 명령, 수출검증 처리시간이 Indonesia 산업정책의 비용을 더 선명하게 드러낼 것이다. [S014·S015]"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "말레이시아 3단 Deep Dive",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-cabinet-ma63"
+   ],
+   "paragraphs": [
+    {
+     "label": "정치·제도",
+     "text": "Anwar Ibrahim 총리는 Ahmad Zahid Hamidi의 부총리 사임을 받아들이고 Fadillah Yusof를 단독 부총리로 뒀다. Zahid에게는 총리실의 특별기능 담당 장관직이 제안됐으나 관찰 마감까지 수락은 확인되지 않았다. UMNO 출신 장관들은 12월 31일까지 잔류 여부를 정한다. 국왕의 동의는 현 정부와 개각의 헌법 절차를 확인했지만 UMNO 내부 선택을 대신하지 않는다. [S002–S006]"
+    },
+    {
+     "label": "정치경제",
+     "text": "GPS 소속 연방 각료는 장관 6명, 부장관 5명으로 늘었다. GRS는 Anwar 정부의 임기 완주를 지지한다. 보르네오 정당의 연정 비중이 커졌어도 이를 MA63의 재정 권한 이양과 같은 것으로 볼 수 없다. Sabah 특별교부금의 최신 잠정액 RM1.5bn, Sarawak의 항만·항공 권한 이양은 각각 예산집행과 법적 이전의 별도 기록을 갖는다. [S007–S009]"
+    },
+    {
+     "label": "지역 파급·확인 기준",
+     "text": "개각은 연방정부의 당장 붕괴 가능성을 낮췄지만 UMNO 총회가 예정된 1월 9일까지 연정의 장기 형태는 열려 있다. GPS와 GRS는 안정 지지와 MA63 이행을 함께 요구한다. Dec 31 장관 선택, Zahid의 제안 수락 여부, Article 112D 장기 교부금 산식, Sabah·Sarawak에 넘긴 권한의 실제 집행이 다음 정치국면을 가를 구체적 자료다. [S002·S005·S007–S009]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN·대외관계",
+   "title": null,
+   "countries": [],
+   "issue_ids": [
+    "lmc-summit",
+    "kh-th-ceasefire"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "제5차 LMC 정상회의는 Guilin 선언을 포함한 9개 문서를 채택하고 Viet Nam을 2027~2028년 공동의장으로 정했다. LMC는 China와 Mekong 5개국의 소지역 협력체이며 ASEAN 전체의 의사결정기구가 아니다. 농업 공급망, 통관, 수자원 의제가 ASEAN의 기존 사업과 겹치더라도 LMC 합의가 ASEAN 규칙을 자동으로 바꾸지는 않는다. Viet Nam의 공동의장 임기는 국가별 사업표와 예산을 조정할 기회를 주지만, ASEAN 차원의 채택은 별도 합의를 거쳐야 한다. [S025–S030]"
+    },
+    {
+     "label": null,
+     "text": "Cambodia–Thailand 갈등에 대한 Guilin의 3자 합의는 정상회의의 외교적 곁가지가 아니라 현장 안정화의 별도 시험이다. 휴전 유지, 지뢰·불발탄 제거와 주민 귀환은 발표문보다 국경의 공동 확인자료가 더 중요하다. [S030]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": "서버 최종사용과 금융권 운영보안",
+   "countries": [
+    "SG",
+    "BN"
+   ],
+   "issue_ids": [
+    "sg-megaspeed",
+    "bn-cyber"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Singapore의 Megaspeed 기소는 AI 인프라 경쟁이 서버의 판매계약만이 아니라 자금흐름·운송·최종사용자 확인을 함께 요구한다는 점을 구체적인 형사사건으로 옮겼다. 기소장은 서버 수량과 거래액을 특정했지만 최종사용지와 유죄를 확정하지 않았다. [S019]"
+    },
+    {
+     "label": null,
+     "text": "Brunei는 국가 사이버 위협태세를 높이고 금융기관에 연말 거래량과 이상거래 감시를 강화하도록 요구했다. Singapore 사건과 같은 공급망 통제와 Brunei의 운영보안은 다른 정책 문제다. 전자는 물품·대금의 최종사용 확인, 후자는 금융서비스의 연속성과 침해 대응을 다룬다. [S019·S031·S032]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "수요일 경제 포커스 · 재정 약속과 실제 비용",
+   "title": "배정·목표·제안·발효의 네 단계",
+   "countries": [
+    "ID",
+    "TH",
+    "PH",
+    "LA"
+   ],
+   "issue_ids": [
+    "id-ikn-justice",
+    "th-fiscal",
+    "ph-grid-plan",
+    "la-minimum-wage"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Thailand 내각이 승인한 2028~2031 중기재정계획은 재정적자를 2027년 GDP의 3.16%에서 2031년 1.99%로 낮추는 경로를 제시한다. 부처별 삭감액과 국회의 연도별 예산 의결은 아직 별도다. ‘6개 분야 삭감’은 계획의 우선순위이며 집행된 절감액이 아니다. [S021]"
+    },
+    {
+     "label": null,
+     "text": "Laos의 월 최저임금은 1월부터 340만 kip으로 오른다. 생활비 수당을 포함한 명목 기준이므로 물가와 환율, 비공식 고용의 적용률이 실질임금을 결정한다. Philippines의 전력요금 절반 목표도 NGCP의 10년 제안이다. 임금은 발효일이 정해진 규정이고, 요금은 규제 승인과 다수 사업의 완공을 전제로 한 목표다. [S018·S028]"
+    },
+    {
+     "label": null,
+     "text": "Indonesia의 Nusantara 누적 국가예산과 Thailand의 재정수지 목표는 규모 비교가 아니라 재정선택의 단계가 다르다는 점에서 나란히 볼 수 있다. 전자는 이미 배정된 다년 사업비와 앞으로의 이전 결정을 함께 담고, 후자는 미래 적자경로를 제시한다. 공정률·기관 이전·세입실적과 각 연도 예산안이 계획을 실제 재정성과로 바꾼다. [S010·S011·S021]"
+    }
+   ]
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "안와르의 개각은 무엇을 바꿨나: UMNO의 인사권과 보르네오 정당의 연정 지분",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-cabinet-ma63"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Malaysia의 29일 개각은 정권 교체가 아니라 연정 내부의 선택 비용을 다시 배분했다. Anwar Ibrahim 총리는 Ahmad Zahid Hamidi의 부총리 사임을 받아들였고, Fadillah Yusof를 단독 부총리로 두었다. Zahid에게는 총리실에서 특별기능을 맡는 장관직을 제안했다. 사퇴를 번복시킨 것도, 정계에서 완전히 배제한 것도 아니다. 관찰 마감까지 Zahid의 수락은 확인되지 않았다. [S002–S004]"
+    },
+    {
+     "label": null,
+     "text": "직전까지 불확실성의 중심에는 UMNO가 있었다. BN·UMNO의 정부 이탈론이 커지자 Sultan Ibrahim 국왕은 현 연방정부가 유지된다고 밝히고 장관들에게 업무 복귀를 요구했다. 국왕의 조치는 의회 다수 자체를 새로 만든 것이 아니라 총리의 개각과 현 내각 운영을 헌법 절차 안에 두었다. Anwar는 그 틀에서 대규모 연정 재협상 대신 ‘소폭 개각’을 택했다. [S006]"
+    },
+    {
+     "label": null,
+     "text": "이번 인사의 정치적 효과는 UMNO를 하나의 블록으로만 다루지 않았다는 데 있다. 당 지도부가 정부 참여를 놓고 결론을 미루는 동안 UMNO 소속 장관들은 31일까지 각자 잔류 여부를 밝혀야 한다. Zahid의 직책 문제와 다른 장관의 행정부 참여가 분리됐다. 연정 탈퇴를 단번에 실행하려면 당내 결속과 장관직 포기라는 두 조건을 함께 맞춰야 한다. 이 대목은 CNA가 인용한 정치분석가들의 평가와도 맞닿지만, 실제 지지표는 의회 표결에서 확인돼야 한다. [S002·S005]"
+    },
+    {
+     "label": null,
+     "text": "Fadillah의 단독 부총리 지위와 GPS 인사의 확대는 연정의 무게중심이 Borneo 쪽으로 이동했음을 드러낸다. GPS는 장관 6명과 부장관 5명을 확보했다. GRS도 Anwar 정부가 임기를 마쳐야 한다는 입장을 유지한다. 다만 연방 각료 수가 늘었다고 MA63의 미결 사안이 해결된 것은 아니다. Sabah 특별교부금의 장기 산식, Sarawak·Sabah에 넘긴 항만·항공·전력 권한의 실제 운영은 인사 배분과 다른 협상표를 갖는다. [S007–S009]"
+    },
+    {
+     "label": null,
+     "text": "Anwar가 주장한 의회 기반도 세밀히 읽어야 한다. 총리는 BN·UMNO를 제외하고도 정부가 130명의 지지를 받는다고 말했는데, 여기에는 협력협정으로 정부를 지지하는 Bersatu 의원들이 포함된다. 이는 총리의 정치적 산술이며 자동으로 신임투표 결과를 보장하지 않는다. 반대로 UMNO 장관 몇 명이 남는다고 당 전체가 차기 선거까지 연정을 유지한다는 뜻도 아니다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "경제정책의 연속성에는 이번 개각이 단기적으로 유리하다. 재무·투자·인프라 사업은 부처의 승인선과 의회 예산을 필요로 하고, 내각 공백이 길어지면 Sabah·Sarawak의 교부금과 개발사업도 지연될 수 있다. 그러나 GPS와 GRS의 협조가 안정의 대가로 더 많은 직책이나 MA63 진전을 요구한다면 연방 재정의 우선순위는 다시 협상대에 오른다. 정치적 안정과 연방–주 재정협상이 같은 방향으로 움직인다고 미리 가정할 수는 없다. [S007–S009]"
+    },
+    {
+     "label": null,
+     "text": "연정의 다음 모습은 멀지 않은 일정에서 드러난다. 12월 31일 UMNO 장관들의 선택, Zahid의 새 직책 수락 여부, 1월 9일 UMNO 총회가 첫 분기점이다. 그 뒤에는 의회 표결에서 정부안이 얻는 실제 표수와 Article 112D 교부금 협상이 남는다. 개각은 정부를 당장 움직이게 했지만, UMNO와 Borneo 정당이 어떤 조건으로 그 정부를 지탱할지는 아직 끝나지 않은 문제다. [S002·S005·S007–S009]"
+    },
+    {
+     "label": null,
+     "text": "선거를 앞둔 정당별 계산도 서로 다르다. UMNO는 Malay 유권자 기반을 PN과 놓고 경쟁하면서 연방행정부 참여의 성과를 설명해야 한다. GPS와 GRS는 Peninsula 정당의 재편보다 Sabah·Sarawak에 돌아오는 재정과 권한을 앞세울 수 있다. Anwar에게는 안정적인 의회표와 지역정부의 협력이 모두 필요하지만, 장관직 확대만으로 두 요구를 충족할 수는 없다. 그래서 이번 개각의 성패는 인사 발표보다 예산 집행과 권한 이전의 후속 기록에서 더 분명해질 가능성이 크다. [S005·S007–S009]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "Research Signal",
+   "title": "기술협력과 연방–주 협상의 관측 단위",
+   "countries": [
+    "ID",
+    "VN",
+    "MY"
+   ],
+   "issue_ids": [
+    "id-ikn-justice",
+    "vn-lmc-electric-mobility",
+    "my-cabinet-ma63"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Indonesia–Viet Nam의 한국 기술협력을 비교한 CSIS 연구는 투자액과 공동성명보다 수혜국 기업의 흡수역량, 공급자의 현지화 유인과 정부의 약속 이행을 보라고 제안한다. Indonesia의 KF-21·배터리, Viet Nam의 생산네트워크 사례는 서로 다른 제도조건을 보여준다. 이번 호에서는 연구결과를 새 사건으로 바꾸지 않고 양국 산업정책의 평가 질문으로 사용했다. [S015]"
+    },
+    {
+     "label": null,
+     "text": "Malaysia 개각은 연방 각료 배분과 MA63 이행을 분리해 관찰할 사례다. 직책 수, 특별교부금 지급, 규제권 이전과 실제 서비스 성과를 같은 시계열에 놓으면 정치적 보상과 행정적 이행이 언제 결합하고 언제 갈라지는지 살필 수 있다. [S007–S009]"
+    }
+   ]
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "2026-12-31",
+     "text": "Malaysia · UMNO 장관 잔류 결정 시한",
+     "note": "예정"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "Laos · 월 최저임금 3.4m kip 시행",
+     "note": "확정"
+    },
+    {
+     "date": "2027-01-09",
+     "text": "Malaysia · UMNO 총회",
+     "note": "예정"
+    },
+    {
+     "date": "2027-01-18",
+     "text": "Thailand · 상원의원 사건 예비심리",
+     "note": "법원 일정"
+    },
+    {
+     "date": "2027-02-01",
+     "text": "Viet Nam · 전기이륜차 수출용 부품 관세 0%",
+     "note": "확정"
+    }
+   ],
+   "status": "예정 일정"
+  }
+ ],
+ "bottom_line": [
+  "31일 UMNO 장관들의 선택과 Zahid의 새 직책 수락 여부가 Malaysia 개각의 지속성을 가른다. Thailand에서는 1월 18일 법원 절차와 상원 표결 운영, Indonesia에서는 군사재판법 개정안과 Nusantara 기관 이전 명령이 미결 상태다."
+ ],
+ "watch_next": [
+  "Malaysia UMNO 장관 선택",
+  "Thailand 1월 18일 심리",
+  "Indonesia 군사재판법 개정안",
+  "Laos 최저임금 지급",
+  "Singapore Megaspeed 법원기록"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "Daily News on Southeast Asia – 29 December 2026",
+   "publisher": "ISEAS – Yusof Ishak Institute",
+   "date": "2026-12-29",
+   "url": "https://www.iseas.edu.sg/library/blog/daily-news-alerts/261229",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "title": "Zahid offered Minister in the Prime Minister's Department post",
+   "publisher": "Bernama",
+   "date": "2026-12-29",
+   "url": "https://www.bernama.com/en/general/news.php?id=2653036",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "title": "Fadillah sole deputy prime minister in minor Cabinet reshuffle",
+   "publisher": "Bernama",
+   "date": "2026-12-29",
+   "url": "https://www.bernama.com/en/general/news.php?id=2653033",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "title": "Malaysia PM drops deputy Zahid in cabinet reshuffle, offers new role",
+   "publisher": "Reuters / Yahoo News",
+   "date": "2026-12-29",
+   "url": "https://www.yahoo.com/news/articles/malaysia-pm-drops-deputy-zahid-100631259.html",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "title": "Anwar outmanoeuvres Zahid in Cabinet reshuffle",
+   "publisher": "Channel NewsAsia",
+   "date": "2026-12-29",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-zahid-cabinet-reshuffle-umno-bn-6750231",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "title": "King consents to minor Cabinet reshuffle and resumption of duties",
+   "publisher": "Bernama",
+   "date": "2026-12-29",
+   "url": "https://www.bernama.com/en/general/news.php?id=2653030",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "title": "GPS representation rises to six ministers and five deputy ministers",
+   "publisher": "Borneo Post",
+   "date": "2026-12-29",
+   "url": "https://www.theborneopost.com/2026/12/29/gps-now-has-six-full-ministers-five-deputy-ministers-in-federal-cabinet/",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "title": "Sabah backs Anwar, wants the MA63 agenda fulfilled",
+   "publisher": "Daily Express",
+   "date": "2026-12-22",
+   "url": "https://www.dailyexpress.com.my/news/293662/sabah-backs-anwar-wants-the-ma63-agenda-fulfilled",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "title": "Twelve MA63 matters finalised under MADANI government",
+   "publisher": "Bernama",
+   "date": "2026-10-09",
+   "url": "https://www.bernama.com/en/general/news.php?id=2617702",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "title": "Indonesia's new capital enters second development phase",
+   "publisher": "ANTARA",
+   "date": "2026-12-29",
+   "url": "https://en.antaranews.com/news/451910/indonesias-new-capital-enters-second-development-phase",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "title": "Nusantara funding combines state budget, PPP and private investment",
+   "publisher": "Nusantara Capital Authority",
+   "date": "2026-12-29",
+   "url": "https://www.ikn.go.id/",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "title": "Election bill draft around 80 percent complete",
+   "publisher": "The Jakarta Post",
+   "date": "2026-12-29",
+   "url": "https://www.thejakartapost.com/indonesia/2026/12/29/house-races-to-finish-election-bill-draft.html",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "title": "Military justice law must be revised within two years",
+   "publisher": "Constitutional Court of Indonesia",
+   "date": "2026-12-29",
+   "url": "https://en.mkri.id/news/details/2026-12-29/Military_Justice_Law_Must_Be_Amended_Within_Two_Years",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "title": "Replacing diesel power plants in Indonesia with gas and renewables",
+   "publisher": "ERIA",
+   "date": "2026-12-29",
+   "url": "https://www.eria.org/publications/replacing-diesel-power-plants-in-indonesia-with-gas-and-renewables",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "title": "Between Dependence and Autonomy: Indonesia and Vietnam in technology partnerships with South Korea",
+   "publisher": "CSIS Indonesia",
+   "date": "2026-12-24",
+   "url": "https://csis.or.id/publication/between-dependence-and-autonomy-comparing-indonesia-and-vietnam-in-asymmetric-technology-partnerships-with-south-korea/",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "title": "Myanmar clarifies one-year remittance proof for independent workers",
+   "publisher": "Eleven Media Group",
+   "date": "2026-12-29",
+   "url": "https://elevenmyanmar.com/news/ministry-clarifies-remittance-rule-for-independent-overseas-workers",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "title": "Notification on remitting 25 percent of overseas wages through official channels",
+   "publisher": "Ministry of Labour, Myanmar",
+   "date": "2026-08-30",
+   "url": "https://www.mol.gov.mm/en/notification-on-remittance-of-overseas-workers-wages/",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "title": "NGCP proposes ten-year transmission plan and lower system costs",
+   "publisher": "National Grid Corporation of the Philippines",
+   "date": "2026-12-29",
+   "url": "https://www.ngcp.ph/press-releases/ngcp-unveils-10-year-plan-to-cut-electricity-costs",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "title": "Megaspeed charged over alleged transfer of Nvidia-chip servers",
+   "publisher": "Singapore Police Force",
+   "date": "2026-12-29",
+   "url": "https://www.police.gov.sg/media-room/news/20261229_company_charged_for_alleged_transfer_of_servers",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "title": "Thai court accepts election case against 77 senators and suspends 25",
+   "publisher": "Reuters",
+   "date": "2026-12-29",
+   "url": "https://www.reuters.com/world/asia-pacific/thai-court-suspends-25-senators-election-case-2026-12-29/",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "title": "Medium-term fiscal plan approved for 2028–2031",
+   "publisher": "Royal Thai Government Public Relations Department",
+   "date": "2026-12-29",
+   "url": "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/570601",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "title": "Cabinet adjusts e-commerce import duty rules",
+   "publisher": "Thai Customs Department",
+   "date": "2026-12-29",
+   "url": "https://old-www.customs.go.th/cont_strc_simple_with_date.php?current_id=14232b324148505f49464b4c464b4c",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "title": "Import duty incentives for electric-motorcycle components",
+   "publisher": "Government of Viet Nam",
+   "date": "2026-12-24",
+   "url": "https://en.baochinhphu.vn/viet-nam-removes-duty-for-components-imported-for-manufacturing-battery-powered-electric-motorcycles-111261224091309418.htm",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "title": "Viet Nam–Thailand trade exceeds US$26 billion in eleven months",
+   "publisher": "Voice of Viet Nam",
+   "date": "2026-12-29",
+   "url": "https://english.vov.vn/en/economy/vietnam-thailand-trade-surpasses-us26-billion-post1261234.vov",
+   "text": null
+  },
+  {
+   "id": "S025",
+   "title": "Nine outcomes of the fifth Lancang–Mekong leaders' meeting",
+   "publisher": "Ministry of Foreign Affairs of China",
+   "date": "2026-12-29",
+   "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261228_12087557.html",
+   "text": null
+  },
+  {
+   "id": "S026",
+   "title": "Viet Nam assumes LMC co-chairmanship for 2027–2028",
+   "publisher": "Government of Viet Nam",
+   "date": "2026-12-29",
+   "url": "https://en.baochinhphu.vn/viet-nam-assumes-lmc-co-chairmanship-for-2027-2028-111261229104955093.htm",
+   "text": null
+  },
+  {
+   "id": "S027",
+   "title": "Guilin Declaration of the fifth Lancang–Mekong leaders' meeting",
+   "publisher": "Ministry of Foreign Affairs of China",
+   "date": "2026-12-29",
+   "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261228_12087430.html",
+   "text": null
+  },
+  {
+   "id": "S028",
+   "title": "Minimum monthly wage rises to 3.4 million kip from January",
+   "publisher": "Lao News Agency",
+   "date": "2026-12-29",
+   "url": "https://kpl.gov.la/EN/detail.aspx?id=112615",
+   "text": null
+  },
+  {
+   "id": "S029",
+   "title": "Lao PDR advances LMC cooperation agenda",
+   "publisher": "Lao News Agency",
+   "date": "2026-12-29",
+   "url": "https://kpl.gov.la/EN/detail.aspx?id=112612",
+   "text": null
+  },
+  {
+   "id": "S030",
+   "title": "China, Cambodia and Thailand agree Guilin consensus on ceasefire follow-up",
+   "publisher": "Agence Kampuchea Presse",
+   "date": "2026-12-29",
+   "url": "https://www.akp.gov.kh/post/detail/390781",
+   "text": null
+  },
+  {
+   "id": "S031",
+   "title": "BDCB reinforces cybersecurity vigilance across the financial sector",
+   "publisher": "Brunei Darussalam Central Bank",
+   "date": "2026-12-24",
+   "url": "https://www.bdcb.gov.bn/publications/details?id=01maknrq87qx59p4pdpx95byza",
+   "text": null
+  },
+  {
+   "id": "S032",
+   "title": "National cyber threat posture raised to Level 4",
+   "publisher": "Cyber Security Brunei",
+   "date": "2026-12-24",
+   "url": "https://www.csb.gov.bn/cyber-security-brunei-calls-collective-action-strengthen-national-cyber-resilience",
+   "text": null
+  },
+  {
+   "id": "S033",
+   "title": "Timor-Leste rejects military attack against Cuba",
+   "publisher": "TATOLI",
+   "date": "2026-12-29",
+   "url": "https://en.tatoli.tl/2026/12/29/timor-leste-rejects-the-military-attack-against-cuba-and-reaffirms-its-solidarity-with-the-cuban-people/16/",
+   "text": null
+  },
+  {
+   "id": "S034",
+   "title": "Timorese citizens in Cuba reported safe",
+   "publisher": "TATOLI",
+   "date": "2026-12-29",
+   "url": "https://en.tatoli.tl/2026/12/29/timor-lestes-ambassador-says-timorese-students-in-cuba-are-safe/11/",
+   "text": null
+  }
+ ]
+}
