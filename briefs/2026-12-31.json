@@ -1,0 +1,668 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2026-12-31",
+ "weekday": "목",
+ "title": "동남아 데일리 브리프",
+ "edition": "SERIES Daily 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2026-12-30 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "미얀마 군부가 2월 전국 평화회의를 준비하며 9개 주·지역에서 예비협의를 열었지만, Kachin Independence Army(KIA)는 초청받지 않았고 Karen National Union(KNU)은 참여를 거부했다. Arakan Army(AA)도 지역 회의에 나오지 않았다. 국경지대의 전투와 행정을 실제로 좌우하는 세 조직이 빠지면서, 회의의 성패는 개최 여부보다 참가 범위에 달리게 됐다. [S004·S005]",
+  "말레이시아에서는 Anwar Ibrahim 총리가 Ahmad Zahid Hamidi의 사임을 수용하고 부총리직을 비운 채, Zahid에게 총리실 장관직을 제안했다. Fadillah Yusof가 유일한 부총리로 남고 Sarawak 출신 Lukanisman Awang Sauni가 고등교육부 장관에 올랐다. 12월 30일 마감 시점에는 Zahid의 수락과 UMNO의 최종 선택이 공개되지 않았다. [S001·S002]",
+  "싱가포르의 2027년 1분기 가정용 규제 전기요금은 GST 전 kWh당 30.68센트다. 에너지 비용이 24.27센트로 가장 큰 몫을 차지한다. 한편 경찰은 Nvidia 칩을 탑재한 서버 576대의 이전과 관련해 Megaspeed International을 기소했다. 전력가격 조정과 서버 형사사건은 서로 다른 사안이지만, 연산 인프라의 비용과 거래경로가 모두 정책 감시 대상이 됐다. [S012·S013]",
+  "태국은 라오스·미얀마·베트남 출신 합법 이주노동자 237만 명에게 취업허가 연장 신청을 허용했다. 신규 유입이 아니라 기존 인력을 제도권에 남기는 조치다. 베트남은 2027년 수출 15% 증가를 정책 목표로 제시했다. 두 조치는 노동력과 해외시장이라는 서로 다른 생산 제약을 겨냥한다. [S010·S016]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "mm-peace-process",
+   "issue": "미얀마 평화협의",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "지역 예비협의 종료",
+   "delta": "주요 국경 무장조직 불참 확인",
+   "next_trigger": "2월 5~9일 회의 초청 명단",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "my-coalition",
+   "issue": "말레이시아 연정",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "각료 지위·정당 지지 분리",
+   "delta": "소폭 개각 뒤 UMNO의 선택 미결",
+   "next_trigger": "1월 9일 특별총회",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "sg-power-tariff",
+   "issue": "싱가포르 전력비",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "2027년 1분기 요율",
+   "delta": "규제요금 30.68센트/kWh",
+   "next_trigger": "연료비·청구액 반영",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-migrant-permits",
+   "issue": "태국 이주노동",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "내각 승인",
+   "delta": "237만 명 연장 신청 허용",
+   "next_trigger": "2027년 기존 허가 만료 전 신청",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "vn-export-policy",
+   "issue": "베트남 수출정책",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "연간 목표",
+   "delta": "2027년 수출 증가율 15% 목표",
+   "next_trigger": "월별 실적·국내 부가가치",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-aec-monitoring",
+   "issue": "ASEAN 경제통합",
+   "status": "CONTINUITY",
+   "status_label": null,
+   "level": null,
+   "stage": "보고서 공개",
+   "delta": "새 이행감시·소비자보호 틀 소개",
+   "next_trigger": "국가별 담당기관·처리통계",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "country",
+   "heading": "브루나이",
+   "title": null,
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "브루나이 중앙은행(BDCB)이 12월 24일 공개한 10월 기업심리지수에서 현재 사업여건은 54.1로 중립 범위에 머물렀다. 투자는 70.8로 낙관적이었지만 고용은 44.5로 위축 구간이었다. 원자재·물류·인건비 부담을 반영한 비용지수는 64.8이었다. 새 프로젝트와 설비구매가 이어지는 가운데 기업들이 퇴직·계약만료 인력을 적극적으로 대체하지 않는 모습이다. [S021]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "캄보디아",
+   "title": null,
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [
+    "th-kh-border"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Hun Manet 총리는 12월 28일 Guilin에서 Li Qiang 중국 총리, Anutin Charnvirakul 태국 총리와 만나 휴전 공고화와 신뢰 회복을 논의했다. 세 정상은 ‘Guilin Consensus’를 냈지만, 국경선 획정·지뢰 제거·귀환을 담당할 양자 실무기구의 일정과 현장 조치는 별개다. 캄보디아 정부는 정치적 합의를 강조했고, 현지 독립보도는 국경 분쟁의 기술 협의가 여전히 정체돼 있다고 전했다. [S018·S019]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "인도네시아",
+   "title": null,
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "정부가 중간소득 생애최초 주택구입자를 위한 금융지원안을 준비했다. 5만 명을 대상으로 단독주택은 연 6%, 아파트는 7%의 고정금리를 적용하고 만기는 최대 30년, 최소 계약금은 1%다. 재원은 정부 70%, 은행 또는 Secondary Mortgage Financing Company 30%로 나눌 계획이다. 지원 규모와 조건은 발표됐지만 실제 대출 집행, 연체위험, 지역별 주택공급 효과는 2027년 운용자료가 나와야 드러난다. [S014]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "라오스",
+   "title": null,
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "민간부문 최저 월소득이 2027년 1월 1일부터 340만 kip으로 오른다. 기본급 200만 kip과 생활비 수당 140만 kip을 합친 금액이며, 숙련·경력 노동자는 이보다 높은 임금을 계약에 반영해야 한다. 초과근무·식비·교통비 등 기존 수당은 최저임금에 포함되지 않는다. 36% 인상폭만으로 실질소득 개선을 단정하기보다 물가와 기업의 실제 급여명세를 함께 봐야 한다. [S015]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "미얀마",
+   "title": null,
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "mm-peace-process"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Min Aung Hlaing은 12월 29~30일 Hong Kong을 공식 방문해 John Lee 행정장관과 만났다. Hong Kong 정부는 교역과 초국경 사기 단속 협력을 의제로 제시했다. 같은 기간 미얀마 안에서는 2월 평화회의를 위한 지역 협의가 열렸다. 대외 경제접촉 확대와 국내 무력분쟁의 협상은 별도 경로로 움직이고 있으며, 이번 방문이 평화회의의 참가 범위를 넓혔다는 근거는 없다. [S004·S007]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "필리핀",
+   "title": null,
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [
+    "ph-maharlika"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Maharlika Investment Corporation(MIC)은 2027년 투자 우선분야로 인프라·전력·물·식량안보·관광·디지털 연결·물류를 제시했다. 새 경영진은 투자액 자체보다 금융수익, 고용, 민간자본 유치, 사업 가동 속도를 성과기준으로 삼겠다고 밝혔다. 아직 사업별 승인액·계약·집행 일정은 공개되지 않았으므로 ‘투자 가속’은 운영방침이지 완료된 투자성과가 아니다. [S020]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "싱가포르",
+   "title": null,
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "sg-chip-server",
+    "sg-power-tariff"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "SP Group이 고시한 2027년 1분기 가정용 규제 전기요금은 GST 전 kWh당 30.68센트다. 이 가운데 연료·발전비가 24.27센트, 망 비용이 6.10센트다. 분기 요금은 앞선 2개월 반의 천연가스 가격을 반영하므로 국제 연료비가 가계청구서에 시차를 두고 전달된다. [S013]"
+    },
+    {
+     "label": null,
+     "text": "경찰은 Megaspeed International이 Nvidia 칩 서버 576대, 약 1억6,184만 달러 상당을 다른 회사로 불법 이전하는 데 공모했다며 두 건의 혐의로 기소했다. 현재까지 관련 사건에서 개인 5명과 법인 7곳이 기소됐다. 이는 검찰의 혐의 제기이며 서버의 최종사용처나 피고들의 유죄가 확정된 단계는 아니다. [S012·S024]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "태국",
+   "title": null,
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [
+    "th-migrant-permits"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "내각은 라오스·미얀마·베트남 출신 합법 이주노동자 237만 명의 취업허가 연장을 승인했다. 대상자는 기존 허가 만료 전에 전자시스템 등을 통해 신청하고 건강검진과 보험 또는 사회보장 등록을 마쳐야 한다. 2029년 2월 13일까지 체류·취업할 길이 열렸지만 자동 연장은 아니다. 캄보디아 노동자는 이번 조치에서 빠졌다. [S016]"
+    },
+    {
+     "label": null,
+     "text": "Anutin 총리는 연초 남부 국경지역을 방문하고 Malaysia가 촉진하는 평화대화 틀을 가속하겠다고 밝혔다. 협상대표는 임명됐지만 BRN의 조건과 2월까지 가능한 부분합의는 아직 협상 의제다. 정부 예산집행과 평화대화가 함께 언급됐어도 주민 안전과 정치합의의 성과를 같은 지표로 계산할 수는 없다. [S017]"
+    }
+   ]
+  },
+  {
+   "type": "country",
+   "heading": "동티모르",
+   "title": null,
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "일본 외무성은 Motegi Toshimitsu 외무상이 2027년 1월 5~9일 인도네시아·동티모르·캄보디아를 방문한다고 발표했다. 동티모르 세부 의제와 서명문서는 마감까지 공개되지 않았다. ASEAN 가입 뒤 첫 연초 고위급 외교 일정이라는 사실은 확인되지만, 투자·안보·개발협력의 결과는 방문 후 공동발표에서 확인될 사안이다. [S022]"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "베트남 4단 Deep Dive",
+   "title": null,
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [
+    "vn-export-policy"
+   ],
+   "paragraphs": [
+    {
+     "label": "1층 · 정치·제도",
+     "text": "산업무역부는 2026년 무역참사관회의를 지역·협회·기업과의 현장협의, 분야별 세션, 해외무역사무소 운영평가로 구성했다. 해외사무소를 시장정보 전달창구에 머물지 않고 통상분쟁·채권회수·유통망 진입까지 지원하는 조직으로 넓히려는 구상이다. 조직개편의 성과는 상담건수보다 해결된 분쟁, 체결된 계약, 기업별 시장진입 비용에서 나타나야 한다. [S010]"
+    },
+    {
+     "label": "2층 · 경제·통상",
+     "text": "정부는 2027년 수출 증가율 15% 이상과 무역흑자 유지를 목표로 제시했다. 산업무역부는 2026년 총교역을 약 1조2,550억 달러, 전년 대비 34.9% 증가로 추산했다. 연말 추계와 확정 통계는 다를 수 있고, 높은 비교기준 뒤의 15% 목표도 자동 달성되는 전망이 아니다. 품목·시장별 증가율과 외국인투자기업 비중을 함께 봐야 국내 기업의 몫을 읽을 수 있다. [S010]"
+    },
+    {
+     "label": "3층 · 산업·기술",
+     "text": "국경무역 인프라 정책은 스마트 통관, 냉장물류, 검사시설, 인력훈련을 지방·지역계획에 넣는 방향으로 움직인다. 11월 Viet Nam-China 신선과일 공급망 포럼에서는 도로와 물류 서비스의 병목이 논의됐다. 회의와 계획 반영은 시설 가동과 다르다. 국경통과 시간, 검역 반송률, 정식무역 비중이 개선돼야 생산자와 물류기업이 체감할 변화가 된다. [S011]"
+    },
+    {
+     "label": "4층 · 외교·지역",
+     "text": "Viet Nam은 12월 29일 유엔 안전보장이사회 긴급회의에서 Cuba에 대한 군사공격 중단을 촉구했고, 외교부도 주권·영토보전 원칙을 재확인했다. 이 발언은 수출확대 정책과 한 묶음으로 발표된 것이 아니다. 2027년 APEC 개최를 준비하는 통상외교와 Cuba에 대한 정치적 연대가 병존하지만, 각각의 제도와 상대국이 다르다. [S008·S009]"
+    }
+   ]
+  },
+  {
+   "type": "deep_dive",
+   "heading": "말레이시아 3단 Deep Dive",
+   "title": null,
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "my-coalition"
+   ],
+   "paragraphs": [
+    {
+     "label": "1층 · 정치·제도",
+     "text": "Anwar Ibrahim 총리는 Ahmad Zahid Hamidi의 사임을 수용하고 Zahid에게 총리실 장관직을 제안했다. Zahid는 더 이상 부총리가 아니며 Fadillah Yusof가 유일한 부총리다. 총리는 현 정부가 UMNO 없이도 130석을 확보했다고 주장했지만, 의원별 최신 지지명단은 별도로 공개되지 않았다. 12월 30일 마감까지 Zahid의 장관직 수락과 UMNO의 최종 입장은 나오지 않았다. 당은 1월 9일 특별총회를 예정해 두었다. [S001·S002]"
+    },
+    {
+     "label": "2층 · 정치경제",
+     "text": "새 재무장관 Johan Mahmood Merican은 Budget 2027 집행과 Madani 경제정책의 연속성을 약속했다. 재정적자 축소, 투자·수출 확대를 정책의 성과로 들었지만 이는 장관의 취임 평가다. 보조금 합리화와 세입·지출의 실제 변화는 예산집행 자료로 따져야 한다. 연정 갈등이 곧바로 재정정책 중단을 뜻하지는 않지만, 각료의 정당 지위와 의회 지지가 계속 엇갈리면 장기 개혁의 정치적 비용은 커질 수 있다. [S003]"
+    },
+    {
+     "label": "3층 · 연방–주 관계와 지역 파급",
+     "text": "Sarawak 출신 Lukanisman Awang Sauni가 고등교육부 장관에 임명됐고 GPS의 Fadillah가 단독 부총리로 남았다. 내각의 동말레이시아 비중이 커졌다는 정치적 의미는 분명하지만, MA63에 따른 세입·보건·교육·인프라 권한이 새로 이전된 것은 아니다. GPS와 GRS의 의회지지가 정부 안정에 미치는 영향도 정당 지도부 발언보다 예산표결과 신임표결에서 확인된다. [S001·S002]"
+    }
+   ]
+  },
+  {
+   "type": "asean",
+   "heading": "ASEAN·대외관계",
+   "title": null,
+   "countries": [],
+   "issue_ids": [
+    "asean-aec-monitoring"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ASEAN 사무국은 12월 28일 제20호 ASEAN Economic Integration Brief를 내며 AEC 2026~2030의 새 이행감시 틀과 국경간 소비자보호를 소개했다. 보고서 공개는 회원국의 민원처리기관·데이터 연계·구제절차가 이미 통합됐다는 뜻이 아니다. 국가별 담당기관, 접수 가능한 거래유형, 처리기간과 해결건수가 공개돼야 역내 전자상거래의 제도적 연결성을 평가할 수 있다. [S023]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 워치",
+   "title": "서버 거래경로와 국경간 소비자보호",
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [
+    "sg-chip-server",
+    "asean-aec-monitoring"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "Singapore Police Force는 Nvidia 칩을 장착한 서버 576대의 이전을 둘러싼 수사를 이어가며 Megaspeed International을 일곱 번째 피기소 법인으로 추가했다. 혐의는 서버 구매과정의 허위진술로 생긴 범죄수익을 다른 법인에 옮겼다는 공모에 초점이 있다. 수출통제 위반, 최종사용자, 장비의 실제 소재는 재판에서 별도로 입증돼야 한다. [S012·S024]"
+    },
+    {
+     "label": null,
+     "text": "ASEAN의 새 경제통합 브리프가 다룬 국경간 소비자보호는 AI 서비스와 클라우드 거래에도 적용 가능한 기반이지만, 이번 문서는 공통 AI 규제나 단일 감독기관을 만든 결정이 아니다. 디지털 서비스의 분쟁을 어느 국가가 접수하고 사업자에게 어떤 자료를 요구할지 국가별 절차가 먼저 정리돼야 한다. [S023]"
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "목요일 경제 포커스 · 무역·공급망·에너지",
+   "title": "전력비·수출목표·노동허가의 실행조건",
+   "countries": [
+    "SG",
+    "VN",
+    "TH"
+   ],
+   "issue_ids": [
+    "sg-power-tariff",
+    "vn-export-policy",
+    "th-migrant-permits"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "싱가포르 규제 전기요금은 2027년 1분기 GST 전 kWh당 30.68센트다. 에너지 비용 24.27센트가 요금의 약 79%를 차지한다. 국제 천연가스 가격이 앞선 기간의 계약가격을 거쳐 분기요금에 반영되는 구조라, 현물가격과 청구액이 같은 날 움직이지 않는다. [S013]"
+    },
+    {
+     "label": null,
+     "text": "베트남은 2027년 수출 15% 증가를 목표로 삼았고 해외무역사무소의 기업지원 기능을 넓히려 한다. 2026년 총교역 1조2,550억 달러는 연말 추계다. 최종 통계와 품목별 국내 부가가치가 나오기 전에는 외형 확대를 공급망 내재화와 같은 뜻으로 읽기 어렵다. [S010]"
+    },
+    {
+     "label": null,
+     "text": "태국의 이주노동 허가 연장은 공장·서비스업의 인력 단절을 줄이는 조치다. 대상자는 이미 합법적으로 체류하는 노동자이며, 신청·검진·보험등록이 남아 있다. 허가 가능 인원 237만 명과 실제 갱신자 수의 차이가 2027년 초 노동공급을 좌우한다. [S016]"
+    }
+   ]
+  },
+  {
+   "type": "special",
+   "heading": "특별 분석",
+   "title": "누가 빠진 평화회의인가: 미얀마 군정의 협상 구상과 대표성의 공백",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "mm-peace-process"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "미얀마 군부가 12월 28일부터 30일까지 9개 주·지역에서 평화협의회를 열었다. 2027년 2월 5~9일 예정된 전국 평화회의의 의제와 참가자를 미리 조율한다는 설명이다. 그러나 중국 접경의 Kachin Independence Army(KIA)는 공식 초청을 받지 않았고, 태국 접경에서 활동하는 Karen National Union(KNU)은 참여하지 않겠다고 밝혔다. Rakhine State 대부분을 장악한 Arakan Army(AA)도 지역 회의에 나오지 않았다. 국경지대의 군사·행정 현실을 바꾸는 세 조직이 빠진 채 예비절차가 끝난 셈이다. [S004·S005]"
+    },
+    {
+     "label": null,
+     "text": "정부 구상은 기존 Nationwide Ceasefire Agreement(NCA), Union Accord, 2021~2025년의 43개 합의를 한 회의에 올리는 방식이다. 지역 협의에서는 치안, 사회경제 개발, 인도적 지원을 함께 논의했다. 형식만 보면 지방의 요구를 전국 회의로 끌어올리는 상향식 설계다. 그러나 NCA는 2015년부터 일부 무장조직만 서명한 틀이었고, 2021년 쿠데타 뒤 무장저항에 나선 조직은 그 체계에 속하지 않는다. 서명 여부를 참가자격의 문턱으로 삼으면 현재 전투의 주요 당사자가 협의 밖에 남는다. 과거 문서를 공통 출발점으로 삼는 순간, 그 문서의 정당성을 인정하지 않는 세력은 회의에 들어오기 어렵다."
+    },
+    {
+     "label": null,
+     "text": "불참 이유도 같지 않다. KIA는 초청 자체가 없었다고 밝혔고 KNU는 군부가 주도하는 과정의 성공 가능성을 부정했다. AA의 경우 대변인 답변은 없었지만 참석하지 않았다는 복수의 현지 소식통 보도가 나왔다. ‘반군이 대화를 거부했다’는 한 문장으로 묶으면 정부가 만든 초청 범위와 각 조직의 정치적 계산이 사라진다. 협상 참가자는 단순한 명단이 아니라 누가 전투 중단, 국경통행, 세금과 행정, 피란민 귀환을 실제로 보장할 수 있는지를 보여 주는 지표다. [S004]"
+    },
+    {
+     "label": null,
+     "text": "회의장 밖에서는 전투가 이어졌다. 지역 협의 기간에도 군정 매체와 독립매체는 Loikaw 등지의 공격을 서로 다른 책임서술로 보도했다. 피해 규모와 책임주체는 보도마다 엇갈리지만, 전국적 휴전이 성립하지 않은 상태에서 정치협의가 진행된 사실은 분명하다. 군부가 선포한 성탄절 36시간의 일시적 적대행위 중단도 12월 26일 끝났다. 회의 참가조직이 자기 전투부대에 명령을 내릴 수 있는지, 상대방과 같은 감시절차를 수용하는지가 문서 서명보다 앞선다. 회의 참석만으로 현장 지휘계통이 멈추지 않는 이유다. [S005]"
+    },
+    {
+     "label": null,
+     "text": "ASEAN의 기준은 이보다 넓다. 11월 15일 정상 결정은 5개항 합의(5PC)를 미얀마 위기 대응의 주된 기준으로 재확인하고, 지속적인 전국 휴전과 모든 관련 당사자가 참여하는 포괄적 대화를 요구했다. 특사는 관련 이해당사자 모두와 접촉하고, 인도지원이 미지원 지역의 국내실향민에게도 직접 닿도록 해야 한다. 2월 회의를 ASEAN이 의미 있는 진전으로 평가하려면 개최 사진이나 합의문 수보다 초청 범위, 폭력 감소, 인도지원 접근이 먼저 확인돼야 한다. [S006]"
+    },
+    {
+     "label": null,
+     "text": "국경국의 이해도 참가구성과 맞물린다. KIA와 AA가 활동하는 중국·Bangladesh 접경, KNU가 영향력을 가진 Thailand 접경에서는 무역·피란·광물·사기범죄 단속이 국내전과 연결된다. Hong Kong은 Min Aung Hlaing의 12월 29~30일 방문에서 교역과 초국경 사기 단속 협력을 언급했다. 대외 경제접촉이 늘어도 국경 무장조직과의 정치협상이 자동으로 진전되지는 않는다. 주변국이 회의 개최를 지원하는 것과 배제된 조직을 협상장에 데려오는 일은 다른 외교과제다. [S007]"
+    },
+    {
+     "label": null,
+     "text": "2월 회의 전까지 확인할 수 있는 기준은 구체적이다. KIA·KNU·AA와 쿠데타 이후 생긴 저항조직에 공식 초청장이 가는지, 참가자에게 발언권과 의제제안권이 주어지는지, 회의기간 휴전이 공동 감시되는지, AHA Centre와 다른 인도기관이 미지원 지역에 접근하는지를 보면 된다. 초청 없이 개최 일정만 확정되면 대표성의 공백은 그대로 남는다. 반대로 일부 조직이 참석하더라도 전투 중단과 주민 접근이 뒤따르지 않으면 협의는 정치적 전시행사에 머물 가능성이 크다."
+    }
+   ]
+  },
+  {
+   "type": "theme",
+   "heading": "Research Signal",
+   "title": "대표성과 연정지위를 분리하는 관찰 단위",
+   "countries": [
+    "MM",
+    "MY"
+   ],
+   "issue_ids": [
+    "mm-peace-process",
+    "my-coalition"
+   ],
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "평화회의의 대표성은 참석 단체 수보다 초청의 범위와 현장 통제력을 함께 코딩해야 한다. KIA·KNU·AA의 초청 여부, 참가 형식, 회의 중 교전건수, 인도지원 접근지역을 날짜별로 연결하면 회의의 제도적 포괄성과 전장효과를 따로 측정할 수 있다. [S004·S006]"
+    },
+    {
+     "label": null,
+     "text": "말레이시아 연정 분석에서는 정당의 공식 지지, 개별 의원의 신임, 각료직 유지, 예산표결을 한 변수로 합치지 않는 편이 낫다. 이번 개각은 동말레이시아 인사의 내각 접근을 늘렸지만 MA63 권한 이전을 증명하지 않는다. [S001·S002]"
+    }
+   ]
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": null,
+   "issue": null,
+   "events": [
+    {
+     "date": "2027-01-01",
+     "text": "라오스 · 민간부문 최저 월소득 340만 kip 시행",
+     "note": "공식 시행일"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "싱가포르 · 1분기 규제 전기요금 적용",
+     "note": "3월 31일까지"
+    },
+    {
+     "date": "2027-01-05~09",
+     "text": "동티모르 외 · 일본 외무상 인도네시아·동티모르·캄보디아 방문",
+     "note": "일본 외무성 일정"
+    },
+    {
+     "date": "2027-01-09",
+     "text": "말레이시아 · UMNO 특별총회",
+     "note": "예정"
+    },
+    {
+     "date": "2027-02-05~09",
+     "text": "미얀마 · 전국 평화회의 예정",
+     "note": "정부 발표"
+    }
+   ],
+   "status": "확정·예정 일정"
+  }
+ ],
+ "bottom_line": [
+  "연초의 불확실성은 회의와 계획의 실행조건에 모여 있다. 미얀마는 2월 회의 초청 명단과 휴전·인도지원 접근, 말레이시아는 Zahid의 장관직 수락과 1월 9일 UMNO 결정, 태국은 이주노동 허가의 실제 갱신률이 판단 기준이다. 베트남의 15% 수출 목표와 필리핀 국부펀드의 투자 가속도 2027년 월별 실적과 사업별 계약이 나와야 정책의 무게를 가늠할 수 있다."
+ ],
+ "watch_next": [
+  "Myanmar 회의 초청 명단",
+  "Malaysia 1월 9일 UMNO 결정",
+  "Thailand 이주노동 허가 갱신률",
+  "Viet Nam 월별 수출·국내 부가가치"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "TEKS VERBATIM: Sidang Media YAB Perdana Menteri",
+   "publisher": "Prime Minister's Office of Malaysia",
+   "date": "2026-12-29",
+   "url": "https://www.pmo.gov.my/en/speeches-en/teks-verbatim-sidang-media-yab-perdana-menteri/",
+   "text": null
+  },
+  {
+   "id": "S002",
+   "title": "Analisis: Mampukah Umno pimpinan Zahid terus goncang kerajaan?",
+   "publisher": "Malaysiakini",
+   "date": "2026-12-30",
+   "url": "https://www.malaysiakini.com/news/917459-analisis-mampukah-umno-pimpinan-zahid-terus-goncang-kerajaan",
+   "text": null
+  },
+  {
+   "id": "S003",
+   "title": "Finance minister vows to continue policies, Madani economy framework",
+   "publisher": "The Edge Malaysia / Bernama",
+   "date": "2026-12-30",
+   "url": "https://theedgemalaysia.com/node/831514",
+   "text": null
+  },
+  {
+   "id": "S004",
+   "title": "Powerful rebel armies sit out Myanmar's preliminary peace talks",
+   "publisher": "Reuters / The Kathmandu Post",
+   "date": "2026-12-30",
+   "url": "https://kathmandupost.com/world/2026/12/30/powerful-rebel-armies-sit-out-myanmar-s-preliminary-peace-talks",
+   "text": null
+  },
+  {
+   "id": "S005",
+   "title": "Myanmar President Issues Statement on Peace, Cessation of Armed Hostilities",
+   "publisher": "Myanmar Digital News",
+   "date": "2026-12-24",
+   "url": "https://mdn.gov.mm/en/52/2026-12-24t1026220630",
+   "text": null
+  },
+  {
+   "id": "S006",
+   "title": "ASEAN Leaders' Review and Decision on the Implementation of the Five-Point Consensus",
+   "publisher": "ASEAN",
+   "date": "2026-11-15",
+   "url": "https://asean.org/wp-content/uploads/2026/11/FINAL-ASEAN-Leaders-Review-and-Decision-on-the-Implementation-of-the-Five-Point-Consensus-15-November-2026.pdf",
+   "text": null
+  },
+  {
+   "id": "S007",
+   "title": "CE meets President of Myanmar",
+   "publisher": "Hong Kong SAR Government",
+   "date": "2026-12-30",
+   "url": "https://www.news.gov.hk/eng/2026/12/20261230/20261230_160941_055.html",
+   "text": null
+  },
+  {
+   "id": "S008",
+   "title": "Statement on the U.S. strike in Havana, Cuba",
+   "publisher": "Ministry of Foreign Affairs of Viet Nam",
+   "date": "2026-12-30",
+   "url": "https://mofa.gov.vn/en/web/ministry-of-foreign-affairs/detail/chi-tiet/statement-by-spokesperson-of-the-ministry-of-foreign-affairs-of-viet-nam-pham-thu-hang-on-the-us-strike-in-havana-cuba-64218-178.html",
+   "text": null
+  },
+  {
+   "id": "S009",
+   "title": "Security Council 10314th meeting: Cuba",
+   "publisher": "United Nations",
+   "date": "2026-12-29",
+   "url": "https://transcripts.un.org/en/sc/10314",
+   "text": null
+  },
+  {
+   "id": "S010",
+   "title": "Ministry holds plenary session of the 2026 Trade Counselor Conference",
+   "publisher": "Ministry of Industry and Trade of Viet Nam",
+   "date": "2026-12-23",
+   "url": "https://moit.gov.vn/en/news/ministry-of-industry-and-trade-holds-plenary-session-of-the-2026-trade-counselor-conference.html",
+   "text": null
+  },
+  {
+   "id": "S011",
+   "title": "Ministry promotes cooperation in border trade infrastructure development",
+   "publisher": "Ministry of Industry and Trade of Viet Nam",
+   "date": "2026-12-26",
+   "url": "https://moit.gov.vn/en/news/ministry-of-industry-and-trade-promotes-cooperation-in-border-trade-infrastructure-development.html",
+   "text": null
+  },
+  {
+   "id": "S012",
+   "title": "Megaspeed International charged over transfer of servers containing Nvidia chips",
+   "publisher": "Singapore Police Force",
+   "date": "2026-12-28",
+   "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+   "text": null
+  },
+  {
+   "id": "S013",
+   "title": "Q1 2027 Electricity Tariff",
+   "publisher": "SP Group",
+   "date": "2026-12-30",
+   "url": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+   "text": null
+  },
+  {
+   "id": "S014",
+   "title": "Government prepares housing incentives to support purchasing power",
+   "publisher": "Cabinet Secretariat of Indonesia",
+   "date": "2026-12-08",
+   "url": "https://setkab.go.id/en/govt-prepares-wage-subsidy-internship-and-housing-incentives-to-support-purchasing-power/",
+   "text": null
+  },
+  {
+   "id": "S015",
+   "title": "Laos raises private-sector minimum wage to 3.4 million kip from January 2027",
+   "publisher": "Lao News Agency (KPL)",
+   "date": "2026-12-29",
+   "url": "https://kpl.gov.la/fr/detail.aspx?id=112625",
+   "text": null
+  },
+  {
+   "id": "S016",
+   "title": "Cabinet resolution on renewing work permits for foreign workers",
+   "publisher": "Royal Thai Government",
+   "date": "2026-12-29",
+   "url": "https://www.thaigov.go.th/uploads/document/212/2026/12/pdf/20261229170003_9156.pdf#page=40",
+   "text": null
+  },
+  {
+   "id": "S017",
+   "title": "Anutin plans southern border visit, pushes for peace talks with Malaysia",
+   "publisher": "Khaosod English",
+   "date": "2026-12-29",
+   "url": "https://www.khaosodenglish.com/politics/2026/12/29/anutin-plans-southern-border-visit-pushes-for-peace-talks-with-malaysia/",
+   "text": null
+  },
+  {
+   "id": "S018",
+   "title": "Cambodia reaffirms commitment to peaceful settlement of border disputes with Thailand",
+   "publisher": "Agence Kampuchea Presse",
+   "date": "2026-12-29",
+   "url": "https://www.akp.gov.kh/post/detail/390820",
+   "text": null
+  },
+  {
+   "id": "S019",
+   "title": "Cambodia and Thailand reaffirm ceasefire but border dispute work remains stalled",
+   "publisher": "Cambodianess",
+   "date": "2026-12-29",
+   "url": "https://cambodianess.com/article/cambodia-and-thailand-reaffirm-ceasefire-but-border-dispute-work-remains-stalled",
+   "text": null
+  },
+  {
+   "id": "S020",
+   "title": "MIC builds on investment momentum, targets measurable results in 2027",
+   "publisher": "Maharlika Investment Corporation",
+   "date": "2026-12-29",
+   "url": "https://mic.gov.ph/news/press-release-maharlika-investment-corporation-builds-on-investment-momentum-targets-measurable-results-in-2027",
+   "text": null
+  },
+  {
+   "id": "S021",
+   "title": "Business Sentiment Index for October 2026",
+   "publisher": "Brunei Darussalam Central Bank",
+   "date": "2026-12-24",
+   "url": "https://www.bdcb.gov.bn/index.php/publications/details?id=01magegjes8j76hgcvkenxy6e1",
+   "text": null
+  },
+  {
+   "id": "S022",
+   "title": "Foreign Minister Motegi's visits to Indonesia, Timor-Leste and Cambodia",
+   "publisher": "Ministry of Foreign Affairs of Japan",
+   "date": "2026-12-28",
+   "url": "https://www.mofa.go.jp/s_sa/sea1/pageite_000001_00002.html",
+   "text": null
+  },
+  {
+   "id": "S023",
+   "title": "ASEAN Economic Integration Brief highlights new Monitoring Framework and Cross-Border Consumer Protection",
+   "publisher": "ASEAN Secretariat",
+   "date": "2026-12-28",
+   "url": "https://asean.org/asean-economic-integration-brief-highlights-new-monitoring-framework-and-cross-border-consumer-protection/",
+   "text": null
+  },
+  {
+   "id": "S024",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "publisher": "Associated Press",
+   "date": "2026-12-28",
+   "url": "https://apnews.com/article/98d10c6a918aaebd940a7efabb7768c2",
+   "text": null
+  }
+ ]
+}
