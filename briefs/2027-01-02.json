@@ -1,0 +1,1239 @@
+{
+ "schema": "sea-pulse-brief/v1",
+ "date": "2027-01-02",
+ "weekday": "토",
+ "title": "동남아 위클리 브리프",
+ "edition": "SERIES Public Weekly 구독자판",
+ "editor": "김형종",
+ "observation_cutoff": "2027-01-01 23:59 KST",
+ "headline": null,
+ "pulse": [
+  "말레이시아의 연정 재편, 메콩 지역의 정상외교, 미얀마 평화협의가 연말의 정치적 불확실성을 관리하는 가운데, 새해 첫날 유럽과의 통상협정과 국내 경제 규칙이 새로운 적용 단계에 들어섰다.",
+  "12월 28일 말레이시아의 내각 구성 논의와 구이린 정상회동이 이어졌고 싱가포르에서는 첨단 칩 서버의 이전을 둘러싼 형사사건이 확대됐다. 미얀마 평화협의에는 주요 무장조직이 참여하지 않았다. 연말에 발표된 조치들 가운데 실제 법적 효력이 시작된 것은 1월 1일 인도네시아–EU 협정의 잠정 적용, 태국–EFTA 협정 발효, 베트남의 부가가치세 정상세율 복귀 등이다. 싱가포르도 같은 날 ASEAN 의장국을 맡았다. 발표와 법적 효력, 현장 집행을 구분해야 새해의 변화가 선명해진다. [S01·S04·S06·S09·S11·S12·S13·S14·S15]"
+ ],
+ "monitor": [
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "말레이시아 정치",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "발표",
+   "delta": "자히드 내각 이탈 발표 [S02]",
+   "next_trigger": "1월 6일 내각회의·9일 총회",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "myanmar-normalisation",
+   "issue": "미얀마 평화협의",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "협의 중",
+   "delta": "주요 무장조직 불참 [S04]",
+   "next_trigger": "2월 회의 참가 명단",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "th-kh-border",
+   "issue": "태국–캄보디아",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "합의",
+   "delta": "구이린 합의, 실무일정 미공개 [S05]",
+   "next_trigger": "JBC·GBC 일정",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "us-trade",
+   "issue": "미국 통상",
+   "status": "WATCH",
+   "status_label": null,
+   "level": null,
+   "stage": "제안",
+   "delta": "301조 의견수렴 [S19]",
+   "next_trigger": "1월 5일·25일",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "asean-agenda",
+   "issue": "ASEAN 의제",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "수임",
+   "delta": "싱가포르 의장국 수임 [S14]",
+   "next_trigger": "첫 회의·사업계획",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "sara-duterte",
+   "issue": "필리핀 부통령",
+   "status": "UP",
+   "status_label": null,
+   "level": null,
+   "stage": "다툼 중",
+   "delta": "지위 관련 상반된 발언 [S24]",
+   "next_trigger": "사법 판단",
+   "period": null,
+   "economic_signal": null
+  },
+  {
+   "issue_id": "eu-trade",
+   "issue": "유럽 통상협정",
+   "status": "NEW",
+   "status_label": null,
+   "level": null,
+   "stage": "적용",
+   "delta": "인도네시아–EU CEPA 잠정 적용, 태국–EFTA FTA 발효 [S11·S13]",
+   "next_trigger": "특혜 통관 및 원산지 조건",
+   "period": null,
+   "economic_signal": null
+  }
+ ],
+ "sections": [
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "1. 말레이시아: 당 총재 없이 UMNO 장관들이 남는 내각",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [
+    "malaysia-politics"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "12월 21일 국민전선(BN)의 지지 철회 발표와 24일 국왕의 각료 유임 지시로 연정의 존속 문제가 불거졌다. 29일 안와르 이브라힘 총리는 개각을 발표하며 파딜라 유소프를 단독 부총리로 두고 UMNO 총재 자히드 하미디에게는 총리실 장관직을 제안했다. 31일 저녁 안와르는 자히드를 제외한 UMNO 장관들이 직무를 계속한다고 밝혔다. 다만 이 발언은 실제 내각회의 출석이나 의회의 신임 표결을 대신하지 않는다. [S01·S02]"
+    },
+    {
+     "label": null,
+     "text": "UMNO 지도부는 내각 참여에 관한 최종 결정을 1월 9일 총회로 넘겼다. 총재와 장관들의 선택이 달라지면서 당론, 의원의 지지, 장관직이라는 세 층위가 구분된다. ISEAS 12월 30일 목록에 실린 CNA 분석은 안와르가 당장의 정치적 주도권을 얻더라도 차기 선거의 지지 기반을 확보해야 한다는 과제를 지적한다. 보르네오 정당의 협력 역시 개각과 별도로 연방–주 권한 및 예산 협상의 맥락에서 보아야 한다. [S03·S16·S36]"
+    },
+    {
+     "label": null,
+     "text": "첫 내각회의는 1월 6일이다. 4명의 UMNO 장관이 참석 의사를 확인했다고 보도됐지만, 실제 참석자와 1월 9일 당의 결의, 이후 의회 표결이 정부의 안정성을 가늠하는 더 직접적인 증거다. 총선 시한을 둘러싼 당사자의 설명을 확정된 선거일로 읽지 않는다. [S02·S03·S38]"
+    },
+    {
+     "label": null,
+     "text": "출처: [S01] Malaysia PMO · [S02] Bernama · [S03] The Edge Malaysia · [S16] CNA · [S38] The Star"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "2. 미얀마: 지역 평화협의와 전국적 합의의 거리",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [
+    "myanmar-normalisation"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "12월 28~30일 군부 주도 정부는 2월 전국 평화회의에 앞선 지역별 협의를 진행했다. 로이터는 카친독립군(KIA)이 공식 초청받지 않았다고 밝혔고 카렌민족연합(KNU)과 아라칸군(AA)도 참여하지 않았다고 보도했다. 불참 경위는 조직마다 다르며, 이를 모든 무장세력이 협상을 거부한 것으로 일반화할 수 없다. [S04]"
+    },
+    {
+     "label": null,
+     "text": "국경 지역에 영향력을 가진 조직이 빠지면 회의에서 정한 휴전·인도지원 방안을 현장에서 집행하기 어려울 수 있다. 지역별 회의가 전국 회의로 이어지는 일정 자체는 정치적 협의의 틀을 제공하지만 전투 중단과 포괄적 대화가 성립했다는 뜻은 아니다. 향후 전국 회의의 공식 초청장, 참가자의 의제 제안권, 인도주의 접근 및 독립적으로 확인된 폭력 감소를 함께 살펴야 한다. [S04]"
+    },
+    {
+     "label": null,
+     "text": "출처: [S04] Reuters / bdnews24"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "3. 태국–캄보디아: 구이린 정상합의가 남긴 실무 과제",
+   "countries": [
+    "TH",
+    "KH"
+   ],
+   "issue_ids": [
+    "th-kh-border"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "12월 28일 중국 리창 총리와 태국·캄보디아 총리는 구이린에서 3자 회동을 열었다. 공개 합의문은 평화적 분쟁 해결, 신뢰 증진, 양국의 의사에 따른 중국의 대화 지원을 담았다. 캄보디아 정부는 29일 기존 2025년 12월 27일 공동성명의 전면적 이행을 재차 강조했다. [S05·S06]"
+    },
+    {
+     "label": null,
+     "text": "정상 차원의 대화가 이어진 것은 분쟁 관리에 의미가 있지만, 3자 문서에는 국경 획정의 시한이나 공동경계위원회(JBC) 개최 날짜가 없다. 육상경계 측량, 해양 분쟁 절차, 검문소 운영과 주민 귀환은 각각 다른 행정적·법적 조치를 필요로 한다. 중국의 외교적 지원과 두 나라가 합의해야 할 실무적 의무를 구분할 필요가 있다. 다음 회의의 공식 일정과 합의된 작업계획이 관건이다. [S05·S06]"
+    },
+    {
+     "label": null,
+     "text": "출처: [S05] China MFA · [S06] AKP"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "4. 미국의 쿠바 공습과 동남아 국가들의 외교적 선택",
+   "countries": [
+    "VN",
+    "MY",
+    "SG",
+    "PH",
+    "TL",
+    "TH"
+   ],
+   "issue_ids": [
+    "asean-agenda"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "12월 28일 미국의 쿠바 공습 이후 베트남은 군사행동 중단을 요구했고 말레이시아는 주권 및 무력 불사용 원칙 위반이라고 규탄했다. 싱가포르는 국제법에 어긋나는 무력 사용에 반대하고 긴장 완화를 촉구했다. 필리핀은 미국이 제시한 안보 우려를 언급하면서도 유엔헌장 준수와 자제를 강조했다. [S07·S08·S09·S10]"
+    },
+    {
+     "label": null,
+     "text": "이 차이를 단순히 친미·반미 구도로 분류하면 각국의 역사적 관계와 실제 외교적 제약을 놓치기 쉽다. 12월 29일 ISEAS 목록이 다시 소개한 Nguyen Khac Giang과 Le Hong Hiep의 6월 Fulcrum 논평은 베트남이 쿠바와 오랜 정치적 연대 및 미국과의 경제관계를 함께 유지해야 하는 어려움을 설명한다. 이번 성명은 그 긴장을 보여주는 사례이지만 개별 정부의 결정 동기를 확정하지는 못한다. [S17·S35]"
+    },
+    {
+     "label": null,
+     "text": "외교적 입장과 영사 조치는 별개다. 동티모르 대사는 31일 첫 학생 10명의 대피가 시작됐다고 설명했다. 이후 항공편과 현지 안전 상황에 따라 추가 출국을 추진할 계획이다. ASEAN 공동 입장이나 공동 대응의 여부는 개별 외교부 성명과 구별하여 확인해야 한다. [S18]"
+    },
+    {
+     "label": null,
+     "text": "출처: [S07] Viet Nam MFA · [S08] Malaysia MFA · [S09] Singapore MFA · [S10] PNA · [S17] Fulcrum · [S18] TATOLI"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "special",
+   "heading": "이번 주 5대 주요 변화",
+   "title": "5. 1월 1일: 유럽과의 통상협정이 적용 단계에 들어서다",
+   "countries": [
+    "ID",
+    "TH"
+   ],
+   "issue_ids": [
+    "eu-trade"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "EU와 인도네시아의 포괄적경제동반자협정(CEPA)은 2026년 11월 21일 서명을 거쳐 2027년 1월 1일 잠정 적용을 시작했다. EU 이사회는 12월 17일 양측의 필요한 절차 완료 통지를 확인했고, 유럽위원회의 협정 안내도 적용 개시를 명시한다. 같은 날 아이슬란드·리히텐슈타인·노르웨이·스위스로 구성된 유럽자유무역연합(EFTA)과 태국의 FTA는 정식 발효됐다. [S11·S12·S13]"
+    },
+    {
+     "label": null,
+     "text": "두 협정은 모두 시장 접근의 제도적 기반을 넓히지만 법적 단계와 상대 시장이 다르다. EU 협정과 EFTA 협정은 동일한 유럽 관세체계가 아니며, 상품별 원산지와 예외·단계적 관세 철폐 조건도 별도로 적용된다. 미국의 무역법 301조 관련 의견수렴이 1월 5일 끝나는 상황에서 수출시장을 다변화할 여지는 커졌으나 미국 시장의 불확실성이 사라진 것은 아니다. 첫 통관자료와 특혜 이용률이 실제 경제적 효과를 판단하는 출발점이다. [S11·S12·S13·S19]"
+    },
+    {
+     "label": null,
+     "text": "출처: [S11] Council of EU · [S12] European Commission · [S13] EFTA · [S19] USTR"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "브루나이",
+   "countries": [
+    "BN"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "사이버 위협수준 4단계, 10~12월 중대사고 14건 공개 [S20]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "피해범위·복구·감독",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "캄보디아",
+   "countries": [
+    "KH"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "구이린 회동; 타프롬 남문 재개방 [S05·S21]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "JBC 일정·유산 관리",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "인도네시아",
+   "countries": [
+    "ID"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "EU CEPA 잠정 적용; 자원수출 검증료 시행 예정일 도래 [S11·S22]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "통관·실제 수수료",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "라오스",
+   "countries": [
+    "LA"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "1월부터 민간 최저 월소득 340만 킵 [S23]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "급여 지급·물가",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "말레이시아",
+   "countries": [
+    "MY"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "개각, 자히드 내각 이탈 발표 [S01·S02]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "1월 6일·9일",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "미얀마",
+   "countries": [
+    "MM"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "주요 무장조직 불참 속 예비 평화협의 [S04]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "전국회의 참가 범위",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "필리핀",
+   "countries": [
+    "PH"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "전 부통령의 지위 주장과 현 부통령 반박 [S24]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "사법절차·정부 업무",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "싱가포르",
+   "countries": [
+    "SG"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "ASEAN 의장국 수임, Megaspeed 기소 [S14·S15]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "의장국 일정·재판",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "태국",
+   "countries": [
+    "TH"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "상원의원 25명 직무정지, EFTA FTA 발효 [S13·S25]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "심리·특혜 이용",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "동티모르",
+   "countries": [
+    "TL"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "쿠바 체류 학생 10명 대피 착수 [S18]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "추가 대피·도착",
+   "update": null
+  },
+  {
+   "type": "country",
+   "heading": null,
+   "title": "베트남",
+   "countries": [
+    "VN"
+   ],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "1월부터 감면 대상 부가세 10% 복귀 [S26]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": "가격·소비·세수",
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "경제·통상 흐름",
+   "title": "새해의 가계 비용과 노동시장",
+   "countries": [],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "싱가포르의 1분기 가정용 규제 전기요금은 GST 제외 kWh당 30.68싱가포르센트로, 전분기보다 7.3% 인상됐다. SP Group은 이전 분기의 연료가격을 반영한 결과라고 설명했다. 베트남은 2025년 7월부터 적용했던 2%포인트 부가세 감면이 끝나면서 해당 품목의 세율을 8%에서 10%로 되돌렸다. 라오스는 민간 노동자의 기본급과 생활비 수당을 합친 최저 월소득을 250만 킵에서 340만 킵으로 높였다. 서로 다른 정책수단인 만큼 수치를 직접 비교해 가계 부담의 순위를 매길 수 없다. [S23·S26·S27·S28]"
+    },
+    {
+     "label": null,
+     "text": "태국 내각은 29일 라오스·미얀마·베트남 출신의 기존 합법 이주노동자 약 237만 명을 대상으로 취업·체류 허가 연장 방안을 결정했다. 요건을 충족하고 신청한 사람의 연장 가능 기간은 2029년 2월 13일까지다. 잠재적 대상자 수와 실제 갱신 인원은 구분해야 하며 신청비용과 고용주 지원, 서류 처리의 접근성이 노동 공급을 좌우한다. [S29]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "asean",
+   "heading": "정치·외교·안보 흐름",
+   "title": "싱가포르 의장국의 출범과 메콩 협력",
+   "countries": [],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "1월 1일 ASEAN 의장국은 필리핀에서 싱가포르로 바뀌었다. 창설 60주년에 맞춘 주제는 'Deeper Integration, Wider Partnerships'다. 지역 연결성과 대외협력을 진전시키는 의제는 회원국 간 이견을 조정하고 실무적 성과를 내야 하는 과제와 맞물린다. 28일 중국과 메콩 5개국이 채택한 란창–메콩 협력 구이린 선언은 소지역 협력의 별도 성과다. 이러한 협력은 ASEAN 전체의 결정과 동일하지 않으며 의장국의 후속 일정과 사업별 집행에서 접점을 확인할 수 있다. [S14·S30·S31]"
+    },
+    {
+     "label": null,
+     "text": "태국 대법원은 28일 2024년 상원 선출 과정에 관한 선거관리위원회의 청구를 접수하고 현직 의원 25명의 직무를 정지했다. 혐의의 최종 판단은 남아 있다. 필리핀에서는 사라 두테르테 전 부통령이 29일 자신이 여전히 부통령이라고 주장했고, 비센테 소토 부통령은 30일 이를 반박했다. 두 사안 모두 당사자 주장과 법원의 확정 결정, 현행 공직 수행을 구별해야 한다. [S24·S25]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "디지털·AI 동향",
+   "title": "디지털·AI 동향",
+   "countries": [],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "싱가포르 경찰은 28일 Megaspeed International을 형법과 범죄수익 몰수법(CDSA)에 근거한 두 건의 혐의로 기소했다고 밝혔다. 경찰이 지목한 거래 규모는 엔비디아 칩이 포함된 서버 576대, 약 1억6,184만 미국달러다. Aperia 측의 구매 과정 허위진술 혐의와 Superphi로의 이전 혐의가 관련돼 있으며 Superphi는 11월 13일 먼저 기소됐다. 현재까지 기소된 대상은 개인 5명과 법인 7곳이다. 아직 재판 결과가 아니며, 이 기소가 곧 미국 수출통제법 위반이나 특정 최종 목적지에 관한 확정 판단이라는 뜻도 아니다. [S15]"
+    },
+    {
+     "label": null,
+     "text": "브루나이 사이버 당국은 10~12월 중대 사고를 14건으로 집계하고 위협수준을 4단계로 제시했다. AI를 활용한 공격의 위험을 경고했지만 모든 사고가 AI로 발생한 것은 아니다. 캄보디아의 국가 AI 전략은 내각 승인(25일, 26일 보도) 단계다. 기술 도입을 장려하는 정책, 정보보호를 위한 감독, 실제 거래의 형사수사는 각각 다른 규제 기능이다. [S20·S32]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "문화유산 주간 동향",
+   "title": "문화유산 주간 동향",
+   "countries": [],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "캄보디아 압사라국가청과 인도 고고학조사국은 30일 앙코르 타프롬 사원의 남문 복원 공사를 마치고 공식 재개방했다. 2002년 양국 양해각서에서 시작된 협력의 후속 사업이다. 동문은 앞서 12월 4일 개방됐고 12월에 3단계 사업이 마무리됐다는 인도 대사관 설명이 1월 1일 전해졌다. 유산 협력의 효과는 협약 수보다 실제 보존 작업, 방문객 접근성 및 지속적인 관리에서 확인할 수 있다. [S21·S33]"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "special",
+   "heading": "주간 특별 분석 — 유럽 시장 개방과 국내 수출관리의 동시 진행",
+   "title": "인도네시아와 태국, 협정 발효 뒤 무엇을 보아야 하나",
+   "countries": [
+    "ID",
+    "TH"
+   ],
+   "issue_ids": [
+    "eu-trade"
+   ],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "2027년 1월 1일은 동남아 통상에서 상징적일 뿐 아니라 법적으로도 중요한 날짜다. 인도네시아와 EU는 오랜 협상 끝에 CEPA의 잠정 적용에 들어갔고 태국과 EFTA는 별개의 FTA를 정식 발효했다. 두 협정의 공통점은 미국 중심의 통상협상과 별도로 새로운 시장 접근을 제도화했다는 데 있다. 그렇지만 유럽이라는 지리적 표현만으로 두 협정의 경제적 효과를 비교하기는 어렵다. EU는 공동 통상정책을 가진 경제권이고 EFTA 회원국은 서로 다른 경제구조를 갖고 있다. 양국 기업의 기존 수출품 구성과 고객관계, 현지 통관 경험도 다르다. [S11·S12·S13]"
+    },
+    {
+     "label": null,
+     "text": "인도네시아의 협정은 2016년에 협상을 시작해 2025년 협상 종결을 발표하고 2026년 11월 서명한 뒤 잠정 적용에 이르렀다. 이 과정에서 정치적 타결과 협정문 서명, 법적 적용이 순차적으로 진행됐다는 점이 중요하다. 잠정 적용이라는 표현은 단순한 협상 중 상태를 뜻하지 않는다. 적용 대상 조항은 이미 효력을 갖지만 정식 발효와 구분된다. 어느 시점부터 기업이 혜택을 청구할 수 있는지를 판단하려면 협정 본문과 적용 통지, 관세당국 지침을 함께 읽어야 한다. [S11·S12]"
+    },
+    {
+     "label": null,
+     "text": "태국–EFTA 협정도 2025년 1월 서명 이후 국내절차를 마쳤다. 관세와 상품교역뿐 아니라 서비스, 투자, 조달과 지속가능발전에 관한 규칙을 담고 있어 영향은 수출단가에만 그치지 않는다. EFTA의 공식 발표에 따르면 2025년 양측 상품교역은 약 34억 유로였다. 이 수치는 발효 전 교역의 기준점이지 FTA의 성과가 아니다. 향후 교역이 증가한다면 환율, 세계 수요, 기존 공급계약, 품목별 가격의 변동을 제외하고 협정에 따른 변화인지 따져야 한다. 특히 전기·기계제품과 자동차, 식품의 원산지 판정과 기술·위생기준 대응 비용을 서로 비교해야 한다. [S13]"
+    },
+    {
+     "label": null,
+     "text": "인도네시아에는 같은 날 시행하도록 예고된 별도의 국내 제도가 있다. 다난타라 산하 DSI의 NADI 포털은 석탄·팜유·합금철의 수출신고 관련 서류와 가격정보를 검증한다. 발표된 서비스료는 계약당 250만 루피아와 신고 수출액의 0.5%이며 신고 건당 최소 금액도 제시됐다. 이는 수입국의 관세가 아니라 수출국 내부에서 발생하는 행정·서비스 비용이다. 따라서 EU가 특정 품목의 수입관세를 낮추더라도 관련 인도네시아 기업의 순수익이 같은 폭으로 커진다고 볼 수 없다. 두 제도의 적용 대상이 일치하지 않을 수 있고 운임, 환율, 인증 비용까지 고려해야 한다. NADI의 실제 첫 처리 건수와 부과액은 이후 공개 자료로 확인할 사항이다. [S22]"
+    },
+    {
+     "label": null,
+     "text": "수수료가 고정액과 종가율을 결합한다는 점도 주목할 필요가 있다. 계약 규모가 작은 업체에는 계약당 고정비의 비중이 더 클 수 있지만, 수출 계약을 묶는 방식이나 실제 거래 구조에 따라 결과가 달라진다. 행정 검증이 신고 정확성과 가격 투명성을 높일 가능성도 있다. 그렇기 때문에 제도의 평가는 단순히 수수료의 찬반으로 끝나서는 안 된다. 자료의 중복 제출이 줄었는지, 보완 요청이 어떤 기준으로 이뤄지는지, 반려 또는 지연에 대한 이의제기가 가능한지, 통관기관과의 정보 연계가 원활한지 관찰해야 한다. 이는 특혜관세 활용 능력과도 연결되지만 유럽 협정이 국내 수출관리 제도의 도입 원인이라는 근거는 없다."
+    },
+    {
+     "label": null,
+     "text": "미국 시장을 둘러싼 정책 불확실성은 별도로 남는다. 미국 무역대표부(USTR)는 제조업 구조적 과잉생산 관련 301조 조사에서 여러 경제권에 대한 조치를 제안했고 1월 5일까지 의견을 받는다. 25일부터 공청회가 예정돼 있다. 제안이 확정된 관세인 것은 아니다. EU·EFTA 협정의 적용이 늘어도 미국 고객에 특화된 생산품을 다른 시장으로 즉시 전환할 수는 없다. 기업은 새 시장의 수요와 계약, 생산라인 및 인증체계를 조정해야 한다. 유럽의 무역·환경·지속가능성 기준에 대응하는 능력은 관세만큼 중요한 시장 접근의 조건이다. [S19]"
+    },
+    {
+     "label": null,
+     "text": "ASEAN 차원에서도 각 회원국의 양자·지역 간 통상협정 확대가 곧 역내 규칙의 단일화를 뜻하지는 않는다. 회원국마다 협정 상대와 원산지 누적 규정, 통관 전산망이 다르다. 같은 중간재를 활용하는 동남아 기업이라도 완제품의 생산지와 수입국의 협정에 따라 특혜 여부가 달라질 수 있다. 개별 국가가 외부 시장을 넓히는 정책은 역내 공급망에 투자 기회를 만들 수 있지만 서로 다른 증빙절차가 공급망의 비용을 늘릴 수도 있다. 싱가포르 의장국이 강조하는 더 깊은 연결성의 의미도 이처럼 거래 비용을 줄이는 실질적 조치에서 확인할 필요가 있다. [S14]"
+    },
+    {
+     "label": null,
+     "text": "올해 초 평가의 기준은 세 가지다. 먼저 관세표와 원산지 조건을 확인해 실제 혜택을 받을 수 있는 품목과 기업을 식별한다. 다음으로 통관 건수, 특혜 이용률, 신고 처리시간과 비용을 수집해 제도가 이용되는지 살핀다. 마지막으로 분기별 수출 물량, 제품 구성, 현지 부가가치, 고용을 비교해 기업의 적응 결과를 판단한다. 협정 시행 첫 주에는 이 중 첫 번째 단계와 일부 행정 지침만 확인할 수 있다. 시장 개방의 법적 확실성은 높아졌지만 경제적 효과는 앞으로의 관측 대상이다."
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "주요 비교지표 및 시각자료",
+   "title": "비교 1. 1월 1일 적용된 경제 규칙",
+   "countries": [],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "출처: [S23·S26·S27·S28]. 각기 다른 지표이며 싱가포르 요금은 GST 전, 라오스는 기본급과 생활비 수당 합계. 직전 전기요금은 새 요금에서 공표된 인상폭 2.09센트를 뺀 값이다."
+    }
+   ],
+   "table": {
+    "title": null,
+    "columns": [
+     "국가·분야",
+     "직전",
+     "1월 1일부터",
+     "단계"
+    ],
+    "rows": [
+     [
+      "라오스 민간 최저 월소득",
+      "250만 킵",
+      "340만 킵 (+36%)",
+      "시행일 도래"
+     ],
+     [
+      "베트남 감면 대상 VAT",
+      "8%",
+      "10%",
+      "감면 종료"
+     ],
+     [
+      "싱가포르 규제 전기요금",
+      "28.59센트/kWh",
+      "30.68센트/kWh (+7.3%)",
+      "분기요금 적용"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "주요 비교지표 및 시각자료",
+   "title": "비교 2. 통상협정의 법적 단계",
+   "countries": [],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "출처: [S11·S12·S13·S19]. 세 번째 행은 양자협정이 아닌 미국 국내법상 제안 절차다."
+    }
+   ],
+   "table": {
+    "title": null,
+    "columns": [
+     "협정",
+     "서명",
+     "적용일",
+     "확인할 사항"
+    ],
+    "rows": [
+     [
+      "인도네시아–EU CEPA",
+      "2026.11.21",
+      "2027.01.01 잠정 적용",
+      "관세표·원산지·정식 발효"
+     ],
+     [
+      "태국–EFTA FTA",
+      "2025.01.23",
+      "2027.01.01 정식 발효",
+      "특혜 이용률·품목별 이행"
+     ],
+     [
+      "미국 301조 제안 조치",
+      "해당 없음",
+      "의견 마감 2027.01.05",
+      "최종 결정·공청회"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "주요 비교지표 및 시각자료",
+   "title": "비교 3. 디지털 부문의 서로 다른 관찰 지표",
+   "countries": [],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "출처: [S15·S20]. 서버 대수와 사고 건수, 기소 대상 수를 합산하거나 국가별 위협 규모로 비교할 수 없다."
+    }
+   ],
+   "table": {
+    "title": null,
+    "columns": [
+     "국가",
+     "관측",
+     "단위·범위",
+     "의미"
+    ],
+    "rows": [
+     [
+      "싱가포르",
+      "576",
+      "서버 대수, 기소 혐의 관련",
+      "거래규모"
+     ],
+     [
+      "싱가포르",
+      "5명·7곳",
+      "사건 관련 피기소 개인·법인",
+      "형사절차"
+     ],
+     [
+      "브루나이",
+      "14건",
+      "2026년 10~12월 중대 사이버 사고",
+      "사고 집계"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "이번 주 키워드",
+   "title": "이번 주 키워드",
+   "countries": [],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [
+    {
+     "label": null,
+     "text": "UMNO · 단독 부총리 · 구이린 합의 · 예비 평화협의 · CEPA 잠정 적용 · EFTA · NADI · CDSA · ASEAN 60주년"
+    }
+   ],
+   "table": null,
+   "point": null,
+   "next_check": null,
+   "update": null
+  },
+  {
+   "type": "theme",
+   "heading": "지속 이슈 크로놀로지",
+   "title": "이번 주 주요 일정",
+   "countries": [],
+   "issue_ids": [],
+   "lede": null,
+   "paragraphs": [],
+   "table": {
+    "title": null,
+    "columns": [
+     "날짜",
+     "사건",
+     "단계"
+    ],
+    "rows": [
+     [
+      "2026-12-28",
+      "구이린 3자 회동 및 LMC 선언; Megaspeed 기소",
+      "외교합의·형사절차"
+     ],
+     [
+      "2026-12-28~30",
+      "미얀마 지역별 평화협의",
+      "협의"
+     ],
+     [
+      "2026-12-29",
+      "말레이시아 개각; 태국 이주노동 허가 연장 결정",
+      "발표·승인"
+     ],
+     [
+      "2026-12-30",
+      "타프롬 남문 재개방, 싱가포르 전기요금 발표",
+      "운영·발표"
+     ],
+     [
+      "2026-12-31",
+      "안와르 UMNO 장관 잔류 확인 발언",
+      "당사자 발표"
+     ],
+     [
+      "2027-01-01",
+      "싱가포르 의장국 수임, 유럽 통상협정 적용",
+      "수임·법적 적용"
+     ]
+    ]
+   },
+   "point": null,
+   "next_check": null,
+   "update": null
+  }
+ ],
+ "chronology": [
+  {
+   "issue_id": "malaysia-politics",
+   "issue": "말레이시아 정치",
+   "status": "내각 변경 발표",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "text": "말레이시아 개각",
+     "note": "발표"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "안와르 UMNO 장관 잔류 확인 발언",
+     "note": "당사자 발표"
+    }
+   ]
+  },
+  {
+   "issue_id": "th-kh-border",
+   "issue": "태국–캄보디아",
+   "status": "정상 합의",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "text": "구이린 3자 회동",
+     "note": "합의"
+    }
+   ]
+  },
+  {
+   "issue_id": "myanmar-normalisation",
+   "issue": "미얀마 평화협의",
+   "status": "협의 개최",
+   "events": [
+    {
+     "date": "2026-12-28~30",
+     "text": "미얀마 지역별 평화협의",
+     "note": "협의"
+    }
+   ]
+  },
+  {
+   "issue_id": "asean-agenda",
+   "issue": "ASEAN 의제",
+   "status": "의장국 교체",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "text": "LMC 선언",
+     "note": "소지역 협력"
+    },
+    {
+     "date": "2027-01-01",
+     "text": "싱가포르 의장국 수임",
+     "note": "수임"
+    }
+   ]
+  },
+  {
+   "issue_id": "eu-trade",
+   "issue": "유럽 통상협정",
+   "status": "법적 적용",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "text": "유럽 통상협정 적용",
+     "note": "법적 적용"
+    }
+   ]
+  },
+  {
+   "issue_id": null,
+   "issue": null,
+   "status": null,
+   "events": [
+    {
+     "date": "2027-01-05",
+     "text": "미국 301조 의견 마감",
+     "note": "제출 의견"
+    },
+    {
+     "date": "2027-01-06",
+     "text": "말레이시아 내각회의",
+     "note": "실제 참석자"
+    },
+    {
+     "date": "2027-01-09",
+     "text": "UMNO 특별총회",
+     "note": "결의 내용"
+    }
+   ]
+  }
+ ],
+ "bottom_line": [],
+ "watch_next": [
+  "1월 5일 미국 301조 의견수렴 마감과 각국 제출 문서",
+  "1월 6일 말레이시아 내각회의 실제 참석자 및 9일 UMNO 총회 결의",
+  "유럽 협정 첫 통관 사례와 인도네시아 NADI 업무처리 실적",
+  "태국–캄보디아 국경 실무회의 일정",
+  "미얀마 전국회의 참가 범위"
+ ],
+ "verification_notes": [],
+ "sources": [
+  {
+   "id": "S01",
+   "publisher": "Malaysia PMO",
+   "date": "2026-12-29",
+   "title": "TEKS VERBATIM: SIDANG MEDIA YAB PERDANA MENTERI",
+   "url": "https://www.pmo.gov.my/en/speeches-en/teks-verbatim-sidang-media-yab-perdana-menteri/",
+   "text": null
+  },
+  {
+   "id": "S02",
+   "publisher": "Bernama",
+   "date": "2026-12-31",
+   "title": "All UMNO Ministers To Resume Duties Except Ahmad Zahid - PM Anwar",
+   "url": "https://www.bernama.com/en/general/news.php?id=2653780",
+   "text": null
+  },
+  {
+   "id": "S03",
+   "publisher": "The Edge Malaysia",
+   "date": "2026-12-31",
+   "title": "Umno insists 'status quo' decree violated, defers final decision to Jan 9 assembly",
+   "url": "https://theedgemalaysia.com/node/831532",
+   "text": null
+  },
+  {
+   "id": "S04",
+   "publisher": "Reuters / bdnews24",
+   "date": "2026-12-30",
+   "title": "Powerful rebel armies sit out Myanmar's preliminary peace talks",
+   "url": "https://bdnews24.com/neighbours/rbkfm2kn6a",
+   "text": null
+  },
+  {
+   "id": "S05",
+   "publisher": "China MFA",
+   "date": "2026-12-28",
+   "title": "Consensus of the China-Cambodia-Thailand Leaders’ Meeting in Guilin",
+   "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261228_12087581.html",
+   "text": null
+  },
+  {
+   "id": "S06",
+   "publisher": "AKP",
+   "date": "2026-12-29",
+   "title": "Cambodia Reaffirms Commitment to Peaceful Settlement of Border Disputes with Thailand",
+   "url": "https://www.akp.gov.kh/post/detail/390820",
+   "text": null
+  },
+  {
+   "id": "S07",
+   "publisher": "Viet Nam MFA",
+   "date": "2026-12-29",
+   "title": "Statement by Spokesperson on the U.S. strike in Havana, Cuba",
+   "url": "https://mofa.gov.vn/web/ministry-of-foreign-affairs/detail/chi-tiet/statement-by-spokesperson-of-the-ministry-of-foreign-affairs-of-viet-nam-pham-thu-hang-on-the-us-strike-in-havana-cuba-64218-178.html",
+   "text": null
+  },
+  {
+   "id": "S08",
+   "publisher": "Malaysia MFA",
+   "date": "2026-12-29",
+   "title": "Statement: Extraordinary Briefing Meeting of the Coordinating Bureau of the Non-Aligned Movement",
+   "url": "https://www.kln.gov.my/web/usa_un-new-york/post/statement-extraordinary-briefing-meeting-of-the-coordinating-bureau-of-the-non-aligned-movement",
+   "text": null
+  },
+  {
+   "id": "S09",
+   "publisher": "Singapore MFA",
+   "date": "2026-12-29",
+   "title": "Situation in Cuba, 29 December 2026",
+   "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/situation-in-cuba--29-december-2026/",
+   "text": null
+  },
+  {
+   "id": "S10",
+   "publisher": "PNA",
+   "date": "2026-12-29",
+   "title": "PH urges maximum restraint after US announces strikes in Cuba",
+   "url": "https://www.pna.gov.ph/article/ph-urges-maximum-restraint-after-us-announces-strikes-in-cuba",
+   "text": null
+  },
+  {
+   "id": "S11",
+   "publisher": "Council of EU",
+   "date": "2026-12-17",
+   "title": "Notice concerning the provisional application of the CEPA between the EU and Indonesia (16330/26)",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16330-2026-INIT/en/pdf",
+   "text": null
+  },
+  {
+   "id": "S12",
+   "publisher": "European Commission",
+   "date": null,
+   "title": "EU-Indonesia agreements",
+   "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/indonesia/eu-indonesia-agreements_en",
+   "text": null
+  },
+  {
+   "id": "S13",
+   "publisher": "EFTA",
+   "date": "2027-01-01",
+   "title": "EFTA–Thailand Free Trade Agreement enters into force",
+   "url": "https://www.efta.int/media-resources/news/efta-thailand-free-trade-agreement-enters-force",
+   "text": null
+  },
+  {
+   "id": "S14",
+   "publisher": "Singapore Government",
+   "date": "2026-11-26",
+   "title": "ASEAN Chairmanship 2027",
+   "url": "https://www.asean2027.gov.sg/about/asean-2027/",
+   "text": null
+  },
+  {
+   "id": "S15",
+   "publisher": "Singapore Police Force",
+   "date": "2026-12-28",
+   "title": "Megaspeed International Pte Ltd Charged For Conspiring To Illegally Transfer Servers Containing Nvidia Chips, Which Were Benefits Of Criminal Conduct",
+   "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+   "text": null
+  },
+  {
+   "id": "S16",
+   "publisher": "CNA",
+   "date": "2026-12-29",
+   "title": "Malaysia PM Anwar outmanoeuvres ex-DPM Zahid in latest move, but winning next election remains a challenge",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-zahid-umno-cabinet-reshuffle-6741171",
+   "text": null
+  },
+  {
+   "id": "S17",
+   "publisher": "Fulcrum",
+   "date": "2026-06-17",
+   "title": "Havana in the Crossfire, Hanoi in a Bind",
+   "url": "https://fulcrum.sg/article/commentaries/havana-in-the-crossfire-hanoi-in-a-bind/",
+   "text": null
+  },
+  {
+   "id": "S18",
+   "publisher": "TATOLI",
+   "date": "2026-12-31",
+   "title": "Timor-Leste evacuates students from Cuba after US strikes",
+   "url": "https://en.tatoli.tl/2026/12/31/timor-leste-evacuates-students-from-cuba-after-us-strikes/14/",
+   "text": null
+  },
+  {
+   "id": "S19",
+   "publisher": "USTR",
+   "date": null,
+   "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+   "text": null
+  },
+  {
+   "id": "S20",
+   "publisher": "Cyber Security Brunei",
+   "date": null,
+   "title": "Cyber Security Brunei Calls for Collective Action to Strengthen National Cyber Resilience",
+   "url": "https://csb.gov.bn/bm/node/219",
+   "text": null
+  },
+  {
+   "id": "S21",
+   "publisher": "AKP",
+   "date": "2026-12-31",
+   "title": "Ta Prohm Temple’s South Gate Reopens After Three-Year Restoration",
+   "url": "https://akp.gov.kh/index.php/post/detail/391008",
+   "text": null
+  },
+  {
+   "id": "S22",
+   "publisher": "Kontan",
+   "date": "2026-12-22",
+   "title": "DSI Bersama Pemerintah Terapkan Platform NADI dan Tarif, Ini Rinciannya",
+   "url": "https://keuangan.kontan.co.id/news/dsi-bersama-pemerintah-terapkan-platform-nadi-dan-tarif-ini-rinciannya",
+   "text": null
+  },
+  {
+   "id": "S23",
+   "publisher": "KPL",
+   "date": "2026-12-29",
+   "title": "Laos Raises Private-Sector Minimum Wage to 3.4 Million Kip from January 2027",
+   "url": "https://kpl.gov.la/en/detail.aspx?id=112625",
+   "text": null
+  },
+  {
+   "id": "S24",
+   "publisher": "GMA News",
+   "date": "2026-12-30",
+   "title": "Sara Duterte still VP? Tito Sotto says removal by impeachment court 'final, unappealable'",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1014148/sara-duterte-still-vp-tito-sotto-says-removal-by-impeachment-court-final-unappealable/story/",
+   "text": null
+  },
+  {
+   "id": "S25",
+   "publisher": "Al Jazeera",
+   "date": "2026-12-28",
+   "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+   "url": "https://www.aljazeera.com/amp/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
+   "text": null
+  },
+  {
+   "id": "S26",
+   "publisher": "Viet Nam Government Portal",
+   "date": "2026-12-28",
+   "title": "Viet Nam to resume 10% VAT rate from January 1, 2027",
+   "url": "https://en.baochinhphu.vn/viet-nam-to-resume-10-vat-rate-from-january-1-2027-111261228154027774.htm",
+   "text": null
+  },
+  {
+   "id": "S27",
+   "publisher": "SP Group",
+   "date": "2026-12-30",
+   "title": "Electricity Tariff Revision for the Period 1 January to 31 March 2027",
+   "url": "https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/Electricity-Tariff-Revision-for-the-Period-1-January-to-31-March-2027",
+   "text": null
+  },
+  {
+   "id": "S28",
+   "publisher": "SP Group",
+   "date": null,
+   "title": "Tariff Information",
+   "url": "https://www.spgroup.com.sg/our-services/utilities/tariff-information",
+   "text": null
+  },
+  {
+   "id": "S29",
+   "publisher": "VietnamPlus",
+   "date": "2026-12-30",
+   "title": "Thailand extends work permits for more than 2.37 million migrant workers",
+   "url": "https://en.vietnamplus.vn/thailand-extends-work-permits-for-more-than-237-million-migrant-workers-post358110.vnp",
+   "text": null
+  },
+  {
+   "id": "S30",
+   "publisher": "Bernama",
+   "date": "2027-01-01",
+   "title": "ASEAN At 60: Singapore's Chairmanship A Test Of Unity Amid Rising Geopolitical Pressures",
+   "url": "https://www.bernama.com/en/region/news.php?id=2653858",
+   "text": null
+  },
+  {
+   "id": "S31",
+   "publisher": "China MFA",
+   "date": "2026-12-28",
+   "title": "Guilin Declaration of the Fifth Lancang-Mekong Cooperation Leader’s Meeting",
+   "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261228_12087430.html",
+   "text": null
+  },
+  {
+   "id": "S32",
+   "publisher": "Xinhua / Cambodianess",
+   "date": "2026-12-26",
+   "title": "Cambodia Approves 2026-2030 National AI Strategy to Boost Economy",
+   "url": "https://www.cambodianess.com/article/cambodia-approves-2026-2030-national-ai-strategy-to-boost-economy",
+   "text": null
+  },
+  {
+   "id": "S33",
+   "publisher": "AKP",
+   "date": "2027-01-01",
+   "title": "Completion of Phase-III of Conservation and Restoration of Ta Prohm Temple",
+   "url": "https://www.akp.gov.kh/post/detail/391122",
+   "text": null
+  },
+  {
+   "id": "S34",
+   "publisher": "ISEAS Library",
+   "date": "2026-12-28",
+   "title": "Daily News on Southeast Asia – 28 December 2026",
+   "url": "https://iseas.edu.sg/library/blog/daily-news-alerts/261228",
+   "text": null
+  },
+  {
+   "id": "S35",
+   "publisher": "ISEAS Library",
+   "date": "2026-12-29",
+   "title": "Daily News on Southeast Asia – 29 December 2026",
+   "url": "https://iseas.edu.sg/library/blog/daily-news-alerts/261229",
+   "text": null
+  },
+  {
+   "id": "S36",
+   "publisher": "ISEAS Library",
+   "date": "2026-12-30",
+   "title": "Daily News on Southeast Asia – 30 December 2026",
+   "url": "https://iseas.edu.sg/library/blog/daily-news-alerts/261230",
+   "text": null
+  },
+  {
+   "id": "S37",
+   "publisher": "ISEAS Library",
+   "date": "2026-12-31",
+   "title": "Daily News on Southeast Asia – 31 December 2026",
+   "url": "https://iseas.edu.sg/library/blog/daily-news-alerts/261231",
+   "text": null
+  },
+  {
+   "id": "S38",
+   "publisher": "The Star",
+   "date": "2027-01-01",
+   "title": "Umno ministers to join Jan 6 meet",
+   "url": "https://www.thestar.com.my/news/nation/2027/01/01/umno-ministers-to-join-jan-6-meet",
+   "text": null
+  }
+ ]
+}
